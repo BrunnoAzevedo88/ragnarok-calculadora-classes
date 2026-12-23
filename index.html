@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Builds — Todas as Classes | Ragnarok LATAM</title>
+<!--
+  Fontes (consultadas em 23/12/2026):
+  - Classes disponíveis no LATAM: Classes 4 regulares chegaram em 28/05/2026 (13 classes) e
+    Classes 4 Expandidas em 23/07/2026 (7 classes: Hiperaprendiz, Mestre Celestial, Asceta das Almas,
+    Shinkiro, Shiranui, Guerrilheiro, Animista). Linha Druida/Karnos/Alitea NÃO incluída: sem confirmação
+    de disponibilidade no LATAM nessa data (aparece em outros servidores/conteúdo futuro).
+    Refs: bROWiki "Classes"; notícias LATAM de maio/julho de 2026.
+  - Atributos/pontos/custo: bROWiki "Atributos" (teto 99 até transclasse/expandida, 130 classe 3+;
+    transclasse começa com 100 pontos, demais com 48; custo crescente 2..11 até 99, 16/20/24/28/32/36 de 100 a 130).
+  - Talentos (POD/STA/SAB/FEI/CON/CRV = POW/STA/WIS/SPL/CON/CRT): bROWiki "Talentos" — classe 4,
+    teto 100, custo 1 por ponto, 7 pontos ao virar classe 4, +3 por nível após 200, +4 extras a cada 5 níveis
+    (197 pontos no nível 250).
+  - Skills, máximos e pré-requisitos: bROWiki e iRO Wiki (árvores principais; pode variar com balanceamentos).
+  - Sprites: arquivos públicos da bROWiki (padrão "<Classe no plural>sprite.png" via Especial:FilePath),
+    com placeholder se a imagem não carregar. Ragnarok Online © Gravity.
+  - ASPD e HP/SP são ESTIMATIVAS simplificadas (dependem de arma/classe/equipamentos no jogo).
+  - Equipamentos: registro visual (nome/refino/carta digitados pelo usuário); bônus de item NÃO são calculados nesta v1.
+-->
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2330;--line:#30363d;--txt:#e6edf3;--mut:#9aa7b4;--acc:#2dd4bf;--acc2:#f59e0b;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:18px 16px 6px;max-width:1020px;margin:auto}h1{font-size:1.35rem;margin:0 0 4px}.sub{color:var(--mut);font-size:.9rem;line-height:1.5}
+main{max-width:1020px;margin:auto;padding:12px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.card h2{margin:0 0 10px;font-size:1.05rem}.meta{color:var(--mut);font-size:.9rem;line-height:1.5}
+select,input[type=text]{width:100%;min-height:48px;background:#0b0f14;border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:10px 12px;font-size:1rem}
+.selgrid{display:grid;grid-template-columns:1fr;gap:8px}@media(min-width:640px){.selgrid{grid-template-columns:1fr 2fr}}
+.path{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.88rem}
+.path span{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+.path span.on{border-color:var(--acc);color:var(--acc);font-weight:700}.path i{color:var(--mut);font-style:normal}
+.row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #222a35}.row:last-child{border-bottom:none}
+.grow{flex:1;min-width:0}.name{font-weight:700}.hint{color:var(--mut);font-size:.78rem}
+button.ctl{background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:10px;min-width:44px;height:44px;font-size:1rem;font-weight:700;cursor:pointer}
+button.ctl:disabled{opacity:.35}
+input[type=number]{width:64px;height:44px;background:#0b0f14;border:1px solid var(--line);color:var(--txt);border-radius:10px;text-align:center;font-size:1rem}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pill{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:.88rem}
+.pill b{color:var(--acc)}.pill.over{border-color:var(--bad);color:var(--bad)}.pill.over b{color:var(--bad)}
+.alert{display:none;background:#3a1620;border:1px solid var(--bad);color:#fecaca;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:.9rem}
+.alert.show{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.stat .v{font-size:1.2rem;font-weight:800;color:var(--acc)}.stat .k{color:var(--mut);font-size:.78rem}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.actions button{background:transparent;border:1px solid var(--acc);color:var(--acc);border-radius:10px;padding:11px 14px;font-weight:700;cursor:pointer;min-height:44px}
+.actions button.warn{border-color:var(--acc2);color:var(--acc2)}
+.stage{margin-top:14px}.stage h3{margin:0 0 4px;font-size:.98rem;color:var(--acc2)}
+.max{color:var(--mut);font-size:.85rem;white-space:nowrap}
+/* Janela de equipamentos */
+.equipwrap{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:720px){.equipwrap{grid-template-columns:230px 1fr}}
+.spritebox{background:radial-gradient(circle at 50% 35%,#24304a,#10151f 70%);border:1px solid var(--line);border-radius:16px;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center}
+.spritebox img{max-height:190px;image-rendering:pixelated}
+.spritebox .ph{width:110px;height:110px;border-radius:50%;background:var(--card2);border:2px dashed var(--acc);display:flex;align-items:center;justify-content:center;font-size:2.6rem;font-weight:800;color:var(--acc)}
+.spritebox .cn{font-weight:800}.spritebox .ct{color:var(--mut);font-size:.8rem}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:8px}
+.slot{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.slot label{display:flex;gap:8px;align-items:center;font-weight:700;font-size:.9rem;margin-bottom:8px}
+.slot .ico{font-size:1.25rem}
+.slot input[type=text]{min-height:42px;font-size:.92rem;margin-bottom:6px}
+.slot .mini{display:grid;grid-template-columns:78px 1fr;gap:6px}
+.slot .mini input{width:100%;height:40px;font-size:.88rem}
+footer{color:var(--mut);font-size:.8rem;line-height:1.6;padding:0 4px}
+@media(max-width:560px){.row{gap:6px}input[type=number]{width:56px}button.ctl{min-width:40px}}
+</style>
+</head>
+<body>
+<header>
+<h1>⚔️ Calculadora de Builds — Todas as Classes</h1>
+<div class="sub">Ragnarok LATAM: escolha a classe, distribua atributos, talentos e skills, registre os equipamentos e veja os resultados estimados antes de aplicar no jogo. Tudo fica salvo neste navegador, por classe.</div>
+</header>
+<main>
+<section class="card">
+<h2>Classe</h2>
+<div class="selgrid">
+<input type="text" id="busca" placeholder="🔎 Buscar classe… (ex.: Magus, Sicário, Doram)">
+<select id="classeSel" aria-label="Escolher classe"></select>
+</div>
+<div class="path" id="path"></div>
+</section>
+<section id="app"></section>
+<footer>Resultados são <b>estimativas só de status</b>, sem equipamentos, cartas, buffs ou bônus de classe. A janela de equipamentos é um <b>registro visual</b> da build (nome, refino e carta digitados por você) — bônus de item não são calculados nesta versão. Sprites: bROWiki. Ragnarok Online © Gravity.</footer>
+</main>
+<script>
+"use strict";
+/* ===== Linhas de evolução (LATAM, dez/2026) =====
+   path: etapas da linha; tier: 1,2(trans/expandida),3,4. sprite: arquivo na bROWiki. */
+const L=(id,grupo,path)=>({id,grupo,path});
+const LINES=[
+L("dk","Espadachim",["espadachim","lorde","cavaleiro-runico","cavaleiro-draconiano"]),
+L("ig","Espadachim",["espadachim","paladino","guardiao-real","guardiao-imperial"]),
+L("am","Mago",["mago","arquimago","arcano","magus"]),
+L("em","Mago",["mago","professor","feiticeiro","elementalista"]),
+L("biolo","Mercador",["mercador","criador","bioquimico","cientista"]),
+L("meister","Mercador",["mercador","mestre-ferreiro","mecanico","engenheiro"]),
+L("cardinal","Noviço",["novico","sumo-sacerdote","arcebispo","cardeal"]),
+L("inquisitor","Noviço",["novico","mestre","shura","inquisidor"]),
+L("sc","Gatuno",["gatuno","algoz","sicario","executor"]),
+L("ac","Gatuno",["gatuno","desordeiro","renegado","mandraque"]),
+L("wh","Arqueiro",["arqueiro","atirador-de-elite","sentinela","falcao-dos-ventos"]),
+L("maestro","Arqueiro",["arqueiro","menestrel","trovador","maestro"]),
+L("diva","Arqueiro",["arqueiro","cigana","musa","diva"]),
+L("se","Expandida — Taekwon",["taekwon","mestre-taekwon","mestre-estelar","mestre-celestial"]),
+L("sa","Expandida — Taekwon",["taekwon","espiritualista","ceifador-de-almas","asceta-das-almas"]),
+L("shinkiro","Expandida — Ninja",["ninja","kagerou","shinkiro"]),
+L("shiranui","Expandida — Ninja",["ninja","oboro","shiranui"]),
+L("nw","Expandida — Justiceiro",["justiceiro","insurgente","guerrilheiro"]),
+L("hn","Expandida — Superaprendiz",["superaprendiz","superaprendiz-ex","hiperaprendiz"]),
+L("animista","Expandida — Doram",["invocador","animista"])
+];
+const STAGE_META={
+"espadachim":{nome:"Espadachim",tier:1,sprite:"Espadachimssprite.png",aspd:156,hp:1.15,sp:.8},
+"lorde":{nome:"Lorde",tier:2,sprite:"Lordessprite.png",aspd:157,hp:1.2,sp:.85},
+"cavaleiro-runico":{nome:"Cavaleiro Rúnico",tier:3,sprite:"Cavaleiros_Rúnicossprite.png",aspd:158,hp:1.25,sp:.9},
+"cavaleiro-draconiano":{nome:"Cavaleiro Draconiano",tier:4,sprite:"Cavaleiros_Draconianossprite.png",aspd:159,hp:1.3,sp:.95},
+"paladino":{nome:"Paladino",tier:2,sprite:"Paladinossprite.png",aspd:155,hp:1.25,sp:.95},
+"guardiao-real":{nome:"Guardião Real",tier:3,sprite:"Guardiões_Reaissprite.png",aspd:156,hp:1.3,sp:1},
+"guardiao-imperial":{nome:"Guardião Imperial",tier:4,sprite:"Guardiões_Imperiaissprite.png",aspd:157,hp:1.35,sp:1.05},
+"mago":{nome:"Mago",tier:1,sprite:"Magossprite.png",aspd:146,hp:.7,sp:1.2},
+"arquimago":{nome:"Arquimago",tier:2,sprite:"Arquimagossprite.png",aspd:147,hp:.72,sp:1.25},
+"arcano":{nome:"Arcano",tier:3,sprite:"Arcanossprite.png",aspd:148,hp:.75,sp:1.3},
+"magus":{nome:"Magus",tier:4,sprite:"Magussprite.png",aspd:149,hp:.8,sp:1.35},
+"professor":{nome:"Professor",tier:2,sprite:"Professoressprite.png",aspd:148,hp:.8,sp:1.2},
+"feiticeiro":{nome:"Feiticeiro",tier:3,sprite:"Feiticeirossprite.png",aspd:149,hp:.85,sp:1.25},
+"elementalista":{nome:"Elementalista",tier:4,sprite:"Elementalistassprite.png",aspd:150,hp:.9,sp:1.3},
+"mercador":{nome:"Mercador",tier:1,sprite:"Mercadoressprite.png",aspd:152,hp:.95,sp:.85},
+"criador":{nome:"Criador",tier:2,sprite:"Criadoressprite.png",aspd:153,hp:1,sp:.9},
+"bioquimico":{nome:"Bioquímico",tier:3,sprite:"Bioquímicossprite.png",aspd:154,hp:1.05,sp:.95},
+"cientista":{nome:"Cientista",tier:4,sprite:"Cientistassprite.png",aspd:155,hp:1.1,sp:1},
+"mestre-ferreiro":{nome:"Mestre-Ferreiro",tier:2,sprite:"Mestres-Ferreirossprite.png",aspd:154,hp:1.05,sp:.8},
+"mecanico":{nome:"Mecânico",tier:3,sprite:"Mecânicossprite.png",aspd:155,hp:1.1,sp:.85},
+"engenheiro":{nome:"Engenheiro",tier:4,sprite:"Engenheirossprite.png",aspd:156,hp:1.15,sp:.9},
+"novico":{nome:"Noviço",tier:1,sprite:"Noviçossprite.png",aspd:148,hp:.85,sp:1.1},
+"sumo-sacerdote":{nome:"Sumo Sacerdote",tier:2,sprite:"Sumos_Sacerdotessprite.png",aspd:149,hp:.9,sp:1.2},
+"arcebispo":{nome:"Arcebispo",tier:3,sprite:"Arcebispossprite.png",aspd:150,hp:.95,sp:1.25},
+"cardeal":{nome:"Cardeal",tier:4,sprite:"Cardeaissprite.png",aspd:151,hp:1,sp:1.3},
+"mestre":{nome:"Mestre",tier:2,sprite:"Mestressprite.png",aspd:156,hp:1,sp:.95},
+"shura":{nome:"Shura",tier:3,sprite:"Shurassprite.png",aspd:157,hp:1.05,sp:1},
+"inquisidor":{nome:"Inquisidor",tier:4,sprite:"Inquisidoressprite.png",aspd:158,hp:1.1,sp:1.05},
+"gatuno":{nome:"Gatuno",tier:1,sprite:"Gatunossprite.png",aspd:156,hp:.85,sp:.8},
+"algoz":{nome:"Algoz",tier:2,sprite:"Algozessprite.png",aspd:158,hp:.9,sp:.85},
+"sicario":{nome:"Sicário",tier:3,sprite:"Sicáriossprite.png",aspd:159,hp:.95,sp:.9},
+"executor":{nome:"Executor",tier:4,sprite:"Executoressprite.png",aspd:160,hp:1,sp:.95},
+"desordeiro":{nome:"Desordeiro",tier:2,sprite:"Desordeirossprite.png",aspd:157,hp:.9,sp:.9},
+"renegado":{nome:"Renegado",tier:3,sprite:"Renegadossprite.png",aspd:158,hp:.95,sp:.95},
+"mandraque":{nome:"Mandraque",tier:4,sprite:"Mandraquessprite.png",aspd:159,hp:1,sp:1},
+"arqueiro":{nome:"Arqueiro",tier:1,sprite:"Arqueirossprite.png",aspd:154,hp:.85,sp:.85},
+"atirador-de-elite":{nome:"Atirador de Elite",tier:2,sprite:"Atiradores_de_Elitesprite.png",aspd:156,hp:.9,sp:.9},
+"sentinela":{nome:"Sentinela",tier:3,sprite:"Sentinelassprite.png",aspd:157,hp:.95,sp:.95},
+"falcao-dos-ventos":{nome:"Falcão dos Ventos",tier:4,sprite:"Falcões_dos_Ventossprite.png",aspd:158,hp:1,sp:1},
+"menestrel":{nome:"Menestrel",tier:2,sprite:"Menestréissprite.png",aspd:154,hp:.88,sp:1},
+"trovador":{nome:"Trovador",tier:3,sprite:"Trovadoressprite.png",aspd:155,hp:.93,sp:1.05},
+"maestro":{nome:"Maestro",tier:4,sprite:"Maestrossprite.png",aspd:156,hp:.98,sp:1.1},
+"cigana":{nome:"Cigana",tier:2,sprite:"Ciganassprite.png",aspd:154,hp:.88,sp:1},
+"musa":{nome:"Musa",tier:3,sprite:"Musassprite.png",aspd:155,hp:.93,sp:1.05},
+"diva":{nome:"Diva",tier:4,sprite:"Divassprite.png",aspd:156,hp:.98,sp:1.1},
+"taekwon":{nome:"Taekwon",tier:1,sprite:"Taekwonssprite.png",aspd:156,hp:.95,sp:.85},
+"mestre-taekwon":{nome:"Mestre Taekwon",tier:2,sprite:"Mestres_Taekwonssprite.png",aspd:157,hp:1,sp:.9},
+"mestre-estelar":{nome:"Mestre Estelar",tier:3,sprite:"Mestres_Estelaressprite.png",aspd:158,hp:1.05,sp:.95},
+"mestre-celestial":{nome:"Mestre Celestial",tier:4,sprite:"Mestres_Celestiaissprite.png",aspd:159,hp:1.1,sp:1},
+"espiritualista":{nome:"Espiritualista",tier:2,sprite:"Espiritualistassprite.png",aspd:150,hp:.85,sp:1.15},
+"ceifador-de-almas":{nome:"Ceifador de Almas",tier:3,sprite:"Ceifadores_de_Almassprite.png",aspd:151,hp:.9,sp:1.2},
+"asceta-das-almas":{nome:"Asceta das Almas",tier:4,sprite:"Ascetas_das_Almassprite.png",aspd:152,hp:.95,sp:1.25},
+"ninja":{nome:"Ninja",tier:1,sprite:"Ninjassprite.png",aspd:156,hp:.85,sp:.95},
+"kagerou":{nome:"Kagerou",tier:3,sprite:"Kagerousprite.png",aspd:158,hp:.92,sp:1.05},
+"shiranui":{nome:"Shiranui",tier:4,sprite:"Shiranuisprite.png",aspd:159,hp:.97,sp:1.1},
+"oboro":{nome:"Oboro",tier:3,sprite:"Oborosprite.png",aspd:158,hp:.92,sp:1.05},
+"shinkiro":{nome:"Shinkiro",tier:4,sprite:"Shinkirosprite.png",aspd:159,hp:.97,sp:1.1},
+"justiceiro":{nome:"Justiceiro",tier:1,sprite:"Justiceirossprite.png",aspd:154,hp:.88,sp:.85},
+"insurgente":{nome:"Insurgente",tier:3,sprite:"Insurgentessprite.png",aspd:156,hp:.95,sp:.95},
+"guerrilheiro":{nome:"Guerrilheiro",tier:4,sprite:"Guerrilheirossprite.png",aspd:157,hp:1,sp:1},
+"superaprendiz":{nome:"Superaprendiz",tier:1,sprite:"Superaprendizessprite.png",aspd:150,hp:.8,sp:.9},
+"superaprendiz-ex":{nome:"Superaprendiz EX",tier:3,sprite:"Superaprendizes_EXsprite.png",aspd:152,hp:.9,sp:1},
+"hiperaprendiz":{nome:"Hiperaprendiz",tier:4,sprite:"Hiperaprendizessprite.png",aspd:154,hp:1,sp:1.1},
+"invocador":{nome:"Invocador (Doram)",tier:3,sprite:"Invocadoressprite.png",aspd:152,hp:.9,sp:1.1},
+"animista":{nome:"Animista",tier:4,sprite:"Animistassprite.png",aspd:154,hp:1,sp:1.2}
+};
+
+/* ===== Skills por etapa (bROWiki/iRO Wiki; árvores principais) ===== */
+const ETAPAS_G1=[
+{id:"mago",nome:"Mago",pontos:49,skills:[["mago_recuperacao_sp","Aumentar Recuperação de SP",10,[]],["mago_chama_reveladora","Chama Reveladora",1,[]],["mago_ataque_espiritual","Ataque Espiritual",10,[]],["mago_espiritos_anciaos","Espíritos Anciões",10,[["mago_ataque_espiritual",4]]],["mago_lancas_gelo","Lanças de Gelo",10,[]],["mago_rajada_congelante","Rajada Congelante",10,[["mago_lancas_gelo",5]]],["mago_petrificar","Petrificar",10,[]],["mago_lancas_fogo","Lanças de Fogo",10,[]],["mago_bolas_fogo","Bolas de Fogo",10,[["mago_lancas_fogo",4]]],["mago_barreira_fogo","Barreira de Fogo",10,[["mago_bolas_fogo",5],["mago_chama_reveladora",1]]],["mago_relampago","Relâmpago",10,[]],["mago_tempestade_raios","Tempestade de Raios",10,[["mago_relampago",4]]],["mago_escudo_magico","Escudo Mágico",10,[["mago_ataque_espiritual",7],["mago_espiritos_anciaos",5]]]]},
+{id:"novico",nome:"Noviço",pontos:49,skills:[["novico_protecao_divina","Proteção Divina",10,[]],["novico_flagelo_mal","Flagelo do Mal",10,[["novico_protecao_divina",3]]],["novico_curar","Curar",10,[]],["novico_aumentar_agilidade","Aumentar Agilidade",10,[["novico_curar",3]]],["novico_diminuir_agilidade","Diminuir Agilidade",10,[["novico_aumentar_agilidade",1]]],["novico_bencao","Bênção",10,[["novico_protecao_divina",5]]],["novico_angelus","Angelus",10,[["novico_protecao_divina",3]]],["novico_revelacao","Revelação",1,[]],["novico_teleporte","Teleporte",2,[["novico_revelacao",1]]],["novico_portal","Portal",4,[["novico_teleporte",2]]],["novico_escudo_sagrado","Escudo Sagrado",1,[["novico_portal",4]]],["novico_aqua_benedicta","Aqua Benedicta",1,[]],["novico_medicar","Medicar",1,[["novico_curar",2]]],["novico_signum_crucis","Signum Crucis",10,[["novico_flagelo_mal",3]]]]},
+{id:"arquimago",nome:"Arquimago",pontos:69,skills:[["arquimago_coluna_pedra","Coluna de Pedra",5,[["mago_petrificar",1]]],["arquimago_furia_terra","Fúria da Terra",5,[["arquimago_coluna_pedra",3]]],["arquimago_pantano_mortos","Pântano dos Mortos",5,[["arquimago_furia_terra",1]]],["arquimago_barreira_gelo","Barreira de Gelo",10,[["mago_rajada_congelante",1]]],["arquimago_congelar","Congelar",10,[["arquimago_barreira_gelo",1]]],["arquimago_trovao_jupiter","Trovão de Júpiter",10,[["mago_ataque_espiritual",1],["mago_relampago",1]]],["arquimago_nevasca","Nevasca",10,[["mago_rajada_congelante",1],["arquimago_trovao_jupiter",3]]],["arquimago_ira_thor","Ira de Thor",10,[["mago_tempestade_raios",1],["arquimago_trovao_jupiter",5]]],["arquimago_supernova","Supernova",10,[["mago_chama_reveladora",1],["mago_relampago",1]]],["arquimago_chuva_meteoros","Chuva de Meteoros",10,[["arquimago_supernova",2],["mago_tempestade_raios",1]]],["arquimago_coluna_fogo","Coluna de Fogo",10,[["mago_barreira_fogo",1]]],["arquimago_esfera_agua","Esfera d'Água",5,[["mago_lancas_gelo",5],["mago_relampago",1]]],["arquimago_sentido_sobrenatural","Sentido Sobrenatural",1,[]],["arquimago_amplificacao_mistica","Amplificação Mística",10,[]],["arquimago_dreno_alma","Dreno de Alma",10,[]],["arquimago_vulcao_napalm","Vulcão Napalm",5,[["mago_ataque_espiritual",5]]],["arquimago_esmagamento_magico","Esmagamento Mágico",5,[]],["arquimago_ganbantein","Ganbantein",1,[["arquimago_coluna_pedra",1]]],["arquimago_campo_gravitacional","Campo Gravitacional",5,[["arquimago_pantano_mortos",1]]]]},
+{id:"professor",nome:"Professor",pontos:69,skills:[["professor_estudo_livros","Estudo de Livros",10,[]],["professor_conjuracao_livre","Conjuração Livre",10,[]],["professor_desejo_arcano","Desejo Arcano",10,[]],["professor_dragonologia","Dragonologia",5,[]],["professor_encantar_chama","Encantar com Chama",5,[["mago_lancas_fogo",1]]],["professor_encantar_geada","Encantar com Geada",5,[["mago_lancas_gelo",1]]],["professor_encantar_ventania","Encantar com Ventania",5,[["mago_relampago",1]]],["professor_encantar_terremoto","Encantar com Terremoto",5,[["mago_petrificar",1]]],["professor_vulcao","Vulcão",5,[["professor_encantar_chama",2]]],["professor_diluvio","Dilúvio",5,[["professor_encantar_geada",2]]],["professor_furacao","Furacão",5,[["professor_encantar_ventania",2]]],["professor_proteger_terreno","Proteger Terreno",5,[["professor_diluvio",3],["professor_vulcao",3],["professor_furacao",3]]],["professor_espelho_magico","Espelho Mágico",5,[]],["professor_desconcentrar","Desconcentrar",5,[["professor_espelho_magico",1]]],["professor_desencantar","Desencantar",5,[["professor_desconcentrar",3]]],["professor_cancelar_magia","Cancelar Magia",5,[]],["professor_coluna_pedra","Coluna de Pedra",5,[["mago_petrificar",1]]],["professor_furia_terra","Fúria da Terra",5,[["professor_coluna_pedra",3]]],["professor_exalar_alma","Exalar Alma",1,[["professor_espelho_magico",3],["professor_desconcentrar",2]]],["professor_indulgir","Indulgir",5,[["professor_exalar_alma",1]]]]},
+{id:"sumo_sacerdote",nome:"Sumo Sacerdote",pontos:69,skills:[["sumo_impositio_manus","Impositio Manus",5,[]],["sumo_suffragium","Suffragium",3,[["sumo_impositio_manus",2]]],["sumo_aspersio","Aspersio",5,[["sumo_impositio_manus",3],["novico_aqua_benedicta",1]]],["sumo_kyrie_eleison","Kyrie Eleison",10,[["novico_angelus",2]]],["sumo_magnificat","Magnificat",5,[]],["sumo_gloria","Glória",5,[["sumo_kyrie_eleison",4],["sumo_magnificat",3]]],["sumo_benedictio","Benedictio Sanctissimi Sacramenti",5,[["sumo_aspersio",5],["sumo_gloria",3],["sumo_kyrie_eleison",3]]],["sumo_santuario","Santuário",10,[["novico_curar",1]]],["sumo_ressuscitar","Ressuscitar",4,[["sumo_santuario",1]]],["sumo_escudo_magico","Escudo Mágico",10,[["sumo_santuario",3],["novico_revelacao",1]]],["sumo_lex_divina","Lex Divina",10,[["novico_revelacao",1]]],["sumo_lex_aeterna","Lex Aeterna",1,[["sumo_lex_divina",5]]],["sumo_esconjurar","Esconjurar",10,[["sumo_ressuscitar",1],["sumo_lex_divina",3]]],["sumo_magnus_exorcismus","Magnus Exorcismus",10,[["sumo_escudo_magico",1],["sumo_lex_aeterna",1],["sumo_esconjurar",3]]],["sumo_recuperacao_sp","Aumentar Recuperação de SP",10,[]],["sumo_graca_divina","Graça Divina",1,[]],["sumo_assumptio","Assumptio",5,[["novico_angelus",1]]],["sumo_meditatio","Meditatio",10,[["sumo_recuperacao_sp",5]]]]},
+{id:"mestre",nome:"Mestre",pontos:69,skills:[["mestre_punhos_ferro","Punhos de Ferro",10,[["novico_flagelo_mal",5]]],["mestre_invocar_esferas","Invocar Esferas Espirituais",5,[["mestre_punhos_ferro",2]]],["mestre_absorver_esferas","Absorção Espiritual",1,[["mestre_invocar_esferas",5]]],["mestre_disparo_esferas","Disparo de Esferas Espirituais",5,[["mestre_invocar_esferas",5]]],["mestre_furia","Fúria",5,[["mestre_absorver_esferas",1]]],["mestre_punho_supremo","Punho Supremo de Asura",5,[["mestre_disparo_esferas",3],["mestre_furia",3]]],["mestre_combo_triplo","Combo Triplo",10,[["mestre_punhos_ferro",5]]],["mestre_combo_quadruplo","Combo Quádruplo",5,[["mestre_combo_triplo",5]]],["mestre_ultimo_dragao","Último Dragão",5,[["mestre_combo_quadruplo",3]]],["mestre_corpo_fechado","Corpo Fechado",5,[["mestre_ultimo_dragao",3]]],["mestre_cadencia_espiritual","Cadência Espiritual",5,[]],["mestre_salto_relampago","Salto Relâmpago",1,[["mestre_cadencia_espiritual",2],["mestre_corpo_fechado",3],["mestre_punho_supremo",3]]],["mestre_impacto_psiquico","Impacto Psíquico",5,[["mestre_invocar_esferas",1]]],["mestre_zen","Zen",1,[["mestre_furia",5]]],["mestre_golpe_palma_furia","Golpe da Palma em Fúria",5,[["mestre_invocar_esferas",5],["mestre_punhos_ferro",7]]],["mestre_punho_tigre","Punho do Tigre",5,[["mestre_combo_quadruplo",3]]],["mestre_combo_esmagador","Combo Esmagador",10,[["mestre_punho_tigre",3]]]]},
+{id:"arcano",nome:"Arcano",pontos:69,skills:[["arcano_radius","Radius",3,[]],["arcano_drenar_vida","Drenar Vida",5,[["arcano_radius",1]]],["arcano_impacto_espiritual","Impacto Espiritual",5,[["arcano_drenar_vida",1]]],["arcano_exilio","Exílio",5,[["arcano_impacto_espiritual",3]]],["arcano_stasis","Stasis",5,[["arcano_drenar_vida",1]]],["arcano_telecinesia","Telecinesia",5,[["arcano_impacto_espiritual",3]]],["arcano_invocar_esfera_fogo","Invocar Esfera de Fogo",1,[]],["arcano_meteoro_escarlate","Meteoro Escarlate",5,[["arcano_invocar_esfera_fogo",1]]],["arcano_chamas_hela","Chamas de Hela",5,[["arcano_meteoro_escarlate",2]]],["arcano_cometa","Cometa",5,[["arcano_chamas_hela",3]]],["arcano_invocar_esfera_agua","Invocar Esfera de Água",1,[]],["arcano_zero_absoluto","Zero Absoluto",5,[["arcano_invocar_esfera_agua",1]]],["arcano_esquife_gelo","Esquife de Gelo",5,[["arcano_zero_absoluto",2]]],["arcano_invocar_esfera_vento","Invocar Esfera de Vento",1,[]],["arcano_corrente_eletrica","Corrente Elétrica",5,[["arcano_invocar_esfera_vento",1]]],["arcano_invocar_esfera_terra","Invocar Esfera de Terra",1,[]],["arcano_furia_medusa","Fúria da Medusa",5,[["arcano_invocar_esfera_terra",1]]],["arcano_abalo_sismico","Abalo Sísmico",5,[["arcano_furia_medusa",2]]],["arcano_tetra_vortex","Tetra Vortex",10,[["arcano_chamas_hela",5],["arcano_esquife_gelo",5],["arcano_corrente_eletrica",5],["arcano_abalo_sismico",5]]],["arcano_maestria_arcana","Maestria Arcana",5,[["arcano_stasis",1],["arcano_exilio",1]]]]},
+{id:"feiticeiro",nome:"Feiticeiro",pontos:69,skills:[["feiticeiro_onda_psiquica","Onda Psíquica",5,[["professor_desencantar",2]]],["feiticeiro_po_diamante","Pó de Diamante",5,[["professor_diluvio",3]]],["feiticeiro_castigo_nerthus","Castigo de Nerthus",5,[["professor_coluna_pedra",5]]],["feiticeiro_lancas_aesir","Lanças dos Aesir",10,[["professor_encantar_terremoto",1],["professor_furacao",4]]],["feiticeiro_encanto_orion","Encanto de Órion",5,[["professor_encantar_chama",1],["professor_encantar_geada",1],["professor_encantar_ventania",1],["professor_encantar_terremoto",1]]],["feiticeiro_punho_arcano","Punho Arcano",10,[["professor_desejo_arcano",4]]],["feiticeiro_passos_salamandra","Passos de Salamandra",5,[["professor_vulcao",1]]],["feiticeiro_passos_silfide","Passos de Sílfide",5,[["professor_furacao",1]]],["feiticeiro_aquecer_terreno","Aquecer Terreno",5,[["feiticeiro_passos_salamandra",1]]],["feiticeiro_maldicao_jormungand","Maldição de Jormungand",5,[["professor_furia_terra",5]]],["feiticeiro_implosao_toxica","Implosão Tóxica",5,[["feiticeiro_maldicao_jormungand",2]]],["feiticeiro_tornado","Tornado",5,[["professor_proteger_terreno",2]]],["feiticeiro_analise_elemental","Análise Elemental",2,[]],["feiticeiro_dominio_elemental","Domínio Elemental",4,[["feiticeiro_analise_elemental",1]]],["feiticeiro_invocar_agni","Invocar Agni",3,[["feiticeiro_aquecer_terreno",3],["feiticeiro_dominio_elemental",1]]],["feiticeiro_invocar_varuna","Invocar Varuna",3,[["feiticeiro_po_diamante",3],["feiticeiro_dominio_elemental",1]]],["feiticeiro_invocar_vayu","Invocar Vayu",3,[["feiticeiro_lancas_aesir",3],["feiticeiro_dominio_elemental",1]]],["feiticeiro_invocar_chandra","Invocar Chandra",3,[["feiticeiro_castigo_nerthus",3],["feiticeiro_dominio_elemental",1]]],["feiticeiro_escudo_elemental","Escudo Elemental",5,[["feiticeiro_aquecer_terreno",1]]]]},
+{id:"arcebispo",nome:"Arcebispo",pontos:69,skills:[["arcebispo_judex","Judex",10,[]],["arcebispo_adoramus","Adoramus",10,[["arcebispo_judex",5]]],["arcebispo_convenio","Convenio",3,[["novico_curar",1]]],["arcebispo_renovatio","Renovatio",4,[["arcebispo_convenio",3]]],["arcebispo_curatio","Curatio",5,[["arcebispo_renovatio",1]]],["arcebispo_offertorium","Offertorium",5,[["arcebispo_curatio",2]]],["arcebispo_clementia","Clementia",3,[]],["arcebispo_canto_candidus","Canto Candidus",3,[]],["arcebispo_praefatio","Praefatio",10,[["sumo_kyrie_eleison",1]]],["arcebispo_criar_ancilla","Criar Ancilla",1,[["arcebispo_clementia",3]]],["arcebispo_epiclesis","Epiclesis",5,[["arcebispo_criar_ancilla",1],["arcebispo_curatio",1]]],["arcebispo_expiatio","Expiatio",5,[["arcebispo_criar_ancilla",1]]],["arcebispo_sacramentum","Sacramentum",5,[["arcebispo_epiclesis",1],["arcebispo_expiatio",1]]],["arcebispo_lauda_agnus","Lauda Agnus",4,[["sumo_graca_divina",1]]],["arcebispo_lauda_ramus","Lauda Ramus",4,[["sumo_graca_divina",1]]],["arcebispo_genese","Gênese",5,[["arcebispo_lauda_ramus",2]]],["arcebispo_silentium","Silentium",5,[["arcebispo_genese",1]]],["arcebispo_sopro_divino","Sopro Divino",10,[]],["arcebispo_oratio","Oratio",5,[["arcebispo_adoramus",1]]]]},
+{id:"shura",nome:"Shura",pontos:69,skills:[["shura_punho_dragao","Punho do Dragão",10,[["mestre_combo_triplo",5]]],["shura_cotovela_ascendente","Cotovelada Ascendente",10,[["shura_punho_dragao",3]]],["shura_garra_tigre","Garra de Tigre",10,[["shura_cotovela_ascendente",3]]],["shura_soco_furacao","Soco Furacão",5,[["shura_punho_dragao",3]]],["shura_combo_rapido","Combo Rápido",5,[["shura_punho_dragao",3],["shura_cotovela_ascendente",3],["shura_garra_tigre",5],["shura_soco_furacao",1]]],["shura_impacto_sismico","Impacto Sísmico",5,[["shura_punho_dragao",3]]],["shura_explosao_espiritual","Explosão Espiritual",5,[["shura_impacto_sismico",2]]],["shura_chakra_energia","Chakra da Energia",5,[]],["shura_dragao_ascendente","Dragão Ascendente",10,[["shura_explosao_espiritual",3],["shura_chakra_energia",3]]],["shura_portoes_inferno","Portões do Inferno",10,[["shura_dragao_ascendente",5],["shura_garra_tigre",5]]],["shura_tempestade_espiritual","Tempestade Espiritual",5,[["mestre_disparo_esferas",3]]],["shura_chute_rasteiro","Chute Rasteiro",1,[]],["shura_salto_relampago","Salto Relâmpago",5,[["shura_chute_rasteiro",1]]],["shura_campo_amaldicoado","Campo Amaldiçoado",5,[]],["shura_ruina","Ruína",5,[]],["shura_chakra_cura","Chakra da Cura",5,[]],["shura_chakra_vigor","Chakra do Vigor",5,[]],["shura_rugido_leao","Rugido do Leão",5,[["shura_explosao_espiritual",1]]]]},
+{id:"magus",nome:"Magus",pontos:49,skills:[["magus_pericia_cajado_duas_maos","Perícia com Cajado de Duas Mãos",10,[]],["magus_espiritos_ancestrais","Espíritos Ancestrais",5,[["arcano_impacto_espiritual",5],["magus_pericia_cajado_duas_maos",3]]],["magus_portal_submundo","Portal do Submundo",5,[["arcano_chamas_hela",3],["magus_espiritos_ancestrais",3]]],["magus_projecao_maldita","Projeção Maldita",5,[["magus_portal_submundo",3]]],["magus_colisao_astral","Colisão Astral",10,[["arcano_cometa",5],["magus_portal_submundo",3],["magus_projecao_maldita",3]]],["magus_potencializar_magia","Potencializar Magia",5,[["arcano_tetra_vortex",5],["magus_pericia_cajado_duas_maos",3]]],["magus_vereda_floral","Vereda Floral Incandescente",5,[["arcano_meteoro_escarlate",3]]],["magus_flecha_escarlate","Flecha Escarlate",5,[["magus_vereda_floral",1]]],["magus_florescer","Florescer",5,[["magus_vereda_floral",3]]],["magus_cascata_cristal","Cascata de Cristal",5,[["arcano_zero_absoluto",3]]],["magus_gelo_cortante","Gelo Cortante",5,[["magus_cascata_cristal",1]]],["magus_cacos_gelo","Cacos de Gelo",5,[["magus_cascata_cristal",3]]],["magus_ciclone","Ciclone",5,[["arcano_corrente_eletrica",3]]],["magus_lufada_vento","Lufada de Vento",5,[["magus_ciclone",1]]],["magus_tufao_destrutivo","Tufão Destrutivo",5,[["magus_ciclone",3]]],["magus_stratum_tremor","Stratum Tremor",5,[["arcano_furia_medusa",3]]],["magus_deslize_pedras","Deslize de Pedras",5,[["magus_stratum_tremor",1]]],["magus_pilares_pedra","Pilares de Pedra",5,[["magus_stratum_tremor",3]]]]},
+{id:"elementalista",nome:"Elementalista",pontos:49,skills:[["elementalista_estudo_elemental","Estudo Elemental",10,[]],["elementalista_maestria_elemental","Maestria Elemental",10,[["feiticeiro_analise_elemental",1]]],["elementalista_tormenta","Tormenta",5,[["elementalista_estudo_elemental",2]]],["elementalista_conflagracao","Conflagração",5,[["elementalista_estudo_elemental",2]]],["elementalista_tremor_terra","Tremor de Terra",5,[["elementalista_estudo_elemental",2]]],["elementalista_poco_venenoso","Poço Venenoso",5,[["elementalista_estudo_elemental",2]]],["elementalista_enfeiticar","Enfeitiçar",5,[]],["elementalista_veu_elemental","Véu Elemental",5,[["elementalista_maestria_elemental",1]]],["elementalista_invocar_ardor","Invocar Ardor",1,[["feiticeiro_invocar_agni",3],["elementalista_maestria_elemental",1],["elementalista_conflagracao",1]]],["elementalista_invocar_diluvium","Invocar Diluvium",1,[["feiticeiro_invocar_varuna",3],["elementalista_maestria_elemental",1],["elementalista_tormenta",1]]],["elementalista_invocar_procella","Invocar Procella",1,[["feiticeiro_invocar_vayu",3],["elementalista_maestria_elemental",1]]],["elementalista_invocar_terremotus","Invocar Terremotus",1,[["feiticeiro_invocar_chandra",3],["elementalista_maestria_elemental",1],["elementalista_tremor_terra",1]]],["elementalista_invocar_serpens","Invocar Serpens",1,[["feiticeiro_invocar_agni",3],["feiticeiro_invocar_varuna",3],["feiticeiro_invocar_vayu",3],["feiticeiro_invocar_chandra",3],["elementalista_maestria_elemental",1],["elementalista_poco_venenoso",1]]],["elementalista_execucao_aurora","Execução Aurora",10,[["elementalista_invocar_ardor",1],["elementalista_invocar_diluvium",1],["elementalista_invocar_procella",1],["elementalista_invocar_terremotus",1],["elementalista_invocar_serpens",1],["elementalista_maestria_elemental",5]]],["elementalista_canalizar_energia","Canalizar Energia",5,[]],["elementalista_exaurir","Exaurir",5,[]]]},
+{id:"cardeal",nome:"Cardeal",pontos:49,skills:[["cardeal_prece_divina","Prece Divina",5,[["arcebispo_convenio",3],["arcebispo_curatio",3]]],["cardeal_mediale_votum","Mediale Votum",5,[["cardeal_prece_divina",3]]],["cardeal_reparatio","Reparatio",5,[["cardeal_mediale_votum",3]]],["cardeal_argutus_vita","Argutus Vita",5,[["cardeal_mediale_votum",3],["cardeal_reparatio",3]]],["cardeal_argutus_telum","Argutus Telum",5,[["cardeal_mediale_votum",3],["cardeal_reparatio",3]]],["cardeal_presens_acies","Presens Acies",5,[["cardeal_mediale_votum",3],["cardeal_reparatio",3]]],["cardeal_competentia","Competentia",5,[["cardeal_presens_acies",2],["cardeal_argutus_telum",2],["cardeal_argutus_vita",2]]],["cardeal_religio","Religio",5,[["arcebispo_clementia",3],["cardeal_prece_divina",2]]],["cardeal_benedictum","Benedictum",5,[["arcebispo_canto_candidus",3],["cardeal_prece_divina",2]]],["cardeal_maestria_liturgica","Maestria Litúrgica",10,[]],["cardeal_petitio","Petitio",10,[["arcebispo_sopro_divino",10],["cardeal_maestria_liturgica",5]]],["cardeal_effligo","Effligo",10,[["arcebispo_oratio",5],["cardeal_petitio",10]]],["cardeal_fidus_animus","Fidus Animus",10,[]],["cardeal_flamen","Flamen",5,[["arcebispo_judex",10],["cardeal_fidus_animus",5]]],["cardeal_arbitrium","Arbitrium",10,[["arcebispo_adoramus",5],["cardeal_flamen",3]]],["cardeal_chuva_milagrosa","Chuva Milagrosa",10,[["cardeal_flamen",5],["cardeal_arbitrium",10]]]]},
+{id:"inquisidor",nome:"Inquisidor",pontos:49,skills:[["inquisidor_caminhos_fe","Caminhos da Fé",10,[]],["inquisidor_mantra_saude","Mantra da Saúde",5,[["inquisidor_caminhos_fe",1]]],["inquisidor_mantra_forca","Mantra da Força",5,[["inquisidor_caminhos_fe",1]]],["inquisidor_mantra_energia","Mantra da Energia",5,[["inquisidor_caminhos_fe",1]]],["inquisidor_estigma","Estigma",5,[["inquisidor_caminhos_fe",2]]],["inquisidor_aureola_poder","Auréola do Poder",5,[["inquisidor_caminhos_fe",3],["inquisidor_estigma",1]]],["inquisidor_golpe_pantocrator","Golpe Pantocrator",5,[["inquisidor_aureola_poder",1]]],["inquisidor_veredicto","Veredicto",5,[["inquisidor_aureola_poder",1]]],["inquisidor_toque_intercessor","Toque Intercessor",5,[["inquisidor_aureola_poder",1]]],["inquisidor_aureola_juiz","Auréola do Juiz",5,[["inquisidor_aureola_poder",1]]],["inquisidor_palma_fervorosa","Palma Fervorosa",5,[["inquisidor_veredicto",1]]],["inquisidor_soco_guilhotina","Soco Guilhotina",5,[["inquisidor_toque_intercessor",1]]],["inquisidor_aureola_chamas","Auréola das Chamas",5,[["inquisidor_aureola_juiz",1]]],["inquisidor_oleum_sanctum","Oleum Sanctum",5,[["novico_aqua_benedicta",1],["inquisidor_caminhos_fe",3]]],["inquisidor_tecnica_mao_explosiva","Técnica da Mão Explosiva",5,[["inquisidor_oleum_sanctum",1]]],["inquisidor_fogueira_espiritual","Fogueira Espiritual",10,[["inquisidor_oleum_sanctum",3],["inquisidor_tecnica_mao_explosiva",3],["inquisidor_caminhos_fe",5]]],["inquisidor_punho_labareda","Punho Labareda",5,[["inquisidor_fogueira_espiritual",7]]]]}
+];
+
+const EXPANDIDAS=[
+{id:"taekwon",nome:"Taekwon",pontos:49,skills:[["taekwon_corrida","Corrida",10,[]],["taekwon_salto","Salto",5,[]],["taekwon_chute_tornado","Chute do Tornado",7,[]],["taekwon_postura_tornado","Postura do Tornado",1,[["taekwon_chute_tornado",1]]],["taekwon_rasteira","Rasteira",7,[]],["taekwon_postura_rasteira","Postura da Rasteira",1,[["taekwon_rasteira",1]]],["taekwon_contrachute","Contrachute",7,[]],["taekwon_patada_voadora","Patada Voadora",7,[]],["taekwon_cambalhota","Cambalhota",1,[["taekwon_patada_voadora",1]]],["taekwon_tregua","Trégua Rápida",10,[]],["taekwon_kihop","Kihop",5,[]],["taekwon_missao","Missão Taekwon",1,[["taekwon_kihop",5]]],["taekwon_brisa_leve","Brisa Leve",7,[]]]},
+{id:"mestre_taekwon",nome:"Mestre Taekwon",pontos:49,skills:[["mtaekwon_percepcao","Percepção Solar, Lunar e Estelar",3,[]],["mtaekwon_oposicao","Oposição Solar, Lunar e Estelar",3,[["mtaekwon_percepcao",1]]],["mtaekwon_furia_solar","Fúria Solar",3,[["mtaekwon_oposicao",1]]],["mtaekwon_furia_lunar","Fúria Lunar",3,[["mtaekwon_oposicao",2]]],["mtaekwon_furia_estelar","Fúria Estelar",3,[["mtaekwon_oposicao",3]]],["mtaekwon_bencao_solar","Bênção Solar",5,[["mtaekwon_percepcao",1]]],["mtaekwon_bencao_lunar","Bênção Lunar",5,[["mtaekwon_percepcao",2]]],["mtaekwon_bencao_estelar","Bênção Estelar",5,[["mtaekwon_percepcao",3]]],["mtaekwon_calor_solar","Calor Solar",3,[["mtaekwon_bencao_solar",1]]],["mtaekwon_calor_lunar","Calor Lunar",3,[["mtaekwon_bencao_lunar",1]]],["mtaekwon_calor_estelar","Calor Estelar",3,[["mtaekwon_bencao_estelar",1]]],["mtaekwon_protecao_estelar","Proteção Estelar",4,[["mtaekwon_bencao_estelar",1]]],["mtaekwon_transmissao","Transmissão Solar, Lunar e Estelar",10,[["mtaekwon_percepcao",1]]]]},
+{id:"mestre_estelar",nome:"Mestre Estelar",pontos:69,skills:[["mestelar_registro","Registro Solar, Lunar e Estelar",3,[]],["mestelar_postura_solar","Postura Solar",3,[["mestelar_registro",1]]],["mestelar_chute_solar","Chute Solar",7,[["mestelar_registro",1],["mestelar_postura_solar",1]]],["mestelar_explosao_solar","Explosão Solar",10,[["mestelar_registro",1],["mestelar_postura_solar",1],["mestelar_chute_solar",7]]],["mestelar_luz_solar","Luz Solar",5,[["mestelar_registro",1],["mestelar_postura_solar",3],["mestelar_chute_solar",7],["mestelar_explosao_solar",3]]],["mestelar_postura_lunar","Postura Lunar",3,[["mestelar_registro",1]]],["mestelar_eclipse_lunar","Eclipse Lunar",7,[["mestelar_registro",1],["mestelar_postura_lunar",1]]],["mestelar_chute_lunar","Chute Lunar",10,[["mestelar_registro",1],["mestelar_postura_lunar",1],["mestelar_eclipse_lunar",7]]],["mestelar_luz_lunar","Luz Lunar",5,[["mestelar_registro",1],["mestelar_postura_lunar",3],["mestelar_eclipse_lunar",7],["mestelar_chute_lunar",3]]],["mestelar_postura_estelar","Postura Estelar",3,[["mestelar_registro",1]]],["mestelar_chute_estelar","Chute Estelar",7,[["mestelar_registro",1],["mestelar_postura_estelar",1]]],["mestelar_chuva_estelar","Chuva Estelar",10,[["mestelar_registro",1],["mestelar_postura_estelar",1],["mestelar_chute_estelar",7]]],["mestelar_luz_estelar","Luz Estelar",5,[["mestelar_registro",1],["mestelar_postura_estelar",3],["mestelar_chute_estelar",7],["mestelar_chuva_estelar",3]]],["mestelar_postura_universo","Postura do Universo",3,[["mestelar_postura_solar",3],["mestelar_postura_lunar",3],["mestelar_postura_estelar",3]]]]},
+{id:"mestre_celestial",nome:"Mestre Celestial",pontos:49,skills:[["mcelestial_pericia_livro","Perícia com Livro",10,[]],["mcelestial_maestria","Maestria Celestial",10,[]],["mcelestial_amanhecer","Amanhecer",5,[["mcelestial_maestria",1]]],["mcelestial_entardecer","Entardecer",5,[["mcelestial_maestria",3],["mcelestial_amanhecer",3]]],["mcelestial_crepusculo","Explosão Crepuscular",5,[["mcelestial_maestria",5],["mcelestial_entardecer",3]]],["mcelestial_anoitecer","Anoitecer",5,[["mcelestial_maestria",1]]],["mcelestial_chute_meia_lua","Chute Meia-Lua",5,[["mcelestial_maestria",3],["mcelestial_anoitecer",3]]],["mcelestial_alvorada","Alvorada",5,[["mcelestial_maestria",5],["mcelestial_chute_meia_lua",3]]],["mcelestial_constelacao","Constelação",5,[["mcelestial_maestria",1]]],["mcelestial_colapso","Colapso Estelar",5,[["mcelestial_maestria",3],["mcelestial_constelacao",3]]],["mcelestial_explosao_galatica","Explosão Galática",5,[["mcelestial_maestria",5],["mcelestial_colapso",3]]],["mcelestial_firmamento","Firmamento",10,[["mcelestial_maestria",7]]],["mcelestial_elo","Elo Celestial",10,[["mcelestial_maestria",7]]]]},
+{id:"espiritualista",nome:"Espiritualista",pontos:49,skills:[["espiritualista_kaahi","Kaahi",7,[]],["espiritualista_kaizel","Kaizel",7,[["espiritualista_kaahi",5]]],["espiritualista_kaupe","Kaupe",3,[]],["espiritualista_kaite","Kaite",7,[["espiritualista_kaupe",3]]],["espiritualista_kaina","Kaina",7,[]],["espiritualista_estin","Estin",7,[]],["espiritualista_estun","Estun",7,[]],["espiritualista_esma","Esma",10,[["espiritualista_estin",3],["espiritualista_estun",3]]],["espiritualista_eswoo","Eswoo",7,[]],["espiritualista_eske","Eske",3,[]],["espiritualista_espirito_monge","Espírito do Monge",5,[]],["espiritualista_espirito_bruxo","Espírito do Bruxo",5,[]],["espiritualista_espirito_super","Espírito do Superaprendiz",5,[]]]},
+{id:"ceifador",nome:"Ceifador de Almas",pontos:69,skills:[["ceifador_coletar","Coletar Alma",5,[]],["ceifador_ceifar","Ceifar Alma",5,[["ceifador_coletar",1]]],["ceifador_pericia_almas","Perícia com Almas",5,[]],["ceifador_kaute","Kaute",5,[]],["ceifador_esha","Esha",5,[]],["ceifador_espa","Espa",10,[]],["ceifador_eswhoo","Eswhoo",10,[]],["ceifador_necromancia","Necromancia",5,[]],["ceifador_necroexplosao","Necroexplosão",10,[["ceifador_necromancia",5]]],["ceifador_uniao","União Espiritual",7,[]],["ceifador_absorver","Absorver Espírito",3,[]],["ceifador_divisao","Divisão de Alma",5,[]],["ceifador_espirito_fada","Espírito da Fada",5,[]],["ceifador_espirito_sombras","Espírito das Sombras",5,[]],["ceifador_sifao","Sifão Espiritual",5,[["ceifador_necroexplosao",5],["ceifador_espirito_sombras",1],["ceifador_espirito_fada",5]]]]},
+{id:"asceta",nome:"Asceta das Almas",pontos:49,skills:[["asceta_maestria_almas","Maestria com Almas",10,[]],["asceta_pericia_talisma","Perícia com Talismãs",10,[]],["asceta_convocar","Convocar Almas",5,[["asceta_maestria_almas",3],["ceifador_pericia_almas",5]]],["asceta_exorcizar","Exorcizar Assombração",5,[["ceifador_necromancia",5]]],["asceta_talisma_protetor","Talismã do Protetor",5,[["asceta_pericia_talisma",3]]],["asceta_talisma_guerreiro","Talismã do Guerreiro",5,[["asceta_pericia_talisma",3]]],["asceta_talisma_mago","Talismã do Mago",5,[["asceta_pericia_talisma",3]]],["asceta_talisma_ceifeiro","Talismã do Ceifeiro",5,[["asceta_pericia_talisma",5]]],["asceta_totem","Totem de Tutela",5,[["asceta_pericia_talisma",3]]],["asceta_talisma_dragao","Talismã do Dragão",5,[["asceta_pericia_talisma",5]]],["asceta_talisma_tigre","Talismã do Tigre",5,[["asceta_pericia_talisma",5],["asceta_talisma_dragao",3]]],["asceta_talisma_fenix","Talismã da Fênix",5,[["asceta_pericia_talisma",5],["asceta_talisma_tigre",3]]],["asceta_talisma_jabuti","Talismã do Jabuti",5,[["asceta_pericia_talisma",5],["asceta_talisma_fenix",3]]],["asceta_talisma_divindades","Talismã das Divindades",5,[["asceta_pericia_talisma",7]]],["asceta_mandala","Mandala das Feras",5,[["asceta_pericia_talisma",7]]],["asceta_reencarnacao","Reencarnação das Almas",10,[["asceta_maestria_almas",7]]]]},
+{id:"ninja",nome:"Ninja",pontos:69,skills:[["ninja_pericia_shuriken","Perícia com Shuriken",10,[]],["ninja_arremessar_shuriken","Arremessar Shuriken",10,[["ninja_pericia_shuriken",1]]],["ninja_arremessar_kunai","Arremessar Kunai",5,[["ninja_pericia_shuriken",5]]],["ninja_arremessar_huuma","Arremessar Huuma",5,[["ninja_pericia_shuriken",5],["ninja_arremessar_kunai",5]]],["ninja_chuva_moedas","Chuva de Moedas",10,[["ninja_pericia_shuriken",10],["ninja_arremessar_huuma",5]]],["ninja_virar_tatami","Virar Tatami",5,[]],["ninja_salto_sombras","Salto das Sombras",5,[["ninja_virar_tatami",1]]],["ninja_troca_pele","Troca de Pele",5,[["ninja_salto_sombras",5]]],["ninja_corte_nevoa","Corte da Névoa",10,[["ninja_salto_sombras",1]]],["ninja_aura","Aura Ninja",5,[]],["ninja_petalas","Pétalas Flamejantes",10,[]],["ninja_lanca_congelante","Lança Congelante",10,[]],["ninja_lamina_vento","Lâmina de Vento",10,[]],["ninja_dragao_explosivo","Dragão Explosivo",5,[["ninja_petalas",5]]]]},
+{id:"kagerou",nome:"Kagerou",pontos:69,skills:[["kagerou_inspiracao","Inspiração",5,[]],["kagerou_purificacao","Purificação da Alma",5,[]],["kagerou_impacto_cruzado","Impacto Cruzado",10,[]],["kagerou_kunai_explosiva","Kunai Explosiva",5,[["ninja_arremessar_kunai",5]]],["kagerou_turbilhao_kunais","Turbilhão de Kunais",5,[["kagerou_kunai_explosiva",3]]],["kagerou_turbilhao_petalas","Turbilhão de Pétalas",10,[["ninja_arremessar_huuma",5]]],["kagerou_explosao_moedas","Explosão de Moedas",10,[["ninja_chuva_moedas",10]]],["kagerou_amuleto_fogo","Amuleto de Fogo",1,[]],["kagerou_amuleto_agua","Amuleto de Água",1,[]],["kagerou_amuleto_vento","Amuleto de Vento",1,[]],["kagerou_arremessar_amuleto","Arremessar Amuleto",1,[["kagerou_amuleto_fogo",1],["kagerou_amuleto_agua",1],["kagerou_amuleto_vento",1]]],["kagerou_clone_sombras","Clone das Sombras",5,[]],["kagerou_contrato_sombras","Contrato das Sombras",5,[]],["kagerou_vazio_sombras","Vazio das Sombras",5,[]],["kagerou_esmagamento_sombrio","Esmagamento Sombrio",5,[]]]},
+{id:"oboro",nome:"Oboro",pontos:69,skills:[["oboro_inspiracao","Inspiração",5,[]],["oboro_purificacao","Purificação da Alma",5,[]],["oboro_impacto_cruzado","Impacto Cruzado",10,[]],["oboro_kunai_explosiva","Kunai Explosiva",5,[["ninja_arremessar_kunai",5]]],["oboro_turbilhao_kunais","Turbilhão de Kunais",5,[["oboro_kunai_explosiva",3]]],["oboro_turbilhao_petalas","Turbilhão de Pétalas",10,[["ninja_arremessar_huuma",5]]],["oboro_explosao_moedas","Explosão de Moedas",10,[["ninja_chuva_moedas",10]]],["oboro_amuleto_fogo","Amuleto de Fogo",1,[]],["oboro_amuleto_agua","Amuleto de Água",1,[]],["oboro_amuleto_vento","Amuleto de Vento",1,[]],["oboro_arremessar_amuleto","Arremessar Amuleto",1,[["oboro_amuleto_fogo",1],["oboro_amuleto_agua",1],["oboro_amuleto_vento",1]]],["oboro_clone_sombras","Clone das Sombras",5,[]],["oboro_distorcao_crescente","Distorção Crescente",5,[]],["oboro_luar_sinistro","Luar Sinistro",5,[]],["oboro_ilusao_luar","Ilusão do Luar",5,[]]]},
+{id:"shinkiro",nome:"Shinkiro",pontos:49,skills:[["shinkiro_miragem","Miragem",1,[]],["shinkiro_infiltrar","Infiltrar",5,[]],["shinkiro_lamina_trevas","Lâmina das Trevas",10,[]],["shinkiro_danca_trevas","Dança das Trevas",5,[]],["shinkiro_centelha_trevas","Centelha das Trevas",5,[]],["shinkiro_kunai_distorcida","Kunai Distorcida",10,[]],["shinkiro_kunai_rotatoria","Kunai Rotatória",5,[]],["shinkiro_kunai_refratada","Kunai Refratada",5,[]],["shinkiro_huuma_aderente","Huuma Aderente",5,[]],["shinkiro_huuma_andarilho","Huuma Andarilho",5,[]],["shinkiro_mahou_chama","Mahou da Chama Vermelha",10,[]],["shinkiro_mahou_nevoa","Mahou da Névoa Fria",10,[]],["shinkiro_mahou_trovoada","Mahou da Trovoada",10,[]],["shinkiro_mahou_dragao","Mahou do Dragão Áureo",10,[]]]},
+{id:"shiranui",nome:"Shiranui",pontos:49,skills:[["shiranui_miragem","Miragem",1,[]],["shiranui_infiltrar","Infiltrar",5,[]],["shiranui_lamina_trevas","Lâmina das Trevas",10,[]],["shiranui_danca_trevas","Dança das Trevas",5,[]],["shiranui_centelha_trevas","Centelha das Trevas",5,[]],["shiranui_kunai_distorcida","Kunai Distorcida",10,[]],["shiranui_kunai_rotatoria","Kunai Rotatória",5,[]],["shiranui_kunai_refratada","Kunai Refratada",5,[]],["shiranui_huuma_aderente","Huuma Aderente",5,[]],["shiranui_huuma_andarilho","Huuma Andarilho",5,[]],["shiranui_mahou_chama","Mahou da Chama Vermelha",10,[]],["shiranui_mahou_nevoa","Mahou da Névoa Fria",10,[]],["shiranui_mahou_trovoada","Mahou da Trovoada",10,[]],["shiranui_mahou_dragao","Mahou do Dragão Áureo",10,[]]]},
+{id:"justiceiro",nome:"Justiceiro",pontos:69,skills:[["justiceiro_cara_coroa","Cara ou Coroa",5,[]],["justiceiro_atirar_moedas","Atirar Moedas",1,[["justiceiro_cara_coroa",1]]],["justiceiro_ataque_triplo","Ataque Triplo",1,[["justiceiro_cara_coroa",1]]],["justiceiro_ataque_certeiro","Ataque Certeiro",1,[["justiceiro_cara_coroa",5]]],["justiceiro_aumentar_precisao","Aumentar Precisão",1,[["justiceiro_cara_coroa",2]]],["justiceiro_resistencia_final","Resistência Final",1,[["justiceiro_cara_coroa",4]]],["justiceiro_panico","Pânico do Justiceiro",1,[["justiceiro_cara_coroa",4]]],["justiceiro_bala_magica","Bala Mágica",1,[["justiceiro_cara_coroa",1]]],["justiceiro_ataque_concentrado","Ataque Concentrado",10,[]],["justiceiro_olhos_serpente","Olhos de Serpente",10,[]],["justiceiro_desperado","Desperado",10,[["justiceiro_ataque_concentrado",5]]],["justiceiro_rajada_certeira","Rajada Certeira",10,[["justiceiro_desperado",5]]],["justiceiro_rastrear_alvo","Rastrear o Alvo",10,[["justiceiro_olhos_serpente",5]]],["justiceiro_disparo_espalhado","Disparo Espalhado",10,[]]]},
+{id:"insurgente",nome:"Insurgente",pontos:69,skills:[["insurgente_farta_fortuna","Farta Fortuna",1,[["justiceiro_cara_coroa",5]]],["insurgente_ignicao","Ignição",1,[["justiceiro_cara_coroa",1]]],["insurgente_expurgar","Expurgar",10,[]],["insurgente_descarregar_tambor","Descarregar Tambor",10,[]],["insurgente_lancar_missil","Lançar Míssil",10,[]],["insurgente_execucao","Execução",10,[]],["insurgente_rajada_estilhacante","Rajada Estilhaçante",5,[]],["insurgente_espiral_perfurante","Espiral Perfurante",5,[]],["insurgente_protecao_platina","Proteção de Platina",5,[]],["insurgente_furor","Furor",5,[]],["insurgente_calibre_letal","Calibre Letal",5,[]],["insurgente_marcar_brasa","Marcar em Brasa",1,[]],["insurgente_saque_rapido","Saque Rápido",1,[]],["insurgente_reacao_ilimitada","Reação Ilimitada",10,[["insurgente_saque_rapido",1]]]]},
+{id:"guerrilheiro",nome:"Guerrilheiro",pontos:49,skills:[["guerrilheiro_adp","A.D.P",10,[]],["guerrilheiro_pericia_explosivos","Perícia com Explosivos",10,[]],["guerrilheiro_mira_focalizada","Mira Focalizada",1,[["guerrilheiro_adp",3]]],["guerrilheiro_carta_manga","Carta na Manga",10,[["guerrilheiro_adp",5],["guerrilheiro_mira_focalizada",1]]],["guerrilheiro_vigilia_noturna","Vigília Noturna",5,[["guerrilheiro_adp",3]]],["guerrilheiro_tiro_unico","Tiro Único",5,[["guerrilheiro_adp",3]]],["guerrilheiro_atirar_espiral","Atirar em Espiral",5,[["guerrilheiro_adp",3]]],["guerrilheiro_artilharia_pesada","Artilharia Pesada",5,[["guerrilheiro_adp",5]]],["guerrilheiro_fogo_supressao","Fogo de Supressão",5,[["guerrilheiro_adp",5]]],["guerrilheiro_arremessar_explosivo","Arremessar Explosivo",5,[["guerrilheiro_pericia_explosivos",3]]],["guerrilheiro_explosao_gradual","Explosão Gradual",5,[["guerrilheiro_pericia_explosivos",3]]],["guerrilheiro_fragmentacao","Fragmentação",7,[["guerrilheiro_pericia_explosivos",1]]],["guerrilheiro_detonacao_total","Detonação Total",5,[["guerrilheiro_pericia_explosivos",5]]],["guerrilheiro_disparo_automatico","Disparo Automático",5,[["guerrilheiro_detonacao_total",3]]],["guerrilheiro_bombardeio","Bombardeio",10,[["guerrilheiro_pericia_explosivos",5],["guerrilheiro_detonacao_total",3]]]]},
+{id:"superaprendiz",nome:"Superaprendiz",pontos:98,skills:[["super_pericia_espada","Perícia com Espada",10,[]],["super_golpe_fulminante","Golpe Fulminante",10,[["super_pericia_espada",1]]],["super_impacto_explosivo","Impacto Explosivo",10,[["super_golpe_fulminante",5]]],["super_provocar","Provocar",10,[]],["super_vigor","Vigor",10,[["super_provocar",5]]],["super_ataque_duplo","Ataque Duplo",10,[]],["super_furto","Furto",10,[["super_ataque_duplo",5]]],["super_esconderijo","Esconderijo",10,[["super_furto",5]]],["super_bencao","Bênção",10,[]],["super_aumentar_agi","Aumentar Agilidade",10,[["super_bencao",5]]],["super_curar","Curar",10,[]],["super_teleporte","Teleporte",2,[]],["super_portal","Portal",4,[["super_teleporte",2]]],["super_bolas_fogo","Bolas de Fogo",10,[]],["super_relampago","Relâmpago",10,[]]]},
+{id:"superaprendiz_ex",nome:"Superaprendiz EX",pontos:69,skills:[["superex_crescimento","Crescimento",5,[]],["superex_transcendencia","Transcendência",5,[]],["superex_ajuda_angelical","Ajuda Angelical",1,[]],["superex_fe","Fé",10,[]],["superex_crux_divinum","Crux Divinum",10,[["superex_fe",10]]],["superex_impositio","Impositio Manus",5,[]],["superex_gloria","Glória",5,[]],["superex_magnificat","Magnificat",5,[]],["superex_apunhalar","Apunhalar",10,[]],["superex_afanar","Afanar",10,[]],["superex_ataque_surpresa","Ataque Surpresa",5,[]],["superex_nevasca","Nevasca",10,[]],["superex_chuva_meteoros","Chuva de Meteoros",10,[]],["superex_pantano_mortos","Pântano dos Mortos",5,[]],["superex_zen","Zen",1,[]],["superex_furia_interior","Fúria Interior",5,[]]]},
+{id:"hiperaprendiz",nome:"Hiperaprendiz",pontos:49,skills:[["hiper_fisico_autodidata","Físico Autodidata",10,[]],["hiper_choque_violento","Choque Violento",10,[["hiper_fisico_autodidata",5]]],["hiper_laminas_devastadoras","Lâminas Devastadoras",10,[["hiper_fisico_autodidata",5],["hiper_choque_violento",7]]],["hiper_golpe_tyr","Golpe de Tyr",10,[["hiper_fisico_autodidata",5]]],["hiper_cortar_espiral","Cortar em Espiral",10,[["hiper_fisico_autodidata",5],["hiper_golpe_tyr",7]]],["hiper_anjo_prosperidade","Anjo da Prosperidade",1,[["hiper_choque_violento",7],["hiper_laminas_devastadoras",7],["hiper_golpe_tyr",7],["hiper_cortar_espiral",7]]],["hiper_magico_autodidata","Mágico Autodidata",10,[]],["hiper_chuva_meteoritos","Chuva de Meteoritos",10,[["hiper_magico_autodidata",5]]],["hiper_tempestade_jupiter","Tempestade de Júpiter",10,[["hiper_magico_autodidata",5]]],["hiper_esquife_congelante","Esquife Congelante",10,[["hiper_magico_autodidata",5]]],["hiper_ira_terra","Ira da Terra",10,[["hiper_magico_autodidata",5]]],["hiper_zona_gravitacional","Zona Gravitacional",10,[["hiper_magico_autodidata",5]]],["hiper_espectro_napalm","Espectro Napalm",10,[["hiper_magico_autodidata",5]]],["hiper_anjo_libertacao","Anjo da Libertação",1,[["hiper_chuva_meteoritos",5],["hiper_tempestade_jupiter",5],["hiper_esquife_congelante",5],["hiper_ira_terra",5],["hiper_zona_gravitacional",5],["hiper_espectro_napalm",5]]]]},
+{id:"invocador",nome:"Invocador",pontos:59,skills:[["invocador_instintos","Instintos Básicos",1,[]],["invocador_arranhar","Arranhar",3,[]],["invocador_pulo_gato","Pulo do Gato",3,[]],["invocador_chilique_picky","Chilique de Picky",5,[]],["invocador_impulso_arclouse","Impulso de Arclouse",5,[]],["invocador_ferida_tarou","Ferida de Tarou",5,[]],["invocador_cometas_lunaticos","Cometas Lunáticos",5,[]],["invocador_poder_fauna","Poder da Fauna",1,[["invocador_cometas_lunaticos",3]]],["invocador_lanca_gateira","Lança Gateira",5,[]],["invocador_hera_venenosa","Hera Venenosa",5,[]],["invocador_meteoros_nepeta","Meteoros de Nepeta",5,[]],["invocador_pulverizar","Pulverizar",5,[]],["invocador_poder_selva","Poder da Selva",1,[["invocador_pulverizar",3]]],["invocador_camarao","Camarão Fresquinho",5,[]],["invocador_chuva_mariscos","Chuva de Mariscos",5,[]],["invocador_dadiva_atum","Dádiva do Atum",5,[]]]},
+{id:"animista",nome:"Animista",pontos:49,skills:[["animista_maestria_mistica","Maestria Mística",10,[]],["animista_unhas_tigre","Unhas de Tigre",7,[["animista_maestria_mistica",1]]],["animista_rugido_tigre","Rugido do Tigre",7,[["animista_maestria_mistica",3],["animista_unhas_tigre",3]]],["animista_patada_felina","Patada Felina",7,[["animista_maestria_mistica",5],["animista_rugido_tigre",3]]],["animista_pacto_tigre","Pacto com Tigre",1,[["animista_maestria_mistica",7],["animista_patada_felina",3]]],["animista_esguichar_agua","Esguichar Água",7,[["animista_maestria_mistica",1]]],["animista_festival_marinho","Festival Marinho",5,[["animista_maestria_mistica",3],["animista_esguichar_agua",3]]],["animista_luau_areias","Luau nas Areias",5,[["animista_maestria_mistica",3],["animista_esguichar_agua",3]]],["animista_ira_tartaruga","Ira da Tartaruga",7,[["animista_maestria_mistica",5],["animista_festival_marinho",2],["animista_luau_areias",2]]],["animista_pacto_tartaruga","Pacto com Tartaruga",1,[["animista_maestria_mistica",7],["animista_ira_tartaruga",3]]],["animista_cores_arco_iris","Cores do Arco-Íris",7,[["animista_maestria_mistica",1]]],["animista_brisa_silvestre","Brisa Silvestre",7,[["animista_maestria_mistica",3],["animista_cores_arco_iris",3]]],["animista_lanca_galhada","Lança Galhada",7,[["animista_maestria_mistica",5],["animista_brisa_silvestre",3]]],["animista_pacto_cervo","Pacto com Cervo",1,[["animista_maestria_mistica",7],["animista_lanca_galhada",3]]],["animista_alianca_animal","Aliança Animal",5,[["animista_maestria_mistica",10],["animista_pacto_tigre",1]]]]}
+];
+
+const ARVORES={
+engenheiro:[
+{id:"mf1_mercador",nome:"Mercador",pontos:49,skills:[
+["mf1_carga","Aumentar Capacidade de Carga",10,[]],["mf1_desconto","Desconto",10,[]],
+["mf1_superfaturar","Superfaturar",10,[["mf1_desconto",3]]],["ct1_usar_carrinho","Usar Carrinho",10,[["mf1_carga",5]]],
+["mf1_comercio","Comércio",10,[["ct1_usar_carrinho",3]]],["mf1_mammonita","Mammonita",10,[]],
+["mf1_identificar","Identificar Item",1,[]]]},
+{id:"mf2_mestre_ferreiro",nome:"Mestre-Ferreiro",pontos:69,skills:[
+["mf2_ligacao_forja","Ligação com a Forja",1,[]],["mf2_pesquisa_armas","Pesquisa de Armas",10,[["mf2_ligacao_forja",1]]],
+["mf2_adrenalina","Adrenalina Pura",5,[["mf2_pesquisa_armas",2]]],["mf2_maximizar","Maximizar Poder",5,[["mf2_adrenalina",3]]],
+["mf2_forca_violenta","Força Violenta",5,[["mf2_pesquisa_armas",3]]],["mf2_forca_violentissima","Força Violentíssima",5,[["mf2_forca_violenta",5]]],
+["mf2_impulso_carrinho","Impulso no Carrinho",1,[["ct1_usar_carrinho",5]]],
+["mf2_choque_carrinho","Choque do Carrinho",10,[["mf2_impulso_carrinho",1]]],
+["mf2_golpe_estilhacante","Golpe Estilhaçante",5,[["mf2_pesquisa_armas",5]]],
+["mf2_aprimorar_armamento","Aprimorar Armamento",10,[["mf2_pesquisa_armas",10]]],
+["mf2_forjar_machado","Forjar Machado",3,[["mf2_pesquisa_armas",1]]],["mf2_trabalhar_aco","Trabalhar Aço",5,[]]]},
+{id:"mf3_mecanico",nome:"Mecânico",pontos:69,skills:[
+["mf3_licenca","Licença de Pilotagem",5,[]],["mf3_maestria_machados","Maestria com Machados",10,[]],
+["mf3_brandir","Brandir Machado",5,[["mf3_maestria_machados",2]]],["mf3_arremesso_machado","Arremesso de Machado",5,[["mf3_brandir",3]]],
+["mf3_furia_furacao","Fúria do Furacão",5,[["mf3_arremesso_machado",3]]],
+["mf3_metralhadora","Metralhadora",5,[["mf3_licenca",2]]],["mf3_punho_foguete","Punho Foguete",5,[["mf3_metralhadora",3]]],
+["mf3_canhao","Canhão",5,[["mf3_licenca",3]]],["mf3_lanca_chamas","Lança Chamas",3,[["mf3_metralhadora",1]]],
+["mf3_gas_criogenico","Gás Criogênico",3,[["mf3_lanca_chamas",1]]],["mf3_bate_estaca","Bate Estaca",3,[["mf3_licenca",3]]],
+["mf3_reforcar","Reforçar Estrutura",5,[["mf3_licenca",2]]],["mf3_autodestruicao","Autodestruição",3,[["mf3_reforcar",2]]],
+["mf3_campo_protetor","Campo Protetor",3,[["mf3_licenca",3]]],["mf3_campo_magnetico","Campo Magnético",3,[["mf3_campo_protetor",1]]],
+["mf3_erupcao_magma","Erupção de Magma",5,[["mf3_licenca",2]]],["mf3_aceleracao","Aceleração",3,[["mf3_licenca",1]]],
+["mf3_sabedoria_hefesto","Sabedoria de Hefesto",5,[]]]},
+{id:"mf4_engenheiro",nome:"Engenheiro",pontos:49,skills:[
+["mf4_defesa_machado","Defesa com Machado",10,[]],["mf4_machado_esmagador","Machado Esmagador",5,[["mf4_defesa_machado",5]]],
+["mf4_avanco_sismico","Avanço Sísmico",10,[["mf4_machado_esmagador",5]]],["mf4_poder_esmagador","Poder Esmagador",10,[["mf4_machado_esmagador",3]]],
+["mf4_criar_maquina","Criar Máquina",5,[]],
+["mf4_robo_atacante","Ativar Robô Atacante",5,[["mf4_criar_maquina",3],["mf4_machado_esmagador",3]]],
+["mf4_robo_defensor","Ativar Robô Defensor",5,[["mf4_criar_maquina",1]]],
+["mf4_mecatronica","Mecatrônica",10,[["mf4_criar_maquina",1]]],["mf4_fabricar_soldado","Fabricar Soldado",4,[["mf4_mecatronica",1]]],
+["mf4_fabricar_canhoneiro","Fabricar Canhoneiro",4,[["mf4_mecatronica",3],["mf4_fabricar_soldado",2]]],
+["mf4_fabricar_curandeira","Fabricar Curandeira",4,[["mf4_mecatronica",5],["mf4_fabricar_soldado",3],["mf4_fabricar_canhoneiro",3]]],
+["mf4_fabricar_escoteiro","Fabricar Escoteiro",4,[["mf4_mecatronica",10],["mf4_fabricar_soldado",4],["mf4_fabricar_canhoneiro",4],["mf4_fabricar_curandeira",4]]],
+["mf4_explosao_faiscas","Explosão de Faíscas",10,[["mf3_licenca",5],["mf4_criar_maquina",1]]],
+["mf4_laser_triplo","Laser Triplo",5,[["mf4_explosao_faiscas",5]]]]}],
+cientista:[
+{id:"ct1_mercador",nome:"Mercador",pontos:49,skills:[
+["ct1_carga","Aumentar Capacidade de Carga",10,[]],["ct1_desconto","Desconto",10,[]],
+["ct1_superfaturar","Superfaturar",10,[["ct1_desconto",3]]],["ct1_usar_carrinho","Usar Carrinho",10,[["ct1_carga",5]]],
+["ct1_comercio","Comércio",10,[["ct1_usar_carrinho",3]]],["ct1_mammonita","Mammonita",10,[]],
+["ct1_identificar","Identificar Item",1,[]]]},
+{id:"ct2_criador",nome:"Criador",pontos:69,skills:[
+["ct2_pesquisa_pocoes","Pesquisa de Poções",10,[]],["ct2_preparar_pocao","Preparar Poção",10,[["ct2_pesquisa_pocoes",5]]],
+["ct2_arremessar_pocao","Arremessar Poção",5,[["ct2_preparar_pocao",3]]],
+["ct2_pocao_compacta","Arremessar Poção Compacta",10,[["ct2_arremessar_pocao",5]]],
+["ct2_fogo_grego","Fogo Grego",5,[["ct2_preparar_pocao",5]]],["ct2_terror_acido","Terror Ácido",5,[["ct2_preparar_pocao",5]]],
+["ct2_bomba_acida","Bomba Ácida",10,[["ct2_fogo_grego",5],["ct2_terror_acido",5]]],
+["ct2_pericia_machado_espada","Perícia com Machado e Espada",10,[]],
+["ct2_revestir_arma","Revestir Arma",5,[["ct2_pesquisa_pocoes",5]]],["ct2_revestir_armadura","Revestir Armadura",5,[["ct2_pesquisa_pocoes",5]]],
+["ct2_protecao_total","Proteção Química Total",5,[["ct2_revestir_arma",5],["ct2_revestir_armadura",5]]],
+["ct2_criar_planta","Criar Monstro Planta",5,[["ct2_pesquisa_pocoes",6]]],
+["ct2_despertar_homunculus","Despertar Homunculus",1,[]],["ct2_ressuscitar_homunculus","Ressuscitar Homunculus",5,[["ct2_despertar_homunculus",1]]],
+["ct2_vaporizar","Vaporizar",1,[["ct2_ressuscitar_homunculus",1]]]]},
+{id:"ct3_bioquimico",nome:"Bioquímico",pontos:69,skills:[
+["ct3_pericia_esgrima","Perícia em Esgrima",5,[]],["ct3_aprimorar_carrinho","Aprimorar Carrinho",5,[]],
+["ct3_tornado_carrinho","Tornado de Carrinho",10,[["ct3_aprimorar_carrinho",1]]],
+["ct3_canhao_protons","Canhão de Prótons",5,[["ct3_aprimorar_carrinho",2]]],
+["ct3_propulsao_carrinho","Propulsão do Carrinho",5,[["ct3_aprimorar_carrinho",3]]],
+["ct3_farmacologia","Farmacologia Avançada",10,[]],["ct3_esporo_explosivo","Esporo Explosivo",10,[["ct3_farmacologia",4]]],
+["ct3_armadilha_espinhos","Armadilha de Espinhos",5,[["ct3_farmacologia",2]]],
+["ct3_muralha_espinhos","Muralha de Espinhos",5,[["ct3_armadilha_espinhos",3]]],
+["ct3_erva_daninha","Erva Daninha",10,[["ct3_muralha_espinhos",3]]],
+["ct3_planta_infernal","Planta Infernal",5,[["ct3_farmacologia",4]]],["ct3_planta_sanguessuga","Planta Sanguessuga",5,[["ct3_farmacologia",3]]],
+["ct3_bomba_napalm","Bomba Napalm",5,[["ct3_farmacologia",2]]],["ct3_alucinogeno","Alucinógeno",5,[["ct3_farmacologia",3]]],
+["ct3_grito_mandragora","Grito da Mandrágora",5,[["ct3_farmacologia",4]]],
+["ct3_catalisador","Catalisador Alquímico",5,[["ct3_farmacologia",3]]],["ct3_culinaria","Culinária Avançada",2,[["ct3_farmacologia",2]]]]},
+{id:"ct4_cientista",nome:"Cientista",pontos:49,skills:[
+["ct4_botanica","Botânica",10,[]],["ct4_manipular_pocao","Manipular Poção",5,[["ct3_farmacologia",5]]],
+["ct4_protecao_coletiva","Proteção Química Coletiva",5,[["ct4_manipular_pocao",5]]],
+["ct4_protecao_sombria","Proteção Sombria Total",4,[["ct4_manipular_pocao",5]]],
+["ct4_acido_solido","Atirar Ácido Sólido",5,[["ct4_manipular_pocao",5],["ct4_botanica",3]]],
+["ct4_acido_gasoso","Atirar Ácido Gasoso",5,[["ct4_acido_solido",1]]],["ct4_acido_algido","Atirar Ácido Álgido",5,[["ct4_acido_gasoso",1]]],
+["ct4_acido_inflamavel","Atirar Ácido Inflamável",5,[["ct4_acido_solido",1]]],
+["ct4_eureka","Eureka",1,[["ct4_acido_inflamavel",3],["ct4_acido_algido",3]]],
+["ct4_polen_explosivo","Pólen Explosivo",5,[["ct4_botanica",3]]],
+["ct4_espinhos_furiosos","Espinhos Furiosos",10,[["ct4_botanica",5],["ct4_polen_explosivo",3]]],
+["ct4_cultivar_vinha","Cultivar Vinha",5,[["ct4_botanica",1]]],["ct4_cultivar_barbaro","Cultivar Bárbaro",5,[["ct4_botanica",3]]],
+["ct4_cultivar_fada","Cultivar Fada",5,[["ct4_botanica",5]]],["ct4_cultivar_arvore","Cultivar Árvore Infernal",5,[["ct4_botanica",5]]]]}],
+falcao_dos_ventos:[
+{id:"fv1_arqueiro",nome:"Arqueiro",pontos:49,skills:[
+["fv1_olhos_coruja","Olhos de Coruja",10,[]],["dv1_olhos_aguia","Olhos de Águia",10,[["fv1_olhos_coruja",3]]],
+["fv1_concentrar","Concentrar",10,[["fv1_olhos_coruja",3]]],["dv1_rajada","Rajada de Flechas",10,[["dv1_olhos_aguia",1]]],
+["fv1_chuva","Chuva de Flechas",10,[["dv1_rajada",5]]]]},
+{id:"fv2_atirador_elite",nome:"Atirador de Elite",pontos:69,skills:[
+["fv2_flagelo_feras","Flagelo das Feras",10,[]],["fv2_adestrar_ave","Adestrar Ave",1,[["fv2_flagelo_feras",1]]],
+["fv2_garras_aco","Garras de Aço",10,[["fv2_adestrar_ave",1]]],["fv2_ataque_aereo","Ataque Aéreo",5,[["fv2_adestrar_ave",1]]],
+["fv2_instalar_armadilha","Instalar Armadilha",1,[]],["fv2_armadilha_atordoante","Armadilha Atordoante",5,[["fv2_instalar_armadilha",1]]],
+["fv2_armadilha_explosiva","Armadilha Explosiva",5,[["fv2_instalar_armadilha",1]]],
+["fv2_armadilha_congelante","Armadilha Congelante",5,[["fv2_instalar_armadilha",1]]],
+["fv2_alerta","Alerta",10,[["fv2_flagelo_feras",5]]],
+["fv2_tiro_preciso","Tiro Preciso",10,[["dv1_rajada",10]]],["fv2_assalto_falcao","Assalto do Falcão",5,[["fv2_ataque_aereo",5],["fv2_garras_aco",10]]],
+["fv2_visao_real","Visão Real",10,[["dv1_olhos_aguia",10]]],["fv2_caminho_vento","Caminho do Vento",10,[["fv2_visao_real",5]]]]},
+{id:"fv3_sentinela",nome:"Sentinela",pontos:69,skills:[
+["fv3_taticas","Táticas de Sobrevivência",10,[]],["fv3_camuflagem","Camuflagem",5,[["fv3_taticas",1]]],
+["fv3_disparo_certeiro","Disparo Certeiro",10,[["fv2_armadilha_atordoante",5]]],
+["fv3_tempestade","Tempestade de Flechas",10,[["fv3_disparo_certeiro",5]]],
+["fv3_disparo_selvagem","Disparo Selvagem",5,[["fv3_camuflagem",1],["fv3_tempestade",5]]],
+["fv3_ilimitado","Ilimitar",5,[]],["fv3_adestrar_worg","Adestrar Worg",1,[]],
+["fv3_montaria_worg","Montaria em Worg",3,[["fv3_adestrar_worg",1]]],["fv3_presas","Presas Afiadas",10,[["fv3_adestrar_worg",1]]],
+["fv3_investida_worg","Investida de Worg",5,[["fv3_adestrar_worg",1]]],["fv3_mordida_feroz","Mordida Feroz",5,[["fv3_investida_worg",1]]],
+["fv3_faro","Faro Aguçado",5,[["fv3_presas",3]]],["fv3_pericia_armadilha","Perícia com Armadilha",10,[]],
+["fv3_bomba_relogio","Bomba Relógio",5,[["fv3_pericia_armadilha",3]]],["fv3_detonador","Detonador",1,[["fv3_bomba_relogio",3]]],
+["fv3_armadilha_energizada","Armadilha Energizada",5,[["fv3_pericia_armadilha",1]]]]},
+{id:"fv4_falcao_ventos",nome:"Falcão dos Ventos",pontos:49,skills:[
+["fv4_amigo_natureza","Amigo da Natureza",5,[]],["fv4_chamar_ave","Chamar Ave",1,[["fv2_garras_aco",1]]],
+["fv4_mergulho_aereo","Mergulho Aéreo",5,[["fv4_chamar_ave",1]]],["fv4_aterrissagem","Aterrissagem",5,[["fv4_mergulho_aereo",5]]],
+["fv4_sinal_vento","Sinal do Vento",5,[["fv4_amigo_natureza",5]]],
+["fv4_tiro_crescente","Tiro Crescente",10,[["fv3_disparo_certeiro",5]]],["fv4_vendaval","Vendaval de Flechas",10,[["fv4_tiro_crescente",3]]],
+["fv4_ventos_sinistros","Ventos Sinistros",1,[["fv4_vendaval",5],["fv4_sinal_vento",5]]],
+["fv4_armadilha_avancada","Armadilha Avançada",5,[["fv3_pericia_armadilha",3]]],
+["fv4_armadilha_sombria","Armadilha Sombria",5,[["fv4_armadilha_avancada",3]]],
+["fv4_armadilha_terrestre","Armadilha Terrestre",5,[["fv4_armadilha_avancada",3]]],
+["fv4_armadilha_zefira","Armadilha Zéfira",5,[["fv4_armadilha_sombria",1]]],
+["fv4_armadilha_ardente","Armadilha Ardente",5,[["fv4_armadilha_terrestre",1]]]]}],
+maestro:[
+{id:"ma1_arqueiro",nome:"Arqueiro",pontos:49,skills:[
+["ma1_olhos_coruja","Olhos de Coruja",10,[]],["ma1_olhos_aguia","Olhos de Águia",10,[["ma1_olhos_coruja",3]]],
+["ma1_concentrar","Concentrar",10,[["ma1_olhos_coruja",3]]],["ma1_rajada","Rajada de Flechas",10,[["ma1_olhos_aguia",1]]],
+["ma1_chuva","Chuva de Flechas",10,[["ma1_rajada",5]]]]},
+{id:"ma2_menestrel",nome:"Menestrel",pontos:69,skills:[
+["ma2_vocacao","Vocação Musical",10,[]],["ma2_flecha_melodica","Flecha Melódica",5,[["ma2_vocacao",3]]],
+["ma2_canto_desafinado","Canto Desafinado",5,[["ma2_vocacao",5]]],["ma2_macas_idun","Maçãs de Idun",10,[["ma2_vocacao",5]]],
+["ma2_ritmo_batalha","Ritmo de Batalha",10,[["ma2_vocacao",5]]],["ma2_silencio","Silêncio",10,[["ma2_vocacao",3]]],
+["ma2_piada_infame","Piada Infame",5,[["ma2_vocacao",5]]],
+["ma2_destino_cartas","Destino nas Cartas",5,[["ma2_vocacao",5]]],["ma2_vulcao_flechas","Vulcão de Flechas",5,[["ma2_flecha_melodica",5]]],
+["ma2_escandalo","Escândalo",5,[["ma2_vocacao",7]]]]},
+{id:"ma3_trovador",nome:"Trovador",pontos:69,skills:[
+["ma3_dominio","Domínio Musical",10,[]],["ma3_temporal","Temporal de Flechas",5,[["ma2_flecha_melodica",5]]],
+["ma3_ressonancia","Ressonância",5,[["ma2_canto_desafinado",5]]],["ma3_requiem_orfeu","Réquiem de Orfeu",1,[["ma3_ressonancia",1]]],
+["ma3_ruido","Ruído Estridente",5,[["ma3_requiem_orfeu",1]]],["ma3_improviso","Improviso",5,[["ma3_dominio",5]]],
+["ma3_melodia_morfeu","Melodia de Morfeu",5,[["ma3_dominio",1]]],["ma3_canto_sereia","Canto da Sereia",5,[["ma3_dominio",1]]],
+["ma3_poema_nifflheim","Poema de Nifflheim",5,[["ma3_dominio",1]]],["ma3_sinfonia_ventos","Sinfonia dos Ventos",5,[["ma3_melodia_morfeu",1]]],
+["ma3_harmonizar","Harmonizar",5,[["ma3_dominio",5]]],["ma3_cancao_balder","Canção de Balder",5,[["ma3_dominio",5]]],
+["ma3_brado_odin","Brado de Odin",5,[["ma3_dominio",1]]],["ma3_cantico_iluminacao","Cântico da Iluminação",5,[["ma3_dominio",1]]],
+["ma3_danca_lobos","Dança com Lobos",5,[["ma3_dominio",1]]],["ma3_embalos_sabado","Embalos de Sábado a Noite",5,[["ma3_dominio",1]]],
+["ma3_murmuro_perene","Murmúrio Perene",5,[["ma3_dominio",1]]],["ma3_orvalho_idun","Orvalho de Idun",5,[["ma3_dominio",1]]]]},
+{id:"ma4_maestro",nome:"Maestro",pontos:49,skills:[
+["ma4_presenca_palco","Presença de Palco",5,[]],["ma4_retrospectiva","Retrospectiva",1,[["ma4_presenca_palco",1]]],
+["ma4_disparo_ritmico","Disparo Rítmico",5,[]],["ma4_atirar_rosas","Atirar Rosas",5,[["ma4_disparo_ritmico",3]]],
+["ma4_arranjo","Arranjo Musical",5,[["ma3_ruido",5]]],["ma4_furia_estridente","Fúria Estridente",5,[["ma4_arranjo",1]]],
+["ma4_sinfonia_mistica","Sinfonia Mística",1,[["ma4_furia_estridente",1],["ma4_atirar_rosas",5]]],
+["ma4_rapsodia_minerador","Rapsódia do Minerador",5,[["ma4_presenca_palco",3]]],
+["ma4_recital_geffenia","Recital de Geffenia",5,[["ma4_presenca_palco",3]]],
+["ma4_interludio","Interlúdio",5,[["ma4_presenca_palco",3]]],["ma4_marcha_prontera","Marcha de Prontera",5,[["ma4_rapsodia_minerador",1]]],
+["ma4_serenata_jawaii","Serenata de Jawaii",5,[["ma4_presenca_palco",3]]],
+["ma4_caprichos_loki","Caprichos de Loki",5,[["ma4_serenata_jawaii",1]]],
+["ma4_requiem_niflheim","Réquiem de Niflheim",5,[["ma4_interludio",1],["ma4_marcha_prontera",1]]],
+["ma4_sonata_kvasir","Sonata de Kvasir",1,[["ma4_caprichos_loki",1],["ma4_requiem_niflheim",1]]]]}],
+diva:[
+{id:"dv1_arqueiro",nome:"Arqueiro",pontos:49,skills:[
+["dv1_olhos_coruja","Olhos de Coruja",10,[]],["dv1_olhos_aguia","Olhos de Águia",10,[["dv1_olhos_coruja",3]]],
+["dv1_concentrar","Concentrar",10,[["dv1_olhos_coruja",3]]],["dv1_rajada","Rajada de Flechas",10,[["dv1_olhos_aguia",1]]],
+["dv1_chuva","Chuva de Flechas",10,[["dv1_rajada",5]]]]},
+{id:"dv2_cigana",nome:"Cigana",pontos:69,skills:[
+["dv2_danca","Vocação para Dança",10,[]],["dv2_arremesso_flechas","Arremesso de Flechas",5,[["dv2_danca",3]]],
+["dv2_rebolado","Rebolado",5,[["dv2_danca",5]]],["dv2_beijo_cigana","Beijo da Cigana",10,[["dv2_danca",5]]],
+["dv2_sorte_cigana","Sorte da Cigana",10,[["dv2_danca",5]]],["dv2_servico_ajuda","Serviço de Ajuda",10,[["dv2_danca",5]]],
+["dv2_escandalo","Escândalo",5,[["dv2_danca",7]]],
+["dv2_destino_cartas","Destino nas Cartas",5,[["dv2_danca",5]]],["dv2_vulcao_flechas","Vulcão de Flechas",5,[["dv2_arremesso_flechas",5]]]]},
+{id:"dv3_musa",nome:"Musa",pontos:69,skills:[
+["dv3_dominio","Domínio Musical",10,[]],["dv3_temporal","Temporal de Flechas",5,[["dv2_arremesso_flechas",5]]],
+["dv3_ressonancia","Ressonância",5,[["dv2_rebolado",5]]],["dv3_requiem_orfeu","Réquiem de Orfeu",1,[["dv3_ressonancia",1]]],
+["dv3_ruido","Ruído Estridente",5,[["dv3_requiem_orfeu",1]]],["dv3_improviso","Improviso",5,[["dv3_dominio",5]]],
+["dv3_melodia_morfeu","Melodia de Morfeu",5,[["dv3_dominio",1]]],["dv3_canto_sereia","Canto da Sereia",5,[["dv3_dominio",1]]],
+["dv3_poema_nifflheim","Poema de Nifflheim",5,[["dv3_dominio",1]]],["dv3_serenata_luar","Serenata ao Luar",5,[["dv3_melodia_morfeu",1]]],
+["dv3_ritmo_contagiante","Ritmo Contagiante",5,[["dv3_dominio",5]]],["dv3_balada_sinfonica","Balada Sinfônica",5,[["dv3_dominio",5]]],
+["dv3_brado_odin","Brado de Odin",5,[["dv3_dominio",1]]],["dv3_cantico_iluminacao","Cântico da Iluminação",5,[["dv3_dominio",1]]],
+["dv3_danca_lobos","Dança com Lobos",5,[["dv3_dominio",1]]],["dv3_embalos_sabado","Embalos de Sábado a Noite",5,[["dv3_dominio",1]]],
+["dv3_murmuro_perene","Murmúrio Perene",5,[["dv3_dominio",1]]],["dv3_orvalho_idun","Orvalho de Idun",5,[["dv3_dominio",1]]]]},
+{id:"dv4_diva",nome:"Diva",pontos:49,skills:[
+["dv4_presenca_palco","Presença de Palco",5,[]],["dv4_retrospectiva","Retrospectiva",1,[["dv4_presenca_palco",1]]],
+["dv4_disparo_ritmico","Disparo Rítmico",5,[]],["dv4_atirar_rosas","Atirar Rosas",5,[["dv4_disparo_ritmico",3]]],
+["dv4_arranjo","Arranjo Musical",5,[["dv3_ruido",5]]],["dv4_furia_estridente","Fúria Estridente",5,[["dv4_arranjo",1]]],
+["dv4_sinfonia_mistica","Sinfonia Mística",1,[["dv4_furia_estridente",1],["dv4_atirar_rosas",5]]],
+["dv4_rapsodia_minerador","Rapsódia do Minerador",5,[["dv4_presenca_palco",3]]],
+["dv4_recital_geffenia","Recital de Geffenia",5,[["dv4_presenca_palco",3]]],
+["dv4_interludio","Interlúdio",5,[["dv4_presenca_palco",3]]],["dv4_marcha_prontera","Marcha de Prontera",5,[["dv4_rapsodia_minerador",1]]],
+["dv4_serenata_jawaii","Serenata de Jawaii",5,[["dv4_presenca_palco",3]]],
+["dv4_caprichos_loki","Caprichos de Loki",5,[["dv4_serenata_jawaii",1]]],
+["dv4_requiem_niflheim","Réquiem de Niflheim",5,[["dv4_interludio",1],["dv4_marcha_prontera",1]]],
+["dv4_sonata_kvasir","Sonata de Kvasir",1,[["dv4_caprichos_loki",1],["dv4_requiem_niflheim",1]]]]}]};
+
+const ETAPAS_G4=[
+{id:"espadachim",nome:"Espadachim",pontos:49,skills:[
+["esp_espada","Perícia com Espada",10,[]],["esp_espada2m","Perícia com Espada de Duas Mãos",10,[["esp_espada",1]]],
+["esp_golpe","Golpe Fulminante",10,[]],["esp_impacto","Impacto Explosivo",10,[["esp_golpe",5]]],
+["esp_provocar","Provocar",10,[]],["esp_vigor","Vigor",10,[["esp_provocar",5]]],
+["esp_recuperacao","Aumentar Recuperação de HP",10,[]],["esp_ataqueFatal","Ataque Fatal",1,[]],
+["esp_instinto","Instinto de Sobrevivência",1,[]],["esp_recuperarMovimento","Recuperar HP em Movimento",1,[]]]},
+{id:"lorde",nome:"Lorde",pontos:69,skills:[
+["lor_lanca","Perícia com Lança",10,[]],["lor_perfurar","Perfurar",10,[["lor_lanca",1]]],
+["lor_bumerangue","Lança Bumerangue",5,[["lor_perfurar",3]]],["lor_estocada","Estocada",10,[["lor_perfurar",5]]],
+["lor_brandir","Brandir Lança",10,[["lor_montaria",1],["lor_estocada",3]]],
+["lor_montaria","Montaria",1,[["esp_vigor",1]]],["lor_periciaMontaria","Perícia em Montaria",5,[["lor_montaria",1]]],
+["lor_rapidez2m","Rapidez com Duas Mãos",10,[["esp_espada2m",1]]],
+["lor_contraAtaque","Contra-Ataque",5,[["esp_espada2m",1]]],
+["lor_impactoTyr","Impacto de Tyr",10,[["esp_golpe",10],["esp_impacto",3],["lor_rapidez2m",10],["lor_contraAtaque",5],["esp_espada2m",5]]],
+["lor_aparar","Aparar Golpe",10,[["lor_rapidez2m",3],["esp_espada2m",10],["esp_provocar",5]]],
+["lor_laminaAura","Lâmina de Aura",5,[["lor_rapidez2m",5]]],["lor_dedicacao","Dedicação",5,[["lor_perfurar",5]]],
+["lor_espiral","Perfurar em Espiral",5,[["lor_estocada",5],["lor_perfurar",5],["lor_lanca",5],["lor_montaria",1]]],
+["lor_traumatico","Golpe Traumático",5,[["lor_lanca",9],["lor_montaria",1]]],
+["lor_ataqueVital","Ataque Vital",5,[["lor_traumatico",3]]],["lor_frenesi","Frenesi",1,[["lor_rapidez2m",10]]],
+["lor_relaxar","Relaxar",1,[]]]},
+{id:"cavaleiroRunico",nome:"Cavaleiro Rúnico",pontos:69,skills:[
+["run_runas","Perícia em Runas",10,[]],["run_adestrar","Adestrar Dragão",5,[]],
+["run_sopro","Sopro do Dragão",10,[["run_adestrar",1]]],["run_bafo","Bafo do Dragão",10,[["run_sopro",1]]],
+["run_rugido","Rugido do Dragão",5,[["run_sopro",2]]],["run_encantar","Encantar Lâmina",5,[]],
+["run_revidar","Revidar Dano",10,[["lor_contraAtaque",1],["run_encantar",2]]],
+["run_onda","Onda de Choque",5,[["run_encantar",2]]],["run_vento","Vento Cortante",5,[]],
+["run_impactoFlamejante","Impacto Flamejante",5,[["run_onda",2],["run_vento",3]]],
+["run_arpao","Arpão",5,[["lor_bumerangue",3]]],
+["run_milPontas","Lança das Mil Pontas",10,[["run_arpao",3],["lor_espiral",3]]]]},
+{id:"cavaleiroDraconiano",nome:"Cavaleiro Draconiano",pontos:49,skills:[
+["dra_espadaAlada","Espada Alada",5,[]],["dra_marca","Marca Alada",5,[["dra_espadaAlada",3]]],
+["dra_impulsao","Impulsão Alada",5,[["dra_espadaAlada",3]]],["dra_demolicao","Demolição Alada",5,[["dra_marca",3]]],
+["dra_defesa2m","Defesa de Duas Mãos",10,[]],["dra_corte","Corte e Massacre",10,[]],
+["dra_dilacerar","Dilacerar",5,[["dra_defesa2m",10],["dra_corte",5]]],
+["dra_acumular","Acumular Poder",10,[["run_milPontas",5]]],
+["dra_colera","Cólera Esmagadora",5,[["dra_acumular",5],["dra_corte",10]]],
+["dra_baforada","Baforada Draconiana",10,[["run_sopro",10],["run_bafo",10]]],
+["dra_aura","Aura Draconiana",10,[["run_sopro",10],["run_bafo",10],["dra_acumular",10]]],
+["dra_determinacao","Determinação",10,[]]]},
+{id:"paladino",nome:"Paladino",pontos:69,skills:[
+["pal_fe","Fé",10,[["esp_vigor",3]]],["pal_bloqueio","Bloqueio",10,[["pal_fe",5]]],
+["pal_punicao","Punição Divina",5,[["pal_bloqueio",5]]],
+["pal_escudoBumerangue","Escudo Bumerangue",5,[["pal_punicao",3]]],
+["pal_auraSagrada","Aura Sagrada",5,[["pal_escudoBumerangue",1]]],
+["pal_escudoRefletor","Escudo Refletor",10,[["pal_bloqueio",3],["pal_escudoBumerangue",3]]],
+["pal_protecao","Proteção Divina",10,[]],["pal_flagelo","Flagelo do Mal",10,[["pal_protecao",3]]],
+["pal_cruxDivinum","Crux Divinum",10,[["pal_flagelo",3]]],
+["pal_cruxMagnum","Crux Magnum",10,[["pal_cruxDivinum",6],["pal_fe",10]]],
+["pal_curar","Curar",10,[["pal_fe",10]]],["pal_redencao","Redenção",5,[["pal_bloqueio",3],["pal_curar",3]]],
+["pal_montaria","Montaria",1,[["esp_vigor",1]]],["pal_periciaMontaria","Perícia em Montaria",5,[["pal_montaria",1]]],
+["pal_lanca","Perícia com Lança",10,[]],["pal_rapidezLanca","Rapidez com Lança",10,[["pal_lanca",2]]],
+["pal_choque","Choque Rápido",5,[["pal_escudoBumerangue",5]]],
+["pal_gloria","Gloria Domini",5,[["esp_vigor",5],["pal_fe",5],["pal_punicao",2]]],
+["pal_canto","Canto de Batalha",10,[["pal_fe",8],["pal_protecao",3],["pal_flagelo",5]]],
+["pal_martir","Sacrifício do Mártir",5,[["esp_vigor",1],["pal_redencao",3]]]]},
+{id:"guardiaoReal",nome:"Guardião Real",pontos:69,skills:[
+["rea_toque","Toque do Oblívio",10,[["pal_lanca",1]]],
+["rea_disparo","Disparo Perfurante",5,[["rea_toque",3]]],
+["rea_estocadaPrecisa","Estocada Precisa",5,[["rea_toque",3]]],
+["rea_espiralLunar","Espiral Lunar",5,[["rea_estocadaPrecisa",1]]],
+["rea_lancaDestino","Lança do Destino",5,[["rea_espiralLunar",3],["rea_estocadaPrecisa",1]]],
+["rea_escudoCompressor","Escudo Compressor",5,[["pal_escudoBumerangue",3]]],
+["rea_escudoSupressor","Escudo Supressor",5,[["rea_escudoCompressor",3]]],
+["rea_reflexao","Reflexão Amplificada",10,[["pal_escudoRefletor",5]]],
+["rea_prestigio","Prestígio Divino",5,[["pal_auraSagrada",3],["pal_redencao",3]]],
+["rea_consagracao","Consagração",5,[["rea_prestigio",3]]],
+["rea_protecaoVanguarda","Proteção da Vanguarda",5,[]],
+["rea_retribuicao","Retribuição da Vanguarda",5,[["rea_protecaoVanguarda",3]]],
+["rea_formacao","Formação Real",5,[]],["rea_trindade","Trindade",5,[["rea_formacao",3]]],
+["rea_graca","Graça Real",5,[]],["rea_luz","Luz da Criação",5,[["rea_consagracao",3]]],
+["rea_aegisDomini","Aegis Domini",3,[["pal_escudoBumerangue",3]]],
+["rea_aegisInferi","Aegis Inferi",5,[["rea_aegisDomini",3]]],
+["rea_exceder","Exceder Limite",10,[["rea_toque",5]]]]},
+{id:"guardiaoImperial",nome:"Guardião Imperial",pontos:49,skills:[
+["imp_maestria","Maestria da Guarda",10,[]],["imp_posAtaque","Posição de Ataque",5,[["imp_maestria",3]]],
+["imp_golpeDestino","Golpe do Destino",10,[["imp_posAtaque",3]]],
+["imp_ultimato","Ultimato",10,[["imp_golpeDestino",5],["imp_maestria",5]]],
+["imp_cruxJudicium","Crux Judicium",5,[["imp_golpeDestino",5]]],
+["imp_arremessarEscudo","Arremessar Escudo",5,[["imp_escudo",5],["imp_posAtaque",2]]],
+["imp_lancaJustica","Lança da Justiça",5,[["imp_golpeDestino",3],["imp_arremessarEscudo",3]]],
+["imp_escudo","Perícia com Escudo",10,[]],["imp_posDefesa","Posição de Defesa",5,[["imp_escudo",3]]],
+["imp_escudoGuardiao","Escudo Guardião",5,[["imp_posDefesa",2]]],
+["imp_remissao","Remissão",5,[["imp_posDefesa",4]]],
+["imp_cruxTempestas","Crux Tempestas",10,[["imp_escudo",1]]],
+["imp_escudoDivino","Escudo Divino",5,[["imp_escudo",5],["imp_cruxTempestas",3]]]]},
+{id:"gatuno",nome:"Gatuno",pontos:49,skills:[
+["gat_ataqueDuplo","Ataque Duplo",10,[]],["gat_furto","Furto",10,[]],["gat_envenenar","Envenenar",10,[]],
+["gat_esquiva","Perícia em Esquiva",10,[]],["gat_esconderijo","Esconderijo",10,[["gat_furto",5]]],
+["gat_desintoxicar","Desintoxicar",1,[["gat_envenenar",3]]],["gat_chutarAreia","Chutar Areia",1,[]],
+["gat_arremessarPedra","Arremessar Pedra",1,[]],["gat_procurarPedras","Procurar Pedras",1,[]],
+["gat_recuar","Recuar",1,[]]]},
+{id:"algoz",nome:"Algoz",pontos:69,skills:[
+["alg_katar","Perícia com Katar",10,[]],["alg_maoDireita","Perícia com Mão Direita",5,[]],
+["alg_maoEsquerda","Perícia com Mão Esquerda",5,[["alg_maoDireita",2]]],
+["alg_laminas","Lâminas Destruidoras",10,[["alg_katar",4]]],
+["alg_furtividade","Furtividade",10,[["gat_esconderijo",2]]],
+["alg_tocaia","Tocaia",5,[["alg_furtividade",2]]],
+["alg_envenenarArma","Envenenar Arma",10,[["gat_envenenar",1]]],
+["alg_explosao","Explosão Tóxica",10,[["alg_envenenarArma",5]]],
+["alg_nevoa","Névoa Tóxica",10,[["alg_envenenarArma",5]]],
+["alg_refletir","Refletir Veneno",10,[["alg_envenenarArma",3]]],
+["alg_katarAvancada","Perícia Avançada com Katar",5,[["gat_ataqueDuplo",5],["alg_katar",7]]],
+["alg_criarVeneno","Criar Veneno Mortal",1,[["gat_envenenar",10],["gat_desintoxicar",1],["alg_envenenarArma",5]]],
+["alg_venenoMortal","Encantar com Veneno Mortal",5,[["alg_criarVeneno",1]]],
+["alg_destruidorAlmas","Destruidor de Almas",10,[["gat_ataqueDuplo",5],["gat_envenenar",5],["alg_furtividade",3],["alg_envenenarArma",6]]],
+["alg_meteoro","Impacto Meteoro",10,[["alg_katar",5],["alg_maoDireita",3],["alg_laminas",5],["alg_destruidorAlmas",1]]]]},
+{id:"sicario",nome:"Sicário",pontos:69,skills:[
+["sic_loki","Lâminas de Loki",5,[["alg_katar",5]]],
+["sic_retalhadoras","Lâminas Retalhadoras",5,[["sic_loki",5]]],
+["sic_castigo","Castigo de Loki",5,[["alg_laminas",10]]],
+["sic_reflexo","Reflexo de Combate",10,[]],["sic_retaliacao","Retaliação",5,[["sic_reflexo",3]]],
+["sic_ocultacao","Ocultação",5,[["alg_furtividade",3]]],
+["sic_passo","Passo Sombrio",5,[["sic_ocultacao",3]]],
+["sic_passosIlusao","Passos da Ilusão",5,[["alg_furtividade",10]]],
+["sic_pesquisa","Pesquisa de Toxinas",10,[]],["sic_criarToxina","Criar Toxina",10,[["sic_pesquisa",1]]],
+["sic_antidoto","Antídoto",1,[["sic_pesquisa",5]]],
+["sic_potencializar","Potencializar Veneno",5,[["alg_envenenarArma",5]]],
+["sic_aplicar","Aplicar Toxina",5,[["sic_potencializar",3]]],
+["sic_intoxicar","Intoxicar",5,[["sic_aplicar",3]]],
+["sic_garra","Garra Sombria",5,[["sic_passo",3]]],
+["sic_estilhacar","Estilhaçar Arma",5,[["sic_reflexo",5]]],
+["sic_nevoeiro","Nevoeiro Tóxico",5,[["sic_potencializar",3]]]]},
+{id:"executor",nome:"Executor",pontos:49,skills:[
+["exe_senso","Senso das Sombras",10,[]],["exe_adagas","Adagas Voadoras",5,[["exe_senso",3]]],
+["exe_impactoBrutal","Impacto Brutal",10,[["sic_castigo",5],["exe_senso",3]]],
+["exe_talho","Talho Eterno",5,[["sic_reflexo",5],["exe_senso",5],["exe_adagas",3]]],
+["exe_facada","Facada",5,[["sic_ocultacao",5],["exe_senso",5],["exe_adagas",5],["exe_talho",3]]],
+["exe_cratera","Impacto Cratera",5,[["sic_loki",5],["exe_senso",5],["exe_impactoBrutal",5],["sic_reflexo",3]]],
+["exe_profanar","Profanar Arma",5,[["sic_aplicar",5],["exe_senso",3]]],
+["exe_adulterar","Adulterar Veneno",10,[["exe_senso",5],["exe_profanar",3]]],
+["exe_carrasco","Carrasco Sombrio",10,[["exe_senso",7],["exe_profanar",5],["exe_adulterar",3]]],
+["exe_revoada","Revoada Sombria",10,[["exe_cratera",5],["exe_facada",5]]]]},
+{id:"desordeiro",nome:"Desordeiro",pontos:69,skills:[
+["des_olhos","Olhos de Águia",10,[]],["des_rajada","Rajada de Flechas",10,[["des_olhos",10]]],
+["des_maosLeves","Mãos Leves",10,[["gat_furto",1]]],["des_afanar","Afanar",10,[["des_maosLeves",4]]],
+["des_tunel","Túnel de Fuga",5,[["gat_esconderijo",1]]],["des_apunhalar","Apunhalar",10,[["des_tunel",2]]],
+["des_ataqueSurpresa","Ataque Surpresa",5,[["des_tunel",2]]],
+["des_rapTo","Rapto",5,[["des_apunhalar",4],["des_ataqueSurpresa",5]]],
+["des_plagio","Plágio",10,[["des_rapTo",5]]],
+["des_removerCapacete","Remover Capacete",5,[["des_afanar",2]]],
+["des_removerEscudo","Remover Escudo",5,[["des_removerCapacete",5]]],
+["des_removerArmadura","Remover Armadura",5,[["des_removerEscudo",5]]],
+["des_removerArma","Remover Arma",5,[["des_removerArmadura",5]]],
+["des_espada","Perícia com Espada",10,[]],
+["des_espreitar","Espreitar",5,[["gat_esconderijo",5],["des_tunel",3]]],
+["des_preservar","Preservar",1,[["des_plagio",10]]],
+["des_remocaoTotal","Remoção Total",5,[["des_removerCapacete",5],["des_removerEscudo",5],["des_removerArmadura",5],["des_removerArma",5]]],
+["des_instinto","Instinto de Defesa",5,[["des_removerArma",1]]]]},
+{id:"renegado",nome:"Renegado",pontos:69,skills:[
+["ren_mimetismo","Mimetismo",10,[["des_rapTo",5],["des_plagio",5],["des_ataqueSurpresa",5]]],
+["ren_desejo","Desejo das Sombras",10,[["ren_mimetismo",5]]],
+["ren_ofensiva","Ofensiva Fatal",5,[["des_plagio",5]]],
+["ren_disparoTriplo","Disparo Triplo",10,[["des_rajada",10]]],
+["ren_vinculo","Vínculo Sombrio",5,[["des_plagio",7]]],
+["ren_formaEterea","Forma Etérea",5,[["ren_vinculo",3],["des_espreitar",5]]],
+["ren_mascaraFraqueza","Máscara da Fraqueza",3,[]],["ren_mascaraMelancolia","Máscara da Melancolia",3,[]],
+["ren_mascaraTolice","Máscara da Tolice",3,[]],
+["ren_mascaraVulnerabilidade","Máscara da Vulnerabilidade",3,[["ren_mascaraFraqueza",1],["ren_mascaraMelancolia",1],["ren_mascaraTolice",1]]],
+["ren_mascaraInfortunio","Máscara do Infortúnio",3,[]],["ren_mascaraOciosidade","Máscara da Ociosidade",3,[]],
+["ren_pestilencia","Pestilência",5,[["ren_vinculo",3],["ren_desejo",5]]],
+["ren_copiaExplosiva","Cópia Explosiva",3,[["des_tunel",3]]],
+["ren_porta","Porta Dimensional",3,[["des_tunel",3]]],
+["ren_redemoinho","Redemoinho de Absorção",3,[["ren_desejo",3]]],
+["ren_simbolo","Símbolo do Caos",3,[["ren_mascaraFraqueza",1]]],
+["ren_removerAcessorio","Remover Acessório",5,[["des_remocaoTotal",1]]],
+["ren_sedeSangue","Sede de Sangue",3,[["ren_mascaraInfortunio",1]]]]},
+{id:"mandraque",nome:"Mandraque",pontos:49,skills:[
+["man_versatilidade","Versatilidade",10,[]],
+["man_laminaMagica","Lâmina Mágica",10,[["ren_mimetismo",5],["ren_desejo",5]]],
+["man_ofensivaAbissal","Ofensiva Abissal",5,[["ren_ofensiva",5],["man_versatilidade",3]]],
+["man_esfaquear","Esfaquear",10,[["man_ofensivaAbissal",3],["man_versatilidade",5]]],
+["man_saltoReves","Salto Revés",5,[["man_ofensivaAbissal",3],["man_versatilidade",4]]],
+["man_disparoCadeia","Disparo em Cadeia",5,[["ren_disparoTriplo",5],["man_versatilidade",3]]],
+["man_rajadaFrenetica","Rajada Frenética",10,[["man_disparoCadeia",3],["man_versatilidade",5]]],
+["man_invocacao","Invocação do Abismo",5,[["man_laminaMagica",3]]],
+["man_fenda","Fenda do Abismo",5,[["man_invocacao",1],["man_laminaMagica",5]]],
+["man_remocaoSombria","Remoção Sombria Total",5,[["ren_removerAcessorio",1],["man_versatilidade",7]]],
+["man_sangueFrio","Sangue-Frio",10,[["man_ofensivaAbissal",5],["man_esfaquear",5]]],
+["man_meteoroOmega","Meteoro Ômega",10,[["man_invocacao",3],["man_fenda",3]]]]}
+];
+
+const SKILLS={};
+[...ETAPAS_G1,...EXPANDIDAS,...ETAPAS_G4].forEach(e=>{SKILLS[e.id]={pontos:e.pontos,skills:e.skills};});
+SKILLS["sumo-sacerdote"]=SKILLS["sumo_sacerdote"];
+SKILLS["mestre-taekwon"]=SKILLS["mestre_taekwon"];
+SKILLS["mestre-estelar"]=SKILLS["mestre_estelar"];
+SKILLS["mestre-celestial"]=SKILLS["mestre_celestial"];
+SKILLS["ceifador-de-almas"]=SKILLS["ceifador"];
+SKILLS["asceta-das-almas"]=SKILLS["asceta"];
+SKILLS["superaprendiz-ex"]=SKILLS["superaprendiz_ex"];
+SKILLS["cavaleiro-runico"]=SKILLS["cavaleiroRunico"];
+SKILLS["cavaleiro-draconiano"]=SKILLS["cavaleiroDraconiano"];
+SKILLS["guardiao-real"]=SKILLS["guardiaoReal"];
+SKILLS["guardiao-imperial"]=SKILLS["guardiaoImperial"];
+[["engenheiro",["mercador","mestre-ferreiro","mecanico","engenheiro"]],
+ ["cientista",["mercador","criador","bioquimico","cientista"]],
+ ["falcao_dos_ventos",["arqueiro","atirador-de-elite","sentinela","falcao-dos-ventos"]],
+ ["maestro",["arqueiro","menestrel","trovador","maestro"]],
+ ["diva",["arqueiro","cigana","musa","diva"]]].forEach(([linha,ids])=>{
+  ARVORES[linha].forEach((e,i)=>{SKILLS[ids[i]]={pontos:e.pontos,skills:e.skills};});});
+
+const STATS=["FOR","AGI","VIT","INT","DES","SOR"];
+const TRAITS=[["POD","Poder"],["STA","Stamina"],["SAB","Sabedoria"],["FEI","Feitiço"],["CON","Concentração"],["CRV","Criatividade"]];
+const SLOTS=[["topo","Topo (cabeça)","🎩"],["meio","Meio (cabeça)","👓"],["baixo","Baixo (cabeça)","😷"],
+["armadura","Armadura","🥋"],["arma","Arma","⚔️"],["escudo","Escudo","🛡️"],["capa","Capa","🧥"],
+["calcado","Calçado","🥾"],["acessorio1","Acessório 1","💍"],["acessorio2","Acessório 2","💍"]];
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,Math.round(+v)||a));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function linhaDe(stageId){return LINES.find(l=>l.path.includes(stageId));}
+function etapasDe(stageId){const l=linhaDe(stageId);return l.path.slice(0,l.path.indexOf(stageId)+1);}
+function ehTrans(stageId){return !linhaDe(stageId).grupo.startsWith("Expandida");}
+function capAttr(stageId){return STAGE_META[stageId].tier>=3?130:99;}
+function capNivel(stageId){const t=STAGE_META[stageId].tier;return t>=4?250:t>=3?200:99;}
+function pontosDisponiveis(nivel,trans){let t=trans?100:48;const n=Math.min(nivel,200);
+ for(let x=1;x<n;x++){t+=x<99?Math.floor(x/5)+3:x<150?Math.floor(x/10)+13:Math.floor((x-150)/7)+28;}return t;}
+function custoAtributo(v){let t=0;for(let n=1;n<v;n++){t+=n<100?2+Math.floor((n-1)/10):16+4*Math.floor((n-100)/5);}return t;}
+function pontosTalento(nivel){if(nivel<200)return 0;let t=7;for(let x=201;x<=nivel;x++){t+=3+(x%5===0?4:0);}return t;}
+function derivados(stageId,s){
+ const m=STAGE_META[stageId],a=s.attr,tr=s.traits,nv=s.nivel;
+ const pod=tr.POD||0,fei=tr.FEI||0,con=tr.CON||0,crv=tr.CRV||0,sta=tr.STA||0,sab=tr.SAB||0;
+ const atkM=a.FOR+Math.floor(a.DES/5)+Math.floor(a.SOR/3)+Math.floor(nv/4)+pod*5;
+ const atkR=a.DES+Math.floor(a.FOR/5)+Math.floor(a.SOR/3)+Math.floor(nv/4)+pod*5;
+ const matk=a.INT+Math.floor(a.INT/2)+Math.floor(a.DES/5)+Math.floor(a.SOR/3)+Math.floor(nv/4)+fei*5;
+ const hit=175+nv+a.DES+Math.floor(a.SOR/3)+con*2+crv*2;
+ const flee=100+nv+a.AGI+Math.floor(a.SOR/5)+con*2;
+ const crit=1+a.SOR*0.3+nv/100;
+ const aspd=Math.min(193,m.aspd+Math.sqrt(a.AGI*a.AGI/2+a.DES*a.DES/8)/4);
+ const cast=Math.min(100,(1-Math.sqrt(Math.max(0,(530-(a.DES*2+a.INT))/530)))*100);
+ const hp=Math.round((100+nv*18)*(1+a.VIT/100)*m.hp);
+ const sp=Math.round((50+nv*4+a.INT*2)*(1+a.INT/100)*m.sp);
+ const out=[["ATQ status (corpo a corpo)",atkM],["ATQ status (à distância)",atkR],["ATQM de status",matk],
+ ["Precisão",hit],["Esquiva",flee],["Crítico",crit.toFixed(1)],["ASPD estimada",aspd.toFixed(1)],
+ ["Redução conj. variável",cast.toFixed(1)+"%"],["HP estimado",hp.toLocaleString("pt-BR")],["SP estimado",sp.toLocaleString("pt-BR")]];
+ if(m.tier>=4){out.push(["P.ATQ (talentos)",Math.floor(pod/3)+Math.floor(con/5)],
+  ["S.ATQM (talentos)",Math.floor(fei/3)+Math.floor(con/5)],
+  ["TEN (talentos)",sta+Math.floor(sta/3)*5],["TENM (talentos)",sab+Math.floor(sab/3)*5],
+  ["C.Mais / T.CRIT",crv+" / +"+Math.floor(crv/3)]);}
+ return out;
+}
+/* ===== Estado ===== */
+const KEY="ragnarok-calculadora-classes-v1";
+let estado={};try{estado=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){estado={};}
+let atual=estado._classe&&STAGE_META[estado._classe]?estado._classe:"cavaleiro-draconiano";
+let aviso="";
+function padrao(stageId){const t=STAGE_META[stageId].tier;
+ return{nivel:t>=4?220:t>=3?175:99,attr:{FOR:1,AGI:1,VIT:1,INT:1,DES:1,SOR:1},
+ traits:{POD:0,STA:0,SAB:0,FEI:0,CON:0,CRV:0},skills:{},equip:{}};}
+function st(stageId){if(!estado[stageId])estado[stageId]=padrao(stageId);
+ const s=estado[stageId];s.traits=s.traits||{};s.skills=s.skills||{};s.equip=s.equip||{};return s;}
+function salvar(){estado._classe=atual;try{localStorage.setItem(KEY,JSON.stringify(estado));}catch(e){}}
+function skillMap(stageId){const m={};etapasDe(stageId).forEach(id=>{const e=SKILLS[id];if(e)e.skills.forEach(sk=>m[sk[0]]={id:sk[0],name:sk[1],max:sk[2],req:sk[3]||[],etapa:id});});return m;}
+function gastosEtapa(stageId,s){const e=SKILLS[stageId];if(!e)return 0;return e.skills.reduce((t,sk)=>t+(s.skills[sk[0]]||0),0);}
+/* ===== Seletor ===== */
+const sel=document.getElementById("classeSel"),busca=document.getElementById("busca"),pathEl=document.getElementById("path");
+function montarSeletor(filtro){
+ const f=(filtro||"").toLowerCase();sel.innerHTML="";
+ LINES.forEach(l=>{const opts=l.path.filter(id=>!f||STAGE_META[id].nome.toLowerCase().includes(f)||l.grupo.toLowerCase().includes(f));
+  if(!opts.length)return;const g=document.createElement("optgroup");g.label=l.grupo+" — "+STAGE_META[l.path[l.path.length-1]].nome;
+  opts.forEach(id=>{const o=document.createElement("option");o.value=id;
+   o.textContent=STAGE_META[id].nome+(id===l.path[l.path.length-1]?" ★":"");if(id===atual)o.selected=true;g.appendChild(o);});
+  sel.appendChild(g);});
+ if(!sel.options.length){const o=document.createElement("option");o.textContent="Nenhuma classe encontrada";sel.appendChild(o);}
+}
+busca.oninput=()=>montarSeletor(busca.value);
+sel.onchange=()=>{if(STAGE_META[sel.value]){atual=sel.value;aviso="";salvar();render();}};
+/* ===== Render ===== */
+const app=document.getElementById("app");
+function botoesAttr(tipo,k,v,cap){return `<button class="ctl" data-${tipo}="${k}" data-d="-10">−10</button><button class="ctl" data-${tipo}="${k}" data-d="-1">−</button>
+<input type="number" min="${tipo==="attr"?1:0}" max="${cap}" value="${v}" data-${tipo}-input="${k}">
+<button class="ctl" data-${tipo}="${k}" data-d="1">+</button><button class="ctl" data-${tipo}="${k}" data-d="10">+10</button>`;}
+function render(){
+ montarSeletor(busca.value);
+ const meta=STAGE_META[atual],s=st(atual),cap=capAttr(atual),capNv=capNivel(atual);
+ pathEl.innerHTML=etapasDe(atual).map(id=>`<span class="${id===atual?"on":""}">${STAGE_META[id].nome}</span>`).join("<i>→</i>");
+ const disp=pontosDisponiveis(s.nivel,ehTrans(atual));
+ const gasto=STATS.reduce((t,k)=>t+custoAtributo(s.attr[k]),0),resta=disp-gasto,over=resta<0;
+ const spriteUrl="https://browiki.org/index.php?title=Especial:FilePath/"+encodeURIComponent(meta.sprite);
+ let h=`<div class="card"><h2>${meta.nome}</h2>
+ <div class="meta">Classe ${meta.tier}${ehTrans(atual)?" · linha transclasse":" · classe expandida"} · teto de atributo ${cap} · nível máximo ${capNv}</div>
+ <div class="row"><div class="grow"><div class="name">Nível base</div><div class="hint">Recalcula pontos de atributo${meta.tier>=4?" e de talento":""}</div></div>
+ <button class="ctl" data-nivel="-1">−</button><input type="number" min="1" max="${capNv}" value="${s.nivel}" data-nivel-input style="width:76px"><button class="ctl" data-nivel="1">+</button></div>
+ <div class="pts"><span class="pill">Pontos disponíveis <b>${disp}</b></span><span class="pill">Gastos <b>${gasto}</b></span>
+ <span class="pill ${over?"over":""}">Restantes <b>${resta}</b></span></div>
+ ${over?`<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>`:""}
+ ${aviso?`<div class="alert show">⚠️ ${esc(aviso)}</div>`:""}`;
+ STATS.forEach(k=>{h+=`<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${custoAtributo(s.attr[k])} pts · teto ${cap}</div></div>${botoesAttr("attr",k,s.attr[k],cap)}</div>`;});
+ if(meta.tier>=4){
+  const td=pontosTalento(s.nivel),tg=TRAITS.reduce((t,[k])=>t+(s.traits[k]||0),0),tr=td-tg;
+  h+=`<div class="stage"><h3>Talentos (classe 4)</h3>
+  <div class="pts"><span class="pill">Pontos de talento <b>${td}</b></span><span class="pill">Gastos <b>${tg}</b></span>
+  <span class="pill ${tr<0?"over":""}">Restantes <b>${tr}</b></span></div>
+  ${tr<0?`<div class="alert show">⚠️ Talentos acima do disponível no nível ${s.nivel} (7 ao virar classe 4, +3/nível após 200, +4 a cada 5 níveis).</div>`:""}`;
+  TRAITS.forEach(([k,nome])=>{h+=`<div class="row"><div class="grow"><div class="name">${k} — ${nome}</div><div class="hint">custo 1 por ponto · teto 100</div></div>${botoesAttr("trait",k,s.traits[k]||0,100)}</div>`;});
+  h+=`</div>`;
+ }
+ h+=`<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier>=4?"/talentos":""}</button>
+ <button data-act="resetSkills" class="warn">Resetar skills</button>
+ <button data-act="resetEquip" class="warn">Limpar equipamentos</button></div></div>`;
+ h+=`<div class="card"><h2>Resultados estimados (só status, sem equipamentos)</h2><div class="grid">`+
+ derivados(atual,s).map(([k,v])=>`<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("")+`</div></div>`;
+ /* Equipamentos + sprite */
+ h+=`<div class="card"><h2>Janela de equipamentos</h2>
+ <div class="meta" style="margin-bottom:12px">Registre o que está equipado (nome, refino e carta) para acompanhar a build completa. Registro visual: bônus de item não são calculados nesta versão.</div>
+ <div class="equipwrap">
+ <div class="spritebox">
+ <img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\\'ph\\'>${esc(meta.nome[0])}</div>'">
+ <div class="cn">${meta.nome}</div><div class="ct">nível ${s.nivel} · sprite: bROWiki</div></div>
+ <div class="slots">`;
+ SLOTS.forEach(([id,nome,ico])=>{const e=s.equip[id]||{};
+  h+=`<div class="slot"><label><span class="ico">${ico}</span>${nome}</label>
+  <input type="text" placeholder="Nome do item" value="${esc(e.nome||"")}" data-equip="${id}" data-campo="nome">
+  <div class="mini"><input type="number" min="0" max="20" placeholder="+refino" value="${e.refino??""}" data-equip="${id}" data-campo="refino" aria-label="Refino">
+  <input type="text" placeholder="Carta" value="${esc(e.carta||"")}" data-equip="${id}" data-campo="carta"></div></div>`;});
+ h+=`</div></div></div>`;
+ /* Skills */
+ h+=`<div class="card"><h2>Skills</h2>`;
+ const mapa=skillMap(atual);
+ etapasDe(atual).forEach(stageId=>{const e=SKILLS[stageId];if(!e)return;
+  const g=gastosEtapa(stageId,s),r=e.pontos-g;
+  h+=`<div class="stage"><h3>${STAGE_META[stageId].nome}</h3>
+  <div class="pts"><span class="pill">Gastos <b>${g}/${e.pontos}</b></span><span class="pill ${r<0?"over":""}">Restantes <b>${r}</b></span></div>`;
+  e.skills.forEach(sk=>{const[id,nome,max,req]=sk,v=s.skills[id]||0;
+   const reqTxt=req&&req.length?"requer "+req.map(([rid,l])=>((mapa[rid]||{}).name||rid)+" "+l).join(", "):"sem pré-requisito";
+   h+=`<div class="row"><div class="grow"><div class="name">${nome}</div><div class="hint">${reqTxt}</div></div>
+   <button class="ctl" data-skill="${id}" data-d="-1" ${v<=0?"disabled":""}>−</button>
+   <span class="max"><b style="color:var(--txt);font-size:1.05rem">${v}</b>/${max}</span>
+   <button class="ctl" data-skill="${id}" data-d="1" ${v>=max?"disabled":""}>+</button></div>`;});
+  h+=`</div>`;});
+ h+=`</div>`;
+ app.innerHTML=h;
+ app.querySelectorAll("[data-attr]").forEach(b=>b.onclick=()=>{const k=b.dataset.attr;s.attr[k]=clamp(s.attr[k]+ +b.dataset.d,1,cap);aviso="";salvar();render();});
+ app.querySelectorAll("[data-attr-input]").forEach(i=>i.onchange=()=>{s.attr[i.dataset.attrInput]=clamp(i.value,1,cap);salvar();render();});
+ app.querySelectorAll("[data-trait]").forEach(b=>b.onclick=()=>{const k=b.dataset.trait;s.traits[k]=clamp((s.traits[k]||0)+ +b.dataset.d,0,100);aviso="";salvar();render();});
+ app.querySelectorAll("[data-trait-input]").forEach(i=>i.onchange=()=>{s.traits[i.dataset.traitInput]=clamp(i.value,0,100);salvar();render();});
+ app.querySelectorAll("[data-nivel]").forEach(b=>b.onclick=()=>{s.nivel=clamp(s.nivel+ +b.dataset.nivel,1,capNv);salvar();render();});
+ const ni=app.querySelector("[data-nivel-input]");ni.onchange=()=>{s.nivel=clamp(ni.value,1,capNv);salvar();render();};
+ app.querySelectorAll("[data-skill]").forEach(b=>b.onclick=()=>mexerSkill(s,b.dataset.skill,+b.dataset.d));
+ app.querySelectorAll("[data-equip]").forEach(i=>i.onchange=()=>{const id=i.dataset.equip,campo=i.dataset.campo;
+  s.equip[id]=s.equip[id]||{};s.equip[id][campo]=campo==="refino"?(i.value===""?"":clamp(i.value,0,20)):i.value;salvar();});
+ app.querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>{
+  if(b.dataset.act==="resetAttr"){STATS.forEach(k=>s.attr[k]=1);TRAITS.forEach(([k])=>s.traits[k]=0);}
+  if(b.dataset.act==="resetSkills")s.skills={};
+  if(b.dataset.act==="resetEquip")s.equip={};
+  aviso="";salvar();render();});
+}
+function mexerSkill(s,id,d){
+ const mapa=skillMap(atual),sk=mapa[id];if(!sk)return;const v=s.skills[id]||0;aviso="";
+ if(d>0){
+  for(const[rid,l]of sk.req){if((s.skills[rid]||0)<l){aviso=`${sk.name} requer ${(mapa[rid]||{}).name||rid} nível ${l} (você tem ${s.skills[rid]||0}).`;render();return;}}
+  const e=SKILLS[sk.etapa];
+  if(gastosEtapa(sk.etapa,s)>=e.pontos){aviso=`Sem pontos restantes em ${STAGE_META[sk.etapa].nome} (${e.pontos} no total).`;render();return;}
+  s.skills[id]=Math.min(sk.max,v+1);
+ }else{
+  const novo=Math.max(0,v-1);
+  for(const outro of Object.values(mapa)){
+   if((s.skills[outro.id]||0)>0){for(const[rid,l]of outro.req){
+    if(rid===id&&novo<l){aviso=`Não dá para baixar ${sk.name}: ${outro.name} requer nível ${l}. Baixe ${outro.name} primeiro.`;render();return;}}}}
+  s.skills[id]=novo;if(!novo)delete s.skills[id];
+ }
+ salvar();render();
+}
+render();
+</script>
+</body>
+</html>
