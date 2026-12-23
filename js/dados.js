@@ -39,12 +39,12 @@ export async function carregarBaseDeDados() {
 }
 
 export function mostrarErroDeCarregamento(elemento, erro) {
-  elemento.innerHTML = `<div class="card">
-    <h2>⚠️ Não consegui carregar a base de dados</h2>
+  elemento.innerHTML = `<div class="janela"><div class="titulo"><span>⚠️ Erro</span></div><div class="corpo">
+    <h2>Não consegui carregar a base de dados</h2>
     <p class="meta">A calculadora precisa dos arquivos da pasta <b>data/</b>
     (classes.json, skills.json, equipamentos.json e regras.json) e eles não carregaram.</p>
     <p class="meta">Detalhe do erro: ${String(erro && erro.message ? erro.message : erro)}</p>
     <p class="meta">Se você abriu o arquivo direto do computador (file://), o navegador bloqueia a leitura dos JSONs.
     Abra pelo GitHub Pages ou por um servidor local (ex.: <b>python3 -m http.server</b> na pasta do projeto) e recarregue a página.</p>
-  </div>`;
+  </div></div>`;
 }

@@ -7,7 +7,7 @@ import { clamp, esc } from "./calculadora.js";
 
 export function htmlEquipamentos(db, meta, s) {
   const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
-  let h = `<div class="card"><h2>Janela de equipamentos</h2>
+  let h = `<div class="janela"><div class="titulo"><span>🛡️ Equipamentos — ${esc(meta.nome)}</span></div><div class="corpo">
  <div class="meta" style="margin-bottom:12px">Registre o que está equipado (nome, refino e carta) para acompanhar a build completa. Registro visual: bônus de item não são calculados nesta versão.</div>
  <div class="equipwrap">
  <div class="spritebox">
@@ -21,7 +21,7 @@ export function htmlEquipamentos(db, meta, s) {
   <div class="mini"><input type="number" min="0" max="20" placeholder="+refino" value="${e.refino ?? ""}" data-equip="${id}" data-campo="refino" aria-label="Refino">
   <input type="text" placeholder="Carta" value="${esc(e.carta || "")}" data-equip="${id}" data-campo="carta"></div></div>`;
   });
-  h += `</div></div></div>`;
+  h += `</div></div></div></div>`;
   return h;
 }
 
