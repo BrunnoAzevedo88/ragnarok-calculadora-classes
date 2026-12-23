@@ -12,9 +12,9 @@
 ragnarok-calculadora-classes/
 ├── index.html                  ← só a casca da página (HTML), chama o CSS e o JS
 ├── css/
-│   └── estilo.css              ← todo o visual (cores, layout, celular)
+│   └── estilo.css              ← visual estilo janela do RO clássico (texturas CSS, botões, celular)
 ├── js/
-│   ├── app.js                  ← navegação (seletor/busca de classe), estado e telas
+│   ├── app.js                  ← navegação por botões/telas, estado e telas
 │   ├── calculadora.js          ← fórmulas: pontos, custo de atributo, resultados estimados
 │   ├── equipamentos.js         ← janela de equipamentos (sprite + slots)
 │   └── dados.js                ← carregamento da base de dados (fetch dos JSONs)
@@ -28,10 +28,26 @@ ragnarok-calculadora-classes/
 └── README-ARQUITETURA.md       ← este arquivo
 ```
 
-Não existe pasta `pages/` porque a calculadora é uma **página única** (SPA): a navegação é a
-troca de classe no seletor e a busca, sem recarregar a página. Isso está documentado no topo do
-`js/app.js`. Se um dia o projeto ganhar páginas separadas de verdade, elas nascem numa pasta
-`pages/` e a navegação continua no `js/app.js`.
+Não existe pasta `pages/` porque a calculadora é uma **página única** (SPA), sem recarregar.
+
+## Navegação por botões e telas (redesenho de 23/12/2026)
+
+Pedido do Brunno: nada de tudo empilhado numa página só. A página tem:
+
+- **Janela do personagem** sempre visível no topo: sprite, busca e seletor de classe e o
+  caminho de evolução. Trocar de classe mantém a tela atual e não perde estado.
+- **Menu de botões estilo jogo** (fixo no topo ao rolar): **📊 Atributos** (atributos, talentos
+  e resultados estimados), **✨ Habilidades** (skills por etapa) e **🛡️ Equipamentos** (janela
+  de equipamentos com sprite e slots). Cada botão abre sua tela e esconde as outras; o botão
+  da tela atual fica destacado em azul.
+- **Visual estilo Ragnarok Online clássico**, todo em `css/estilo.css`: janelas bege
+  texturizadas com moldura, barra de título azul/cinza, botões com relevo e fundo que remete
+  ao cenário do jogo — só com gradientes/padrões CSS, sem imagem externa que possa quebrar.
+  Tamanhos pensados para celular e desktop, com botões grandes para toque.
+
+Para mudar cores, texturas, tamanhos ou o estilo das janelas/botões, mexa só em
+`css/estilo.css`. Para mudar quais telas existem ou o comportamento dos botões, mexa em
+`js/app.js` (função `trocarTela`) e nos botões do `index.html`.
 
 ## Onde mexer para cada coisa
 

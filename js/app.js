@@ -1,6 +1,8 @@
-// Navegação, estado e telas da calculadora (página única / SPA).
-// A "navegação" é a troca de classe no seletor + busca, sem recarregar a página;
-// por isso não há pasta pages/ — se um dia houver páginas separadas, elas nascem aqui.
+// Navegação, estado e telas da calculadora (SPA, sem recarregar).
+// Navegação por BOTÕES estilo menu do jogo (pedido do Brunno em 23/12/2026):
+// Atributos / Habilidades / Equipamentos — cada botão abre sua tela e esconde
+// as outras. O cabeçalho do personagem (seletor de classe + sprite) fica
+// sempre visível. Trocar de tela ou de classe não perde estado nem a tela atual.
 // Dados: data/*.json (js/dados.js) · Fórmulas: js/calculadora.js · Equipamentos: js/equipamentos.js
 import { carregarBaseDeDados, mostrarErroDeCarregamento } from "./dados.js";
 import { criarCalculadora, clamp, esc } from "./calculadora.js";
@@ -12,6 +14,7 @@ let db, calc, LINES, STAGE_META, SKILLS, STATS, TRAITS, KEY;
 let estado = {};
 let atual = "cavaleiro-draconiano";
 let aviso = "";
+let telaAtual = "atributos"; // atributos | habilidades | equipamentos
 
 function padrao(stageId) {
   const t = STAGE_META[stageId].tier;
@@ -37,7 +40,19 @@ function salvar() {
 /* ===== Seletor de classes (navegação) ===== */
 const sel = document.getElementById("classeSel"),
   busca = document.getElementById("busca"),
-  pathEl = document.getElementById("path");
+  pathEl = document.getElementById("path"),
+  spriteEl = document.getElementById("charSprite"),
+  avisoBar = document.getElementById("avisoBar"),
+  menuBtns = document.querySelectorAll("[data-tela]");
+
+/* ===== Navegação por botões/telas ===== */
+function trocarTela(tela) {
+  if (!["atributos", "habilidades", "equipamentos"].includes(tela)) return;
+  telaAtual = tela;
+  menuBtns.forEach((b) => b.classList.toggle("ativo", b.dataset.tela === tela));
+  if (db) render();
+}
+menuBtns.forEach((b) => b.onclick = () => trocarTela(b.dataset.tela));
 
 function montarSeletor(filtro) {
   const f = (filtro || "").toLowerCase();
@@ -78,17 +93,21 @@ function render() {
   pathEl.innerHTML = calc.etapasDe(atual)
     .map((id) => `<span class="${id === atual ? "on" : ""}">${STAGE_META[id].nome}</span>`)
     .join("<i>→</i>");
+  const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
+  spriteEl.innerHTML = `<img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\'ph\'>${esc(meta.nome[0])}</div>'">`;
+  avisoBar.innerHTML = aviso ? `<div class="alert show">⚠️ ${esc(aviso)}</div>` : "";
   const disp = calc.pontosDisponiveis(s.nivel, calc.ehTrans(atual));
   const gasto = STATS.reduce((t, k) => t + calc.custoAtributo(s.attr[k]), 0),
     resta = disp - gasto, over = resta < 0;
-  let h = `<div class="card"><h2>${meta.nome}</h2>
+  let h = "";
+  if (telaAtual === "atributos") {
+  h += `<div class="janela"><div class="titulo"><span>📊 Atributos — ${meta.nome}</span></div><div class="corpo">
  <div class="meta">Classe ${meta.tier}${calc.ehTrans(atual) ? " · linha transclasse" : " · classe expandida"} · teto de atributo ${cap} · nível máximo ${capNv}</div>
  <div class="row"><div class="grow"><div class="name">Nível base</div><div class="hint">Recalcula pontos de atributo${meta.tier >= 4 ? " e de talento" : ""}</div></div>
  <button class="ctl" data-nivel="-1">−</button><input type="number" min="1" max="${capNv}" value="${s.nivel}" data-nivel-input style="width:76px"><button class="ctl" data-nivel="1">+</button></div>
  <div class="pts"><span class="pill">Pontos disponíveis <b>${disp}</b></span><span class="pill">Gastos <b>${gasto}</b></span>
  <span class="pill ${over ? "over" : ""}">Restantes <b>${resta}</b></span></div>
- ${over ? `<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>` : ""}
- ${aviso ? `<div class="alert show">⚠️ ${esc(aviso)}</div>` : ""}`;
+ ${over ? `<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>` : ""}`;
   STATS.forEach((k) => {
     h += `<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} pts · teto ${cap}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
   });
@@ -104,16 +123,19 @@ function render() {
     });
     h += `</div>`;
   }
-  h += `<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier >= 4 ? "/talentos" : ""}</button>
- <button data-act="resetSkills" class="warn">Resetar skills</button>
- <button data-act="resetEquip" class="warn">Limpar equipamentos</button></div></div>`;
-  h += `<div class="card"><h2>Resultados estimados (só status, sem equipamentos)</h2><div class="grid">` +
+  h += `<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier >= 4 ? "/talentos" : ""}</button></div></div></div>`;
+  h += `<div class="janela"><div class="titulo"><span>Resultados estimados (só status, sem equipamentos)</span></div><div class="corpo"><div class="grid">` +
     calc.derivados(atual, s).map(([k, v]) => `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("") +
-    `</div></div>`;
-  /* Equipamentos + sprite (js/equipamentos.js) */
-  h += htmlEquipamentos(db, meta, s);
-  /* Skills */
-  h += `<div class="card"><h2>Skills</h2>`;
+    `</div></div></div>`;
+  }
+  /* Tela Equipamentos (js/equipamentos.js) */
+  if (telaAtual === "equipamentos") {
+    h += htmlEquipamentos(db, meta, s);
+    h += `<div class="janela"><div class="corpo"><div class="actions" style="margin-top:0"><button data-act="resetEquip" class="warn">Limpar equipamentos</button></div></div></div>`;
+  }
+  /* Tela Habilidades */
+  if (telaAtual === "habilidades") {
+  h += `<div class="janela"><div class="titulo"><span>✨ Habilidades — ${meta.nome}</span></div><div class="corpo">`;
   const mapa = calc.skillMap(atual);
   calc.etapasDe(atual).forEach((stageId) => {
     const e = SKILLS[stageId];
@@ -128,12 +150,13 @@ function render() {
         : "sem pré-requisito";
       h += `<div class="row"><div class="grow"><div class="name">${nome}</div><div class="hint">${reqTxt}</div></div>
    <button class="ctl" data-skill="${id}" data-d="-1" ${v <= 0 ? "disabled" : ""}>−</button>
-   <span class="max"><b style="color:var(--txt);font-size:1.05rem">${v}</b>/${max}</span>
+   <span class="max"><b>${v}</b>/${max}</span>
    <button class="ctl" data-skill="${id}" data-d="1" ${v >= max ? "disabled" : ""}>+</button></div>`;
     });
     h += `</div>`;
   });
-  h += `</div>`;
+  h += `<div class="actions"><button data-act="resetSkills" class="warn">Resetar skills</button></div></div></div>`;
+  }
   app.innerHTML = h;
   app.querySelectorAll("[data-attr]").forEach((b) => b.onclick = () => {
     const k = b.dataset.attr;
@@ -153,7 +176,7 @@ function render() {
     s.nivel = clamp(s.nivel + +b.dataset.nivel, 1, capNv); salvar(); render();
   });
   const ni = app.querySelector("[data-nivel-input]");
-  ni.onchange = () => { s.nivel = clamp(ni.value, 1, capNv); salvar(); render(); };
+  if (ni) ni.onchange = () => { s.nivel = clamp(ni.value, 1, capNv); salvar(); render(); };
   app.querySelectorAll("[data-skill]").forEach((b) => b.onclick = () => mexerSkill(s, b.dataset.skill, +b.dataset.d));
   ligarEquipamentos(app, s, salvar);
   app.querySelectorAll("[data-act]").forEach((b) => b.onclick = () => {
