@@ -1,0 +1,223 @@
+// Navegação, estado e telas da calculadora (página única / SPA).
+// A "navegação" é a troca de classe no seletor + busca, sem recarregar a página;
+// por isso não há pasta pages/ — se um dia houver páginas separadas, elas nascem aqui.
+// Dados: data/*.json (js/dados.js) · Fórmulas: js/calculadora.js · Equipamentos: js/equipamentos.js
+import { carregarBaseDeDados, mostrarErroDeCarregamento } from "./dados.js";
+import { criarCalculadora, clamp, esc } from "./calculadora.js";
+import { htmlEquipamentos, ligarEquipamentos } from "./equipamentos.js";
+
+const app = document.getElementById("app");
+
+let db, calc, LINES, STAGE_META, SKILLS, STATS, TRAITS, KEY;
+let estado = {};
+let atual = "cavaleiro-draconiano";
+let aviso = "";
+
+function padrao(stageId) {
+  const t = STAGE_META[stageId].tier;
+  const np = db.REGRAS.nivelPadrao;
+  return {
+    nivel: t >= 4 ? np.tier4 : t >= 3 ? np.tier3 : np.outros,
+    attr: { FOR: 1, AGI: 1, VIT: 1, INT: 1, DES: 1, SOR: 1 },
+    traits: { POD: 0, STA: 0, SAB: 0, FEI: 0, CON: 0, CRV: 0 },
+    skills: {}, equip: {},
+  };
+}
+function st(stageId) {
+  if (!estado[stageId]) estado[stageId] = padrao(stageId);
+  const s = estado[stageId];
+  s.traits = s.traits || {}; s.skills = s.skills || {}; s.equip = s.equip || {};
+  return s;
+}
+function salvar() {
+  estado._classe = atual;
+  try { localStorage.setItem(KEY, JSON.stringify(estado)); } catch (e) {}
+}
+
+/* ===== Seletor de classes (navegação) ===== */
+const sel = document.getElementById("classeSel"),
+  busca = document.getElementById("busca"),
+  pathEl = document.getElementById("path");
+
+function montarSeletor(filtro) {
+  const f = (filtro || "").toLowerCase();
+  sel.innerHTML = "";
+  LINES.forEach((l) => {
+    const opts = l.path.filter((id) =>
+      !f || STAGE_META[id].nome.toLowerCase().includes(f) || l.grupo.toLowerCase().includes(f));
+    if (!opts.length) return;
+    const g = document.createElement("optgroup");
+    g.label = l.grupo + " — " + STAGE_META[l.path[l.path.length - 1]].nome;
+    opts.forEach((id) => {
+      const o = document.createElement("option");
+      o.value = id;
+      o.textContent = STAGE_META[id].nome + (id === l.path[l.path.length - 1] ? " ★" : "");
+      if (id === atual) o.selected = true;
+      g.appendChild(o);
+    });
+    sel.appendChild(g);
+  });
+  if (!sel.options.length) {
+    const o = document.createElement("option");
+    o.textContent = "Nenhuma classe encontrada";
+    sel.appendChild(o);
+  }
+}
+
+/* ===== Render ===== */
+function botoesAttr(tipo, k, v, cap) {
+  return `<button class="ctl" data-${tipo}="${k}" data-d="-10">−10</button><button class="ctl" data-${tipo}="${k}" data-d="-1">−</button>
+<input type="number" min="${tipo === "attr" ? 1 : 0}" max="${cap}" value="${v}" data-${tipo}-input="${k}">
+<button class="ctl" data-${tipo}="${k}" data-d="1">+</button><button class="ctl" data-${tipo}="${k}" data-d="10">+10</button>`;
+}
+
+function render() {
+  montarSeletor(busca.value);
+  const meta = STAGE_META[atual], s = st(atual),
+    cap = calc.capAttr(atual), capNv = calc.capNivel(atual);
+  pathEl.innerHTML = calc.etapasDe(atual)
+    .map((id) => `<span class="${id === atual ? "on" : ""}">${STAGE_META[id].nome}</span>`)
+    .join("<i>→</i>");
+  const disp = calc.pontosDisponiveis(s.nivel, calc.ehTrans(atual));
+  const gasto = STATS.reduce((t, k) => t + calc.custoAtributo(s.attr[k]), 0),
+    resta = disp - gasto, over = resta < 0;
+  let h = `<div class="card"><h2>${meta.nome}</h2>
+ <div class="meta">Classe ${meta.tier}${calc.ehTrans(atual) ? " · linha transclasse" : " · classe expandida"} · teto de atributo ${cap} · nível máximo ${capNv}</div>
+ <div class="row"><div class="grow"><div class="name">Nível base</div><div class="hint">Recalcula pontos de atributo${meta.tier >= 4 ? " e de talento" : ""}</div></div>
+ <button class="ctl" data-nivel="-1">−</button><input type="number" min="1" max="${capNv}" value="${s.nivel}" data-nivel-input style="width:76px"><button class="ctl" data-nivel="1">+</button></div>
+ <div class="pts"><span class="pill">Pontos disponíveis <b>${disp}</b></span><span class="pill">Gastos <b>${gasto}</b></span>
+ <span class="pill ${over ? "over" : ""}">Restantes <b>${resta}</b></span></div>
+ ${over ? `<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>` : ""}
+ ${aviso ? `<div class="alert show">⚠️ ${esc(aviso)}</div>` : ""}`;
+  STATS.forEach((k) => {
+    h += `<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} pts · teto ${cap}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
+  });
+  if (meta.tier >= 4) {
+    const td = calc.pontosTalento(s.nivel),
+      tg = TRAITS.reduce((t, [k]) => t + (s.traits[k] || 0), 0), tr = td - tg;
+    h += `<div class="stage"><h3>Talentos (classe 4)</h3>
+  <div class="pts"><span class="pill">Pontos de talento <b>${td}</b></span><span class="pill">Gastos <b>${tg}</b></span>
+  <span class="pill ${tr < 0 ? "over" : ""}">Restantes <b>${tr}</b></span></div>
+  ${tr < 0 ? `<div class="alert show">⚠️ Talentos acima do disponível no nível ${s.nivel} (7 ao virar classe 4, +3/nível após 200, +4 a cada 5 níveis).</div>` : ""}`;
+    TRAITS.forEach(([k, nome]) => {
+      h += `<div class="row"><div class="grow"><div class="name">${k} — ${nome}</div><div class="hint">custo 1 por ponto · teto 100</div></div>${botoesAttr("trait", k, s.traits[k] || 0, 100)}</div>`;
+    });
+    h += `</div>`;
+  }
+  h += `<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier >= 4 ? "/talentos" : ""}</button>
+ <button data-act="resetSkills" class="warn">Resetar skills</button>
+ <button data-act="resetEquip" class="warn">Limpar equipamentos</button></div></div>`;
+  h += `<div class="card"><h2>Resultados estimados (só status, sem equipamentos)</h2><div class="grid">` +
+    calc.derivados(atual, s).map(([k, v]) => `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("") +
+    `</div></div>`;
+  /* Equipamentos + sprite (js/equipamentos.js) */
+  h += htmlEquipamentos(db, meta, s);
+  /* Skills */
+  h += `<div class="card"><h2>Skills</h2>`;
+  const mapa = calc.skillMap(atual);
+  calc.etapasDe(atual).forEach((stageId) => {
+    const e = SKILLS[stageId];
+    if (!e) return;
+    const g = calc.gastosEtapa(stageId, s), r = e.pontos - g;
+    h += `<div class="stage"><h3>${STAGE_META[stageId].nome}</h3>
+  <div class="pts"><span class="pill">Gastos <b>${g}/${e.pontos}</b></span><span class="pill ${r < 0 ? "over" : ""}">Restantes <b>${r}</b></span></div>`;
+    e.skills.forEach((sk) => {
+      const [id, nome, max, req] = sk, v = s.skills[id] || 0;
+      const reqTxt = req && req.length
+        ? "requer " + req.map(([rid, l]) => ((mapa[rid] || {}).name || rid) + " " + l).join(", ")
+        : "sem pré-requisito";
+      h += `<div class="row"><div class="grow"><div class="name">${nome}</div><div class="hint">${reqTxt}</div></div>
+   <button class="ctl" data-skill="${id}" data-d="-1" ${v <= 0 ? "disabled" : ""}>−</button>
+   <span class="max"><b style="color:var(--txt);font-size:1.05rem">${v}</b>/${max}</span>
+   <button class="ctl" data-skill="${id}" data-d="1" ${v >= max ? "disabled" : ""}>+</button></div>`;
+    });
+    h += `</div>`;
+  });
+  h += `</div>`;
+  app.innerHTML = h;
+  app.querySelectorAll("[data-attr]").forEach((b) => b.onclick = () => {
+    const k = b.dataset.attr;
+    s.attr[k] = clamp(s.attr[k] + +b.dataset.d, 1, cap); aviso = ""; salvar(); render();
+  });
+  app.querySelectorAll("[data-attr-input]").forEach((i) => i.onchange = () => {
+    s.attr[i.dataset.attrInput] = clamp(i.value, 1, cap); salvar(); render();
+  });
+  app.querySelectorAll("[data-trait]").forEach((b) => b.onclick = () => {
+    const k = b.dataset.trait;
+    s.traits[k] = clamp((s.traits[k] || 0) + +b.dataset.d, 0, 100); aviso = ""; salvar(); render();
+  });
+  app.querySelectorAll("[data-trait-input]").forEach((i) => i.onchange = () => {
+    s.traits[i.dataset.traitInput] = clamp(i.value, 0, 100); salvar(); render();
+  });
+  app.querySelectorAll("[data-nivel]").forEach((b) => b.onclick = () => {
+    s.nivel = clamp(s.nivel + +b.dataset.nivel, 1, capNv); salvar(); render();
+  });
+  const ni = app.querySelector("[data-nivel-input]");
+  ni.onchange = () => { s.nivel = clamp(ni.value, 1, capNv); salvar(); render(); };
+  app.querySelectorAll("[data-skill]").forEach((b) => b.onclick = () => mexerSkill(s, b.dataset.skill, +b.dataset.d));
+  ligarEquipamentos(app, s, salvar);
+  app.querySelectorAll("[data-act]").forEach((b) => b.onclick = () => {
+    if (b.dataset.act === "resetAttr") { STATS.forEach((k) => s.attr[k] = 1); TRAITS.forEach(([k]) => s.traits[k] = 0); }
+    if (b.dataset.act === "resetSkills") s.skills = {};
+    if (b.dataset.act === "resetEquip") s.equip = {};
+    aviso = ""; salvar(); render();
+  });
+}
+
+function mexerSkill(s, id, d) {
+  const mapa = calc.skillMap(atual), sk = mapa[id];
+  if (!sk) return;
+  const v = s.skills[id] || 0;
+  aviso = "";
+  if (d > 0) {
+    for (const [rid, l] of sk.req) {
+      if ((s.skills[rid] || 0) < l) {
+        aviso = `${sk.name} requer ${(mapa[rid] || {}).name || rid} nível ${l} (você tem ${s.skills[rid] || 0}).`;
+        render(); return;
+      }
+    }
+    const e = SKILLS[sk.etapa];
+    if (calc.gastosEtapa(sk.etapa, s) >= e.pontos) {
+      aviso = `Sem pontos restantes em ${STAGE_META[sk.etapa].nome} (${e.pontos} no total).`;
+      render(); return;
+    }
+    s.skills[id] = Math.min(sk.max, v + 1);
+  } else {
+    const novo = Math.max(0, v - 1);
+    for (const outro of Object.values(mapa)) {
+      if ((s.skills[outro.id] || 0) > 0) {
+        for (const [rid, l] of outro.req) {
+          if (rid === id && novo < l) {
+            aviso = `Não dá para baixar ${sk.name}: ${outro.name} requer nível ${l}. Baixe ${outro.name} primeiro.`;
+            render(); return;
+          }
+        }
+      }
+    }
+    s.skills[id] = novo;
+    if (!novo) delete s.skills[id];
+  }
+  salvar(); render();
+}
+
+/* ===== Início: carrega a base de dados e só então monta a tela ===== */
+async function iniciar() {
+  try {
+    db = await carregarBaseDeDados();
+  } catch (erro) {
+    mostrarErroDeCarregamento(app, erro);
+    return;
+  }
+  ({ LINES, STAGE_META, SKILLS, STATS, TRAITS } = db);
+  KEY = db.REGRAS.localStorageKey;
+  calc = criarCalculadora(db);
+  try { estado = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { estado = {}; }
+  atual = estado._classe && STAGE_META[estado._classe] ? estado._classe : "cavaleiro-draconiano";
+  busca.oninput = () => montarSeletor(busca.value);
+  sel.onchange = () => {
+    if (STAGE_META[sel.value]) { atual = sel.value; aviso = ""; salvar(); render(); }
+  };
+  render();
+}
+
+iniciar();
