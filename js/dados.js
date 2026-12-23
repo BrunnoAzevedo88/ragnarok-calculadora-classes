@@ -1,12 +1,16 @@
 // Carregamento da base de dados (data/*.json).
-// Os dados (classes, skills, equipamentos e regras) vivem nos arquivos JSON,
-// separados do código: para atualizar a base, edite o JSON — sem mexer no JS.
+// Os dados (classes, skills, equipamentos, cartas, encantamentos e regras)
+// vivem nos arquivos JSON, separados do código: para atualizar a base,
+// edite o JSON — sem mexer no JS.
 // Fontes dos dados: bROWiki, iRO Wiki e notícias do Ragnarok LATAM (ver _meta nos JSONs).
 
 const ARQUIVOS = {
   classes: "data/classes.json",
   skills: "data/skills.json",
   equipamentos: "data/equipamentos.json",
+  itens: "data/itens-equipamentos.json",
+  cartas: "data/cartas.json",
+  encantamentos: "data/encantamentos.json",
   regras: "data/regras.json",
 };
 
@@ -18,13 +22,23 @@ async function baixarJSON(caminho) {
   return resposta.json();
 }
 
+// Acessório 1 e 2 compartilham a mesma lista da base ("acessorio").
+const slotBase = (id) => (id === "acessorio1" || id === "acessorio2" ? "acessorio" : id);
+
 export async function carregarBaseDeDados() {
-  const [classes, skills, equipamentos, regras] = await Promise.all([
+  const [classes, skills, equipamentos, itens, cartas, encantamentos, regras] = await Promise.all([
     baixarJSON(ARQUIVOS.classes),
     baixarJSON(ARQUIVOS.skills),
     baixarJSON(ARQUIVOS.equipamentos),
+    baixarJSON(ARQUIVOS.itens),
+    baixarJSON(ARQUIVOS.cartas),
+    baixarJSON(ARQUIVOS.encantamentos),
     baixarJSON(ARQUIVOS.regras),
   ]);
+
+  const encantos = [];
+  (encantamentos.grupos || []).forEach((g) =>
+    (g.itens || []).forEach((i) => encantos.push({ ...i, grupo: g.grupo })));
 
   // Normaliza para o formato que o restante do programa usa.
   return {
@@ -35,6 +49,15 @@ export async function carregarBaseDeDados() {
     STATS: regras.atributos,
     TRAITS: regras.talentos.map((t) => [t.id, t.nome]),
     REGRAS: regras,
+    ITENS: itens,
+    CARTAS: cartas,
+    ENCANTAMENTOS: encantamentos,
+    itensDoSlot: (id) => (itens.slots && itens.slots[slotBase(id)]) || [],
+    cartasDoSlot: (id) => (cartas.slots && cartas.slots[slotBase(id)]) || [],
+    encantamentosDoSlot: (id) => {
+      const base = slotBase(id);
+      return encantos.filter((e) => !e.slots || !e.slots.length || e.slots.includes(base));
+    },
   };
 }
 
@@ -42,7 +65,8 @@ export function mostrarErroDeCarregamento(elemento, erro) {
   elemento.innerHTML = `<div class="janela"><div class="titulo"><span>⚠️ Erro</span></div><div class="corpo">
     <h2>Não consegui carregar a base de dados</h2>
     <p class="meta">A calculadora precisa dos arquivos da pasta <b>data/</b>
-    (classes.json, skills.json, equipamentos.json e regras.json) e eles não carregaram.</p>
+    (classes.json, skills.json, equipamentos.json, itens-equipamentos.json, cartas.json,
+    encantamentos.json e regras.json) e eles não carregaram.</p>
     <p class="meta">Detalhe do erro: ${String(erro && erro.message ? erro.message : erro)}</p>
     <p class="meta">Se você abriu o arquivo direto do computador (file://), o navegador bloqueia a leitura dos JSONs.
     Abra pelo GitHub Pages ou por um servidor local (ex.: <b>python3 -m http.server</b> na pasta do projeto) e recarregue a página.</p>
