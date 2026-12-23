@@ -157,7 +157,7 @@ function render() {
       const reqTxt = req && req.length
         ? "requer " + req.map(([rid, l]) => ((mapa[rid] || {}).name || rid) + " " + l).join(", ")
         : "sem pré-requisito";
-      const icoUrl = icone ? db.REGRAS.spriteBaseUrl + encodeURIComponent(icone) : "";
+      const icoUrl = icone ? (/^https?:\/\//.test(icone) ? icone : db.REGRAS.spriteBaseUrl + encodeURIComponent(icone)) : "";
       const icoHtml = icoUrl
         ? `<span class="sk-ico"><img src="${icoUrl}" alt="" loading="lazy" onerror="this.outerHTML='<span class=\'ph\'>${esc(nome[0])}</span>'"></span>`
         : `<span class="sk-ico"><span class="ph">${esc(nome[0])}</span></span>`;
