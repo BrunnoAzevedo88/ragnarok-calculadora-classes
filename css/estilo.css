@@ -256,3 +256,123 @@ input[type=number]{width:50px;height:32px}
 .sug-nome{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sug-tipo{font-size:.66rem;opacity:.75;white-space:nowrap}
 .sug-vazia{font-size:.76rem;padding:6px;color:var(--azul3)}
+
+/* ===== Ampliação confortável das janelas (23/12/2026, pedido do Brunno) =====
+   A versão compacta ficou pequena no desktop. Esta camada só aumenta palco,
+   fontes, ícones e controles; dados, lógica e navegação permanecem iguais. */
+body{font-size:15px}
+.palco{max-width:1100px;padding:14px 14px 28px}
+.janela{margin-bottom:10px;border-radius:8px}
+.janela>.titulo{padding:8px 13px;font-size:1rem}
+.janela>.corpo{padding:14px 16px}
+h1{font-size:1.22rem;margin-bottom:3px}
+.sub,.meta{font-size:.9rem;line-height:1.45}
+footer{font-size:.82rem;line-height:1.55;padding:4px 6px}
+
+/* Cabeçalho do personagem mais espaçoso */
+.chargrid{grid-template-columns:112px 1fr;gap:16px}
+.char-sprite{min-height:128px;padding:8px}
+.char-sprite img{max-height:112px}
+.char-sprite .ph{font-size:2.5rem}
+.selgrid{gap:9px;margin-top:10px}
+select,input[type=text],input[type=number]{
+  min-height:44px;padding:8px 11px;font-size:1rem;border-width:2px
+}
+.path{margin-top:10px;gap:6px;font-size:.88rem}
+.path span{padding:4px 11px}
+
+/* Menu segmentado com botões confortáveis */
+.menu-jogo{top:10px;gap:9px;margin-bottom:10px;padding:9px}
+.menu-btn{min-height:54px;font-size:1.05rem;padding:9px 8px;gap:8px}
+.menu-ico{font-size:1.3rem}
+
+/* Atributos, talentos e resultados */
+.row{padding:7px 0;gap:8px}
+.name{font-size:1rem}.hint{font-size:.8rem;line-height:1.35}
+button.ctl{min-width:44px;height:42px;font-size:1rem;border-width:2px;border-radius:7px;padding:0 7px}
+input[type=number]{width:68px;height:42px}
+.pts{gap:8px;margin:10px 0}
+.pill{padding:6px 13px;font-size:.92rem}
+.alert{padding:10px 13px;margin-bottom:10px;font-size:.95rem}
+.grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}
+.stat{padding:11px}
+.stat .v{font-size:1.25rem}.stat .k{font-size:.8rem}
+.actions{gap:9px;margin-top:14px}
+.actions button{min-height:46px;padding:10px 17px;font-size:1rem}
+.stage{margin-top:14px}
+.stage h3{font-size:1rem;padding:7px 11px;margin-bottom:7px}
+.max{min-width:58px;font-size:.95rem}.max b{font-size:1.12rem}
+.attrgrid{gap:3px 22px}
+
+/* Habilidades: ícones maiores e grade larga, rolando só dentro da janela */
+.etapatabs{gap:7px;margin-bottom:9px}
+.etapatabs button{font-size:.92rem;padding:8px 13px;border-width:2px;border-radius:7px}
+.skillscroll{max-height:64dvh;padding-right:5px}
+.skillgrid{gap:4px 16px}
+.skillcell{gap:10px;padding:7px 7px}
+.sk-ico{width:32px;height:32px;flex-basis:32px;border-radius:5px}
+.sk-ico img{width:32px;height:32px}
+.sk-ico .ph{font-size:.85rem}
+@media(min-width:980px){
+  .skillgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .attrgrid{grid-template-columns:1fr 1fr}
+}
+@media(min-width:620px) and (max-width:979px){
+  .skillgrid{grid-template-columns:1fr 1fr}
+}
+
+/* Equipamentos: sprite central e slots com respiro */
+.equipgrid{gap:10px;grid-template-columns:1fr 190px 1fr}
+.slot{padding:11px}
+.slot label{font-size:.95rem;margin-bottom:7px;gap:6px}
+.slot .ico{font-size:1.2rem}
+.slot input[type=text]{min-height:42px;font-size:.95rem;margin-bottom:7px}
+.slot .mini{grid-template-columns:82px 1fr;gap:7px}
+.slot .mini input{height:42px;font-size:.92rem}
+.spritebox{padding:12px;gap:7px}
+.spritebox img{max-height:190px}
+.spritebox .ph{width:104px;height:104px;font-size:2.5rem}
+.spritebox .cn{font-size:1rem}.spritebox .ct{font-size:.82rem}
+.buscawrap{gap:7px;margin-bottom:7px}
+.slot .mini .buscawrap{margin-bottom:0}
+.item-ico{width:32px;height:32px;flex-basis:32px;border-radius:5px;font-size:.85rem}
+.item-ico img{width:32px;height:32px}
+.sugestoes{max-height:300px;padding:5px}
+.sug{gap:9px;font-size:.95rem;padding:7px 8px}
+.sug-tipo{font-size:.78rem}
+.sug-vazia{font-size:.9rem;padding:9px}
+
+/* Celular: largura total com margens pequenas, sem voltar ao aperto */
+@media(max-width:700px){
+  body{font-size:14px}
+  .palco{max-width:100%;padding:8px 7px 20px}
+  .janela>.titulo{padding:7px 10px;font-size:.95rem}
+  .janela>.corpo{padding:10px}
+  h1{font-size:1.05rem}
+  .sub,.meta{font-size:.82rem}
+  .chargrid{grid-template-columns:76px 1fr;gap:10px}
+  .char-sprite{min-height:92px;padding:5px}
+  .char-sprite img{max-height:82px}
+  .menu-jogo{top:6px;gap:6px;padding:6px}
+  .menu-btn{min-height:48px;font-size:.94rem;flex-direction:row;padding:7px 4px}
+  .menu-ico{font-size:1.12rem}
+  select,input[type=text],input[type=number]{min-height:42px;font-size:.95rem}
+  button.ctl{min-width:40px;height:40px}
+  input[type=number]{width:58px;height:40px}
+  .skillgrid{grid-template-columns:1fr}
+  .skillscroll{max-height:58dvh}
+  .skillcell{padding:6px 4px}
+  .equipgrid{grid-template-columns:1fr 104px 1fr;gap:6px}
+  .slot{padding:8px}
+  .slot label{font-size:.86rem}
+  .slot input[type=text]{min-height:40px;font-size:.9rem}
+  .slot .mini{grid-template-columns:64px 1fr;gap:5px}
+  .slot .mini input{height:40px;font-size:.88rem}
+  .spritebox{padding:7px}
+  .spritebox img{max-height:126px}
+  .spritebox .ph{width:76px;height:76px;font-size:1.9rem}
+}
+@media(min-width:701px) and (max-width:979px){
+  .equipgrid{grid-template-columns:1fr 150px 1fr}
+  .spritebox img{max-height:160px}
+}
