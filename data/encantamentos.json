@@ -1,0 +1,2989 @@
+{
+ "_meta": {
+  "descricao": "Base de encantamentos/módulos selecionáveis por busca na janela de equipamentos, agrupados por sistema, com os slots onde encaixam.",
+  "fontes": [
+   "https://browiki.org/index.php?title=Equipamentos_Ilusi%C3%B3n&oldid=41412",
+   "https://browiki.org/wiki/Equipamentos_Automatron",
+   "https://browiki.org/wiki/Glastheim",
+   "https://browiki.org/wiki/Malangdo",
+   "https://browiki.org:8443/index.php?title=Encantamentos_de_Malangdo&oldid=16323",
+   "https://browiki.org/index.php?title=Mora&direction=prev&oldid=38623",
+   "https://browiki.org/wiki/Cavernas_Ilusionais",
+   "https://browiki.org/index.php?title=Encantamento&oldid=49967",
+   "http://browiki.org/index.php?title=Tumba_da_Honra&oldid=47740",
+   "https://browiki.org:8443/index.php?title=Edda_de_Glastheim&direction=next&oldid=42415",
+   "https://browiki.org/index.php?title=Templo_do_Dem%C3%B4nio_Rei&diff=prev&oldid=23601",
+   "https://browiki.org/index.php?title=Cartas&oldid=27279"
+  ],
+  "coleta": "23/12/2026",
+  "cobertura": "437 encantamentos: módulos Ilusión, automódulos Automatron, Botas Temporais, Malangdo, Mora, Diadema Temporal/Insígnias, Schmidt, Ilusionais, Essências de Morroc e outros comuns. Níveis de Insígnia amostrados (1/5/10).",
+  "comoExpandir": "Adicione {\"nome\":\"...\",\"slots\":[\"armadura\"]} no grupo correspondente (slots: topo, meio, baixo, armadura, arma, escudo, capa, calcado, acessorio)."
+ },
+ "grupos": [
+  {
+   "grupo": "Módulos Ilusión",
+   "itens": [
+    {
+     "nome": "N-FOR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-AGI",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-SOR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-VIT",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-INT",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-DES",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "N-DEF",
+     "slots": [
+      "armadura",
+      "capa",
+      "calcado"
+     ]
+    },
+    {
+     "nome": "N-DEFM",
+     "slots": [
+      "armadura",
+      "capa",
+      "calcado"
+     ]
+    },
+    {
+     "nome": "S-HPR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-SPR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-PE5",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-AA4",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-F4",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-MA5",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S-HPMax",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "S-SPMax",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "S-Cura",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "S-ATQ",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "S-ATQM",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "S-Tiro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "S-Rapidez",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "S-Magia",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "S-CRIT",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "U-Pós",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "U-Fixa",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "U-Total",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "U-Vida",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "U-Alma",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "U-Mental",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "U-Mana",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "L-Superpoder",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "L-Lampejo",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "L-Eternidade",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "L-Sortilégio",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "L-Astúcia",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "L-Fortuna",
+     "slots": [
+      "calcado"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Automódulos Automatron",
+   "itens": [
+    {
+     "nome": "B-FOR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-AGI",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-VIT",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-INT",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-DES",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-SOR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "B-DEF",
+     "slots": [
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "B-DEFM",
+     "slots": [
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "M-HPR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-SPR",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-Encanto",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-Atraso",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-Fatal",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-Mira",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "M-HPMax",
+     "slots": [
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "M-SPMax",
+     "slots": [
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "M-Cura",
+     "slots": [
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "M-ATQ",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "M-ATQM",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "M-Tiro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "M-Rapidez",
+     "slots": [
+      "capa",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "M-Magia",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "M-CRIT",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "P-Mágico",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Bárbaro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Artilheiro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Crítico",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Curandeiro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Pós",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Híbrido",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Espelho",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "P-Total",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "P-Dano",
+     "slots": [
+      "capa",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "P-Refletor",
+     "slots": [
+      "capa",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "P-Vida",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P-Mental",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P-Alma",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P-Mana",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P-Geral",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P-Robusto",
+     "slots": [
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "P-Fixa",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Superpoder",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Lampejo",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Eternidade",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Sortilégio",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Astúcia",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "F-Fortuna",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "H-Dragão",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Rúnico",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Lança",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Escudo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Hoplita",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Domini",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Canhão",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Robô",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Machado",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Carrinho",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Planta",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Química",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Lâminas",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Loki",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Duelista",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Ofensiva",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Desejo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Triplo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Místico",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Arcanista",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Neutral",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Elemental",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Psíquico",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Feitiço",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Exorcismo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Sagrado",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Santo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Lutador",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Corporal",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Combo",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Bomba",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Atirador",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Flecha",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Canção",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Musical",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Temporal",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Solar",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Lunar",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Estelar",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Almas",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Espírito",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Necro",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Revólver",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Granada",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Espingarda",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Ninpou",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Taijutsu",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Mahou",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Maré",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Selva",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "H-Fauna",
+     "slots": [
+      "armadura"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Botas Temporais (Glastheim)",
+   "itens": [
+    {
+     "nome": "Espírito do Lutador 4",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 5",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 6",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 7",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 1",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 2",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 3",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 4",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 2",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 3",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 4",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 5",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "VIT +2",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "VIT +3",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "HP máx. +1%",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "HP máx. +2%",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 1",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 2",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 3",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 4",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "SOR +3",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "SOR +4",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "SOR +5",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "SOR +6",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Delírio",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Ânimo",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Histeria",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Epifania",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Instinto",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "Euforia",
+     "slots": [
+      "calcado"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Encantamentos de Malangdo (armas)",
+   "itens": [
+    {
+     "nome": "Vel. Ataque 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 6",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 7",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 8",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 6",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 6",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Conjuração 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Conjuração 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Conjuração 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "ATQM +1%",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "ATQM +2%",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "ATQM +3%",
+     "slots": [
+      "arma"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Asas de Arcanjo (Malangdo)",
+   "itens": [
+    {
+     "nome": "Super Força",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Super Agilidade",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Super Vitalidade",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Super Inteligência",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Super Destreza",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Super Sorte",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Fator de Cura 2",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Fator de Cura 3",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Fator de Cura 4",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Redução Humanoide 1",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Redução Neutra 1",
+     "slots": [
+      "capa"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Relíquias de Mora",
+   "itens": [
+    {
+     "nome": "ATQ +2%",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "ATQ +3%",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "ATQM +1%",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "ATQM +2%",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Esquiva +6",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Esquiva +12",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "CRI +5",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "CRI +7",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "FOR +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "FOR +2",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "AGI +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "AGI +2",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "VIT +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "VIT +2",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "INT +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "INT +2",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "DES +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "DES +2",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "SOR +1",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "SOR +2",
+     "slots": [
+      "armadura"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Diadema Temporal e Insígnias (Glastheim Infernal / Tumba da Honra)",
+   "itens": [
+    {
+     "nome": "Joia FOR 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia FOR 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia FOR 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia AGI 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia AGI 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia AGI 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia VIT 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia VIT 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia VIT 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia INT 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia INT 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia INT 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia DES 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia DES 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia DES 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia SOR 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia SOR 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Joia SOR 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 2",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 3",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 4",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 4",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 4",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 4",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Virtude 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Virtude 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Virtude 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Resiliência 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Resiliência 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Resiliência 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Afeição 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Afeição 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Afeição 10",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Dedicação 1",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Dedicação 5",
+     "slots": [
+      "topo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Dedicação 10",
+     "slots": [
+      "topo"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Equipamentos de Schmidt (Edda de Glastheim)",
+   "itens": [
+    {
+     "nome": "Armadura de Água",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura de Vento",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura de Terra",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura Sombria",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura Sagrada",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura Maldita",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Armadura de Veneno",
+     "slots": [
+      "armadura"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 4",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 5",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 6",
+     "slots": [
+      "capa"
+     ]
+    },
+    {
+     "nome": "Fatal 1",
+     "slots": [
+      "capa",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Fatal 2",
+     "slots": [
+      "capa",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Fatal 3",
+     "slots": [
+      "capa",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Lucidez",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Desânimo",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Calmaria",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Síncope",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Êxtase",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Melancolia",
+     "slots": [
+      "acessorio"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Encantamentos Ilusionais (Cavernas Ilusionais)",
+   "itens": [
+    {
+     "nome": "Absorção de HP 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Absorção de HP 3",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Absorção de SP 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Absorção de SP 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Lábia 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Lábia 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Visão 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Visão 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Magia 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Magia 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa do Acaso 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa do Acaso 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa do Poder 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa do Poder 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Saúde 1",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Runa da Saúde 2",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "HP máx. +1%",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "HP máx. +2%",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "HP máx. +3%",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "HP máx. +4%",
+     "slots": [
+      "topo",
+      "armadura",
+      "capa",
+      "calcado",
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Feitiço 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Feitiço 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Feitiço 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 3",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Feitiço 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 4",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Potência 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia do Talento 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Insígnia da Maestria 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Feitiço 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Espírito do Lutador 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra da Mira Apurada 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Pedra de Encantamento 5",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Vel. Ataque 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Vel. Ataque 2",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Fator de Cura 1",
+     "slots": [
+      "arma"
+     ]
+    },
+    {
+     "nome": "Fator de Cura 2",
+     "slots": [
+      "arma"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Essências de Morroc",
+   "itens": [
+    {
+     "nome": "Essência de Morroc FOR 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc FOR 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc FOR 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc AGI 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc AGI 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc AGI 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc VIT 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc VIT 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc VIT 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc INT 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc INT 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc INT 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc DES 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc DES 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc DES 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc SOR 1",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc SOR 2",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Essência de Morroc SOR 3",
+     "slots": [
+      "topo",
+      "meio",
+      "baixo",
+      "armadura",
+      "arma",
+      "escudo",
+      "capa",
+      "calcado",
+      "acessorio"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "Outros encantamentos comuns (Ziki/Primordial/Macabro/Balões)",
+   "itens": [
+    {
+     "nome": "Super Força",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Super Agilidade",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Super Vitalidade",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Super Inteligência",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Super Destreza",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Super Sorte",
+     "slots": [
+      "capa",
+      "topo"
+     ]
+    },
+    {
+     "nome": "Fatal 1",
+     "slots": [
+      "arma",
+      "acessorio",
+      "capa"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 1",
+     "slots": [
+      "calcado",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 1",
+     "slots": [
+      "arma",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Fatal 2",
+     "slots": [
+      "arma",
+      "acessorio",
+      "capa"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 2",
+     "slots": [
+      "calcado",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 2",
+     "slots": [
+      "arma",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Fatal 3",
+     "slots": [
+      "arma",
+      "acessorio",
+      "capa"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 3",
+     "slots": [
+      "calcado",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 3",
+     "slots": [
+      "arma",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Fatal 4",
+     "slots": [
+      "arma",
+      "acessorio",
+      "capa"
+     ]
+    },
+    {
+     "nome": "Anti-Atraso 4",
+     "slots": [
+      "calcado",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Pedra de Crítico 4",
+     "slots": [
+      "arma",
+      "topo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Músculo 1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Músculo 2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Intelecto 1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Intelecto 2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P.ATQ +1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "P.ATQ +2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S.ATQM +1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "S.ATQM +2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Talento +1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Talento +2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "T.CRÍT +1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "T.CRÍT +2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "C.Mais +1",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "C.Mais +2",
+     "slots": [
+      "baixo",
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "FOR Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "AGI Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "VIT Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "INT Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "DES Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "SOR Ancestral",
+     "slots": [
+      "calcado"
+     ]
+    },
+    {
+     "nome": "FOR Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "AGI Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "VIT Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "INT Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "DES Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "SOR Primordial",
+     "slots": [
+      "acessorio"
+     ]
+    },
+    {
+     "nome": "Pedra Defensora 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Pedra da Saúde 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Pedra da Mente 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Pedra Veloz 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Físico Macabro 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Alcance Macabro 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Mágico Macabro 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Variação Física 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Variação Mágica 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Pedra Global 1",
+     "slots": [
+      "escudo"
+     ]
+    },
+    {
+     "nome": "Mestre Amorfo",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Morto",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Bruto",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Planta",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Inseto",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Peixe",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Demônio",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Humanoide",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Anjo",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre Dragão",
+     "slots": [
+      "baixo"
+     ]
+    },
+    {
+     "nome": "Mestre dos Mestres",
+     "slots": [
+      "baixo"
+     ]
+    }
+   ]
+  }
+ ]
+}
