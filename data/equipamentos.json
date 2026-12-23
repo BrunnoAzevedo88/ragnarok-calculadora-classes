@@ -1,0 +1,87 @@
+{
+ "_meta": {
+  "descricao": "Estrutura da janela de equipamentos (registro visual; bônus de item não são calculados nesta versão).",
+  "fontes": [
+   "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
+   "iRO Wiki (árvores e pré-requisitos de skills)",
+   "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
+   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+  ],
+  "observacoes": [
+   "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
+   "Linha Druida/Karnos/Alitea não incluída: sem confirmação de disponibilidade no LATAM em dez/2026.",
+   "Skills: árvores principais; nomes/máximos/pré-requisitos podem variar com balanceamentos futuros."
+  ]
+ },
+ "slots": [
+  {
+   "id": "topo",
+   "nome": "Topo (cabeça)",
+   "icone": "🎩"
+  },
+  {
+   "id": "meio",
+   "nome": "Meio (cabeça)",
+   "icone": "👓"
+  },
+  {
+   "id": "baixo",
+   "nome": "Baixo (cabeça)",
+   "icone": "😷"
+  },
+  {
+   "id": "armadura",
+   "nome": "Armadura",
+   "icone": "🥋"
+  },
+  {
+   "id": "arma",
+   "nome": "Arma",
+   "icone": "⚔️"
+  },
+  {
+   "id": "escudo",
+   "nome": "Escudo",
+   "icone": "🛡️"
+  },
+  {
+   "id": "capa",
+   "nome": "Capa",
+   "icone": "🧥"
+  },
+  {
+   "id": "calcado",
+   "nome": "Calçado",
+   "icone": "🥾"
+  },
+  {
+   "id": "acessorio1",
+   "nome": "Acessório 1",
+   "icone": "💍"
+  },
+  {
+   "id": "acessorio2",
+   "nome": "Acessório 2",
+   "icone": "💍"
+  }
+ ],
+ "campos": [
+  {
+   "id": "nome",
+   "rotulo": "Nome do item",
+   "tipo": "texto"
+  },
+  {
+   "id": "refino",
+   "rotulo": "Refino",
+   "tipo": "numero",
+   "min": 0,
+   "max": 20
+  },
+  {
+   "id": "carta",
+   "rotulo": "Carta",
+   "tipo": "texto"
+  }
+ ]
+}

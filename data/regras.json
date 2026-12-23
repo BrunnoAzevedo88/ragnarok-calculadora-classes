@@ -1,0 +1,77 @@
+{
+ "_meta": {
+  "descricao": "Regras numéricas da calculadora (pontos, tetos e talentos). As fórmulas ficam em js/calculadora.js; os valores ajustáveis ficam aqui.",
+  "fontes": [
+   "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
+   "iRO Wiki (árvores e pré-requisitos de skills)",
+   "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
+   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+  ],
+  "observacoes": [
+   "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
+   "Linha Druida/Karnos/Alitea não incluída: sem confirmação de disponibilidade no LATAM em dez/2026.",
+   "Skills: árvores principais; nomes/máximos/pré-requisitos podem variar com balanceamentos futuros."
+  ]
+ },
+ "atributos": [
+  "FOR",
+  "AGI",
+  "VIT",
+  "INT",
+  "DES",
+  "SOR"
+ ],
+ "talentos": [
+  {
+   "id": "POD",
+   "nome": "Poder"
+  },
+  {
+   "id": "STA",
+   "nome": "Stamina"
+  },
+  {
+   "id": "SAB",
+   "nome": "Sabedoria"
+  },
+  {
+   "id": "FEI",
+   "nome": "Feitiço"
+  },
+  {
+   "id": "CON",
+   "nome": "Concentração"
+  },
+  {
+   "id": "CRV",
+   "nome": "Criatividade"
+  }
+ ],
+ "pontosIniciais": {
+  "transclasse": 100,
+  "expandida": 48
+ },
+ "tetoAtributo": {
+  "ateTier2": 99,
+  "tier3OuMais": 130
+ },
+ "nivelMaximo": {
+  "tier1e2": 99,
+  "tier3": 200,
+  "tier4": 250
+ },
+ "nivelPadrao": {
+  "tier4": 220,
+  "tier3": 175,
+  "outros": 99
+ },
+ "talentosRegras": {
+  "teto": 100,
+  "custoPorPonto": 1,
+  "pontosAoVirarClasse4": 7,
+  "pontosPorNivelApos200": 3,
+  "bonusACada5Niveis": 4
+ },
+ "spriteBaseUrl": "https://browiki.org/index.php?title=Especial:FilePath/",
+ "localStorageKey": "ragnarok-calculadora-classes-v1"
+}
