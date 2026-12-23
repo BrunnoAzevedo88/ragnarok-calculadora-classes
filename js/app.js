@@ -15,6 +15,7 @@ let estado = {};
 let atual = "cavaleiro-draconiano";
 let aviso = "";
 let telaAtual = "atributos"; // atributos | habilidades | equipamentos
+let etapaSkill = null; // aba de etapa na janela de habilidades
 
 function padrao(stageId) {
   const t = STAGE_META[stageId].tier;
@@ -108,9 +109,11 @@ function render() {
  <div class="pts"><span class="pill">Pontos disponíveis <b>${disp}</b></span><span class="pill">Gastos <b>${gasto}</b></span>
  <span class="pill ${over ? "over" : ""}">Restantes <b>${resta}</b></span></div>
  ${over ? `<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>` : ""}`;
+  h += `<div class="attrgrid">`;
   STATS.forEach((k) => {
-    h += `<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} pts · teto ${cap}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
+    h += `<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} · teto ${cap}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
   });
+  h += `</div>`;
   if (meta.tier >= 4) {
     const td = calc.pontosTalento(s.nivel),
       tg = TRAITS.reduce((t, [k]) => t + (s.traits[k] || 0), 0), tr = td - tg;
@@ -118,10 +121,11 @@ function render() {
   <div class="pts"><span class="pill">Pontos de talento <b>${td}</b></span><span class="pill">Gastos <b>${tg}</b></span>
   <span class="pill ${tr < 0 ? "over" : ""}">Restantes <b>${tr}</b></span></div>
   ${tr < 0 ? `<div class="alert show">⚠️ Talentos acima do disponível no nível ${s.nivel} (7 ao virar classe 4, +3/nível após 200, +4 a cada 5 níveis).</div>` : ""}`;
+    h += `<div class="attrgrid">`;
     TRAITS.forEach(([k, nome]) => {
-      h += `<div class="row"><div class="grow"><div class="name">${k} — ${nome}</div><div class="hint">custo 1 por ponto · teto 100</div></div>${botoesAttr("trait", k, s.traits[k] || 0, 100)}</div>`;
+      h += `<div class="row"><div class="grow"><div class="name">${k} — ${nome}</div><div class="hint">1 pt/ponto · teto 100</div></div>${botoesAttr("trait", k, s.traits[k] || 0, 100)}</div>`;
     });
-    h += `</div>`;
+    h += `</div></div>`;
   }
   h += `<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier >= 4 ? "/talentos" : ""}</button></div></div></div>`;
   h += `<div class="janela"><div class="titulo"><span>Resultados estimados (só status, sem equipamentos)</span></div><div class="corpo"><div class="grid">` +
@@ -137,24 +141,33 @@ function render() {
   if (telaAtual === "habilidades") {
   h += `<div class="janela"><div class="titulo"><span>✨ Habilidades — ${meta.nome}</span></div><div class="corpo">`;
   const mapa = calc.skillMap(atual);
-  calc.etapasDe(atual).forEach((stageId) => {
-    const e = SKILLS[stageId];
-    if (!e) return;
+  const etapas = calc.etapasDe(atual).filter((id) => SKILLS[id]);
+  if (!etapas.includes(etapaSkill)) etapaSkill = etapas[etapas.length - 1];
+  h += `<div class="etapatabs">` + etapas.map((id) => {
+    const e = SKILLS[id], g = calc.gastosEtapa(id, s);
+    return `<button type="button" data-etapa="${id}" class="${id === etapaSkill ? "ativo" : ""}">${STAGE_META[id].nome} ${g}/${e.pontos}</button>`;
+  }).join("") + `</div>`;
+  {
+    const stageId = etapaSkill, e = SKILLS[stageId];
     const g = calc.gastosEtapa(stageId, s), r = e.pontos - g;
-    h += `<div class="stage"><h3>${STAGE_META[stageId].nome}</h3>
-  <div class="pts"><span class="pill">Gastos <b>${g}/${e.pontos}</b></span><span class="pill ${r < 0 ? "over" : ""}">Restantes <b>${r}</b></span></div>`;
+    h += `<div class="pts"><span class="pill">Gastos <b>${g}/${e.pontos}</b></span><span class="pill ${r < 0 ? "over" : ""}">Restantes <b>${r}</b></span></div>
+    <div class="skillscroll"><div class="skillgrid">`;
     e.skills.forEach((sk) => {
-      const [id, nome, max, req] = sk, v = s.skills[id] || 0;
+      const [id, nome, max, req, icone] = sk, v = s.skills[id] || 0;
       const reqTxt = req && req.length
         ? "requer " + req.map(([rid, l]) => ((mapa[rid] || {}).name || rid) + " " + l).join(", ")
         : "sem pré-requisito";
-      h += `<div class="row"><div class="grow"><div class="name">${nome}</div><div class="hint">${reqTxt}</div></div>
+      const icoUrl = icone ? db.REGRAS.spriteBaseUrl + encodeURIComponent(icone) : "";
+      const icoHtml = icoUrl
+        ? `<span class="sk-ico"><img src="${icoUrl}" alt="" loading="lazy" onerror="this.outerHTML='<span class=\'ph\'>${esc(nome[0])}</span>'"></span>`
+        : `<span class="sk-ico"><span class="ph">${esc(nome[0])}</span></span>`;
+      h += `<div class="skillcell ${v > 0 ? "tem" : ""}" title="${esc(nome)} — ${esc(reqTxt)}">${icoHtml}<div class="grow"><div class="name">${nome}</div><div class="hint">${reqTxt}</div></div>
    <button class="ctl" data-skill="${id}" data-d="-1" ${v <= 0 ? "disabled" : ""}>−</button>
    <span class="max"><b>${v}</b>/${max}</span>
    <button class="ctl" data-skill="${id}" data-d="1" ${v >= max ? "disabled" : ""}>+</button></div>`;
     });
-    h += `</div>`;
-  });
+    h += `</div></div>`;
+  }
   h += `<div class="actions"><button data-act="resetSkills" class="warn">Resetar skills</button></div></div></div>`;
   }
   app.innerHTML = h;
@@ -177,8 +190,9 @@ function render() {
   });
   const ni = app.querySelector("[data-nivel-input]");
   if (ni) ni.onchange = () => { s.nivel = clamp(ni.value, 1, capNv); salvar(); render(); };
+  app.querySelectorAll("[data-etapa]").forEach((b) => b.onclick = () => { etapaSkill = b.dataset.etapa; render(); });
   app.querySelectorAll("[data-skill]").forEach((b) => b.onclick = () => mexerSkill(s, b.dataset.skill, +b.dataset.d));
-  ligarEquipamentos(app, s, salvar);
+  ligarEquipamentos(app, s, salvar, db);
   app.querySelectorAll("[data-act]").forEach((b) => b.onclick = () => {
     if (b.dataset.act === "resetAttr") { STATS.forEach((k) => s.attr[k] = 1); TRAITS.forEach(([k]) => s.traits[k] = 0); }
     if (b.dataset.act === "resetSkills") s.skills = {};

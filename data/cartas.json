@@ -1,0 +1,849 @@
+{
+ "_meta": {
+  "descricao": "Base de cartas selecionáveis por slot onde encaixam (busca com autocomplete na janela de equipamentos).",
+  "fontes": [
+   "https://browiki.org/index.php?title=Cartas&oldid=45480",
+   "https://browiki.org/wiki/Carta",
+   "https://browiki.org/wiki/MVP",
+   "https://browiki.org/index.php?title=Arcanos&oldid=18091",
+   "https://browiki.org/index.php?title=Kagerou&oldid=18084",
+   "https://browiki.org/index.php?title=Cavaleiros_R%C3%BAnicos&oldid=19508",
+   "https://browiki.org/index.php?title=Espiritualistas&oldid=18430",
+   "https://arquivo.browiki.org/index.php?title=Lista_de_Cartas&oldid=3837",
+   "https://www.meurag.com/builds/magus/122",
+   "https://www.meurag.com/builds/arcebispos/120",
+   "https://www.meurag.com/builds/cientistas/124",
+   "https://www.meurag.com/builds/arcebispos/13",
+   "https://topragnarok.com/blog/2026/10/27/cartas-ragnarok-online/"
+  ],
+  "coleta": "23/12/2026",
+  "cobertura": "270 cartas mais usadas/relevantes por slot (clássicas, atuais, MVP e seladas populares). Não é a lista completa de todas as cartas do jogo.",
+  "comoExpandir": "Adicione {\"nome\":\"Carta X\"} na lista do slot onde a carta encaixa (topo, armadura, arma, escudo, capa, calcado, acessorio)."
+ },
+ "slots": {
+  "topo": [
+   {
+    "nome": "Carta Abelha-Rainha"
+   },
+   {
+    "nome": "Carta Abelha-Rainha Selada"
+   },
+   {
+    "nome": "Carta Arquimaga Kathryne"
+   },
+   {
+    "nome": "Carta Bungisngis"
+   },
+   {
+    "nome": "Carta Celacanto Violento"
+   },
+   {
+    "nome": "Carta Cendrawasih"
+   },
+   {
+    "nome": "Carta Deviruchi"
+   },
+   {
+    "nome": "Carta Faraó"
+   },
+   {
+    "nome": "Carta Fenrir"
+   },
+   {
+    "nome": "Carta Fenris"
+   },
+   {
+    "nome": "Carta Gerente"
+   },
+   {
+    "nome": "Carta Giearth"
+   },
+   {
+    "nome": "Carta Ilusão das Trevas"
+   },
+   {
+    "nome": "Carta Isilla"
+   },
+   {
+    "nome": "Carta Kathryne Keyron"
+   },
+   {
+    "nome": "Carta Kiel-D-01"
+   },
+   {
+    "nome": "Carta Kiel-D-01 Selada"
+   },
+   {
+    "nome": "Carta Lichtern Anzus"
+   },
+   {
+    "nome": "Carta Lichtern Inguz"
+   },
+   {
+    "nome": "Carta Lichtern Kenaz"
+   },
+   {
+    "nome": "Carta Lichtern Laguz"
+   },
+   {
+    "nome": "Carta Marduk"
+   },
+   {
+    "nome": "Carta Maya Púrpura"
+   },
+   {
+    "nome": "Carta Ninfa Perversa"
+   },
+   {
+    "nome": "Carta Quimera Fillia"
+   },
+   {
+    "nome": "Carta Quimera Fulgor"
+   },
+   {
+    "nome": "Carta Quimera Lava"
+   },
+   {
+    "nome": "Carta Quimera Litus"
+   },
+   {
+    "nome": "Carta Quimera Vanilaqus"
+   },
+   {
+    "nome": "Carta Salgueiro Ancião"
+   },
+   {
+    "nome": "Carta Sanare Mutante"
+   },
+   {
+    "nome": "Carta Serpente Suprema"
+   },
+   {
+    "nome": "Carta Tikbalang"
+   },
+   {
+    "nome": "Carta Ungoliant"
+   },
+   {
+    "nome": "Carta Vanberk"
+   },
+   {
+    "nome": "Carta Vesper"
+   },
+   {
+    "nome": "Carta Vesper Selada"
+   }
+  ],
+  "armadura": [
+   {
+    "nome": "Carta Agav"
+   },
+   {
+    "nome": "Carta Amdarais"
+   },
+   {
+    "nome": "Carta Angeling"
+   },
+   {
+    "nome": "Carta Ant Buyanne"
+   },
+   {
+    "nome": "Carta Arenoso"
+   },
+   {
+    "nome": "Carta Argiope"
+   },
+   {
+    "nome": "Carta Bathory"
+   },
+   {
+    "nome": "Carta Bongun Ressentido"
+   },
+   {
+    "nome": "Carta Cavalo-Marinho"
+   },
+   {
+    "nome": "Carta Celacanto Sombrio"
+   },
+   {
+    "nome": "Carta Detardeurus"
+   },
+   {
+    "nome": "Carta Doce Pesadelo"
+   },
+   {
+    "nome": "Carta Dofle"
+   },
+   {
+    "nome": "Carta Dokebi"
+   },
+   {
+    "nome": "Carta Druida Maligno"
+   },
+   {
+    "nome": "Carta Ghostring"
+   },
+   {
+    "nome": "Carta Hatii"
+   },
+   {
+    "nome": "Carta Mamute Rochoso"
+   },
+   {
+    "nome": "Carta Marc"
+   },
+   {
+    "nome": "Carta Orc Herói"
+   },
+   {
+    "nome": "Carta Pasana"
+   },
+   {
+    "nome": "Carta PecoPeco"
+   },
+   {
+    "nome": "Carta Peixe-Espada"
+   },
+   {
+    "nome": "Carta Polvo Gigante"
+   },
+   {
+    "nome": "Carta Porcelio"
+   },
+   {
+    "nome": "Carta Pupa"
+   },
+   {
+    "nome": "Carta RSX-0806"
+   },
+   {
+    "nome": "Carta Senhor dos Orcs"
+   },
+   {
+    "nome": "Carta Solidificador Ominoso"
+   },
+   {
+    "nome": "Carta Sombra do Guardião"
+   },
+   {
+    "nome": "Carta Tao Gunka"
+   },
+   {
+    "nome": "Carta Tao Gunka Selada"
+   }
+  ],
+  "arma": [
+   {
+    "nome": "Carta Agressor"
+   },
+   {
+    "nome": "Carta Anaconda"
+   },
+   {
+    "nome": "Carta Andre"
+   },
+   {
+    "nome": "Carta Apocalipse Infernal"
+   },
+   {
+    "nome": "Carta Aranha Pom"
+   },
+   {
+    "nome": "Carta Aunoe"
+   },
+   {
+    "nome": "Carta Bafomé"
+   },
+   {
+    "nome": "Carta Butoijo"
+   },
+   {
+    "nome": "Carta Caramelo"
+   },
+   {
+    "nome": "Carta Cavaleiro Branco"
+   },
+   {
+    "nome": "Carta Cavaleiro Branco Mutante"
+   },
+   {
+    "nome": "Carta Cavaleiro do Abismo"
+   },
+   {
+    "nome": "Carta Cavaleiro Mutante"
+   },
+   {
+    "nome": "Carta Cientista da Regenschrim"
+   },
+   {
+    "nome": "Carta Cobalto"
+   },
+   {
+    "nome": "Carta Doppelganger"
+   },
+   {
+    "nome": "Carta Drainliar"
+   },
+   {
+    "nome": "Carta Drake"
+   },
+   {
+    "nome": "Carta Drácula"
+   },
+   {
+    "nome": "Carta Escorpião"
+   },
+   {
+    "nome": "Carta Esqueleto Arqueiro"
+   },
+   {
+    "nome": "Carta Esqueleto Operário"
+   },
+   {
+    "nome": "Carta Flora"
+   },
+   {
+    "nome": "Carta Fragmento de Alma"
+   },
+   {
+    "nome": "Carta General Tartaruga"
+   },
+   {
+    "nome": "Carta Ghostring Caótico"
+   },
+   {
+    "nome": "Carta Goblin"
+   },
+   {
+    "nome": "Carta Golem de Bradium"
+   },
+   {
+    "nome": "Carta Hidra"
+   },
+   {
+    "nome": "Carta Kaho"
+   },
+   {
+    "nome": "Carta Larva de Centopeia"
+   },
+   {
+    "nome": "Carta Leão da Montanha"
+   },
+   {
+    "nome": "Carta Lobo do Deserto"
+   },
+   {
+    "nome": "Carta Mandrágora"
+   },
+   {
+    "nome": "Carta Mao Guai"
+   },
+   {
+    "nome": "Carta Marca-Tempo"
+   },
+   {
+    "nome": "Carta Minorous"
+   },
+   {
+    "nome": "Carta Mosca Caçadora"
+   },
+   {
+    "nome": "Carta Mímico do Pesadelo"
+   },
+   {
+    "nome": "Carta Naga"
+   },
+   {
+    "nome": "Carta Necromante"
+   },
+   {
+    "nome": "Carta Nepenthes"
+   },
+   {
+    "nome": "Carta Nihil"
+   },
+   {
+    "nome": "Carta Orc Esqueleto"
+   },
+   {
+    "nome": "Carta Ovo de Draco"
+   },
+   {
+    "nome": "Carta Ovo de Pecopeco"
+   },
+   {
+    "nome": "Carta Papel"
+   },
+   {
+    "nome": "Carta Pesar de Thanatos"
+   },
+   {
+    "nome": "Carta Petite"
+   },
+   {
+    "nome": "Carta Pinguicula"
+   },
+   {
+    "nome": "Carta Plaga Viciada"
+   },
+   {
+    "nome": "Carta Poring Noel"
+   },
+   {
+    "nome": "Carta Samurai Encarnado"
+   },
+   {
+    "nome": "Carta Sedora"
+   },
+   {
+    "nome": "Carta Strouf"
+   },
+   {
+    "nome": "Carta Ursinhos Coloridos"
+   },
+   {
+    "nome": "Carta Vadon"
+   },
+   {
+    "nome": "Carta Zakudam"
+   },
+   {
+    "nome": "Carta Zipper"
+   },
+   {
+    "nome": "Carta Árvore Anciã"
+   }
+  ],
+  "escudo": [
+   {
+    "nome": "Carta Alice"
+   },
+   {
+    "nome": "Carta Anubis"
+   },
+   {
+    "nome": "Carta Basilisco Guarda"
+   },
+   {
+    "nome": "Carta Besouro-Ladrão Dourado"
+   },
+   {
+    "nome": "Carta Bijou"
+   },
+   {
+    "nome": "Carta Brasa"
+   },
+   {
+    "nome": "Carta Cavaleira Khalitzburg"
+   },
+   {
+    "nome": "Carta Centopeia"
+   },
+   {
+    "nome": "Carta Cornus"
+   },
+   {
+    "nome": "Carta Crânio Flamejante"
+   },
+   {
+    "nome": "Carta Draco"
+   },
+   {
+    "nome": "Carta Elemental da Água"
+   },
+   {
+    "nome": "Carta Executor"
+   },
+   {
+    "nome": "Carta Explosão"
+   },
+   {
+    "nome": "Carta Golem de Fogo"
+   },
+   {
+    "nome": "Carta Guerreiro Orc"
+   },
+   {
+    "nome": "Carta Hodremlin"
+   },
+   {
+    "nome": "Carta Khalitzburg"
+   },
+   {
+    "nome": "Carta Khalitzburg Mutante"
+   },
+   {
+    "nome": "Carta Marse Abismal"
+   },
+   {
+    "nome": "Carta Maya"
+   },
+   {
+    "nome": "Carta Maya Selada"
+   },
+   {
+    "nome": "Carta Medusa"
+   },
+   {
+    "nome": "Carta Mosca Caótica"
+   },
+   {
+    "nome": "Carta Mysteltainn"
+   },
+   {
+    "nome": "Carta Ovo de Andre"
+   },
+   {
+    "nome": "Carta Penomena"
+   },
+   {
+    "nome": "Carta Petite Voador"
+   },
+   {
+    "nome": "Carta Poporing Caótico"
+   },
+   {
+    "nome": "Carta Pé-Grande"
+   },
+   {
+    "nome": "Carta Rafflesia Anoldi"
+   },
+   {
+    "nome": "Carta Rafllesia"
+   },
+   {
+    "nome": "Carta Sapo de Thara"
+   },
+   {
+    "nome": "Carta Sombra Obscura"
+   },
+   {
+    "nome": "Carta Sorrateiro Caótico"
+   },
+   {
+    "nome": "Carta Tatacho"
+   },
+   {
+    "nome": "Carta Tirfing"
+   },
+   {
+    "nome": "Carta Ursinho"
+   },
+   {
+    "nome": "Carta Vespa Vagalume"
+   }
+  ],
+  "capa": [
+   {
+    "nome": "Carta Algoz Eremes"
+   },
+   {
+    "nome": "Carta Aliot"
+   },
+   {
+    "nome": "Carta Ancião Ancestral"
+   },
+   {
+    "nome": "Carta Antigo Livro Danificado"
+   },
+   {
+    "nome": "Carta Arqueiro Wootan"
+   },
+   {
+    "nome": "Carta Cenere"
+   },
+   {
+    "nome": "Carta Deviling"
+   },
+   {
+    "nome": "Carta Disparador de Pedras"
+   },
+   {
+    "nome": "Carta Fen Absimal"
+   },
+   {
+    "nome": "Carta Filhote de Orc"
+   },
+   {
+    "nome": "Carta Gabiru"
+   },
+   {
+    "nome": "Carta Galactor"
+   },
+   {
+    "nome": "Carta Golem Ancestral"
+   },
+   {
+    "nome": "Carta Harpia"
+   },
+   {
+    "nome": "Carta Hode"
+   },
+   {
+    "nome": "Carta Jakk"
+   },
+   {
+    "nome": "Carta Jejeling"
+   },
+   {
+    "nome": "Carta Larva de Verme"
+   },
+   {
+    "nome": "Carta Marionete"
+   },
+   {
+    "nome": "Carta Marte"
+   },
+   {
+    "nome": "Carta Menblatt"
+   },
+   {
+    "nome": "Carta Múmia Anciã do Pesadelo"
+   },
+   {
+    "nome": "Carta Nuvem Tóxica"
+   },
+   {
+    "nome": "Carta Névoa"
+   },
+   {
+    "nome": "Carta Obsidiana Sinistra"
+   },
+   {
+    "nome": "Carta Orc Zumbi"
+   },
+   {
+    "nome": "Carta Petal"
+   },
+   {
+    "nome": "Carta Pitaya Amarela"
+   },
+   {
+    "nome": "Carta Pitaya Roxa"
+   },
+   {
+    "nome": "Carta Poeira"
+   },
+   {
+    "nome": "Carta Quimera Galensis"
+   },
+   {
+    "nome": "Carta Quimera Napeo"
+   },
+   {
+    "nome": "Carta Raflésia Superior"
+   },
+   {
+    "nome": "Carta Raydric"
+   },
+   {
+    "nome": "Carta Sussurro"
+   },
+   {
+    "nome": "Carta Tapuru"
+   },
+   {
+    "nome": "Carta Wakwak"
+   },
+   {
+    "nome": "Carta Ísis"
+   }
+  ],
+  "calcado": [
+   {
+    "nome": "Carta Acidus Dourado"
+   },
+   {
+    "nome": "Carta Am Mut"
+   },
+   {
+    "nome": "Carta Amon Ra"
+   },
+   {
+    "nome": "Carta Assistente"
+   },
+   {
+    "nome": "Carta Besouro-Ladrão Macho"
+   },
+   {
+    "nome": "Carta Bispo Decadente"
+   },
+   {
+    "nome": "Carta Chonchon"
+   },
+   {
+    "nome": "Carta Cookie Natalino"
+   },
+   {
+    "nome": "Carta Diabinho"
+   },
+   {
+    "nome": "Carta Eddga"
+   },
+   {
+    "nome": "Carta Eggyra"
+   },
+   {
+    "nome": "Carta Esqueleto General"
+   },
+   {
+    "nome": "Carta Estrondo"
+   },
+   {
+    "nome": "Carta Ferus Verde"
+   },
+   {
+    "nome": "Carta Flor do Luar"
+   },
+   {
+    "nome": "Carta Freeoni"
+   },
+   {
+    "nome": "Carta Gajomart"
+   },
+   {
+    "nome": "Carta Gullinbursti"
+   },
+   {
+    "nome": "Carta Lady Tanee"
+   },
+   {
+    "nome": "Carta Matyr"
+   },
+   {
+    "nome": "Carta Mão de Ferro"
+   },
+   {
+    "nome": "Carta Sohee"
+   },
+   {
+    "nome": "Carta Soldado Atirador"
+   },
+   {
+    "nome": "Carta Verit"
+   },
+   {
+    "nome": "Carta Verit do Pesadelo"
+   },
+   {
+    "nome": "Carta Verit Sombrio"
+   },
+   {
+    "nome": "Carta Verme Ancião"
+   },
+   {
+    "nome": "Carta Zumbi Prisioneiro"
+   }
+  ],
+  "acessorio": [
+   {
+    "nome": "Carta Alma Penada"
+   },
+   {
+    "nome": "Carta Atria"
+   },
+   {
+    "nome": "Carta Barão Coruja"
+   },
+   {
+    "nome": "Carta Barão Corvo"
+   },
+   {
+    "nome": "Carta Belzebu"
+   },
+   {
+    "nome": "Carta Cinzer"
+   },
+   {
+    "nome": "Carta Condor de Fogo"
+   },
+   {
+    "nome": "Carta Cookie"
+   },
+   {
+    "nome": "Carta Coringa"
+   },
+   {
+    "nome": "Carta Creamy"
+   },
+   {
+    "nome": "Carta Duque Coruja"
+   },
+   {
+    "nome": "Carta Elvira"
+   },
+   {
+    "nome": "Carta Esporo"
+   },
+   {
+    "nome": "Carta Esporo Venenoso"
+   },
+   {
+    "nome": "Carta Fen"
+   },
+   {
+    "nome": "Carta Fumacento"
+   },
+   {
+    "nome": "Carta Grimório Errante"
+   },
+   {
+    "nome": "Carta Gárgula"
+   },
+   {
+    "nome": "Carta Horong"
+   },
+   {
+    "nome": "Carta Imp"
+   },
+   {
+    "nome": "Carta Kukre"
+   },
+   {
+    "nome": "Carta Mavka"
+   },
+   {
+    "nome": "Carta Muka"
+   },
+   {
+    "nome": "Carta Mula-Sem-Cabeça"
+   },
+   {
+    "nome": "Carta Osíris"
+   },
+   {
+    "nome": "Carta Poporing"
+   },
+   {
+    "nome": "Carta Rabo de Verme"
+   },
+   {
+    "nome": "Carta Sapo Cinzento"
+   },
+   {
+    "nome": "Carta Sapo de Lava"
+   },
+   {
+    "nome": "Carta Scaraba"
+   },
+   {
+    "nome": "Carta Scaraba Dourado"
+   },
+   {
+    "nome": "Carta Siroma"
+   },
+   {
+    "nome": "Carta Tarou"
+   },
+   {
+    "nome": "Carta Vitata"
+   },
+   {
+    "nome": "Carta Yoyo"
+   },
+   {
+    "nome": "Carta Zerom"
+   }
+  ]
+ }
+}

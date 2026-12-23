@@ -5,12 +5,14 @@
    "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
    "iRO Wiki (árvores e pré-requisitos de skills)",
    "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
-   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity.",
+   "Ícones de skills: arquivos públicos da bROWiki (padrão I_<Nome>.png via Especial:FilePath). Ragnarok Online © Gravity."
   ],
   "observacoes": [
    "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
    "Linha Druida/Karnos/Alitea não incluída: sem confirmação de disponibilidade no LATAM em dez/2026.",
-   "Skills: árvores principais; nomes/máximos/pré-requisitos podem variar com balanceamentos futuros."
+   "Skills: árvores principais; nomes/máximos/pré-requisitos podem variar com balanceamentos futuros.",
+   "Ícones das skills: 5º campo de cada skill é o nome do arquivo do ícone na bROWiki (padrão I_<Nome da skill>.png), carregado via Especial:FilePath; se o arquivo não existir, a interface mostra placeholder."
   ],
   "formato": "etapas[classeId] = {pontos: total da etapa, skills: [[id, nome, nivelMaximo, [[skillRequeridaId, nivel], ...]], ...]}"
  },
@@ -22,19 +24,22 @@
      "mago_recuperacao_sp",
      "Aumentar Recuperação de SP",
      10,
-     []
+     [],
+     "I_Aumentar Recuperação de SP.png"
     ],
     [
      "mago_chama_reveladora",
      "Chama Reveladora",
      1,
-     []
+     [],
+     "I_Chama Reveladora.png"
     ],
     [
      "mago_ataque_espiritual",
      "Ataque Espiritual",
      10,
-     []
+     [],
+     "I_Ataque Espiritual.png"
     ],
     [
      "mago_espiritos_anciaos",
@@ -45,13 +50,15 @@
        "mago_ataque_espiritual",
        4
       ]
-     ]
+     ],
+     "I_Espíritos Anciões.png"
     ],
     [
      "mago_lancas_gelo",
      "Lanças de Gelo",
      10,
-     []
+     [],
+     "I_Lanças de Gelo.png"
     ],
     [
      "mago_rajada_congelante",
@@ -62,19 +69,22 @@
        "mago_lancas_gelo",
        5
       ]
-     ]
+     ],
+     "I_Rajada Congelante.png"
     ],
     [
      "mago_petrificar",
      "Petrificar",
      10,
-     []
+     [],
+     "I_Petrificar.png"
     ],
     [
      "mago_lancas_fogo",
      "Lanças de Fogo",
      10,
-     []
+     [],
+     "I_Lanças de Fogo.png"
     ],
     [
      "mago_bolas_fogo",
@@ -85,7 +95,8 @@
        "mago_lancas_fogo",
        4
       ]
-     ]
+     ],
+     "I_Bolas de Fogo.png"
     ],
     [
      "mago_barreira_fogo",
@@ -100,13 +111,15 @@
        "mago_chama_reveladora",
        1
       ]
-     ]
+     ],
+     "I_Barreira de Fogo.png"
     ],
     [
      "mago_relampago",
      "Relâmpago",
      10,
-     []
+     [],
+     "I_Relâmpago.png"
     ],
     [
      "mago_tempestade_raios",
@@ -117,7 +130,8 @@
        "mago_relampago",
        4
       ]
-     ]
+     ],
+     "I_Tempestade de Raios.png"
     ],
     [
      "mago_escudo_magico",
@@ -132,7 +146,8 @@
        "mago_espiritos_anciaos",
        5
       ]
-     ]
+     ],
+     "I_Escudo Mágico.png"
     ]
    ]
   },
@@ -143,7 +158,8 @@
      "novico_protecao_divina",
      "Proteção Divina",
      10,
-     []
+     [],
+     "I_Proteção Divina.png"
     ],
     [
      "novico_flagelo_mal",
@@ -154,13 +170,15 @@
        "novico_protecao_divina",
        3
       ]
-     ]
+     ],
+     "I_Flagelo do Mal.png"
     ],
     [
      "novico_curar",
      "Curar",
      10,
-     []
+     [],
+     "I_Curar.png"
     ],
     [
      "novico_aumentar_agilidade",
@@ -171,7 +189,8 @@
        "novico_curar",
        3
       ]
-     ]
+     ],
+     "I_Aumentar Agilidade.png"
     ],
     [
      "novico_diminuir_agilidade",
@@ -182,7 +201,8 @@
        "novico_aumentar_agilidade",
        1
       ]
-     ]
+     ],
+     "I_Diminuir Agilidade.png"
     ],
     [
      "novico_bencao",
@@ -193,7 +213,8 @@
        "novico_protecao_divina",
        5
       ]
-     ]
+     ],
+     "I_Bênção.png"
     ],
     [
      "novico_angelus",
@@ -204,13 +225,15 @@
        "novico_protecao_divina",
        3
       ]
-     ]
+     ],
+     "I_Angelus.png"
     ],
     [
      "novico_revelacao",
      "Revelação",
      1,
-     []
+     [],
+     "I_Revelação.png"
     ],
     [
      "novico_teleporte",
@@ -221,7 +244,8 @@
        "novico_revelacao",
        1
       ]
-     ]
+     ],
+     "I_Teleporte.png"
     ],
     [
      "novico_portal",
@@ -232,7 +256,8 @@
        "novico_teleporte",
        2
       ]
-     ]
+     ],
+     "I_Portal.png"
     ],
     [
      "novico_escudo_sagrado",
@@ -243,13 +268,15 @@
        "novico_portal",
        4
       ]
-     ]
+     ],
+     "I_Escudo Sagrado.png"
     ],
     [
      "novico_aqua_benedicta",
      "Aqua Benedicta",
      1,
-     []
+     [],
+     "I_Aqua Benedicta.png"
     ],
     [
      "novico_medicar",
@@ -260,7 +287,8 @@
        "novico_curar",
        2
       ]
-     ]
+     ],
+     "I_Medicar.png"
     ],
     [
      "novico_signum_crucis",
@@ -271,7 +299,8 @@
        "novico_flagelo_mal",
        3
       ]
-     ]
+     ],
+     "I_Signum Crucis.png"
     ]
    ]
   },
@@ -287,7 +316,8 @@
        "mago_petrificar",
        1
       ]
-     ]
+     ],
+     "I_Coluna de Pedra.png"
     ],
     [
      "arquimago_furia_terra",
@@ -298,7 +328,8 @@
        "arquimago_coluna_pedra",
        3
       ]
-     ]
+     ],
+     "I_Fúria da Terra.png"
     ],
     [
      "arquimago_pantano_mortos",
@@ -309,7 +340,8 @@
        "arquimago_furia_terra",
        1
       ]
-     ]
+     ],
+     "I_Pântano dos Mortos.png"
     ],
     [
      "arquimago_barreira_gelo",
@@ -320,7 +352,8 @@
        "mago_rajada_congelante",
        1
       ]
-     ]
+     ],
+     "I_Barreira de Gelo.png"
     ],
     [
      "arquimago_congelar",
@@ -331,7 +364,8 @@
        "arquimago_barreira_gelo",
        1
       ]
-     ]
+     ],
+     "I_Congelar.png"
     ],
     [
      "arquimago_trovao_jupiter",
@@ -346,7 +380,8 @@
        "mago_relampago",
        1
       ]
-     ]
+     ],
+     "I_Trovão de Júpiter.png"
     ],
     [
      "arquimago_nevasca",
@@ -361,7 +396,8 @@
        "arquimago_trovao_jupiter",
        3
       ]
-     ]
+     ],
+     "I_Nevasca.png"
     ],
     [
      "arquimago_ira_thor",
@@ -376,7 +412,8 @@
        "arquimago_trovao_jupiter",
        5
       ]
-     ]
+     ],
+     "I_Ira de Thor.png"
     ],
     [
      "arquimago_supernova",
@@ -391,7 +428,8 @@
        "mago_relampago",
        1
       ]
-     ]
+     ],
+     "I_Supernova.png"
     ],
     [
      "arquimago_chuva_meteoros",
@@ -406,7 +444,8 @@
        "mago_tempestade_raios",
        1
       ]
-     ]
+     ],
+     "I_Chuva de Meteoros.png"
     ],
     [
      "arquimago_coluna_fogo",
@@ -417,7 +456,8 @@
        "mago_barreira_fogo",
        1
       ]
-     ]
+     ],
+     "I_Coluna de Fogo.png"
     ],
     [
      "arquimago_esfera_agua",
@@ -432,25 +472,29 @@
        "mago_relampago",
        1
       ]
-     ]
+     ],
+     "I_Esfera d'Água.png"
     ],
     [
      "arquimago_sentido_sobrenatural",
      "Sentido Sobrenatural",
      1,
-     []
+     [],
+     "I_Sentido Sobrenatural.png"
     ],
     [
      "arquimago_amplificacao_mistica",
      "Amplificação Mística",
      10,
-     []
+     [],
+     "I_Amplificação Mística.png"
     ],
     [
      "arquimago_dreno_alma",
      "Dreno de Alma",
      10,
-     []
+     [],
+     "I_Dreno de Alma.png"
     ],
     [
      "arquimago_vulcao_napalm",
@@ -461,13 +505,15 @@
        "mago_ataque_espiritual",
        5
       ]
-     ]
+     ],
+     "I_Vulcão Napalm.png"
     ],
     [
      "arquimago_esmagamento_magico",
      "Esmagamento Mágico",
      5,
-     []
+     [],
+     "I_Esmagamento Mágico.png"
     ],
     [
      "arquimago_ganbantein",
@@ -478,7 +524,8 @@
        "arquimago_coluna_pedra",
        1
       ]
-     ]
+     ],
+     "I_Ganbantein.png"
     ],
     [
      "arquimago_campo_gravitacional",
@@ -489,7 +536,8 @@
        "arquimago_pantano_mortos",
        1
       ]
-     ]
+     ],
+     "I_Campo Gravitacional.png"
     ]
    ]
   },
@@ -500,25 +548,29 @@
      "professor_estudo_livros",
      "Estudo de Livros",
      10,
-     []
+     [],
+     "I_Estudo de Livros.png"
     ],
     [
      "professor_conjuracao_livre",
      "Conjuração Livre",
      10,
-     []
+     [],
+     "I_Conjuração Livre.png"
     ],
     [
      "professor_desejo_arcano",
      "Desejo Arcano",
      10,
-     []
+     [],
+     "I_Desejo Arcano.png"
     ],
     [
      "professor_dragonologia",
      "Dragonologia",
      5,
-     []
+     [],
+     "I_Dragonologia.png"
     ],
     [
      "professor_encantar_chama",
@@ -529,7 +581,8 @@
        "mago_lancas_fogo",
        1
       ]
-     ]
+     ],
+     "I_Encantar com Chama.png"
     ],
     [
      "professor_encantar_geada",
@@ -540,7 +593,8 @@
        "mago_lancas_gelo",
        1
       ]
-     ]
+     ],
+     "I_Encantar com Geada.png"
     ],
     [
      "professor_encantar_ventania",
@@ -551,7 +605,8 @@
        "mago_relampago",
        1
       ]
-     ]
+     ],
+     "I_Encantar com Ventania.png"
     ],
     [
      "professor_encantar_terremoto",
@@ -562,7 +617,8 @@
        "mago_petrificar",
        1
       ]
-     ]
+     ],
+     "I_Encantar com Terremoto.png"
     ],
     [
      "professor_vulcao",
@@ -573,7 +629,8 @@
        "professor_encantar_chama",
        2
       ]
-     ]
+     ],
+     "I_Vulcão.png"
     ],
     [
      "professor_diluvio",
@@ -584,7 +641,8 @@
        "professor_encantar_geada",
        2
       ]
-     ]
+     ],
+     "I_Dilúvio.png"
     ],
     [
      "professor_furacao",
@@ -595,7 +653,8 @@
        "professor_encantar_ventania",
        2
       ]
-     ]
+     ],
+     "I_Furacão.png"
     ],
     [
      "professor_proteger_terreno",
@@ -614,13 +673,15 @@
        "professor_furacao",
        3
       ]
-     ]
+     ],
+     "I_Proteger Terreno.png"
     ],
     [
      "professor_espelho_magico",
      "Espelho Mágico",
      5,
-     []
+     [],
+     "I_Espelho Mágico.png"
     ],
     [
      "professor_desconcentrar",
@@ -631,7 +692,8 @@
        "professor_espelho_magico",
        1
       ]
-     ]
+     ],
+     "I_Desconcentrar.png"
     ],
     [
      "professor_desencantar",
@@ -642,13 +704,15 @@
        "professor_desconcentrar",
        3
       ]
-     ]
+     ],
+     "I_Desencantar.png"
     ],
     [
      "professor_cancelar_magia",
      "Cancelar Magia",
      5,
-     []
+     [],
+     "I_Cancelar Magia.png"
     ],
     [
      "professor_coluna_pedra",
@@ -659,7 +723,8 @@
        "mago_petrificar",
        1
       ]
-     ]
+     ],
+     "I_Coluna de Pedra.png"
     ],
     [
      "professor_furia_terra",
@@ -670,7 +735,8 @@
        "professor_coluna_pedra",
        3
       ]
-     ]
+     ],
+     "I_Fúria da Terra.png"
     ],
     [
      "professor_exalar_alma",
@@ -685,7 +751,8 @@
        "professor_desconcentrar",
        2
       ]
-     ]
+     ],
+     "I_Exalar Alma.png"
     ],
     [
      "professor_indulgir",
@@ -696,7 +763,8 @@
        "professor_exalar_alma",
        1
       ]
-     ]
+     ],
+     "I_Indulgir.png"
     ]
    ]
   },
@@ -712,7 +780,8 @@
        "novico_flagelo_mal",
        5
       ]
-     ]
+     ],
+     "I_Punhos de Ferro.png"
     ],
     [
      "mestre_invocar_esferas",
@@ -723,7 +792,8 @@
        "mestre_punhos_ferro",
        2
       ]
-     ]
+     ],
+     "I_Invocar Esferas Espirituais.png"
     ],
     [
      "mestre_absorver_esferas",
@@ -734,7 +804,8 @@
        "mestre_invocar_esferas",
        5
       ]
-     ]
+     ],
+     "I_Absorção Espiritual.png"
     ],
     [
      "mestre_disparo_esferas",
@@ -745,7 +816,8 @@
        "mestre_invocar_esferas",
        5
       ]
-     ]
+     ],
+     "I_Disparo de Esferas Espirituais.png"
     ],
     [
      "mestre_furia",
@@ -756,7 +828,8 @@
        "mestre_absorver_esferas",
        1
       ]
-     ]
+     ],
+     "I_Fúria.png"
     ],
     [
      "mestre_punho_supremo",
@@ -771,7 +844,8 @@
        "mestre_furia",
        3
       ]
-     ]
+     ],
+     "I_Punho Supremo de Asura.png"
     ],
     [
      "mestre_combo_triplo",
@@ -782,7 +856,8 @@
        "mestre_punhos_ferro",
        5
       ]
-     ]
+     ],
+     "I_Combo Triplo.png"
     ],
     [
      "mestre_combo_quadruplo",
@@ -793,7 +868,8 @@
        "mestre_combo_triplo",
        5
       ]
-     ]
+     ],
+     "I_Combo Quádruplo.png"
     ],
     [
      "mestre_ultimo_dragao",
@@ -804,7 +880,8 @@
        "mestre_combo_quadruplo",
        3
       ]
-     ]
+     ],
+     "I_Último Dragão.png"
     ],
     [
      "mestre_corpo_fechado",
@@ -815,13 +892,15 @@
        "mestre_ultimo_dragao",
        3
       ]
-     ]
+     ],
+     "I_Corpo Fechado.png"
     ],
     [
      "mestre_cadencia_espiritual",
      "Cadência Espiritual",
      5,
-     []
+     [],
+     "I_Cadência Espiritual.png"
     ],
     [
      "mestre_salto_relampago",
@@ -840,7 +919,8 @@
        "mestre_punho_supremo",
        3
       ]
-     ]
+     ],
+     "I_Salto Relâmpago.png"
     ],
     [
      "mestre_impacto_psiquico",
@@ -851,7 +931,8 @@
        "mestre_invocar_esferas",
        1
       ]
-     ]
+     ],
+     "I_Impacto Psíquico.png"
     ],
     [
      "mestre_zen",
@@ -862,7 +943,8 @@
        "mestre_furia",
        5
       ]
-     ]
+     ],
+     "I_Zen.png"
     ],
     [
      "mestre_golpe_palma_furia",
@@ -877,7 +959,8 @@
        "mestre_punhos_ferro",
        7
       ]
-     ]
+     ],
+     "I_Golpe da Palma em Fúria.png"
     ],
     [
      "mestre_punho_tigre",
@@ -888,7 +971,8 @@
        "mestre_combo_quadruplo",
        3
       ]
-     ]
+     ],
+     "I_Punho do Tigre.png"
     ],
     [
      "mestre_combo_esmagador",
@@ -899,7 +983,8 @@
        "mestre_punho_tigre",
        3
       ]
-     ]
+     ],
+     "I_Combo Esmagador.png"
     ]
    ]
   },
@@ -910,7 +995,8 @@
      "arcano_radius",
      "Radius",
      3,
-     []
+     [],
+     "I_Radius.png"
     ],
     [
      "arcano_drenar_vida",
@@ -921,7 +1007,8 @@
        "arcano_radius",
        1
       ]
-     ]
+     ],
+     "I_Drenar Vida.png"
     ],
     [
      "arcano_impacto_espiritual",
@@ -932,7 +1019,8 @@
        "arcano_drenar_vida",
        1
       ]
-     ]
+     ],
+     "I_Impacto Espiritual.png"
     ],
     [
      "arcano_exilio",
@@ -943,7 +1031,8 @@
        "arcano_impacto_espiritual",
        3
       ]
-     ]
+     ],
+     "I_Exílio.png"
     ],
     [
      "arcano_stasis",
@@ -954,7 +1043,8 @@
        "arcano_drenar_vida",
        1
       ]
-     ]
+     ],
+     "I_Stasis.png"
     ],
     [
      "arcano_telecinesia",
@@ -965,13 +1055,15 @@
        "arcano_impacto_espiritual",
        3
       ]
-     ]
+     ],
+     "I_Telecinesia.png"
     ],
     [
      "arcano_invocar_esfera_fogo",
      "Invocar Esfera de Fogo",
      1,
-     []
+     [],
+     "I_Invocar Esfera de Fogo.png"
     ],
     [
      "arcano_meteoro_escarlate",
@@ -982,7 +1074,8 @@
        "arcano_invocar_esfera_fogo",
        1
       ]
-     ]
+     ],
+     "I_Meteoro Escarlate.png"
     ],
     [
      "arcano_chamas_hela",
@@ -993,7 +1086,8 @@
        "arcano_meteoro_escarlate",
        2
       ]
-     ]
+     ],
+     "I_Chamas de Hela.png"
     ],
     [
      "arcano_cometa",
@@ -1004,13 +1098,15 @@
        "arcano_chamas_hela",
        3
       ]
-     ]
+     ],
+     "I_Cometa.png"
     ],
     [
      "arcano_invocar_esfera_agua",
      "Invocar Esfera de Água",
      1,
-     []
+     [],
+     "I_Invocar Esfera de Água.png"
     ],
     [
      "arcano_zero_absoluto",
@@ -1021,7 +1117,8 @@
        "arcano_invocar_esfera_agua",
        1
       ]
-     ]
+     ],
+     "I_Zero Absoluto.png"
     ],
     [
      "arcano_esquife_gelo",
@@ -1032,13 +1129,15 @@
        "arcano_zero_absoluto",
        2
       ]
-     ]
+     ],
+     "I_Esquife de Gelo.png"
     ],
     [
      "arcano_invocar_esfera_vento",
      "Invocar Esfera de Vento",
      1,
-     []
+     [],
+     "I_Invocar Esfera de Vento.png"
     ],
     [
      "arcano_corrente_eletrica",
@@ -1049,13 +1148,15 @@
        "arcano_invocar_esfera_vento",
        1
       ]
-     ]
+     ],
+     "I_Corrente Elétrica.png"
     ],
     [
      "arcano_invocar_esfera_terra",
      "Invocar Esfera de Terra",
      1,
-     []
+     [],
+     "I_Invocar Esfera de Terra.png"
     ],
     [
      "arcano_furia_medusa",
@@ -1066,7 +1167,8 @@
        "arcano_invocar_esfera_terra",
        1
       ]
-     ]
+     ],
+     "I_Fúria da Medusa.png"
     ],
     [
      "arcano_abalo_sismico",
@@ -1077,7 +1179,8 @@
        "arcano_furia_medusa",
        2
       ]
-     ]
+     ],
+     "I_Abalo Sísmico.png"
     ],
     [
      "arcano_tetra_vortex",
@@ -1100,7 +1203,8 @@
        "arcano_abalo_sismico",
        5
       ]
-     ]
+     ],
+     "I_Tetra Vortex.png"
     ],
     [
      "arcano_maestria_arcana",
@@ -1115,7 +1219,8 @@
        "arcano_exilio",
        1
       ]
-     ]
+     ],
+     "I_Maestria Arcana.png"
     ]
    ]
   },
@@ -1131,7 +1236,8 @@
        "professor_desencantar",
        2
       ]
-     ]
+     ],
+     "I_Onda Psíquica.png"
     ],
     [
      "feiticeiro_po_diamante",
@@ -1142,7 +1248,8 @@
        "professor_diluvio",
        3
       ]
-     ]
+     ],
+     "I_Pó de Diamante.png"
     ],
     [
      "feiticeiro_castigo_nerthus",
@@ -1153,7 +1260,8 @@
        "professor_coluna_pedra",
        5
       ]
-     ]
+     ],
+     "I_Castigo de Nerthus.png"
     ],
     [
      "feiticeiro_lancas_aesir",
@@ -1168,7 +1276,8 @@
        "professor_furacao",
        4
       ]
-     ]
+     ],
+     "I_Lanças dos Aesir.png"
     ],
     [
      "feiticeiro_encanto_orion",
@@ -1191,7 +1300,8 @@
        "professor_encantar_terremoto",
        1
       ]
-     ]
+     ],
+     "I_Encanto de Órion.png"
     ],
     [
      "feiticeiro_punho_arcano",
@@ -1202,7 +1312,8 @@
        "professor_desejo_arcano",
        4
       ]
-     ]
+     ],
+     "I_Punho Arcano.png"
     ],
     [
      "feiticeiro_passos_salamandra",
@@ -1213,7 +1324,8 @@
        "professor_vulcao",
        1
       ]
-     ]
+     ],
+     "I_Passos de Salamandra.png"
     ],
     [
      "feiticeiro_passos_silfide",
@@ -1224,7 +1336,8 @@
        "professor_furacao",
        1
       ]
-     ]
+     ],
+     "I_Passos de Sílfide.png"
     ],
     [
      "feiticeiro_aquecer_terreno",
@@ -1235,7 +1348,8 @@
        "feiticeiro_passos_salamandra",
        1
       ]
-     ]
+     ],
+     "I_Aquecer Terreno.png"
     ],
     [
      "feiticeiro_maldicao_jormungand",
@@ -1246,7 +1360,8 @@
        "professor_furia_terra",
        5
       ]
-     ]
+     ],
+     "I_Maldição de Jormungand.png"
     ],
     [
      "feiticeiro_implosao_toxica",
@@ -1257,7 +1372,8 @@
        "feiticeiro_maldicao_jormungand",
        2
       ]
-     ]
+     ],
+     "I_Implosão Tóxica.png"
     ],
     [
      "feiticeiro_tornado",
@@ -1268,13 +1384,15 @@
        "professor_proteger_terreno",
        2
       ]
-     ]
+     ],
+     "I_Tornado.png"
     ],
     [
      "feiticeiro_analise_elemental",
      "Análise Elemental",
      2,
-     []
+     [],
+     "I_Análise Elemental.png"
     ],
     [
      "feiticeiro_dominio_elemental",
@@ -1285,7 +1403,8 @@
        "feiticeiro_analise_elemental",
        1
       ]
-     ]
+     ],
+     "I_Domínio Elemental.png"
     ],
     [
      "feiticeiro_invocar_agni",
@@ -1300,7 +1419,8 @@
        "feiticeiro_dominio_elemental",
        1
       ]
-     ]
+     ],
+     "I_Invocar Agni.png"
     ],
     [
      "feiticeiro_invocar_varuna",
@@ -1315,7 +1435,8 @@
        "feiticeiro_dominio_elemental",
        1
       ]
-     ]
+     ],
+     "I_Invocar Varuna.png"
     ],
     [
      "feiticeiro_invocar_vayu",
@@ -1330,7 +1451,8 @@
        "feiticeiro_dominio_elemental",
        1
       ]
-     ]
+     ],
+     "I_Invocar Vayu.png"
     ],
     [
      "feiticeiro_invocar_chandra",
@@ -1345,7 +1467,8 @@
        "feiticeiro_dominio_elemental",
        1
       ]
-     ]
+     ],
+     "I_Invocar Chandra.png"
     ],
     [
      "feiticeiro_escudo_elemental",
@@ -1356,7 +1479,8 @@
        "feiticeiro_aquecer_terreno",
        1
       ]
-     ]
+     ],
+     "I_Escudo Elemental.png"
     ]
    ]
   },
@@ -1367,7 +1491,8 @@
      "arcebispo_judex",
      "Judex",
      10,
-     []
+     [],
+     "I_Judex.png"
     ],
     [
      "arcebispo_adoramus",
@@ -1378,7 +1503,8 @@
        "arcebispo_judex",
        5
       ]
-     ]
+     ],
+     "I_Adoramus.png"
     ],
     [
      "arcebispo_convenio",
@@ -1389,7 +1515,8 @@
        "novico_curar",
        1
       ]
-     ]
+     ],
+     "I_Convenio.png"
     ],
     [
      "arcebispo_renovatio",
@@ -1400,7 +1527,8 @@
        "arcebispo_convenio",
        3
       ]
-     ]
+     ],
+     "I_Renovatio.png"
     ],
     [
      "arcebispo_curatio",
@@ -1411,7 +1539,8 @@
        "arcebispo_renovatio",
        1
       ]
-     ]
+     ],
+     "I_Curatio.png"
     ],
     [
      "arcebispo_offertorium",
@@ -1422,19 +1551,22 @@
        "arcebispo_curatio",
        2
       ]
-     ]
+     ],
+     "I_Offertorium.png"
     ],
     [
      "arcebispo_clementia",
      "Clementia",
      3,
-     []
+     [],
+     "I_Clementia.png"
     ],
     [
      "arcebispo_canto_candidus",
      "Canto Candidus",
      3,
-     []
+     [],
+     "I_Canto Candidus.png"
     ],
     [
      "arcebispo_praefatio",
@@ -1445,7 +1577,8 @@
        "sumo_kyrie_eleison",
        1
       ]
-     ]
+     ],
+     "I_Praefatio.png"
     ],
     [
      "arcebispo_criar_ancilla",
@@ -1456,7 +1589,8 @@
        "arcebispo_clementia",
        3
       ]
-     ]
+     ],
+     "I_Criar Ancilla.png"
     ],
     [
      "arcebispo_epiclesis",
@@ -1471,7 +1605,8 @@
        "arcebispo_curatio",
        1
       ]
-     ]
+     ],
+     "I_Epiclesis.png"
     ],
     [
      "arcebispo_expiatio",
@@ -1482,7 +1617,8 @@
        "arcebispo_criar_ancilla",
        1
       ]
-     ]
+     ],
+     "I_Expiatio.png"
     ],
     [
      "arcebispo_sacramentum",
@@ -1497,7 +1633,8 @@
        "arcebispo_expiatio",
        1
       ]
-     ]
+     ],
+     "I_Sacramentum.png"
     ],
     [
      "arcebispo_lauda_agnus",
@@ -1508,7 +1645,8 @@
        "sumo_graca_divina",
        1
       ]
-     ]
+     ],
+     "I_Lauda Agnus.png"
     ],
     [
      "arcebispo_lauda_ramus",
@@ -1519,7 +1657,8 @@
        "sumo_graca_divina",
        1
       ]
-     ]
+     ],
+     "I_Lauda Ramus.png"
     ],
     [
      "arcebispo_genese",
@@ -1530,7 +1669,8 @@
        "arcebispo_lauda_ramus",
        2
       ]
-     ]
+     ],
+     "I_Gênese.png"
     ],
     [
      "arcebispo_silentium",
@@ -1541,13 +1681,15 @@
        "arcebispo_genese",
        1
       ]
-     ]
+     ],
+     "I_Silentium.png"
     ],
     [
      "arcebispo_sopro_divino",
      "Sopro Divino",
      10,
-     []
+     [],
+     "I_Sopro Divino.png"
     ],
     [
      "arcebispo_oratio",
@@ -1558,7 +1700,8 @@
        "arcebispo_adoramus",
        1
       ]
-     ]
+     ],
+     "I_Oratio.png"
     ]
    ]
   },
@@ -1574,7 +1717,8 @@
        "mestre_combo_triplo",
        5
       ]
-     ]
+     ],
+     "I_Punho do Dragão.png"
     ],
     [
      "shura_cotovela_ascendente",
@@ -1585,7 +1729,8 @@
        "shura_punho_dragao",
        3
       ]
-     ]
+     ],
+     "I_Cotovelada Ascendente.png"
     ],
     [
      "shura_garra_tigre",
@@ -1596,7 +1741,8 @@
        "shura_cotovela_ascendente",
        3
       ]
-     ]
+     ],
+     "I_Garra de Tigre.png"
     ],
     [
      "shura_soco_furacao",
@@ -1607,7 +1753,8 @@
        "shura_punho_dragao",
        3
       ]
-     ]
+     ],
+     "I_Soco Furacão.png"
     ],
     [
      "shura_combo_rapido",
@@ -1630,7 +1777,8 @@
        "shura_soco_furacao",
        1
       ]
-     ]
+     ],
+     "I_Combo Rápido.png"
     ],
     [
      "shura_impacto_sismico",
@@ -1641,7 +1789,8 @@
        "shura_punho_dragao",
        3
       ]
-     ]
+     ],
+     "I_Impacto Sísmico.png"
     ],
     [
      "shura_explosao_espiritual",
@@ -1652,13 +1801,15 @@
        "shura_impacto_sismico",
        2
       ]
-     ]
+     ],
+     "I_Explosão Espiritual.png"
     ],
     [
      "shura_chakra_energia",
      "Chakra da Energia",
      5,
-     []
+     [],
+     "I_Chakra da Energia.png"
     ],
     [
      "shura_dragao_ascendente",
@@ -1673,7 +1824,8 @@
        "shura_chakra_energia",
        3
       ]
-     ]
+     ],
+     "I_Dragão Ascendente.png"
     ],
     [
      "shura_portoes_inferno",
@@ -1688,7 +1840,8 @@
        "shura_garra_tigre",
        5
       ]
-     ]
+     ],
+     "I_Portões do Inferno.png"
     ],
     [
      "shura_tempestade_espiritual",
@@ -1699,13 +1852,15 @@
        "mestre_disparo_esferas",
        3
       ]
-     ]
+     ],
+     "I_Tempestade Espiritual.png"
     ],
     [
      "shura_chute_rasteiro",
      "Chute Rasteiro",
      1,
-     []
+     [],
+     "I_Chute Rasteiro.png"
     ],
     [
      "shura_salto_relampago",
@@ -1716,31 +1871,36 @@
        "shura_chute_rasteiro",
        1
       ]
-     ]
+     ],
+     "I_Salto Relâmpago.png"
     ],
     [
      "shura_campo_amaldicoado",
      "Campo Amaldiçoado",
      5,
-     []
+     [],
+     "I_Campo Amaldiçoado.png"
     ],
     [
      "shura_ruina",
      "Ruína",
      5,
-     []
+     [],
+     "I_Ruína.png"
     ],
     [
      "shura_chakra_cura",
      "Chakra da Cura",
      5,
-     []
+     [],
+     "I_Chakra da Cura.png"
     ],
     [
      "shura_chakra_vigor",
      "Chakra do Vigor",
      5,
-     []
+     [],
+     "I_Chakra do Vigor.png"
     ],
     [
      "shura_rugido_leao",
@@ -1751,7 +1911,8 @@
        "shura_explosao_espiritual",
        1
       ]
-     ]
+     ],
+     "I_Rugido do Leão.png"
     ]
    ]
   },
@@ -1762,7 +1923,8 @@
      "magus_pericia_cajado_duas_maos",
      "Perícia com Cajado de Duas Mãos",
      10,
-     []
+     [],
+     "I_Perícia com Cajado de Duas Mãos.png"
     ],
     [
      "magus_espiritos_ancestrais",
@@ -1777,7 +1939,8 @@
        "magus_pericia_cajado_duas_maos",
        3
       ]
-     ]
+     ],
+     "I_Espíritos Ancestrais.png"
     ],
     [
      "magus_portal_submundo",
@@ -1792,7 +1955,8 @@
        "magus_espiritos_ancestrais",
        3
       ]
-     ]
+     ],
+     "I_Portal do Submundo.png"
     ],
     [
      "magus_projecao_maldita",
@@ -1803,7 +1967,8 @@
        "magus_portal_submundo",
        3
       ]
-     ]
+     ],
+     "I_Projeção Maldita.png"
     ],
     [
      "magus_colisao_astral",
@@ -1822,7 +1987,8 @@
        "magus_projecao_maldita",
        3
       ]
-     ]
+     ],
+     "I_Colisão Astral.png"
     ],
     [
      "magus_potencializar_magia",
@@ -1837,7 +2003,8 @@
        "magus_pericia_cajado_duas_maos",
        3
       ]
-     ]
+     ],
+     "I_Potencializar Magia.png"
     ],
     [
      "magus_vereda_floral",
@@ -1848,7 +2015,8 @@
        "arcano_meteoro_escarlate",
        3
       ]
-     ]
+     ],
+     "I_Vereda Floral Incandescente.png"
     ],
     [
      "magus_flecha_escarlate",
@@ -1859,7 +2027,8 @@
        "magus_vereda_floral",
        1
       ]
-     ]
+     ],
+     "I_Flecha Escarlate.png"
     ],
     [
      "magus_florescer",
@@ -1870,7 +2039,8 @@
        "magus_vereda_floral",
        3
       ]
-     ]
+     ],
+     "I_Florescer.png"
     ],
     [
      "magus_cascata_cristal",
@@ -1881,7 +2051,8 @@
        "arcano_zero_absoluto",
        3
       ]
-     ]
+     ],
+     "I_Cascata de Cristal.png"
     ],
     [
      "magus_gelo_cortante",
@@ -1892,7 +2063,8 @@
        "magus_cascata_cristal",
        1
       ]
-     ]
+     ],
+     "I_Gelo Cortante.png"
     ],
     [
      "magus_cacos_gelo",
@@ -1903,7 +2075,8 @@
        "magus_cascata_cristal",
        3
       ]
-     ]
+     ],
+     "I_Cacos de Gelo.png"
     ],
     [
      "magus_ciclone",
@@ -1914,7 +2087,8 @@
        "arcano_corrente_eletrica",
        3
       ]
-     ]
+     ],
+     "I_Ciclone.png"
     ],
     [
      "magus_lufada_vento",
@@ -1925,7 +2099,8 @@
        "magus_ciclone",
        1
       ]
-     ]
+     ],
+     "I_Lufada de Vento.png"
     ],
     [
      "magus_tufao_destrutivo",
@@ -1936,7 +2111,8 @@
        "magus_ciclone",
        3
       ]
-     ]
+     ],
+     "I_Tufão Destrutivo.png"
     ],
     [
      "magus_stratum_tremor",
@@ -1947,7 +2123,8 @@
        "arcano_furia_medusa",
        3
       ]
-     ]
+     ],
+     "I_Stratum Tremor.png"
     ],
     [
      "magus_deslize_pedras",
@@ -1958,7 +2135,8 @@
        "magus_stratum_tremor",
        1
       ]
-     ]
+     ],
+     "I_Deslize de Pedras.png"
     ],
     [
      "magus_pilares_pedra",
@@ -1969,7 +2147,8 @@
        "magus_stratum_tremor",
        3
       ]
-     ]
+     ],
+     "I_Pilares de Pedra.png"
     ]
    ]
   },
@@ -1980,7 +2159,8 @@
      "elementalista_estudo_elemental",
      "Estudo Elemental",
      10,
-     []
+     [],
+     "I_Estudo Elemental.png"
     ],
     [
      "elementalista_maestria_elemental",
@@ -1991,7 +2171,8 @@
        "feiticeiro_analise_elemental",
        1
       ]
-     ]
+     ],
+     "I_Maestria Elemental.png"
     ],
     [
      "elementalista_tormenta",
@@ -2002,7 +2183,8 @@
        "elementalista_estudo_elemental",
        2
       ]
-     ]
+     ],
+     "I_Tormenta.png"
     ],
     [
      "elementalista_conflagracao",
@@ -2013,7 +2195,8 @@
        "elementalista_estudo_elemental",
        2
       ]
-     ]
+     ],
+     "I_Conflagração.png"
     ],
     [
      "elementalista_tremor_terra",
@@ -2024,7 +2207,8 @@
        "elementalista_estudo_elemental",
        2
       ]
-     ]
+     ],
+     "I_Tremor de Terra.png"
     ],
     [
      "elementalista_poco_venenoso",
@@ -2035,13 +2219,15 @@
        "elementalista_estudo_elemental",
        2
       ]
-     ]
+     ],
+     "I_Poço Venenoso.png"
     ],
     [
      "elementalista_enfeiticar",
      "Enfeitiçar",
      5,
-     []
+     [],
+     "I_Enfeitiçar.png"
     ],
     [
      "elementalista_veu_elemental",
@@ -2052,7 +2238,8 @@
        "elementalista_maestria_elemental",
        1
       ]
-     ]
+     ],
+     "I_Véu Elemental.png"
     ],
     [
      "elementalista_invocar_ardor",
@@ -2071,7 +2258,8 @@
        "elementalista_conflagracao",
        1
       ]
-     ]
+     ],
+     "I_Invocar Ardor.png"
     ],
     [
      "elementalista_invocar_diluvium",
@@ -2090,7 +2278,8 @@
        "elementalista_tormenta",
        1
       ]
-     ]
+     ],
+     "I_Invocar Diluvium.png"
     ],
     [
      "elementalista_invocar_procella",
@@ -2105,7 +2294,8 @@
        "elementalista_maestria_elemental",
        1
       ]
-     ]
+     ],
+     "I_Invocar Procella.png"
     ],
     [
      "elementalista_invocar_terremotus",
@@ -2124,7 +2314,8 @@
        "elementalista_tremor_terra",
        1
       ]
-     ]
+     ],
+     "I_Invocar Terremotus.png"
     ],
     [
      "elementalista_invocar_serpens",
@@ -2155,7 +2346,8 @@
        "elementalista_poco_venenoso",
        1
       ]
-     ]
+     ],
+     "I_Invocar Serpens.png"
     ],
     [
      "elementalista_execucao_aurora",
@@ -2186,19 +2378,22 @@
        "elementalista_maestria_elemental",
        5
       ]
-     ]
+     ],
+     "I_Execução Aurora.png"
     ],
     [
      "elementalista_canalizar_energia",
      "Canalizar Energia",
      5,
-     []
+     [],
+     "I_Canalizar Energia.png"
     ],
     [
      "elementalista_exaurir",
      "Exaurir",
      5,
-     []
+     [],
+     "I_Exaurir.png"
     ]
    ]
   },
@@ -2218,7 +2413,8 @@
        "arcebispo_curatio",
        3
       ]
-     ]
+     ],
+     "I_Prece Divina.png"
     ],
     [
      "cardeal_mediale_votum",
@@ -2229,7 +2425,8 @@
        "cardeal_prece_divina",
        3
       ]
-     ]
+     ],
+     "I_Mediale Votum.png"
     ],
     [
      "cardeal_reparatio",
@@ -2240,7 +2437,8 @@
        "cardeal_mediale_votum",
        3
       ]
-     ]
+     ],
+     "I_Reparatio.png"
     ],
     [
      "cardeal_argutus_vita",
@@ -2255,7 +2453,8 @@
        "cardeal_reparatio",
        3
       ]
-     ]
+     ],
+     "I_Argutus Vita.png"
     ],
     [
      "cardeal_argutus_telum",
@@ -2270,7 +2469,8 @@
        "cardeal_reparatio",
        3
       ]
-     ]
+     ],
+     "I_Argutus Telum.png"
     ],
     [
      "cardeal_presens_acies",
@@ -2285,7 +2485,8 @@
        "cardeal_reparatio",
        3
       ]
-     ]
+     ],
+     "I_Presens Acies.png"
     ],
     [
      "cardeal_competentia",
@@ -2304,7 +2505,8 @@
        "cardeal_argutus_vita",
        2
       ]
-     ]
+     ],
+     "I_Competentia.png"
     ],
     [
      "cardeal_religio",
@@ -2319,7 +2521,8 @@
        "cardeal_prece_divina",
        2
       ]
-     ]
+     ],
+     "I_Religio.png"
     ],
     [
      "cardeal_benedictum",
@@ -2334,13 +2537,15 @@
        "cardeal_prece_divina",
        2
       ]
-     ]
+     ],
+     "I_Benedictum.png"
     ],
     [
      "cardeal_maestria_liturgica",
      "Maestria Litúrgica",
      10,
-     []
+     [],
+     "I_Maestria Litúrgica.png"
     ],
     [
      "cardeal_petitio",
@@ -2355,7 +2560,8 @@
        "cardeal_maestria_liturgica",
        5
       ]
-     ]
+     ],
+     "I_Petitio.png"
     ],
     [
      "cardeal_effligo",
@@ -2370,13 +2576,15 @@
        "cardeal_petitio",
        10
       ]
-     ]
+     ],
+     "I_Effligo.png"
     ],
     [
      "cardeal_fidus_animus",
      "Fidus Animus",
      10,
-     []
+     [],
+     "I_Fidus Animus.png"
     ],
     [
      "cardeal_flamen",
@@ -2391,7 +2599,8 @@
        "cardeal_fidus_animus",
        5
       ]
-     ]
+     ],
+     "I_Flamen.png"
     ],
     [
      "cardeal_arbitrium",
@@ -2406,7 +2615,8 @@
        "cardeal_flamen",
        3
       ]
-     ]
+     ],
+     "I_Arbitrium.png"
     ],
     [
      "cardeal_chuva_milagrosa",
@@ -2421,7 +2631,8 @@
        "cardeal_arbitrium",
        10
       ]
-     ]
+     ],
+     "I_Chuva Milagrosa.png"
     ]
    ]
   },
@@ -2432,7 +2643,8 @@
      "inquisidor_caminhos_fe",
      "Caminhos da Fé",
      10,
-     []
+     [],
+     "I_Caminhos da Fé.png"
     ],
     [
      "inquisidor_mantra_saude",
@@ -2443,7 +2655,8 @@
        "inquisidor_caminhos_fe",
        1
       ]
-     ]
+     ],
+     "I_Mantra da Saúde.png"
     ],
     [
      "inquisidor_mantra_forca",
@@ -2454,7 +2667,8 @@
        "inquisidor_caminhos_fe",
        1
       ]
-     ]
+     ],
+     "I_Mantra da Força.png"
     ],
     [
      "inquisidor_mantra_energia",
@@ -2465,7 +2679,8 @@
        "inquisidor_caminhos_fe",
        1
       ]
-     ]
+     ],
+     "I_Mantra da Energia.png"
     ],
     [
      "inquisidor_estigma",
@@ -2476,7 +2691,8 @@
        "inquisidor_caminhos_fe",
        2
       ]
-     ]
+     ],
+     "I_Estigma.png"
     ],
     [
      "inquisidor_aureola_poder",
@@ -2491,7 +2707,8 @@
        "inquisidor_estigma",
        1
       ]
-     ]
+     ],
+     "I_Auréola do Poder.png"
     ],
     [
      "inquisidor_golpe_pantocrator",
@@ -2502,7 +2719,8 @@
        "inquisidor_aureola_poder",
        1
       ]
-     ]
+     ],
+     "I_Golpe Pantocrator.png"
     ],
     [
      "inquisidor_veredicto",
@@ -2513,7 +2731,8 @@
        "inquisidor_aureola_poder",
        1
       ]
-     ]
+     ],
+     "I_Veredicto.png"
     ],
     [
      "inquisidor_toque_intercessor",
@@ -2524,7 +2743,8 @@
        "inquisidor_aureola_poder",
        1
       ]
-     ]
+     ],
+     "I_Toque Intercessor.png"
     ],
     [
      "inquisidor_aureola_juiz",
@@ -2535,7 +2755,8 @@
        "inquisidor_aureola_poder",
        1
       ]
-     ]
+     ],
+     "I_Auréola do Juiz.png"
     ],
     [
      "inquisidor_palma_fervorosa",
@@ -2546,7 +2767,8 @@
        "inquisidor_veredicto",
        1
       ]
-     ]
+     ],
+     "I_Palma Fervorosa.png"
     ],
     [
      "inquisidor_soco_guilhotina",
@@ -2557,7 +2779,8 @@
        "inquisidor_toque_intercessor",
        1
       ]
-     ]
+     ],
+     "I_Soco Guilhotina.png"
     ],
     [
      "inquisidor_aureola_chamas",
@@ -2568,7 +2791,8 @@
        "inquisidor_aureola_juiz",
        1
       ]
-     ]
+     ],
+     "I_Auréola das Chamas.png"
     ],
     [
      "inquisidor_oleum_sanctum",
@@ -2583,7 +2807,8 @@
        "inquisidor_caminhos_fe",
        3
       ]
-     ]
+     ],
+     "I_Oleum Sanctum.png"
     ],
     [
      "inquisidor_tecnica_mao_explosiva",
@@ -2594,7 +2819,8 @@
        "inquisidor_oleum_sanctum",
        1
       ]
-     ]
+     ],
+     "I_Técnica da Mão Explosiva.png"
     ],
     [
      "inquisidor_fogueira_espiritual",
@@ -2613,7 +2839,8 @@
        "inquisidor_caminhos_fe",
        5
       ]
-     ]
+     ],
+     "I_Fogueira Espiritual.png"
     ],
     [
      "inquisidor_punho_labareda",
@@ -2624,7 +2851,8 @@
        "inquisidor_fogueira_espiritual",
        7
       ]
-     ]
+     ],
+     "I_Punho Labareda.png"
     ]
    ]
   },
@@ -2635,19 +2863,22 @@
      "taekwon_corrida",
      "Corrida",
      10,
-     []
+     [],
+     "I_Corrida.png"
     ],
     [
      "taekwon_salto",
      "Salto",
      5,
-     []
+     [],
+     "I_Salto.png"
     ],
     [
      "taekwon_chute_tornado",
      "Chute do Tornado",
      7,
-     []
+     [],
+     "I_Chute do Tornado.png"
     ],
     [
      "taekwon_postura_tornado",
@@ -2658,13 +2889,15 @@
        "taekwon_chute_tornado",
        1
       ]
-     ]
+     ],
+     "I_Postura do Tornado.png"
     ],
     [
      "taekwon_rasteira",
      "Rasteira",
      7,
-     []
+     [],
+     "I_Rasteira.png"
     ],
     [
      "taekwon_postura_rasteira",
@@ -2675,19 +2908,22 @@
        "taekwon_rasteira",
        1
       ]
-     ]
+     ],
+     "I_Postura da Rasteira.png"
     ],
     [
      "taekwon_contrachute",
      "Contrachute",
      7,
-     []
+     [],
+     "I_Contrachute.png"
     ],
     [
      "taekwon_patada_voadora",
      "Patada Voadora",
      7,
-     []
+     [],
+     "I_Patada Voadora.png"
     ],
     [
      "taekwon_cambalhota",
@@ -2698,19 +2934,22 @@
        "taekwon_patada_voadora",
        1
       ]
-     ]
+     ],
+     "I_Cambalhota.png"
     ],
     [
      "taekwon_tregua",
      "Trégua Rápida",
      10,
-     []
+     [],
+     "I_Trégua Rápida.png"
     ],
     [
      "taekwon_kihop",
      "Kihop",
      5,
-     []
+     [],
+     "I_Kihop.png"
     ],
     [
      "taekwon_missao",
@@ -2721,13 +2960,15 @@
        "taekwon_kihop",
        5
       ]
-     ]
+     ],
+     "I_Missão Taekwon.png"
     ],
     [
      "taekwon_brisa_leve",
      "Brisa Leve",
      7,
-     []
+     [],
+     "I_Brisa Leve.png"
     ]
    ]
   },
@@ -2738,7 +2979,8 @@
      "espiritualista_kaahi",
      "Kaahi",
      7,
-     []
+     [],
+     "I_Kaahi.png"
     ],
     [
      "espiritualista_kaizel",
@@ -2749,13 +2991,15 @@
        "espiritualista_kaahi",
        5
       ]
-     ]
+     ],
+     "I_Kaizel.png"
     ],
     [
      "espiritualista_kaupe",
      "Kaupe",
      3,
-     []
+     [],
+     "I_Kaupe.png"
     ],
     [
      "espiritualista_kaite",
@@ -2766,25 +3010,29 @@
        "espiritualista_kaupe",
        3
       ]
-     ]
+     ],
+     "I_Kaite.png"
     ],
     [
      "espiritualista_kaina",
      "Kaina",
      7,
-     []
+     [],
+     "I_Kaina.png"
     ],
     [
      "espiritualista_estin",
      "Estin",
      7,
-     []
+     [],
+     "I_Estin.png"
     ],
     [
      "espiritualista_estun",
      "Estun",
      7,
-     []
+     [],
+     "I_Estun.png"
     ],
     [
      "espiritualista_esma",
@@ -2799,37 +3047,43 @@
        "espiritualista_estun",
        3
       ]
-     ]
+     ],
+     "I_Esma.png"
     ],
     [
      "espiritualista_eswoo",
      "Eswoo",
      7,
-     []
+     [],
+     "I_Eswoo.png"
     ],
     [
      "espiritualista_eske",
      "Eske",
      3,
-     []
+     [],
+     "I_Eske.png"
     ],
     [
      "espiritualista_espirito_monge",
      "Espírito do Monge",
      5,
-     []
+     [],
+     "I_Espírito do Monge.png"
     ],
     [
      "espiritualista_espirito_bruxo",
      "Espírito do Bruxo",
      5,
-     []
+     [],
+     "I_Espírito do Bruxo.png"
     ],
     [
      "espiritualista_espirito_super",
      "Espírito do Superaprendiz",
      5,
-     []
+     [],
+     "I_Espírito do Superaprendiz.png"
     ]
    ]
   },
@@ -2840,7 +3094,8 @@
      "ninja_pericia_shuriken",
      "Perícia com Shuriken",
      10,
-     []
+     [],
+     "I_Perícia com Shuriken.png"
     ],
     [
      "ninja_arremessar_shuriken",
@@ -2851,7 +3106,8 @@
        "ninja_pericia_shuriken",
        1
       ]
-     ]
+     ],
+     "I_Arremessar Shuriken.png"
     ],
     [
      "ninja_arremessar_kunai",
@@ -2862,7 +3118,8 @@
        "ninja_pericia_shuriken",
        5
       ]
-     ]
+     ],
+     "I_Arremessar Kunai.png"
     ],
     [
      "ninja_arremessar_huuma",
@@ -2877,7 +3134,8 @@
        "ninja_arremessar_kunai",
        5
       ]
-     ]
+     ],
+     "I_Arremessar Huuma.png"
     ],
     [
      "ninja_chuva_moedas",
@@ -2892,13 +3150,15 @@
        "ninja_arremessar_huuma",
        5
       ]
-     ]
+     ],
+     "I_Chuva de Moedas.png"
     ],
     [
      "ninja_virar_tatami",
      "Virar Tatami",
      5,
-     []
+     [],
+     "I_Virar Tatami.png"
     ],
     [
      "ninja_salto_sombras",
@@ -2909,7 +3169,8 @@
        "ninja_virar_tatami",
        1
       ]
-     ]
+     ],
+     "I_Salto das Sombras.png"
     ],
     [
      "ninja_troca_pele",
@@ -2920,7 +3181,8 @@
        "ninja_salto_sombras",
        5
       ]
-     ]
+     ],
+     "I_Troca de Pele.png"
     ],
     [
      "ninja_corte_nevoa",
@@ -2931,31 +3193,36 @@
        "ninja_salto_sombras",
        1
       ]
-     ]
+     ],
+     "I_Corte da Névoa.png"
     ],
     [
      "ninja_aura",
      "Aura Ninja",
      5,
-     []
+     [],
+     "I_Aura Ninja.png"
     ],
     [
      "ninja_petalas",
      "Pétalas Flamejantes",
      10,
-     []
+     [],
+     "I_Pétalas Flamejantes.png"
     ],
     [
      "ninja_lanca_congelante",
      "Lança Congelante",
      10,
-     []
+     [],
+     "I_Lança Congelante.png"
     ],
     [
      "ninja_lamina_vento",
      "Lâmina de Vento",
      10,
-     []
+     [],
+     "I_Lâmina de Vento.png"
     ],
     [
      "ninja_dragao_explosivo",
@@ -2966,7 +3233,8 @@
        "ninja_petalas",
        5
       ]
-     ]
+     ],
+     "I_Dragão Explosivo.png"
     ]
    ]
   },
@@ -2977,19 +3245,22 @@
      "kagerou_inspiracao",
      "Inspiração",
      5,
-     []
+     [],
+     "I_Inspiração.png"
     ],
     [
      "kagerou_purificacao",
      "Purificação da Alma",
      5,
-     []
+     [],
+     "I_Purificação da Alma.png"
     ],
     [
      "kagerou_impacto_cruzado",
      "Impacto Cruzado",
      10,
-     []
+     [],
+     "I_Impacto Cruzado.png"
     ],
     [
      "kagerou_kunai_explosiva",
@@ -3000,7 +3271,8 @@
        "ninja_arremessar_kunai",
        5
       ]
-     ]
+     ],
+     "I_Kunai Explosiva.png"
     ],
     [
      "kagerou_turbilhao_kunais",
@@ -3011,7 +3283,8 @@
        "kagerou_kunai_explosiva",
        3
       ]
-     ]
+     ],
+     "I_Turbilhão de Kunais.png"
     ],
     [
      "kagerou_turbilhao_petalas",
@@ -3022,7 +3295,8 @@
        "ninja_arremessar_huuma",
        5
       ]
-     ]
+     ],
+     "I_Turbilhão de Pétalas.png"
     ],
     [
      "kagerou_explosao_moedas",
@@ -3033,25 +3307,29 @@
        "ninja_chuva_moedas",
        10
       ]
-     ]
+     ],
+     "I_Explosão de Moedas.png"
     ],
     [
      "kagerou_amuleto_fogo",
      "Amuleto de Fogo",
      1,
-     []
+     [],
+     "I_Amuleto de Fogo.png"
     ],
     [
      "kagerou_amuleto_agua",
      "Amuleto de Água",
      1,
-     []
+     [],
+     "I_Amuleto de Água.png"
     ],
     [
      "kagerou_amuleto_vento",
      "Amuleto de Vento",
      1,
-     []
+     [],
+     "I_Amuleto de Vento.png"
     ],
     [
      "kagerou_arremessar_amuleto",
@@ -3070,31 +3348,36 @@
        "kagerou_amuleto_vento",
        1
       ]
-     ]
+     ],
+     "I_Arremessar Amuleto.png"
     ],
     [
      "kagerou_clone_sombras",
      "Clone das Sombras",
      5,
-     []
+     [],
+     "I_Clone das Sombras.png"
     ],
     [
      "kagerou_contrato_sombras",
      "Contrato das Sombras",
      5,
-     []
+     [],
+     "I_Contrato das Sombras.png"
     ],
     [
      "kagerou_vazio_sombras",
      "Vazio das Sombras",
      5,
-     []
+     [],
+     "I_Vazio das Sombras.png"
     ],
     [
      "kagerou_esmagamento_sombrio",
      "Esmagamento Sombrio",
      5,
-     []
+     [],
+     "I_Esmagamento Sombrio.png"
     ]
    ]
   },
@@ -3105,19 +3388,22 @@
      "oboro_inspiracao",
      "Inspiração",
      5,
-     []
+     [],
+     "I_Inspiração.png"
     ],
     [
      "oboro_purificacao",
      "Purificação da Alma",
      5,
-     []
+     [],
+     "I_Purificação da Alma.png"
     ],
     [
      "oboro_impacto_cruzado",
      "Impacto Cruzado",
      10,
-     []
+     [],
+     "I_Impacto Cruzado.png"
     ],
     [
      "oboro_kunai_explosiva",
@@ -3128,7 +3414,8 @@
        "ninja_arremessar_kunai",
        5
       ]
-     ]
+     ],
+     "I_Kunai Explosiva.png"
     ],
     [
      "oboro_turbilhao_kunais",
@@ -3139,7 +3426,8 @@
        "oboro_kunai_explosiva",
        3
       ]
-     ]
+     ],
+     "I_Turbilhão de Kunais.png"
     ],
     [
      "oboro_turbilhao_petalas",
@@ -3150,7 +3438,8 @@
        "ninja_arremessar_huuma",
        5
       ]
-     ]
+     ],
+     "I_Turbilhão de Pétalas.png"
     ],
     [
      "oboro_explosao_moedas",
@@ -3161,25 +3450,29 @@
        "ninja_chuva_moedas",
        10
       ]
-     ]
+     ],
+     "I_Explosão de Moedas.png"
     ],
     [
      "oboro_amuleto_fogo",
      "Amuleto de Fogo",
      1,
-     []
+     [],
+     "I_Amuleto de Fogo.png"
     ],
     [
      "oboro_amuleto_agua",
      "Amuleto de Água",
      1,
-     []
+     [],
+     "I_Amuleto de Água.png"
     ],
     [
      "oboro_amuleto_vento",
      "Amuleto de Vento",
      1,
-     []
+     [],
+     "I_Amuleto de Vento.png"
     ],
     [
      "oboro_arremessar_amuleto",
@@ -3198,31 +3491,36 @@
        "oboro_amuleto_vento",
        1
       ]
-     ]
+     ],
+     "I_Arremessar Amuleto.png"
     ],
     [
      "oboro_clone_sombras",
      "Clone das Sombras",
      5,
-     []
+     [],
+     "I_Clone das Sombras.png"
     ],
     [
      "oboro_distorcao_crescente",
      "Distorção Crescente",
      5,
-     []
+     [],
+     "I_Distorção Crescente.png"
     ],
     [
      "oboro_luar_sinistro",
      "Luar Sinistro",
      5,
-     []
+     [],
+     "I_Luar Sinistro.png"
     ],
     [
      "oboro_ilusao_luar",
      "Ilusão do Luar",
      5,
-     []
+     [],
+     "I_Ilusão do Luar.png"
     ]
    ]
   },
@@ -3233,85 +3531,99 @@
      "shinkiro_miragem",
      "Miragem",
      1,
-     []
+     [],
+     "I_Miragem.png"
     ],
     [
      "shinkiro_infiltrar",
      "Infiltrar",
      5,
-     []
+     [],
+     "I_Infiltrar.png"
     ],
     [
      "shinkiro_lamina_trevas",
      "Lâmina das Trevas",
      10,
-     []
+     [],
+     "I_Lâmina das Trevas.png"
     ],
     [
      "shinkiro_danca_trevas",
      "Dança das Trevas",
      5,
-     []
+     [],
+     "I_Dança das Trevas.png"
     ],
     [
      "shinkiro_centelha_trevas",
      "Centelha das Trevas",
      5,
-     []
+     [],
+     "I_Centelha das Trevas.png"
     ],
     [
      "shinkiro_kunai_distorcida",
      "Kunai Distorcida",
      10,
-     []
+     [],
+     "I_Kunai Distorcida.png"
     ],
     [
      "shinkiro_kunai_rotatoria",
      "Kunai Rotatória",
      5,
-     []
+     [],
+     "I_Kunai Rotatória.png"
     ],
     [
      "shinkiro_kunai_refratada",
      "Kunai Refratada",
      5,
-     []
+     [],
+     "I_Kunai Refratada.png"
     ],
     [
      "shinkiro_huuma_aderente",
      "Huuma Aderente",
      5,
-     []
+     [],
+     "I_Huuma Aderente.png"
     ],
     [
      "shinkiro_huuma_andarilho",
      "Huuma Andarilho",
      5,
-     []
+     [],
+     "I_Huuma Andarilho.png"
     ],
     [
      "shinkiro_mahou_chama",
      "Mahou da Chama Vermelha",
      10,
-     []
+     [],
+     "I_Mahou da Chama Vermelha.png"
     ],
     [
      "shinkiro_mahou_nevoa",
      "Mahou da Névoa Fria",
      10,
-     []
+     [],
+     "I_Mahou da Névoa Fria.png"
     ],
     [
      "shinkiro_mahou_trovoada",
      "Mahou da Trovoada",
      10,
-     []
+     [],
+     "I_Mahou da Trovoada.png"
     ],
     [
      "shinkiro_mahou_dragao",
      "Mahou do Dragão Áureo",
      10,
-     []
+     [],
+     "I_Mahou do Dragão Áureo.png"
     ]
    ]
   },
@@ -3322,85 +3634,99 @@
      "shiranui_miragem",
      "Miragem",
      1,
-     []
+     [],
+     "I_Miragem.png"
     ],
     [
      "shiranui_infiltrar",
      "Infiltrar",
      5,
-     []
+     [],
+     "I_Infiltrar.png"
     ],
     [
      "shiranui_lamina_trevas",
      "Lâmina das Trevas",
      10,
-     []
+     [],
+     "I_Lâmina das Trevas.png"
     ],
     [
      "shiranui_danca_trevas",
      "Dança das Trevas",
      5,
-     []
+     [],
+     "I_Dança das Trevas.png"
     ],
     [
      "shiranui_centelha_trevas",
      "Centelha das Trevas",
      5,
-     []
+     [],
+     "I_Centelha das Trevas.png"
     ],
     [
      "shiranui_kunai_distorcida",
      "Kunai Distorcida",
      10,
-     []
+     [],
+     "I_Kunai Distorcida.png"
     ],
     [
      "shiranui_kunai_rotatoria",
      "Kunai Rotatória",
      5,
-     []
+     [],
+     "I_Kunai Rotatória.png"
     ],
     [
      "shiranui_kunai_refratada",
      "Kunai Refratada",
      5,
-     []
+     [],
+     "I_Kunai Refratada.png"
     ],
     [
      "shiranui_huuma_aderente",
      "Huuma Aderente",
      5,
-     []
+     [],
+     "I_Huuma Aderente.png"
     ],
     [
      "shiranui_huuma_andarilho",
      "Huuma Andarilho",
      5,
-     []
+     [],
+     "I_Huuma Andarilho.png"
     ],
     [
      "shiranui_mahou_chama",
      "Mahou da Chama Vermelha",
      10,
-     []
+     [],
+     "I_Mahou da Chama Vermelha.png"
     ],
     [
      "shiranui_mahou_nevoa",
      "Mahou da Névoa Fria",
      10,
-     []
+     [],
+     "I_Mahou da Névoa Fria.png"
     ],
     [
      "shiranui_mahou_trovoada",
      "Mahou da Trovoada",
      10,
-     []
+     [],
+     "I_Mahou da Trovoada.png"
     ],
     [
      "shiranui_mahou_dragao",
      "Mahou do Dragão Áureo",
      10,
-     []
+     [],
+     "I_Mahou do Dragão Áureo.png"
     ]
    ]
   },
@@ -3411,7 +3737,8 @@
      "justiceiro_cara_coroa",
      "Cara ou Coroa",
      5,
-     []
+     [],
+     "I_Cara ou Coroa.png"
     ],
     [
      "justiceiro_atirar_moedas",
@@ -3422,7 +3749,8 @@
        "justiceiro_cara_coroa",
        1
       ]
-     ]
+     ],
+     "I_Atirar Moedas.png"
     ],
     [
      "justiceiro_ataque_triplo",
@@ -3433,7 +3761,8 @@
        "justiceiro_cara_coroa",
        1
       ]
-     ]
+     ],
+     "I_Ataque Triplo.png"
     ],
     [
      "justiceiro_ataque_certeiro",
@@ -3444,7 +3773,8 @@
        "justiceiro_cara_coroa",
        5
       ]
-     ]
+     ],
+     "I_Ataque Certeiro.png"
     ],
     [
      "justiceiro_aumentar_precisao",
@@ -3455,7 +3785,8 @@
        "justiceiro_cara_coroa",
        2
       ]
-     ]
+     ],
+     "I_Aumentar Precisão.png"
     ],
     [
      "justiceiro_resistencia_final",
@@ -3466,7 +3797,8 @@
        "justiceiro_cara_coroa",
        4
       ]
-     ]
+     ],
+     "I_Resistência Final.png"
     ],
     [
      "justiceiro_panico",
@@ -3477,7 +3809,8 @@
        "justiceiro_cara_coroa",
        4
       ]
-     ]
+     ],
+     "I_Pânico do Justiceiro.png"
     ],
     [
      "justiceiro_bala_magica",
@@ -3488,19 +3821,22 @@
        "justiceiro_cara_coroa",
        1
       ]
-     ]
+     ],
+     "I_Bala Mágica.png"
     ],
     [
      "justiceiro_ataque_concentrado",
      "Ataque Concentrado",
      10,
-     []
+     [],
+     "I_Ataque Concentrado.png"
     ],
     [
      "justiceiro_olhos_serpente",
      "Olhos de Serpente",
      10,
-     []
+     [],
+     "I_Olhos de Serpente.png"
     ],
     [
      "justiceiro_desperado",
@@ -3511,7 +3847,8 @@
        "justiceiro_ataque_concentrado",
        5
       ]
-     ]
+     ],
+     "I_Desperado.png"
     ],
     [
      "justiceiro_rajada_certeira",
@@ -3522,7 +3859,8 @@
        "justiceiro_desperado",
        5
       ]
-     ]
+     ],
+     "I_Rajada Certeira.png"
     ],
     [
      "justiceiro_rastrear_alvo",
@@ -3533,13 +3871,15 @@
        "justiceiro_olhos_serpente",
        5
       ]
-     ]
+     ],
+     "I_Rastrear o Alvo.png"
     ],
     [
      "justiceiro_disparo_espalhado",
      "Disparo Espalhado",
      10,
-     []
+     [],
+     "I_Disparo Espalhado.png"
     ]
    ]
   },
@@ -3555,7 +3895,8 @@
        "justiceiro_cara_coroa",
        5
       ]
-     ]
+     ],
+     "I_Farta Fortuna.png"
     ],
     [
      "insurgente_ignicao",
@@ -3566,73 +3907,85 @@
        "justiceiro_cara_coroa",
        1
       ]
-     ]
+     ],
+     "I_Ignição.png"
     ],
     [
      "insurgente_expurgar",
      "Expurgar",
      10,
-     []
+     [],
+     "I_Expurgar.png"
     ],
     [
      "insurgente_descarregar_tambor",
      "Descarregar Tambor",
      10,
-     []
+     [],
+     "I_Descarregar Tambor.png"
     ],
     [
      "insurgente_lancar_missil",
      "Lançar Míssil",
      10,
-     []
+     [],
+     "I_Lançar Míssil.png"
     ],
     [
      "insurgente_execucao",
      "Execução",
      10,
-     []
+     [],
+     "I_Execução.png"
     ],
     [
      "insurgente_rajada_estilhacante",
      "Rajada Estilhaçante",
      5,
-     []
+     [],
+     "I_Rajada Estilhaçante.png"
     ],
     [
      "insurgente_espiral_perfurante",
      "Espiral Perfurante",
      5,
-     []
+     [],
+     "I_Espiral Perfurante.png"
     ],
     [
      "insurgente_protecao_platina",
      "Proteção de Platina",
      5,
-     []
+     [],
+     "I_Proteção de Platina.png"
     ],
     [
      "insurgente_furor",
      "Furor",
      5,
-     []
+     [],
+     "I_Furor.png"
     ],
     [
      "insurgente_calibre_letal",
      "Calibre Letal",
      5,
-     []
+     [],
+     "I_Calibre Letal.png"
     ],
     [
      "insurgente_marcar_brasa",
      "Marcar em Brasa",
      1,
-     []
+     [],
+     "I_Marcar em Brasa.png"
     ],
     [
      "insurgente_saque_rapido",
      "Saque Rápido",
      1,
-     []
+     [],
+     "I_Saque Rápido.png"
     ],
     [
      "insurgente_reacao_ilimitada",
@@ -3643,7 +3996,8 @@
        "insurgente_saque_rapido",
        1
       ]
-     ]
+     ],
+     "I_Reação Ilimitada.png"
     ]
    ]
   },
@@ -3654,13 +4008,15 @@
      "guerrilheiro_adp",
      "A.D.P",
      10,
-     []
+     [],
+     "I_A.D.P.png"
     ],
     [
      "guerrilheiro_pericia_explosivos",
      "Perícia com Explosivos",
      10,
-     []
+     [],
+     "I_Perícia com Explosivos.png"
     ],
     [
      "guerrilheiro_mira_focalizada",
@@ -3671,7 +4027,8 @@
        "guerrilheiro_adp",
        3
       ]
-     ]
+     ],
+     "I_Mira Focalizada.png"
     ],
     [
      "guerrilheiro_carta_manga",
@@ -3686,7 +4043,8 @@
        "guerrilheiro_mira_focalizada",
        1
       ]
-     ]
+     ],
+     "I_Carta na Manga.png"
     ],
     [
      "guerrilheiro_vigilia_noturna",
@@ -3697,7 +4055,8 @@
        "guerrilheiro_adp",
        3
       ]
-     ]
+     ],
+     "I_Vigília Noturna.png"
     ],
     [
      "guerrilheiro_tiro_unico",
@@ -3708,7 +4067,8 @@
        "guerrilheiro_adp",
        3
       ]
-     ]
+     ],
+     "I_Tiro Único.png"
     ],
     [
      "guerrilheiro_atirar_espiral",
@@ -3719,7 +4079,8 @@
        "guerrilheiro_adp",
        3
       ]
-     ]
+     ],
+     "I_Atirar em Espiral.png"
     ],
     [
      "guerrilheiro_artilharia_pesada",
@@ -3730,7 +4091,8 @@
        "guerrilheiro_adp",
        5
       ]
-     ]
+     ],
+     "I_Artilharia Pesada.png"
     ],
     [
      "guerrilheiro_fogo_supressao",
@@ -3741,7 +4103,8 @@
        "guerrilheiro_adp",
        5
       ]
-     ]
+     ],
+     "I_Fogo de Supressão.png"
     ],
     [
      "guerrilheiro_arremessar_explosivo",
@@ -3752,7 +4115,8 @@
        "guerrilheiro_pericia_explosivos",
        3
       ]
-     ]
+     ],
+     "I_Arremessar Explosivo.png"
     ],
     [
      "guerrilheiro_explosao_gradual",
@@ -3763,7 +4127,8 @@
        "guerrilheiro_pericia_explosivos",
        3
       ]
-     ]
+     ],
+     "I_Explosão Gradual.png"
     ],
     [
      "guerrilheiro_fragmentacao",
@@ -3774,7 +4139,8 @@
        "guerrilheiro_pericia_explosivos",
        1
       ]
-     ]
+     ],
+     "I_Fragmentação.png"
     ],
     [
      "guerrilheiro_detonacao_total",
@@ -3785,7 +4151,8 @@
        "guerrilheiro_pericia_explosivos",
        5
       ]
-     ]
+     ],
+     "I_Detonação Total.png"
     ],
     [
      "guerrilheiro_disparo_automatico",
@@ -3796,7 +4163,8 @@
        "guerrilheiro_detonacao_total",
        3
       ]
-     ]
+     ],
+     "I_Disparo Automático.png"
     ],
     [
      "guerrilheiro_bombardeio",
@@ -3811,7 +4179,8 @@
        "guerrilheiro_detonacao_total",
        3
       ]
-     ]
+     ],
+     "I_Bombardeio.png"
     ]
    ]
   },
@@ -3822,7 +4191,8 @@
      "super_pericia_espada",
      "Perícia com Espada",
      10,
-     []
+     [],
+     "I_Perícia com Espada.png"
     ],
     [
      "super_golpe_fulminante",
@@ -3833,7 +4203,8 @@
        "super_pericia_espada",
        1
       ]
-     ]
+     ],
+     "I_Golpe Fulminante.png"
     ],
     [
      "super_impacto_explosivo",
@@ -3844,13 +4215,15 @@
        "super_golpe_fulminante",
        5
       ]
-     ]
+     ],
+     "I_Impacto Explosivo.png"
     ],
     [
      "super_provocar",
      "Provocar",
      10,
-     []
+     [],
+     "I_Provocar.png"
     ],
     [
      "super_vigor",
@@ -3861,13 +4234,15 @@
        "super_provocar",
        5
       ]
-     ]
+     ],
+     "I_Vigor.png"
     ],
     [
      "super_ataque_duplo",
      "Ataque Duplo",
      10,
-     []
+     [],
+     "I_Ataque Duplo.png"
     ],
     [
      "super_furto",
@@ -3878,7 +4253,8 @@
        "super_ataque_duplo",
        5
       ]
-     ]
+     ],
+     "I_Furto.png"
     ],
     [
      "super_esconderijo",
@@ -3889,13 +4265,15 @@
        "super_furto",
        5
       ]
-     ]
+     ],
+     "I_Esconderijo.png"
     ],
     [
      "super_bencao",
      "Bênção",
      10,
-     []
+     [],
+     "I_Bênção.png"
     ],
     [
      "super_aumentar_agi",
@@ -3906,19 +4284,22 @@
        "super_bencao",
        5
       ]
-     ]
+     ],
+     "I_Aumentar Agilidade.png"
     ],
     [
      "super_curar",
      "Curar",
      10,
-     []
+     [],
+     "I_Curar.png"
     ],
     [
      "super_teleporte",
      "Teleporte",
      2,
-     []
+     [],
+     "I_Teleporte.png"
     ],
     [
      "super_portal",
@@ -3929,19 +4310,22 @@
        "super_teleporte",
        2
       ]
-     ]
+     ],
+     "I_Portal.png"
     ],
     [
      "super_bolas_fogo",
      "Bolas de Fogo",
      10,
-     []
+     [],
+     "I_Bolas de Fogo.png"
     ],
     [
      "super_relampago",
      "Relâmpago",
      10,
-     []
+     [],
+     "I_Relâmpago.png"
     ]
    ]
   },
@@ -3952,7 +4336,8 @@
      "hiper_fisico_autodidata",
      "Físico Autodidata",
      10,
-     []
+     [],
+     "I_Físico Autodidata.png"
     ],
     [
      "hiper_choque_violento",
@@ -3963,7 +4348,8 @@
        "hiper_fisico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Choque Violento.png"
     ],
     [
      "hiper_laminas_devastadoras",
@@ -3978,7 +4364,8 @@
        "hiper_choque_violento",
        7
       ]
-     ]
+     ],
+     "I_Lâminas Devastadoras.png"
     ],
     [
      "hiper_golpe_tyr",
@@ -3989,7 +4376,8 @@
        "hiper_fisico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Golpe de Tyr.png"
     ],
     [
      "hiper_cortar_espiral",
@@ -4004,7 +4392,8 @@
        "hiper_golpe_tyr",
        7
       ]
-     ]
+     ],
+     "I_Cortar em Espiral.png"
     ],
     [
      "hiper_anjo_prosperidade",
@@ -4027,13 +4416,15 @@
        "hiper_cortar_espiral",
        7
       ]
-     ]
+     ],
+     "I_Anjo da Prosperidade.png"
     ],
     [
      "hiper_magico_autodidata",
      "Mágico Autodidata",
      10,
-     []
+     [],
+     "I_Mágico Autodidata.png"
     ],
     [
      "hiper_chuva_meteoritos",
@@ -4044,7 +4435,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Chuva de Meteoritos.png"
     ],
     [
      "hiper_tempestade_jupiter",
@@ -4055,7 +4447,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Tempestade de Júpiter.png"
     ],
     [
      "hiper_esquife_congelante",
@@ -4066,7 +4459,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Esquife Congelante.png"
     ],
     [
      "hiper_ira_terra",
@@ -4077,7 +4471,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Ira da Terra.png"
     ],
     [
      "hiper_zona_gravitacional",
@@ -4088,7 +4483,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Zona Gravitacional.png"
     ],
     [
      "hiper_espectro_napalm",
@@ -4099,7 +4495,8 @@
        "hiper_magico_autodidata",
        5
       ]
-     ]
+     ],
+     "I_Espectro Napalm.png"
     ],
     [
      "hiper_anjo_libertacao",
@@ -4130,7 +4527,8 @@
        "hiper_espectro_napalm",
        5
       ]
-     ]
+     ],
+     "I_Anjo da Libertação.png"
     ]
    ]
   },
@@ -4141,43 +4539,50 @@
      "invocador_instintos",
      "Instintos Básicos",
      1,
-     []
+     [],
+     "I_Instintos Básicos.png"
     ],
     [
      "invocador_arranhar",
      "Arranhar",
      3,
-     []
+     [],
+     "I_Arranhar.png"
     ],
     [
      "invocador_pulo_gato",
      "Pulo do Gato",
      3,
-     []
+     [],
+     "I_Pulo do Gato.png"
     ],
     [
      "invocador_chilique_picky",
      "Chilique de Picky",
      5,
-     []
+     [],
+     "I_Chilique de Picky.png"
     ],
     [
      "invocador_impulso_arclouse",
      "Impulso de Arclouse",
      5,
-     []
+     [],
+     "I_Impulso de Arclouse.png"
     ],
     [
      "invocador_ferida_tarou",
      "Ferida de Tarou",
      5,
-     []
+     [],
+     "I_Ferida de Tarou.png"
     ],
     [
      "invocador_cometas_lunaticos",
      "Cometas Lunáticos",
      5,
-     []
+     [],
+     "I_Cometas Lunáticos.png"
     ],
     [
      "invocador_poder_fauna",
@@ -4188,31 +4593,36 @@
        "invocador_cometas_lunaticos",
        3
       ]
-     ]
+     ],
+     "I_Poder da Fauna.png"
     ],
     [
      "invocador_lanca_gateira",
      "Lança Gateira",
      5,
-     []
+     [],
+     "I_Lança Gateira.png"
     ],
     [
      "invocador_hera_venenosa",
      "Hera Venenosa",
      5,
-     []
+     [],
+     "I_Hera Venenosa.png"
     ],
     [
      "invocador_meteoros_nepeta",
      "Meteoros de Nepeta",
      5,
-     []
+     [],
+     "I_Meteoros de Nepeta.png"
     ],
     [
      "invocador_pulverizar",
      "Pulverizar",
      5,
-     []
+     [],
+     "I_Pulverizar.png"
     ],
     [
      "invocador_poder_selva",
@@ -4223,25 +4633,29 @@
        "invocador_pulverizar",
        3
       ]
-     ]
+     ],
+     "I_Poder da Selva.png"
     ],
     [
      "invocador_camarao",
      "Camarão Fresquinho",
      5,
-     []
+     [],
+     "I_Camarão Fresquinho.png"
     ],
     [
      "invocador_chuva_mariscos",
      "Chuva de Mariscos",
      5,
-     []
+     [],
+     "I_Chuva de Mariscos.png"
     ],
     [
      "invocador_dadiva_atum",
      "Dádiva do Atum",
      5,
-     []
+     [],
+     "I_Dádiva do Atum.png"
     ]
    ]
   },
@@ -4252,7 +4666,8 @@
      "animista_maestria_mistica",
      "Maestria Mística",
      10,
-     []
+     [],
+     "I_Maestria Mística.png"
     ],
     [
      "animista_unhas_tigre",
@@ -4263,7 +4678,8 @@
        "animista_maestria_mistica",
        1
       ]
-     ]
+     ],
+     "I_Unhas de Tigre.png"
     ],
     [
      "animista_rugido_tigre",
@@ -4278,7 +4694,8 @@
        "animista_unhas_tigre",
        3
       ]
-     ]
+     ],
+     "I_Rugido do Tigre.png"
     ],
     [
      "animista_patada_felina",
@@ -4293,7 +4710,8 @@
        "animista_rugido_tigre",
        3
       ]
-     ]
+     ],
+     "I_Patada Felina.png"
     ],
     [
      "animista_pacto_tigre",
@@ -4308,7 +4726,8 @@
        "animista_patada_felina",
        3
       ]
-     ]
+     ],
+     "I_Pacto com Tigre.png"
     ],
     [
      "animista_esguichar_agua",
@@ -4319,7 +4738,8 @@
        "animista_maestria_mistica",
        1
       ]
-     ]
+     ],
+     "I_Esguichar Água.png"
     ],
     [
      "animista_festival_marinho",
@@ -4334,7 +4754,8 @@
        "animista_esguichar_agua",
        3
       ]
-     ]
+     ],
+     "I_Festival Marinho.png"
     ],
     [
      "animista_luau_areias",
@@ -4349,7 +4770,8 @@
        "animista_esguichar_agua",
        3
       ]
-     ]
+     ],
+     "I_Luau nas Areias.png"
     ],
     [
      "animista_ira_tartaruga",
@@ -4368,7 +4790,8 @@
        "animista_luau_areias",
        2
       ]
-     ]
+     ],
+     "I_Ira da Tartaruga.png"
     ],
     [
      "animista_pacto_tartaruga",
@@ -4383,7 +4806,8 @@
        "animista_ira_tartaruga",
        3
       ]
-     ]
+     ],
+     "I_Pacto com Tartaruga.png"
     ],
     [
      "animista_cores_arco_iris",
@@ -4394,7 +4818,8 @@
        "animista_maestria_mistica",
        1
       ]
-     ]
+     ],
+     "I_Cores do Arco-Íris.png"
     ],
     [
      "animista_brisa_silvestre",
@@ -4409,7 +4834,8 @@
        "animista_cores_arco_iris",
        3
       ]
-     ]
+     ],
+     "I_Brisa Silvestre.png"
     ],
     [
      "animista_lanca_galhada",
@@ -4424,7 +4850,8 @@
        "animista_brisa_silvestre",
        3
       ]
-     ]
+     ],
+     "I_Lança Galhada.png"
     ],
     [
      "animista_pacto_cervo",
@@ -4439,7 +4866,8 @@
        "animista_lanca_galhada",
        3
       ]
-     ]
+     ],
+     "I_Pacto com Cervo.png"
     ],
     [
      "animista_alianca_animal",
@@ -4454,7 +4882,8 @@
        "animista_pacto_tigre",
        1
       ]
-     ]
+     ],
+     "I_Aliança Animal.png"
     ]
    ]
   },
@@ -4465,7 +4894,8 @@
      "esp_espada",
      "Perícia com Espada",
      10,
-     []
+     [],
+     "I_Perícia com Espada.png"
     ],
     [
      "esp_espada2m",
@@ -4476,13 +4906,15 @@
        "esp_espada",
        1
       ]
-     ]
+     ],
+     "I_Perícia com Espada de Duas Mãos.png"
     ],
     [
      "esp_golpe",
      "Golpe Fulminante",
      10,
-     []
+     [],
+     "I_Golpe Fulminante.png"
     ],
     [
      "esp_impacto",
@@ -4493,13 +4925,15 @@
        "esp_golpe",
        5
       ]
-     ]
+     ],
+     "I_Impacto Explosivo.png"
     ],
     [
      "esp_provocar",
      "Provocar",
      10,
-     []
+     [],
+     "I_Provocar.png"
     ],
     [
      "esp_vigor",
@@ -4510,31 +4944,36 @@
        "esp_provocar",
        5
       ]
-     ]
+     ],
+     "I_Vigor.png"
     ],
     [
      "esp_recuperacao",
      "Aumentar Recuperação de HP",
      10,
-     []
+     [],
+     "I_Aumentar Recuperação de HP.png"
     ],
     [
      "esp_ataqueFatal",
      "Ataque Fatal",
      1,
-     []
+     [],
+     "I_Ataque Fatal.png"
     ],
     [
      "esp_instinto",
      "Instinto de Sobrevivência",
      1,
-     []
+     [],
+     "I_Instinto de Sobrevivência.png"
     ],
     [
      "esp_recuperarMovimento",
      "Recuperar HP em Movimento",
      1,
-     []
+     [],
+     "I_Recuperar HP em Movimento.png"
     ]
    ]
   },
@@ -4545,7 +4984,8 @@
      "lor_lanca",
      "Perícia com Lança",
      10,
-     []
+     [],
+     "I_Perícia com Lança.png"
     ],
     [
      "lor_perfurar",
@@ -4556,7 +4996,8 @@
        "lor_lanca",
        1
       ]
-     ]
+     ],
+     "I_Perfurar.png"
     ],
     [
      "lor_bumerangue",
@@ -4567,7 +5008,8 @@
        "lor_perfurar",
        3
       ]
-     ]
+     ],
+     "I_Lança Bumerangue.png"
     ],
     [
      "lor_estocada",
@@ -4578,7 +5020,8 @@
        "lor_perfurar",
        5
       ]
-     ]
+     ],
+     "I_Estocada.png"
     ],
     [
      "lor_brandir",
@@ -4593,7 +5036,8 @@
        "lor_estocada",
        3
       ]
-     ]
+     ],
+     "I_Brandir Lança.png"
     ],
     [
      "lor_montaria",
@@ -4604,7 +5048,8 @@
        "esp_vigor",
        1
       ]
-     ]
+     ],
+     "I_Montaria.png"
     ],
     [
      "lor_periciaMontaria",
@@ -4615,7 +5060,8 @@
        "lor_montaria",
        1
       ]
-     ]
+     ],
+     "I_Perícia em Montaria.png"
     ],
     [
      "lor_rapidez2m",
@@ -4626,7 +5072,8 @@
        "esp_espada2m",
        1
       ]
-     ]
+     ],
+     "I_Rapidez com Duas Mãos.png"
     ],
     [
      "lor_contraAtaque",
@@ -4637,7 +5084,8 @@
        "esp_espada2m",
        1
       ]
-     ]
+     ],
+     "I_Contra-Ataque.png"
     ],
     [
      "lor_impactoTyr",
@@ -4664,7 +5112,8 @@
        "esp_espada2m",
        5
       ]
-     ]
+     ],
+     "I_Impacto de Tyr.png"
     ],
     [
      "lor_aparar",
@@ -4683,7 +5132,8 @@
        "esp_provocar",
        5
       ]
-     ]
+     ],
+     "I_Aparar Golpe.png"
     ],
     [
      "lor_laminaAura",
@@ -4694,7 +5144,8 @@
        "lor_rapidez2m",
        5
       ]
-     ]
+     ],
+     "I_Lâmina de Aura.png"
     ],
     [
      "lor_dedicacao",
@@ -4705,7 +5156,8 @@
        "lor_perfurar",
        5
       ]
-     ]
+     ],
+     "I_Dedicação.png"
     ],
     [
      "lor_espiral",
@@ -4728,7 +5180,8 @@
        "lor_montaria",
        1
       ]
-     ]
+     ],
+     "I_Perfurar em Espiral.png"
     ],
     [
      "lor_traumatico",
@@ -4743,7 +5196,8 @@
        "lor_montaria",
        1
       ]
-     ]
+     ],
+     "I_Golpe Traumático.png"
     ],
     [
      "lor_ataqueVital",
@@ -4754,7 +5208,8 @@
        "lor_traumatico",
        3
       ]
-     ]
+     ],
+     "I_Ataque Vital.png"
     ],
     [
      "lor_frenesi",
@@ -4765,13 +5220,15 @@
        "lor_rapidez2m",
        10
       ]
-     ]
+     ],
+     "I_Frenesi.png"
     ],
     [
      "lor_relaxar",
      "Relaxar",
      1,
-     []
+     [],
+     "I_Relaxar.png"
     ]
    ]
   },
@@ -4787,7 +5244,8 @@
        "esp_vigor",
        3
       ]
-     ]
+     ],
+     "I_Fé.png"
     ],
     [
      "pal_bloqueio",
@@ -4798,7 +5256,8 @@
        "pal_fe",
        5
       ]
-     ]
+     ],
+     "I_Bloqueio.png"
     ],
     [
      "pal_punicao",
@@ -4809,7 +5268,8 @@
        "pal_bloqueio",
        5
       ]
-     ]
+     ],
+     "I_Punição Divina.png"
     ],
     [
      "pal_escudoBumerangue",
@@ -4820,7 +5280,8 @@
        "pal_punicao",
        3
       ]
-     ]
+     ],
+     "I_Escudo Bumerangue.png"
     ],
     [
      "pal_auraSagrada",
@@ -4831,7 +5292,8 @@
        "pal_escudoBumerangue",
        1
       ]
-     ]
+     ],
+     "I_Aura Sagrada.png"
     ],
     [
      "pal_escudoRefletor",
@@ -4846,13 +5308,15 @@
        "pal_escudoBumerangue",
        3
       ]
-     ]
+     ],
+     "I_Escudo Refletor.png"
     ],
     [
      "pal_protecao",
      "Proteção Divina",
      10,
-     []
+     [],
+     "I_Proteção Divina.png"
     ],
     [
      "pal_flagelo",
@@ -4863,7 +5327,8 @@
        "pal_protecao",
        3
       ]
-     ]
+     ],
+     "I_Flagelo do Mal.png"
     ],
     [
      "pal_cruxDivinum",
@@ -4874,7 +5339,8 @@
        "pal_flagelo",
        3
       ]
-     ]
+     ],
+     "I_Crux Divinum.png"
     ],
     [
      "pal_cruxMagnum",
@@ -4889,7 +5355,8 @@
        "pal_fe",
        10
       ]
-     ]
+     ],
+     "I_Crux Magnum.png"
     ],
     [
      "pal_curar",
@@ -4900,7 +5367,8 @@
        "pal_fe",
        10
       ]
-     ]
+     ],
+     "I_Curar.png"
     ],
     [
      "pal_redencao",
@@ -4915,7 +5383,8 @@
        "pal_curar",
        3
       ]
-     ]
+     ],
+     "I_Redenção.png"
     ],
     [
      "pal_montaria",
@@ -4926,7 +5395,8 @@
        "esp_vigor",
        1
       ]
-     ]
+     ],
+     "I_Montaria.png"
     ],
     [
      "pal_periciaMontaria",
@@ -4937,13 +5407,15 @@
        "pal_montaria",
        1
       ]
-     ]
+     ],
+     "I_Perícia em Montaria.png"
     ],
     [
      "pal_lanca",
      "Perícia com Lança",
      10,
-     []
+     [],
+     "I_Perícia com Lança.png"
     ],
     [
      "pal_rapidezLanca",
@@ -4954,7 +5426,8 @@
        "pal_lanca",
        2
       ]
-     ]
+     ],
+     "I_Rapidez com Lança.png"
     ],
     [
      "pal_choque",
@@ -4965,7 +5438,8 @@
        "pal_escudoBumerangue",
        5
       ]
-     ]
+     ],
+     "I_Choque Rápido.png"
     ],
     [
      "pal_gloria",
@@ -4984,7 +5458,8 @@
        "pal_punicao",
        2
       ]
-     ]
+     ],
+     "I_Gloria Domini.png"
     ],
     [
      "pal_canto",
@@ -5003,7 +5478,8 @@
        "pal_flagelo",
        5
       ]
-     ]
+     ],
+     "I_Canto de Batalha.png"
     ],
     [
      "pal_martir",
@@ -5018,7 +5494,8 @@
        "pal_redencao",
        3
       ]
-     ]
+     ],
+     "I_Sacrifício do Mártir.png"
     ]
    ]
   },
@@ -5029,25 +5506,29 @@
      "gat_ataqueDuplo",
      "Ataque Duplo",
      10,
-     []
+     [],
+     "I_Ataque Duplo.png"
     ],
     [
      "gat_furto",
      "Furto",
      10,
-     []
+     [],
+     "I_Furto.png"
     ],
     [
      "gat_envenenar",
      "Envenenar",
      10,
-     []
+     [],
+     "I_Envenenar.png"
     ],
     [
      "gat_esquiva",
      "Perícia em Esquiva",
      10,
-     []
+     [],
+     "I_Perícia em Esquiva.png"
     ],
     [
      "gat_esconderijo",
@@ -5058,7 +5539,8 @@
        "gat_furto",
        5
       ]
-     ]
+     ],
+     "I_Esconderijo.png"
     ],
     [
      "gat_desintoxicar",
@@ -5069,31 +5551,36 @@
        "gat_envenenar",
        3
       ]
-     ]
+     ],
+     "I_Desintoxicar.png"
     ],
     [
      "gat_chutarAreia",
      "Chutar Areia",
      1,
-     []
+     [],
+     "I_Chutar Areia.png"
     ],
     [
      "gat_arremessarPedra",
      "Arremessar Pedra",
      1,
-     []
+     [],
+     "I_Arremessar Pedra.png"
     ],
     [
      "gat_procurarPedras",
      "Procurar Pedras",
      1,
-     []
+     [],
+     "I_Procurar Pedras.png"
     ],
     [
      "gat_recuar",
      "Recuar",
      1,
-     []
+     [],
+     "I_Recuar.png"
     ]
    ]
   },
@@ -5104,13 +5591,15 @@
      "alg_katar",
      "Perícia com Katar",
      10,
-     []
+     [],
+     "I_Perícia com Katar.png"
     ],
     [
      "alg_maoDireita",
      "Perícia com Mão Direita",
      5,
-     []
+     [],
+     "I_Perícia com Mão Direita.png"
     ],
     [
      "alg_maoEsquerda",
@@ -5121,7 +5610,8 @@
        "alg_maoDireita",
        2
       ]
-     ]
+     ],
+     "I_Perícia com Mão Esquerda.png"
     ],
     [
      "alg_laminas",
@@ -5132,7 +5622,8 @@
        "alg_katar",
        4
       ]
-     ]
+     ],
+     "I_Lâminas Destruidoras.png"
     ],
     [
      "alg_furtividade",
@@ -5143,7 +5634,8 @@
        "gat_esconderijo",
        2
       ]
-     ]
+     ],
+     "I_Furtividade.png"
     ],
     [
      "alg_tocaia",
@@ -5154,7 +5646,8 @@
        "alg_furtividade",
        2
       ]
-     ]
+     ],
+     "I_Tocaia.png"
     ],
     [
      "alg_envenenarArma",
@@ -5165,7 +5658,8 @@
        "gat_envenenar",
        1
       ]
-     ]
+     ],
+     "I_Envenenar Arma.png"
     ],
     [
      "alg_explosao",
@@ -5176,7 +5670,8 @@
        "alg_envenenarArma",
        5
       ]
-     ]
+     ],
+     "I_Explosão Tóxica.png"
     ],
     [
      "alg_nevoa",
@@ -5187,7 +5682,8 @@
        "alg_envenenarArma",
        5
       ]
-     ]
+     ],
+     "I_Névoa Tóxica.png"
     ],
     [
      "alg_refletir",
@@ -5198,7 +5694,8 @@
        "alg_envenenarArma",
        3
       ]
-     ]
+     ],
+     "I_Refletir Veneno.png"
     ],
     [
      "alg_katarAvancada",
@@ -5213,7 +5710,8 @@
        "alg_katar",
        7
       ]
-     ]
+     ],
+     "I_Perícia Avançada com Katar.png"
     ],
     [
      "alg_criarVeneno",
@@ -5232,7 +5730,8 @@
        "alg_envenenarArma",
        5
       ]
-     ]
+     ],
+     "I_Criar Veneno Mortal.png"
     ],
     [
      "alg_venenoMortal",
@@ -5243,7 +5742,8 @@
        "alg_criarVeneno",
        1
       ]
-     ]
+     ],
+     "I_Encantar com Veneno Mortal.png"
     ],
     [
      "alg_destruidorAlmas",
@@ -5266,7 +5766,8 @@
        "alg_envenenarArma",
        6
       ]
-     ]
+     ],
+     "I_Destruidor de Almas.png"
     ],
     [
      "alg_meteoro",
@@ -5289,7 +5790,8 @@
        "alg_destruidorAlmas",
        1
       ]
-     ]
+     ],
+     "I_Impacto Meteoro.png"
     ]
    ]
   },
@@ -5305,7 +5807,8 @@
        "alg_katar",
        5
       ]
-     ]
+     ],
+     "I_Lâminas de Loki.png"
     ],
     [
      "sic_retalhadoras",
@@ -5316,7 +5819,8 @@
        "sic_loki",
        5
       ]
-     ]
+     ],
+     "I_Lâminas Retalhadoras.png"
     ],
     [
      "sic_castigo",
@@ -5327,13 +5831,15 @@
        "alg_laminas",
        10
       ]
-     ]
+     ],
+     "I_Castigo de Loki.png"
     ],
     [
      "sic_reflexo",
      "Reflexo de Combate",
      10,
-     []
+     [],
+     "I_Reflexo de Combate.png"
     ],
     [
      "sic_retaliacao",
@@ -5344,7 +5850,8 @@
        "sic_reflexo",
        3
       ]
-     ]
+     ],
+     "I_Retaliação.png"
     ],
     [
      "sic_ocultacao",
@@ -5355,7 +5862,8 @@
        "alg_furtividade",
        3
       ]
-     ]
+     ],
+     "I_Ocultação.png"
     ],
     [
      "sic_passo",
@@ -5366,7 +5874,8 @@
        "sic_ocultacao",
        3
       ]
-     ]
+     ],
+     "I_Passo Sombrio.png"
     ],
     [
      "sic_passosIlusao",
@@ -5377,13 +5886,15 @@
        "alg_furtividade",
        10
       ]
-     ]
+     ],
+     "I_Passos da Ilusão.png"
     ],
     [
      "sic_pesquisa",
      "Pesquisa de Toxinas",
      10,
-     []
+     [],
+     "I_Pesquisa de Toxinas.png"
     ],
     [
      "sic_criarToxina",
@@ -5394,7 +5905,8 @@
        "sic_pesquisa",
        1
       ]
-     ]
+     ],
+     "I_Criar Toxina.png"
     ],
     [
      "sic_antidoto",
@@ -5405,7 +5917,8 @@
        "sic_pesquisa",
        5
       ]
-     ]
+     ],
+     "I_Antídoto.png"
     ],
     [
      "sic_potencializar",
@@ -5416,7 +5929,8 @@
        "alg_envenenarArma",
        5
       ]
-     ]
+     ],
+     "I_Potencializar Veneno.png"
     ],
     [
      "sic_aplicar",
@@ -5427,7 +5941,8 @@
        "sic_potencializar",
        3
       ]
-     ]
+     ],
+     "I_Aplicar Toxina.png"
     ],
     [
      "sic_intoxicar",
@@ -5438,7 +5953,8 @@
        "sic_aplicar",
        3
       ]
-     ]
+     ],
+     "I_Intoxicar.png"
     ],
     [
      "sic_garra",
@@ -5449,7 +5965,8 @@
        "sic_passo",
        3
       ]
-     ]
+     ],
+     "I_Garra Sombria.png"
     ],
     [
      "sic_estilhacar",
@@ -5460,7 +5977,8 @@
        "sic_reflexo",
        5
       ]
-     ]
+     ],
+     "I_Estilhaçar Arma.png"
     ],
     [
      "sic_nevoeiro",
@@ -5471,7 +5989,8 @@
        "sic_potencializar",
        3
       ]
-     ]
+     ],
+     "I_Nevoeiro Tóxico.png"
     ]
    ]
   },
@@ -5482,7 +6001,8 @@
      "exe_senso",
      "Senso das Sombras",
      10,
-     []
+     [],
+     "I_Senso das Sombras.png"
     ],
     [
      "exe_adagas",
@@ -5493,7 +6013,8 @@
        "exe_senso",
        3
       ]
-     ]
+     ],
+     "I_Adagas Voadoras.png"
     ],
     [
      "exe_impactoBrutal",
@@ -5508,7 +6029,8 @@
        "exe_senso",
        3
       ]
-     ]
+     ],
+     "I_Impacto Brutal.png"
     ],
     [
      "exe_talho",
@@ -5527,7 +6049,8 @@
        "exe_adagas",
        3
       ]
-     ]
+     ],
+     "I_Talho Eterno.png"
     ],
     [
      "exe_facada",
@@ -5550,7 +6073,8 @@
        "exe_talho",
        3
       ]
-     ]
+     ],
+     "I_Facada.png"
     ],
     [
      "exe_cratera",
@@ -5573,7 +6097,8 @@
        "sic_reflexo",
        3
       ]
-     ]
+     ],
+     "I_Impacto Cratera.png"
     ],
     [
      "exe_profanar",
@@ -5588,7 +6113,8 @@
        "exe_senso",
        3
       ]
-     ]
+     ],
+     "I_Profanar Arma.png"
     ],
     [
      "exe_adulterar",
@@ -5603,7 +6129,8 @@
        "exe_profanar",
        3
       ]
-     ]
+     ],
+     "I_Adulterar Veneno.png"
     ],
     [
      "exe_carrasco",
@@ -5622,7 +6149,8 @@
        "exe_adulterar",
        3
       ]
-     ]
+     ],
+     "I_Carrasco Sombrio.png"
     ],
     [
      "exe_revoada",
@@ -5637,7 +6165,8 @@
        "exe_facada",
        5
       ]
-     ]
+     ],
+     "I_Revoada Sombria.png"
     ]
    ]
   },
@@ -5648,7 +6177,8 @@
      "des_olhos",
      "Olhos de Águia",
      10,
-     []
+     [],
+     "I_Olhos de Águia.png"
     ],
     [
      "des_rajada",
@@ -5659,7 +6189,8 @@
        "des_olhos",
        10
       ]
-     ]
+     ],
+     "I_Rajada de Flechas.png"
     ],
     [
      "des_maosLeves",
@@ -5670,7 +6201,8 @@
        "gat_furto",
        1
       ]
-     ]
+     ],
+     "I_Mãos Leves.png"
     ],
     [
      "des_afanar",
@@ -5681,7 +6213,8 @@
        "des_maosLeves",
        4
       ]
-     ]
+     ],
+     "I_Afanar.png"
     ],
     [
      "des_tunel",
@@ -5692,7 +6225,8 @@
        "gat_esconderijo",
        1
       ]
-     ]
+     ],
+     "I_Túnel de Fuga.png"
     ],
     [
      "des_apunhalar",
@@ -5703,7 +6237,8 @@
        "des_tunel",
        2
       ]
-     ]
+     ],
+     "I_Apunhalar.png"
     ],
     [
      "des_ataqueSurpresa",
@@ -5714,7 +6249,8 @@
        "des_tunel",
        2
       ]
-     ]
+     ],
+     "I_Ataque Surpresa.png"
     ],
     [
      "des_rapTo",
@@ -5729,7 +6265,8 @@
        "des_ataqueSurpresa",
        5
       ]
-     ]
+     ],
+     "I_Rapto.png"
     ],
     [
      "des_plagio",
@@ -5740,7 +6277,8 @@
        "des_rapTo",
        5
       ]
-     ]
+     ],
+     "I_Plágio.png"
     ],
     [
      "des_removerCapacete",
@@ -5751,7 +6289,8 @@
        "des_afanar",
        2
       ]
-     ]
+     ],
+     "I_Remover Capacete.png"
     ],
     [
      "des_removerEscudo",
@@ -5762,7 +6301,8 @@
        "des_removerCapacete",
        5
       ]
-     ]
+     ],
+     "I_Remover Escudo.png"
     ],
     [
      "des_removerArmadura",
@@ -5773,7 +6313,8 @@
        "des_removerEscudo",
        5
       ]
-     ]
+     ],
+     "I_Remover Armadura.png"
     ],
     [
      "des_removerArma",
@@ -5784,13 +6325,15 @@
        "des_removerArmadura",
        5
       ]
-     ]
+     ],
+     "I_Remover Arma.png"
     ],
     [
      "des_espada",
      "Perícia com Espada",
      10,
-     []
+     [],
+     "I_Perícia com Espada.png"
     ],
     [
      "des_espreitar",
@@ -5805,7 +6348,8 @@
        "des_tunel",
        3
       ]
-     ]
+     ],
+     "I_Espreitar.png"
     ],
     [
      "des_preservar",
@@ -5816,7 +6360,8 @@
        "des_plagio",
        10
       ]
-     ]
+     ],
+     "I_Preservar.png"
     ],
     [
      "des_remocaoTotal",
@@ -5839,7 +6384,8 @@
        "des_removerArma",
        5
       ]
-     ]
+     ],
+     "I_Remoção Total.png"
     ],
     [
      "des_instinto",
@@ -5850,7 +6396,8 @@
        "des_removerArma",
        1
       ]
-     ]
+     ],
+     "I_Instinto de Defesa.png"
     ]
    ]
   },
@@ -5874,7 +6421,8 @@
        "des_ataqueSurpresa",
        5
       ]
-     ]
+     ],
+     "I_Mimetismo.png"
     ],
     [
      "ren_desejo",
@@ -5885,7 +6433,8 @@
        "ren_mimetismo",
        5
       ]
-     ]
+     ],
+     "I_Desejo das Sombras.png"
     ],
     [
      "ren_ofensiva",
@@ -5896,7 +6445,8 @@
        "des_plagio",
        5
       ]
-     ]
+     ],
+     "I_Ofensiva Fatal.png"
     ],
     [
      "ren_disparoTriplo",
@@ -5907,7 +6457,8 @@
        "des_rajada",
        10
       ]
-     ]
+     ],
+     "I_Disparo Triplo.png"
     ],
     [
      "ren_vinculo",
@@ -5918,7 +6469,8 @@
        "des_plagio",
        7
       ]
-     ]
+     ],
+     "I_Vínculo Sombrio.png"
     ],
     [
      "ren_formaEterea",
@@ -5933,25 +6485,29 @@
        "des_espreitar",
        5
       ]
-     ]
+     ],
+     "I_Forma Etérea.png"
     ],
     [
      "ren_mascaraFraqueza",
      "Máscara da Fraqueza",
      3,
-     []
+     [],
+     "I_Máscara da Fraqueza.png"
     ],
     [
      "ren_mascaraMelancolia",
      "Máscara da Melancolia",
      3,
-     []
+     [],
+     "I_Máscara da Melancolia.png"
     ],
     [
      "ren_mascaraTolice",
      "Máscara da Tolice",
      3,
-     []
+     [],
+     "I_Máscara da Tolice.png"
     ],
     [
      "ren_mascaraVulnerabilidade",
@@ -5970,19 +6526,22 @@
        "ren_mascaraTolice",
        1
       ]
-     ]
+     ],
+     "I_Máscara da Vulnerabilidade.png"
     ],
     [
      "ren_mascaraInfortunio",
      "Máscara do Infortúnio",
      3,
-     []
+     [],
+     "I_Máscara do Infortúnio.png"
     ],
     [
      "ren_mascaraOciosidade",
      "Máscara da Ociosidade",
      3,
-     []
+     [],
+     "I_Máscara da Ociosidade.png"
     ],
     [
      "ren_pestilencia",
@@ -5997,7 +6556,8 @@
        "ren_desejo",
        5
       ]
-     ]
+     ],
+     "I_Pestilência.png"
     ],
     [
      "ren_copiaExplosiva",
@@ -6008,7 +6568,8 @@
        "des_tunel",
        3
       ]
-     ]
+     ],
+     "I_Cópia Explosiva.png"
     ],
     [
      "ren_porta",
@@ -6019,7 +6580,8 @@
        "des_tunel",
        3
       ]
-     ]
+     ],
+     "I_Porta Dimensional.png"
     ],
     [
      "ren_redemoinho",
@@ -6030,7 +6592,8 @@
        "ren_desejo",
        3
       ]
-     ]
+     ],
+     "I_Redemoinho de Absorção.png"
     ],
     [
      "ren_simbolo",
@@ -6041,7 +6604,8 @@
        "ren_mascaraFraqueza",
        1
       ]
-     ]
+     ],
+     "I_Símbolo do Caos.png"
     ],
     [
      "ren_removerAcessorio",
@@ -6052,7 +6616,8 @@
        "des_remocaoTotal",
        1
       ]
-     ]
+     ],
+     "I_Remover Acessório.png"
     ],
     [
      "ren_sedeSangue",
@@ -6063,7 +6628,8 @@
        "ren_mascaraInfortunio",
        1
       ]
-     ]
+     ],
+     "I_Sede de Sangue.png"
     ]
    ]
   },
@@ -6074,7 +6640,8 @@
      "man_versatilidade",
      "Versatilidade",
      10,
-     []
+     [],
+     "I_Versatilidade.png"
     ],
     [
      "man_laminaMagica",
@@ -6089,7 +6656,8 @@
        "ren_desejo",
        5
       ]
-     ]
+     ],
+     "I_Lâmina Mágica.png"
     ],
     [
      "man_ofensivaAbissal",
@@ -6104,7 +6672,8 @@
        "man_versatilidade",
        3
       ]
-     ]
+     ],
+     "I_Ofensiva Abissal.png"
     ],
     [
      "man_esfaquear",
@@ -6119,7 +6688,8 @@
        "man_versatilidade",
        5
       ]
-     ]
+     ],
+     "I_Esfaquear.png"
     ],
     [
      "man_saltoReves",
@@ -6134,7 +6704,8 @@
        "man_versatilidade",
        4
       ]
-     ]
+     ],
+     "I_Salto Revés.png"
     ],
     [
      "man_disparoCadeia",
@@ -6149,7 +6720,8 @@
        "man_versatilidade",
        3
       ]
-     ]
+     ],
+     "I_Disparo em Cadeia.png"
     ],
     [
      "man_rajadaFrenetica",
@@ -6164,7 +6736,8 @@
        "man_versatilidade",
        5
       ]
-     ]
+     ],
+     "I_Rajada Frenética.png"
     ],
     [
      "man_invocacao",
@@ -6175,7 +6748,8 @@
        "man_laminaMagica",
        3
       ]
-     ]
+     ],
+     "I_Invocação do Abismo.png"
     ],
     [
      "man_fenda",
@@ -6190,7 +6764,8 @@
        "man_laminaMagica",
        5
       ]
-     ]
+     ],
+     "I_Fenda do Abismo.png"
     ],
     [
      "man_remocaoSombria",
@@ -6205,7 +6780,8 @@
        "man_versatilidade",
        7
       ]
-     ]
+     ],
+     "I_Remoção Sombria Total.png"
     ],
     [
      "man_sangueFrio",
@@ -6220,7 +6796,8 @@
        "man_esfaquear",
        5
       ]
-     ]
+     ],
+     "I_Sangue-Frio.png"
     ],
     [
      "man_meteoroOmega",
@@ -6235,7 +6812,8 @@
        "man_fenda",
        3
       ]
-     ]
+     ],
+     "I_Meteoro Ômega.png"
     ]
    ]
   },
@@ -6246,7 +6824,8 @@
      "sumo_impositio_manus",
      "Impositio Manus",
      5,
-     []
+     [],
+     "I_Impositio Manus.png"
     ],
     [
      "sumo_suffragium",
@@ -6257,7 +6836,8 @@
        "sumo_impositio_manus",
        2
       ]
-     ]
+     ],
+     "I_Suffragium.png"
     ],
     [
      "sumo_aspersio",
@@ -6272,7 +6852,8 @@
        "novico_aqua_benedicta",
        1
       ]
-     ]
+     ],
+     "I_Aspersio.png"
     ],
     [
      "sumo_kyrie_eleison",
@@ -6283,13 +6864,15 @@
        "novico_angelus",
        2
       ]
-     ]
+     ],
+     "I_Kyrie Eleison.png"
     ],
     [
      "sumo_magnificat",
      "Magnificat",
      5,
-     []
+     [],
+     "I_Magnificat.png"
     ],
     [
      "sumo_gloria",
@@ -6304,7 +6887,8 @@
        "sumo_magnificat",
        3
       ]
-     ]
+     ],
+     "I_Glória.png"
     ],
     [
      "sumo_benedictio",
@@ -6323,7 +6907,8 @@
        "sumo_kyrie_eleison",
        3
       ]
-     ]
+     ],
+     "I_Benedictio Sanctissimi Sacramenti.png"
     ],
     [
      "sumo_santuario",
@@ -6334,7 +6919,8 @@
        "novico_curar",
        1
       ]
-     ]
+     ],
+     "I_Santuário.png"
     ],
     [
      "sumo_ressuscitar",
@@ -6345,7 +6931,8 @@
        "sumo_santuario",
        1
       ]
-     ]
+     ],
+     "I_Ressuscitar.png"
     ],
     [
      "sumo_escudo_magico",
@@ -6360,7 +6947,8 @@
        "novico_revelacao",
        1
       ]
-     ]
+     ],
+     "I_Escudo Mágico.png"
     ],
     [
      "sumo_lex_divina",
@@ -6371,7 +6959,8 @@
        "novico_revelacao",
        1
       ]
-     ]
+     ],
+     "I_Lex Divina.png"
     ],
     [
      "sumo_lex_aeterna",
@@ -6382,7 +6971,8 @@
        "sumo_lex_divina",
        5
       ]
-     ]
+     ],
+     "I_Lex Aeterna.png"
     ],
     [
      "sumo_esconjurar",
@@ -6397,7 +6987,8 @@
        "sumo_lex_divina",
        3
       ]
-     ]
+     ],
+     "I_Esconjurar.png"
     ],
     [
      "sumo_magnus_exorcismus",
@@ -6416,19 +7007,22 @@
        "sumo_esconjurar",
        3
       ]
-     ]
+     ],
+     "I_Magnus Exorcismus.png"
     ],
     [
      "sumo_recuperacao_sp",
      "Aumentar Recuperação de SP",
      10,
-     []
+     [],
+     "I_Aumentar Recuperação de SP.png"
     ],
     [
      "sumo_graca_divina",
      "Graça Divina",
      1,
-     []
+     [],
+     "I_Graça Divina.png"
     ],
     [
      "sumo_assumptio",
@@ -6439,7 +7033,8 @@
        "novico_angelus",
        1
       ]
-     ]
+     ],
+     "I_Assumptio.png"
     ],
     [
      "sumo_meditatio",
@@ -6450,7 +7045,8 @@
        "sumo_recuperacao_sp",
        5
       ]
-     ]
+     ],
+     "I_Meditatio.png"
     ]
    ]
   },
@@ -6461,7 +7057,8 @@
      "mtaekwon_percepcao",
      "Percepção Solar, Lunar e Estelar",
      3,
-     []
+     [],
+     "I_Percepção Solar, Lunar e Estelar.png"
     ],
     [
      "mtaekwon_oposicao",
@@ -6472,7 +7069,8 @@
        "mtaekwon_percepcao",
        1
       ]
-     ]
+     ],
+     "I_Oposição Solar, Lunar e Estelar.png"
     ],
     [
      "mtaekwon_furia_solar",
@@ -6483,7 +7081,8 @@
        "mtaekwon_oposicao",
        1
       ]
-     ]
+     ],
+     "I_Fúria Solar.png"
     ],
     [
      "mtaekwon_furia_lunar",
@@ -6494,7 +7093,8 @@
        "mtaekwon_oposicao",
        2
       ]
-     ]
+     ],
+     "I_Fúria Lunar.png"
     ],
     [
      "mtaekwon_furia_estelar",
@@ -6505,7 +7105,8 @@
        "mtaekwon_oposicao",
        3
       ]
-     ]
+     ],
+     "I_Fúria Estelar.png"
     ],
     [
      "mtaekwon_bencao_solar",
@@ -6516,7 +7117,8 @@
        "mtaekwon_percepcao",
        1
       ]
-     ]
+     ],
+     "I_Bênção Solar.png"
     ],
     [
      "mtaekwon_bencao_lunar",
@@ -6527,7 +7129,8 @@
        "mtaekwon_percepcao",
        2
       ]
-     ]
+     ],
+     "I_Bênção Lunar.png"
     ],
     [
      "mtaekwon_bencao_estelar",
@@ -6538,7 +7141,8 @@
        "mtaekwon_percepcao",
        3
       ]
-     ]
+     ],
+     "I_Bênção Estelar.png"
     ],
     [
      "mtaekwon_calor_solar",
@@ -6549,7 +7153,8 @@
        "mtaekwon_bencao_solar",
        1
       ]
-     ]
+     ],
+     "I_Calor Solar.png"
     ],
     [
      "mtaekwon_calor_lunar",
@@ -6560,7 +7165,8 @@
        "mtaekwon_bencao_lunar",
        1
       ]
-     ]
+     ],
+     "I_Calor Lunar.png"
     ],
     [
      "mtaekwon_calor_estelar",
@@ -6571,7 +7177,8 @@
        "mtaekwon_bencao_estelar",
        1
       ]
-     ]
+     ],
+     "I_Calor Estelar.png"
     ],
     [
      "mtaekwon_protecao_estelar",
@@ -6582,7 +7189,8 @@
        "mtaekwon_bencao_estelar",
        1
       ]
-     ]
+     ],
+     "I_Proteção Estelar.png"
     ],
     [
      "mtaekwon_transmissao",
@@ -6593,7 +7201,8 @@
        "mtaekwon_percepcao",
        1
       ]
-     ]
+     ],
+     "I_Transmissão Solar, Lunar e Estelar.png"
     ]
    ]
   },
@@ -6604,7 +7213,8 @@
      "mestelar_registro",
      "Registro Solar, Lunar e Estelar",
      3,
-     []
+     [],
+     "I_Registro Solar, Lunar e Estelar.png"
     ],
     [
      "mestelar_postura_solar",
@@ -6615,7 +7225,8 @@
        "mestelar_registro",
        1
       ]
-     ]
+     ],
+     "I_Postura Solar.png"
     ],
     [
      "mestelar_chute_solar",
@@ -6630,7 +7241,8 @@
        "mestelar_postura_solar",
        1
       ]
-     ]
+     ],
+     "I_Chute Solar.png"
     ],
     [
      "mestelar_explosao_solar",
@@ -6649,7 +7261,8 @@
        "mestelar_chute_solar",
        7
       ]
-     ]
+     ],
+     "I_Explosão Solar.png"
     ],
     [
      "mestelar_luz_solar",
@@ -6672,7 +7285,8 @@
        "mestelar_explosao_solar",
        3
       ]
-     ]
+     ],
+     "I_Luz Solar.png"
     ],
     [
      "mestelar_postura_lunar",
@@ -6683,7 +7297,8 @@
        "mestelar_registro",
        1
       ]
-     ]
+     ],
+     "I_Postura Lunar.png"
     ],
     [
      "mestelar_eclipse_lunar",
@@ -6698,7 +7313,8 @@
        "mestelar_postura_lunar",
        1
       ]
-     ]
+     ],
+     "I_Eclipse Lunar.png"
     ],
     [
      "mestelar_chute_lunar",
@@ -6717,7 +7333,8 @@
        "mestelar_eclipse_lunar",
        7
       ]
-     ]
+     ],
+     "I_Chute Lunar.png"
     ],
     [
      "mestelar_luz_lunar",
@@ -6740,7 +7357,8 @@
        "mestelar_chute_lunar",
        3
       ]
-     ]
+     ],
+     "I_Luz Lunar.png"
     ],
     [
      "mestelar_postura_estelar",
@@ -6751,7 +7369,8 @@
        "mestelar_registro",
        1
       ]
-     ]
+     ],
+     "I_Postura Estelar.png"
     ],
     [
      "mestelar_chute_estelar",
@@ -6766,7 +7385,8 @@
        "mestelar_postura_estelar",
        1
       ]
-     ]
+     ],
+     "I_Chute Estelar.png"
     ],
     [
      "mestelar_chuva_estelar",
@@ -6785,7 +7405,8 @@
        "mestelar_chute_estelar",
        7
       ]
-     ]
+     ],
+     "I_Chuva Estelar.png"
     ],
     [
      "mestelar_luz_estelar",
@@ -6808,7 +7429,8 @@
        "mestelar_chuva_estelar",
        3
       ]
-     ]
+     ],
+     "I_Luz Estelar.png"
     ],
     [
      "mestelar_postura_universo",
@@ -6827,7 +7449,8 @@
        "mestelar_postura_estelar",
        3
       ]
-     ]
+     ],
+     "I_Postura do Universo.png"
     ]
    ]
   },
@@ -6838,13 +7461,15 @@
      "mcelestial_pericia_livro",
      "Perícia com Livro",
      10,
-     []
+     [],
+     "I_Perícia com Livro.png"
     ],
     [
      "mcelestial_maestria",
      "Maestria Celestial",
      10,
-     []
+     [],
+     "I_Maestria Celestial.png"
     ],
     [
      "mcelestial_amanhecer",
@@ -6855,7 +7480,8 @@
        "mcelestial_maestria",
        1
       ]
-     ]
+     ],
+     "I_Amanhecer.png"
     ],
     [
      "mcelestial_entardecer",
@@ -6870,7 +7496,8 @@
        "mcelestial_amanhecer",
        3
       ]
-     ]
+     ],
+     "I_Entardecer.png"
     ],
     [
      "mcelestial_crepusculo",
@@ -6885,7 +7512,8 @@
        "mcelestial_entardecer",
        3
       ]
-     ]
+     ],
+     "I_Explosão Crepuscular.png"
     ],
     [
      "mcelestial_anoitecer",
@@ -6896,7 +7524,8 @@
        "mcelestial_maestria",
        1
       ]
-     ]
+     ],
+     "I_Anoitecer.png"
     ],
     [
      "mcelestial_chute_meia_lua",
@@ -6911,7 +7540,8 @@
        "mcelestial_anoitecer",
        3
       ]
-     ]
+     ],
+     "I_Chute Meia-Lua.png"
     ],
     [
      "mcelestial_alvorada",
@@ -6926,7 +7556,8 @@
        "mcelestial_chute_meia_lua",
        3
       ]
-     ]
+     ],
+     "I_Alvorada.png"
     ],
     [
      "mcelestial_constelacao",
@@ -6937,7 +7568,8 @@
        "mcelestial_maestria",
        1
       ]
-     ]
+     ],
+     "I_Constelação.png"
     ],
     [
      "mcelestial_colapso",
@@ -6952,7 +7584,8 @@
        "mcelestial_constelacao",
        3
       ]
-     ]
+     ],
+     "I_Colapso Estelar.png"
     ],
     [
      "mcelestial_explosao_galatica",
@@ -6967,7 +7600,8 @@
        "mcelestial_colapso",
        3
       ]
-     ]
+     ],
+     "I_Explosão Galática.png"
     ],
     [
      "mcelestial_firmamento",
@@ -6978,7 +7612,8 @@
        "mcelestial_maestria",
        7
       ]
-     ]
+     ],
+     "I_Firmamento.png"
     ],
     [
      "mcelestial_elo",
@@ -6989,7 +7624,8 @@
        "mcelestial_maestria",
        7
       ]
-     ]
+     ],
+     "I_Elo Celestial.png"
     ]
    ]
   },
@@ -7000,7 +7636,8 @@
      "ceifador_coletar",
      "Coletar Alma",
      5,
-     []
+     [],
+     "I_Coletar Alma.png"
     ],
     [
      "ceifador_ceifar",
@@ -7011,43 +7648,50 @@
        "ceifador_coletar",
        1
       ]
-     ]
+     ],
+     "I_Ceifar Alma.png"
     ],
     [
      "ceifador_pericia_almas",
      "Perícia com Almas",
      5,
-     []
+     [],
+     "I_Perícia com Almas.png"
     ],
     [
      "ceifador_kaute",
      "Kaute",
      5,
-     []
+     [],
+     "I_Kaute.png"
     ],
     [
      "ceifador_esha",
      "Esha",
      5,
-     []
+     [],
+     "I_Esha.png"
     ],
     [
      "ceifador_espa",
      "Espa",
      10,
-     []
+     [],
+     "I_Espa.png"
     ],
     [
      "ceifador_eswhoo",
      "Eswhoo",
      10,
-     []
+     [],
+     "I_Eswhoo.png"
     ],
     [
      "ceifador_necromancia",
      "Necromancia",
      5,
-     []
+     [],
+     "I_Necromancia.png"
     ],
     [
      "ceifador_necroexplosao",
@@ -7058,37 +7702,43 @@
        "ceifador_necromancia",
        5
       ]
-     ]
+     ],
+     "I_Necroexplosão.png"
     ],
     [
      "ceifador_uniao",
      "União Espiritual",
      7,
-     []
+     [],
+     "I_União Espiritual.png"
     ],
     [
      "ceifador_absorver",
      "Absorver Espírito",
      3,
-     []
+     [],
+     "I_Absorver Espírito.png"
     ],
     [
      "ceifador_divisao",
      "Divisão de Alma",
      5,
-     []
+     [],
+     "I_Divisão de Alma.png"
     ],
     [
      "ceifador_espirito_fada",
      "Espírito da Fada",
      5,
-     []
+     [],
+     "I_Espírito da Fada.png"
     ],
     [
      "ceifador_espirito_sombras",
      "Espírito das Sombras",
      5,
-     []
+     [],
+     "I_Espírito das Sombras.png"
     ],
     [
      "ceifador_sifao",
@@ -7107,7 +7757,8 @@
        "ceifador_espirito_fada",
        5
       ]
-     ]
+     ],
+     "I_Sifão Espiritual.png"
     ]
    ]
   },
@@ -7118,13 +7769,15 @@
      "asceta_maestria_almas",
      "Maestria com Almas",
      10,
-     []
+     [],
+     "I_Maestria com Almas.png"
     ],
     [
      "asceta_pericia_talisma",
      "Perícia com Talismãs",
      10,
-     []
+     [],
+     "I_Perícia com Talismãs.png"
     ],
     [
      "asceta_convocar",
@@ -7139,7 +7792,8 @@
        "ceifador_pericia_almas",
        5
       ]
-     ]
+     ],
+     "I_Convocar Almas.png"
     ],
     [
      "asceta_exorcizar",
@@ -7150,7 +7804,8 @@
        "ceifador_necromancia",
        5
       ]
-     ]
+     ],
+     "I_Exorcizar Assombração.png"
     ],
     [
      "asceta_talisma_protetor",
@@ -7161,7 +7816,8 @@
        "asceta_pericia_talisma",
        3
       ]
-     ]
+     ],
+     "I_Talismã do Protetor.png"
     ],
     [
      "asceta_talisma_guerreiro",
@@ -7172,7 +7828,8 @@
        "asceta_pericia_talisma",
        3
       ]
-     ]
+     ],
+     "I_Talismã do Guerreiro.png"
     ],
     [
      "asceta_talisma_mago",
@@ -7183,7 +7840,8 @@
        "asceta_pericia_talisma",
        3
       ]
-     ]
+     ],
+     "I_Talismã do Mago.png"
     ],
     [
      "asceta_talisma_ceifeiro",
@@ -7194,7 +7852,8 @@
        "asceta_pericia_talisma",
        5
       ]
-     ]
+     ],
+     "I_Talismã do Ceifeiro.png"
     ],
     [
      "asceta_totem",
@@ -7205,7 +7864,8 @@
        "asceta_pericia_talisma",
        3
       ]
-     ]
+     ],
+     "I_Totem de Tutela.png"
     ],
     [
      "asceta_talisma_dragao",
@@ -7216,7 +7876,8 @@
        "asceta_pericia_talisma",
        5
       ]
-     ]
+     ],
+     "I_Talismã do Dragão.png"
     ],
     [
      "asceta_talisma_tigre",
@@ -7231,7 +7892,8 @@
        "asceta_talisma_dragao",
        3
       ]
-     ]
+     ],
+     "I_Talismã do Tigre.png"
     ],
     [
      "asceta_talisma_fenix",
@@ -7246,7 +7908,8 @@
        "asceta_talisma_tigre",
        3
       ]
-     ]
+     ],
+     "I_Talismã da Fênix.png"
     ],
     [
      "asceta_talisma_jabuti",
@@ -7261,7 +7924,8 @@
        "asceta_talisma_fenix",
        3
       ]
-     ]
+     ],
+     "I_Talismã do Jabuti.png"
     ],
     [
      "asceta_talisma_divindades",
@@ -7272,7 +7936,8 @@
        "asceta_pericia_talisma",
        7
       ]
-     ]
+     ],
+     "I_Talismã das Divindades.png"
     ],
     [
      "asceta_mandala",
@@ -7283,7 +7948,8 @@
        "asceta_pericia_talisma",
        7
       ]
-     ]
+     ],
+     "I_Mandala das Feras.png"
     ],
     [
      "asceta_reencarnacao",
@@ -7294,7 +7960,8 @@
        "asceta_maestria_almas",
        7
       ]
-     ]
+     ],
+     "I_Reencarnação das Almas.png"
     ]
    ]
   },
@@ -7305,25 +7972,29 @@
      "superex_crescimento",
      "Crescimento",
      5,
-     []
+     [],
+     "I_Crescimento.png"
     ],
     [
      "superex_transcendencia",
      "Transcendência",
      5,
-     []
+     [],
+     "I_Transcendência.png"
     ],
     [
      "superex_ajuda_angelical",
      "Ajuda Angelical",
      1,
-     []
+     [],
+     "I_Ajuda Angelical.png"
     ],
     [
      "superex_fe",
      "Fé",
      10,
-     []
+     [],
+     "I_Fé.png"
     ],
     [
      "superex_crux_divinum",
@@ -7334,73 +8005,85 @@
        "superex_fe",
        10
       ]
-     ]
+     ],
+     "I_Crux Divinum.png"
     ],
     [
      "superex_impositio",
      "Impositio Manus",
      5,
-     []
+     [],
+     "I_Impositio Manus.png"
     ],
     [
      "superex_gloria",
      "Glória",
      5,
-     []
+     [],
+     "I_Glória.png"
     ],
     [
      "superex_magnificat",
      "Magnificat",
      5,
-     []
+     [],
+     "I_Magnificat.png"
     ],
     [
      "superex_apunhalar",
      "Apunhalar",
      10,
-     []
+     [],
+     "I_Apunhalar.png"
     ],
     [
      "superex_afanar",
      "Afanar",
      10,
-     []
+     [],
+     "I_Afanar.png"
     ],
     [
      "superex_ataque_surpresa",
      "Ataque Surpresa",
      5,
-     []
+     [],
+     "I_Ataque Surpresa.png"
     ],
     [
      "superex_nevasca",
      "Nevasca",
      10,
-     []
+     [],
+     "I_Nevasca.png"
     ],
     [
      "superex_chuva_meteoros",
      "Chuva de Meteoros",
      10,
-     []
+     [],
+     "I_Chuva de Meteoros.png"
     ],
     [
      "superex_pantano_mortos",
      "Pântano dos Mortos",
      5,
-     []
+     [],
+     "I_Pântano dos Mortos.png"
     ],
     [
      "superex_zen",
      "Zen",
      1,
-     []
+     [],
+     "I_Zen.png"
     ],
     [
      "superex_furia_interior",
      "Fúria Interior",
      5,
-     []
+     [],
+     "I_Fúria Interior.png"
     ]
    ]
   },
@@ -7411,13 +8094,15 @@
      "run_runas",
      "Perícia em Runas",
      10,
-     []
+     [],
+     "I_Perícia em Runas.png"
     ],
     [
      "run_adestrar",
      "Adestrar Dragão",
      5,
-     []
+     [],
+     "I_Adestrar Dragão.png"
     ],
     [
      "run_sopro",
@@ -7428,7 +8113,8 @@
        "run_adestrar",
        1
       ]
-     ]
+     ],
+     "I_Sopro do Dragão.png"
     ],
     [
      "run_bafo",
@@ -7439,7 +8125,8 @@
        "run_sopro",
        1
       ]
-     ]
+     ],
+     "I_Bafo do Dragão.png"
     ],
     [
      "run_rugido",
@@ -7450,13 +8137,15 @@
        "run_sopro",
        2
       ]
-     ]
+     ],
+     "I_Rugido do Dragão.png"
     ],
     [
      "run_encantar",
      "Encantar Lâmina",
      5,
-     []
+     [],
+     "I_Encantar Lâmina.png"
     ],
     [
      "run_revidar",
@@ -7471,7 +8160,8 @@
        "run_encantar",
        2
       ]
-     ]
+     ],
+     "I_Revidar Dano.png"
     ],
     [
      "run_onda",
@@ -7482,13 +8172,15 @@
        "run_encantar",
        2
       ]
-     ]
+     ],
+     "I_Onda de Choque.png"
     ],
     [
      "run_vento",
      "Vento Cortante",
      5,
-     []
+     [],
+     "I_Vento Cortante.png"
     ],
     [
      "run_impactoFlamejante",
@@ -7503,7 +8195,8 @@
        "run_vento",
        3
       ]
-     ]
+     ],
+     "I_Impacto Flamejante.png"
     ],
     [
      "run_arpao",
@@ -7514,7 +8207,8 @@
        "lor_bumerangue",
        3
       ]
-     ]
+     ],
+     "I_Arpão.png"
     ],
     [
      "run_milPontas",
@@ -7529,7 +8223,8 @@
        "lor_espiral",
        3
       ]
-     ]
+     ],
+     "I_Lança das Mil Pontas.png"
     ]
    ]
   },
@@ -7540,7 +8235,8 @@
      "dra_espadaAlada",
      "Espada Alada",
      5,
-     []
+     [],
+     "I_Espada Alada.png"
     ],
     [
      "dra_marca",
@@ -7551,7 +8247,8 @@
        "dra_espadaAlada",
        3
       ]
-     ]
+     ],
+     "I_Marca Alada.png"
     ],
     [
      "dra_impulsao",
@@ -7562,7 +8259,8 @@
        "dra_espadaAlada",
        3
       ]
-     ]
+     ],
+     "I_Impulsão Alada.png"
     ],
     [
      "dra_demolicao",
@@ -7573,19 +8271,22 @@
        "dra_marca",
        3
       ]
-     ]
+     ],
+     "I_Demolição Alada.png"
     ],
     [
      "dra_defesa2m",
      "Defesa de Duas Mãos",
      10,
-     []
+     [],
+     "I_Defesa de Duas Mãos.png"
     ],
     [
      "dra_corte",
      "Corte e Massacre",
      10,
-     []
+     [],
+     "I_Corte e Massacre.png"
     ],
     [
      "dra_dilacerar",
@@ -7600,7 +8301,8 @@
        "dra_corte",
        5
       ]
-     ]
+     ],
+     "I_Dilacerar.png"
     ],
     [
      "dra_acumular",
@@ -7611,7 +8313,8 @@
        "run_milPontas",
        5
       ]
-     ]
+     ],
+     "I_Acumular Poder.png"
     ],
     [
      "dra_colera",
@@ -7626,7 +8329,8 @@
        "dra_corte",
        10
       ]
-     ]
+     ],
+     "I_Cólera Esmagadora.png"
     ],
     [
      "dra_baforada",
@@ -7641,7 +8345,8 @@
        "run_bafo",
        10
       ]
-     ]
+     ],
+     "I_Baforada Draconiana.png"
     ],
     [
      "dra_aura",
@@ -7660,13 +8365,15 @@
        "dra_acumular",
        10
       ]
-     ]
+     ],
+     "I_Aura Draconiana.png"
     ],
     [
      "dra_determinacao",
      "Determinação",
      10,
-     []
+     [],
+     "I_Determinação.png"
     ]
    ]
   },
@@ -7682,7 +8389,8 @@
        "pal_lanca",
        1
       ]
-     ]
+     ],
+     "I_Toque do Oblívio.png"
     ],
     [
      "rea_disparo",
@@ -7693,7 +8401,8 @@
        "rea_toque",
        3
       ]
-     ]
+     ],
+     "I_Disparo Perfurante.png"
     ],
     [
      "rea_estocadaPrecisa",
@@ -7704,7 +8413,8 @@
        "rea_toque",
        3
       ]
-     ]
+     ],
+     "I_Estocada Precisa.png"
     ],
     [
      "rea_espiralLunar",
@@ -7715,7 +8425,8 @@
        "rea_estocadaPrecisa",
        1
       ]
-     ]
+     ],
+     "I_Espiral Lunar.png"
     ],
     [
      "rea_lancaDestino",
@@ -7730,7 +8441,8 @@
        "rea_estocadaPrecisa",
        1
       ]
-     ]
+     ],
+     "I_Lança do Destino.png"
     ],
     [
      "rea_escudoCompressor",
@@ -7741,7 +8453,8 @@
        "pal_escudoBumerangue",
        3
       ]
-     ]
+     ],
+     "I_Escudo Compressor.png"
     ],
     [
      "rea_escudoSupressor",
@@ -7752,7 +8465,8 @@
        "rea_escudoCompressor",
        3
       ]
-     ]
+     ],
+     "I_Escudo Supressor.png"
     ],
     [
      "rea_reflexao",
@@ -7763,7 +8477,8 @@
        "pal_escudoRefletor",
        5
       ]
-     ]
+     ],
+     "I_Reflexão Amplificada.png"
     ],
     [
      "rea_prestigio",
@@ -7778,7 +8493,8 @@
        "pal_redencao",
        3
       ]
-     ]
+     ],
+     "I_Prestígio Divino.png"
     ],
     [
      "rea_consagracao",
@@ -7789,13 +8505,15 @@
        "rea_prestigio",
        3
       ]
-     ]
+     ],
+     "I_Consagração.png"
     ],
     [
      "rea_protecaoVanguarda",
      "Proteção da Vanguarda",
      5,
-     []
+     [],
+     "I_Proteção da Vanguarda.png"
     ],
     [
      "rea_retribuicao",
@@ -7806,13 +8524,15 @@
        "rea_protecaoVanguarda",
        3
       ]
-     ]
+     ],
+     "I_Retribuição da Vanguarda.png"
     ],
     [
      "rea_formacao",
      "Formação Real",
      5,
-     []
+     [],
+     "I_Formação Real.png"
     ],
     [
      "rea_trindade",
@@ -7823,13 +8543,15 @@
        "rea_formacao",
        3
       ]
-     ]
+     ],
+     "I_Trindade.png"
     ],
     [
      "rea_graca",
      "Graça Real",
      5,
-     []
+     [],
+     "I_Graça Real.png"
     ],
     [
      "rea_luz",
@@ -7840,7 +8562,8 @@
        "rea_consagracao",
        3
       ]
-     ]
+     ],
+     "I_Luz da Criação.png"
     ],
     [
      "rea_aegisDomini",
@@ -7851,7 +8574,8 @@
        "pal_escudoBumerangue",
        3
       ]
-     ]
+     ],
+     "I_Aegis Domini.png"
     ],
     [
      "rea_aegisInferi",
@@ -7862,7 +8586,8 @@
        "rea_aegisDomini",
        3
       ]
-     ]
+     ],
+     "I_Aegis Inferi.png"
     ],
     [
      "rea_exceder",
@@ -7873,7 +8598,8 @@
        "rea_toque",
        5
       ]
-     ]
+     ],
+     "I_Exceder Limite.png"
     ]
    ]
   },
@@ -7884,7 +8610,8 @@
      "imp_maestria",
      "Maestria da Guarda",
      10,
-     []
+     [],
+     "I_Maestria da Guarda.png"
     ],
     [
      "imp_posAtaque",
@@ -7895,7 +8622,8 @@
        "imp_maestria",
        3
       ]
-     ]
+     ],
+     "I_Posição de Ataque.png"
     ],
     [
      "imp_golpeDestino",
@@ -7906,7 +8634,8 @@
        "imp_posAtaque",
        3
       ]
-     ]
+     ],
+     "I_Golpe do Destino.png"
     ],
     [
      "imp_ultimato",
@@ -7921,7 +8650,8 @@
        "imp_maestria",
        5
       ]
-     ]
+     ],
+     "I_Ultimato.png"
     ],
     [
      "imp_cruxJudicium",
@@ -7932,7 +8662,8 @@
        "imp_golpeDestino",
        5
       ]
-     ]
+     ],
+     "I_Crux Judicium.png"
     ],
     [
      "imp_arremessarEscudo",
@@ -7947,7 +8678,8 @@
        "imp_posAtaque",
        2
       ]
-     ]
+     ],
+     "I_Arremessar Escudo.png"
     ],
     [
      "imp_lancaJustica",
@@ -7962,13 +8694,15 @@
        "imp_arremessarEscudo",
        3
       ]
-     ]
+     ],
+     "I_Lança da Justiça.png"
     ],
     [
      "imp_escudo",
      "Perícia com Escudo",
      10,
-     []
+     [],
+     "I_Perícia com Escudo.png"
     ],
     [
      "imp_posDefesa",
@@ -7979,7 +8713,8 @@
        "imp_escudo",
        3
       ]
-     ]
+     ],
+     "I_Posição de Defesa.png"
     ],
     [
      "imp_escudoGuardiao",
@@ -7990,7 +8725,8 @@
        "imp_posDefesa",
        2
       ]
-     ]
+     ],
+     "I_Escudo Guardião.png"
     ],
     [
      "imp_remissao",
@@ -8001,7 +8737,8 @@
        "imp_posDefesa",
        4
       ]
-     ]
+     ],
+     "I_Remissão.png"
     ],
     [
      "imp_cruxTempestas",
@@ -8012,7 +8749,8 @@
        "imp_escudo",
        1
       ]
-     ]
+     ],
+     "I_Crux Tempestas.png"
     ],
     [
      "imp_escudoDivino",
@@ -8027,7 +8765,8 @@
        "imp_cruxTempestas",
        3
       ]
-     ]
+     ],
+     "I_Escudo Divino.png"
     ]
    ]
   },
@@ -8038,13 +8777,15 @@
      "ct1_carga",
      "Aumentar Capacidade de Carga",
      10,
-     []
+     [],
+     "I_Aumentar Capacidade de Carga.png"
     ],
     [
      "ct1_desconto",
      "Desconto",
      10,
-     []
+     [],
+     "I_Desconto.png"
     ],
     [
      "ct1_superfaturar",
@@ -8055,7 +8796,8 @@
        "ct1_desconto",
        3
       ]
-     ]
+     ],
+     "I_Superfaturar.png"
     ],
     [
      "ct1_usar_carrinho",
@@ -8066,7 +8808,8 @@
        "ct1_carga",
        5
       ]
-     ]
+     ],
+     "I_Usar Carrinho.png"
     ],
     [
      "ct1_comercio",
@@ -8077,19 +8820,22 @@
        "ct1_usar_carrinho",
        3
       ]
-     ]
+     ],
+     "I_Comércio.png"
     ],
     [
      "ct1_mammonita",
      "Mammonita",
      10,
-     []
+     [],
+     "I_Mammonita.png"
     ],
     [
      "ct1_identificar",
      "Identificar Item",
      1,
-     []
+     [],
+     "I_Identificar Item.png"
     ]
    ]
   },
@@ -8100,7 +8846,8 @@
      "mf2_ligacao_forja",
      "Ligação com a Forja",
      1,
-     []
+     [],
+     "I_Ligação com a Forja.png"
     ],
     [
      "mf2_pesquisa_armas",
@@ -8111,7 +8858,8 @@
        "mf2_ligacao_forja",
        1
       ]
-     ]
+     ],
+     "I_Pesquisa de Armas.png"
     ],
     [
      "mf2_adrenalina",
@@ -8122,7 +8870,8 @@
        "mf2_pesquisa_armas",
        2
       ]
-     ]
+     ],
+     "I_Adrenalina Pura.png"
     ],
     [
      "mf2_maximizar",
@@ -8133,7 +8882,8 @@
        "mf2_adrenalina",
        3
       ]
-     ]
+     ],
+     "I_Maximizar Poder.png"
     ],
     [
      "mf2_forca_violenta",
@@ -8144,7 +8894,8 @@
        "mf2_pesquisa_armas",
        3
       ]
-     ]
+     ],
+     "I_Força Violenta.png"
     ],
     [
      "mf2_forca_violentissima",
@@ -8155,7 +8906,8 @@
        "mf2_forca_violenta",
        5
       ]
-     ]
+     ],
+     "I_Força Violentíssima.png"
     ],
     [
      "mf2_impulso_carrinho",
@@ -8166,7 +8918,8 @@
        "ct1_usar_carrinho",
        5
       ]
-     ]
+     ],
+     "I_Impulso no Carrinho.png"
     ],
     [
      "mf2_choque_carrinho",
@@ -8177,7 +8930,8 @@
        "mf2_impulso_carrinho",
        1
       ]
-     ]
+     ],
+     "I_Choque do Carrinho.png"
     ],
     [
      "mf2_golpe_estilhacante",
@@ -8188,7 +8942,8 @@
        "mf2_pesquisa_armas",
        5
       ]
-     ]
+     ],
+     "I_Golpe Estilhaçante.png"
     ],
     [
      "mf2_aprimorar_armamento",
@@ -8199,7 +8954,8 @@
        "mf2_pesquisa_armas",
        10
       ]
-     ]
+     ],
+     "I_Aprimorar Armamento.png"
     ],
     [
      "mf2_forjar_machado",
@@ -8210,13 +8966,15 @@
        "mf2_pesquisa_armas",
        1
       ]
-     ]
+     ],
+     "I_Forjar Machado.png"
     ],
     [
      "mf2_trabalhar_aco",
      "Trabalhar Aço",
      5,
-     []
+     [],
+     "I_Trabalhar Aço.png"
     ]
    ]
   },
@@ -8227,13 +8985,15 @@
      "mf3_licenca",
      "Licença de Pilotagem",
      5,
-     []
+     [],
+     "I_Licença de Pilotagem.png"
     ],
     [
      "mf3_maestria_machados",
      "Maestria com Machados",
      10,
-     []
+     [],
+     "I_Maestria com Machados.png"
     ],
     [
      "mf3_brandir",
@@ -8244,7 +9004,8 @@
        "mf3_maestria_machados",
        2
       ]
-     ]
+     ],
+     "I_Brandir Machado.png"
     ],
     [
      "mf3_arremesso_machado",
@@ -8255,7 +9016,8 @@
        "mf3_brandir",
        3
       ]
-     ]
+     ],
+     "I_Arremesso de Machado.png"
     ],
     [
      "mf3_furia_furacao",
@@ -8266,7 +9028,8 @@
        "mf3_arremesso_machado",
        3
       ]
-     ]
+     ],
+     "I_Fúria do Furacão.png"
     ],
     [
      "mf3_metralhadora",
@@ -8277,7 +9040,8 @@
        "mf3_licenca",
        2
       ]
-     ]
+     ],
+     "I_Metralhadora.png"
     ],
     [
      "mf3_punho_foguete",
@@ -8288,7 +9052,8 @@
        "mf3_metralhadora",
        3
       ]
-     ]
+     ],
+     "I_Punho Foguete.png"
     ],
     [
      "mf3_canhao",
@@ -8299,7 +9064,8 @@
        "mf3_licenca",
        3
       ]
-     ]
+     ],
+     "I_Canhão.png"
     ],
     [
      "mf3_lanca_chamas",
@@ -8310,7 +9076,8 @@
        "mf3_metralhadora",
        1
       ]
-     ]
+     ],
+     "I_Lança Chamas.png"
     ],
     [
      "mf3_gas_criogenico",
@@ -8321,7 +9088,8 @@
        "mf3_lanca_chamas",
        1
       ]
-     ]
+     ],
+     "I_Gás Criogênico.png"
     ],
     [
      "mf3_bate_estaca",
@@ -8332,7 +9100,8 @@
        "mf3_licenca",
        3
       ]
-     ]
+     ],
+     "I_Bate Estaca.png"
     ],
     [
      "mf3_reforcar",
@@ -8343,7 +9112,8 @@
        "mf3_licenca",
        2
       ]
-     ]
+     ],
+     "I_Reforçar Estrutura.png"
     ],
     [
      "mf3_autodestruicao",
@@ -8354,7 +9124,8 @@
        "mf3_reforcar",
        2
       ]
-     ]
+     ],
+     "I_Autodestruição.png"
     ],
     [
      "mf3_campo_protetor",
@@ -8365,7 +9136,8 @@
        "mf3_licenca",
        3
       ]
-     ]
+     ],
+     "I_Campo Protetor.png"
     ],
     [
      "mf3_campo_magnetico",
@@ -8376,7 +9148,8 @@
        "mf3_campo_protetor",
        1
       ]
-     ]
+     ],
+     "I_Campo Magnético.png"
     ],
     [
      "mf3_erupcao_magma",
@@ -8387,7 +9160,8 @@
        "mf3_licenca",
        2
       ]
-     ]
+     ],
+     "I_Erupção de Magma.png"
     ],
     [
      "mf3_aceleracao",
@@ -8398,13 +9172,15 @@
        "mf3_licenca",
        1
       ]
-     ]
+     ],
+     "I_Aceleração.png"
     ],
     [
      "mf3_sabedoria_hefesto",
      "Sabedoria de Hefesto",
      5,
-     []
+     [],
+     "I_Sabedoria de Hefesto.png"
     ]
    ]
   },
@@ -8415,7 +9191,8 @@
      "mf4_defesa_machado",
      "Defesa com Machado",
      10,
-     []
+     [],
+     "I_Defesa com Machado.png"
     ],
     [
      "mf4_machado_esmagador",
@@ -8426,7 +9203,8 @@
        "mf4_defesa_machado",
        5
       ]
-     ]
+     ],
+     "I_Machado Esmagador.png"
     ],
     [
      "mf4_avanco_sismico",
@@ -8437,7 +9215,8 @@
        "mf4_machado_esmagador",
        5
       ]
-     ]
+     ],
+     "I_Avanço Sísmico.png"
     ],
     [
      "mf4_poder_esmagador",
@@ -8448,13 +9227,15 @@
        "mf4_machado_esmagador",
        3
       ]
-     ]
+     ],
+     "I_Poder Esmagador.png"
     ],
     [
      "mf4_criar_maquina",
      "Criar Máquina",
      5,
-     []
+     [],
+     "I_Criar Máquina.png"
     ],
     [
      "mf4_robo_atacante",
@@ -8469,7 +9250,8 @@
        "mf4_machado_esmagador",
        3
       ]
-     ]
+     ],
+     "I_Ativar Robô Atacante.png"
     ],
     [
      "mf4_robo_defensor",
@@ -8480,7 +9262,8 @@
        "mf4_criar_maquina",
        1
       ]
-     ]
+     ],
+     "I_Ativar Robô Defensor.png"
     ],
     [
      "mf4_mecatronica",
@@ -8491,7 +9274,8 @@
        "mf4_criar_maquina",
        1
       ]
-     ]
+     ],
+     "I_Mecatrônica.png"
     ],
     [
      "mf4_fabricar_soldado",
@@ -8502,7 +9286,8 @@
        "mf4_mecatronica",
        1
       ]
-     ]
+     ],
+     "I_Fabricar Soldado.png"
     ],
     [
      "mf4_fabricar_canhoneiro",
@@ -8517,7 +9302,8 @@
        "mf4_fabricar_soldado",
        2
       ]
-     ]
+     ],
+     "I_Fabricar Canhoneiro.png"
     ],
     [
      "mf4_fabricar_curandeira",
@@ -8536,7 +9322,8 @@
        "mf4_fabricar_canhoneiro",
        3
       ]
-     ]
+     ],
+     "I_Fabricar Curandeira.png"
     ],
     [
      "mf4_fabricar_escoteiro",
@@ -8559,7 +9346,8 @@
        "mf4_fabricar_curandeira",
        4
       ]
-     ]
+     ],
+     "I_Fabricar Escoteiro.png"
     ],
     [
      "mf4_explosao_faiscas",
@@ -8574,7 +9362,8 @@
        "mf4_criar_maquina",
        1
       ]
-     ]
+     ],
+     "I_Explosão de Faíscas.png"
     ],
     [
      "mf4_laser_triplo",
@@ -8585,7 +9374,8 @@
        "mf4_explosao_faiscas",
        5
       ]
-     ]
+     ],
+     "I_Laser Triplo.png"
     ]
    ]
   },
@@ -8596,7 +9386,8 @@
      "ct2_pesquisa_pocoes",
      "Pesquisa de Poções",
      10,
-     []
+     [],
+     "I_Pesquisa de Poções.png"
     ],
     [
      "ct2_preparar_pocao",
@@ -8607,7 +9398,8 @@
        "ct2_pesquisa_pocoes",
        5
       ]
-     ]
+     ],
+     "I_Preparar Poção.png"
     ],
     [
      "ct2_arremessar_pocao",
@@ -8618,7 +9410,8 @@
        "ct2_preparar_pocao",
        3
       ]
-     ]
+     ],
+     "I_Arremessar Poção.png"
     ],
     [
      "ct2_pocao_compacta",
@@ -8629,7 +9422,8 @@
        "ct2_arremessar_pocao",
        5
       ]
-     ]
+     ],
+     "I_Arremessar Poção Compacta.png"
     ],
     [
      "ct2_fogo_grego",
@@ -8640,7 +9434,8 @@
        "ct2_preparar_pocao",
        5
       ]
-     ]
+     ],
+     "I_Fogo Grego.png"
     ],
     [
      "ct2_terror_acido",
@@ -8651,7 +9446,8 @@
        "ct2_preparar_pocao",
        5
       ]
-     ]
+     ],
+     "I_Terror Ácido.png"
     ],
     [
      "ct2_bomba_acida",
@@ -8666,13 +9462,15 @@
        "ct2_terror_acido",
        5
       ]
-     ]
+     ],
+     "I_Bomba Ácida.png"
     ],
     [
      "ct2_pericia_machado_espada",
      "Perícia com Machado e Espada",
      10,
-     []
+     [],
+     "I_Perícia com Machado e Espada.png"
     ],
     [
      "ct2_revestir_arma",
@@ -8683,7 +9481,8 @@
        "ct2_pesquisa_pocoes",
        5
       ]
-     ]
+     ],
+     "I_Revestir Arma.png"
     ],
     [
      "ct2_revestir_armadura",
@@ -8694,7 +9493,8 @@
        "ct2_pesquisa_pocoes",
        5
       ]
-     ]
+     ],
+     "I_Revestir Armadura.png"
     ],
     [
      "ct2_protecao_total",
@@ -8709,7 +9509,8 @@
        "ct2_revestir_armadura",
        5
       ]
-     ]
+     ],
+     "I_Proteção Química Total.png"
     ],
     [
      "ct2_criar_planta",
@@ -8720,13 +9521,15 @@
        "ct2_pesquisa_pocoes",
        6
       ]
-     ]
+     ],
+     "I_Criar Monstro Planta.png"
     ],
     [
      "ct2_despertar_homunculus",
      "Despertar Homunculus",
      1,
-     []
+     [],
+     "I_Despertar Homunculus.png"
     ],
     [
      "ct2_ressuscitar_homunculus",
@@ -8737,7 +9540,8 @@
        "ct2_despertar_homunculus",
        1
       ]
-     ]
+     ],
+     "I_Ressuscitar Homunculus.png"
     ],
     [
      "ct2_vaporizar",
@@ -8748,7 +9552,8 @@
        "ct2_ressuscitar_homunculus",
        1
       ]
-     ]
+     ],
+     "I_Vaporizar.png"
     ]
    ]
   },
@@ -8759,13 +9564,15 @@
      "ct3_pericia_esgrima",
      "Perícia em Esgrima",
      5,
-     []
+     [],
+     "I_Perícia em Esgrima.png"
     ],
     [
      "ct3_aprimorar_carrinho",
      "Aprimorar Carrinho",
      5,
-     []
+     [],
+     "I_Aprimorar Carrinho.png"
     ],
     [
      "ct3_tornado_carrinho",
@@ -8776,7 +9583,8 @@
        "ct3_aprimorar_carrinho",
        1
       ]
-     ]
+     ],
+     "I_Tornado de Carrinho.png"
     ],
     [
      "ct3_canhao_protons",
@@ -8787,7 +9595,8 @@
        "ct3_aprimorar_carrinho",
        2
       ]
-     ]
+     ],
+     "I_Canhão de Prótons.png"
     ],
     [
      "ct3_propulsao_carrinho",
@@ -8798,13 +9607,15 @@
        "ct3_aprimorar_carrinho",
        3
       ]
-     ]
+     ],
+     "I_Propulsão do Carrinho.png"
     ],
     [
      "ct3_farmacologia",
      "Farmacologia Avançada",
      10,
-     []
+     [],
+     "I_Farmacologia Avançada.png"
     ],
     [
      "ct3_esporo_explosivo",
@@ -8815,7 +9626,8 @@
        "ct3_farmacologia",
        4
       ]
-     ]
+     ],
+     "I_Esporo Explosivo.png"
     ],
     [
      "ct3_armadilha_espinhos",
@@ -8826,7 +9638,8 @@
        "ct3_farmacologia",
        2
       ]
-     ]
+     ],
+     "I_Armadilha de Espinhos.png"
     ],
     [
      "ct3_muralha_espinhos",
@@ -8837,7 +9650,8 @@
        "ct3_armadilha_espinhos",
        3
       ]
-     ]
+     ],
+     "I_Muralha de Espinhos.png"
     ],
     [
      "ct3_erva_daninha",
@@ -8848,7 +9662,8 @@
        "ct3_muralha_espinhos",
        3
       ]
-     ]
+     ],
+     "I_Erva Daninha.png"
     ],
     [
      "ct3_planta_infernal",
@@ -8859,7 +9674,8 @@
        "ct3_farmacologia",
        4
       ]
-     ]
+     ],
+     "I_Planta Infernal.png"
     ],
     [
      "ct3_planta_sanguessuga",
@@ -8870,7 +9686,8 @@
        "ct3_farmacologia",
        3
       ]
-     ]
+     ],
+     "I_Planta Sanguessuga.png"
     ],
     [
      "ct3_bomba_napalm",
@@ -8881,7 +9698,8 @@
        "ct3_farmacologia",
        2
       ]
-     ]
+     ],
+     "I_Bomba Napalm.png"
     ],
     [
      "ct3_alucinogeno",
@@ -8892,7 +9710,8 @@
        "ct3_farmacologia",
        3
       ]
-     ]
+     ],
+     "I_Alucinógeno.png"
     ],
     [
      "ct3_grito_mandragora",
@@ -8903,7 +9722,8 @@
        "ct3_farmacologia",
        4
       ]
-     ]
+     ],
+     "I_Grito da Mandrágora.png"
     ],
     [
      "ct3_catalisador",
@@ -8914,7 +9734,8 @@
        "ct3_farmacologia",
        3
       ]
-     ]
+     ],
+     "I_Catalisador Alquímico.png"
     ],
     [
      "ct3_culinaria",
@@ -8925,7 +9746,8 @@
        "ct3_farmacologia",
        2
       ]
-     ]
+     ],
+     "I_Culinária Avançada.png"
     ]
    ]
   },
@@ -8936,7 +9758,8 @@
      "ct4_botanica",
      "Botânica",
      10,
-     []
+     [],
+     "I_Botânica.png"
     ],
     [
      "ct4_manipular_pocao",
@@ -8947,7 +9770,8 @@
        "ct3_farmacologia",
        5
       ]
-     ]
+     ],
+     "I_Manipular Poção.png"
     ],
     [
      "ct4_protecao_coletiva",
@@ -8958,7 +9782,8 @@
        "ct4_manipular_pocao",
        5
       ]
-     ]
+     ],
+     "I_Proteção Química Coletiva.png"
     ],
     [
      "ct4_protecao_sombria",
@@ -8969,7 +9794,8 @@
        "ct4_manipular_pocao",
        5
       ]
-     ]
+     ],
+     "I_Proteção Sombria Total.png"
     ],
     [
      "ct4_acido_solido",
@@ -8984,7 +9810,8 @@
        "ct4_botanica",
        3
       ]
-     ]
+     ],
+     "I_Atirar Ácido Sólido.png"
     ],
     [
      "ct4_acido_gasoso",
@@ -8995,7 +9822,8 @@
        "ct4_acido_solido",
        1
       ]
-     ]
+     ],
+     "I_Atirar Ácido Gasoso.png"
     ],
     [
      "ct4_acido_algido",
@@ -9006,7 +9834,8 @@
        "ct4_acido_gasoso",
        1
       ]
-     ]
+     ],
+     "I_Atirar Ácido Álgido.png"
     ],
     [
      "ct4_acido_inflamavel",
@@ -9017,7 +9846,8 @@
        "ct4_acido_solido",
        1
       ]
-     ]
+     ],
+     "I_Atirar Ácido Inflamável.png"
     ],
     [
      "ct4_eureka",
@@ -9032,7 +9862,8 @@
        "ct4_acido_algido",
        3
       ]
-     ]
+     ],
+     "I_Eureka.png"
     ],
     [
      "ct4_polen_explosivo",
@@ -9043,7 +9874,8 @@
        "ct4_botanica",
        3
       ]
-     ]
+     ],
+     "I_Pólen Explosivo.png"
     ],
     [
      "ct4_espinhos_furiosos",
@@ -9058,7 +9890,8 @@
        "ct4_polen_explosivo",
        3
       ]
-     ]
+     ],
+     "I_Espinhos Furiosos.png"
     ],
     [
      "ct4_cultivar_vinha",
@@ -9069,7 +9902,8 @@
        "ct4_botanica",
        1
       ]
-     ]
+     ],
+     "I_Cultivar Vinha.png"
     ],
     [
      "ct4_cultivar_barbaro",
@@ -9080,7 +9914,8 @@
        "ct4_botanica",
        3
       ]
-     ]
+     ],
+     "I_Cultivar Bárbaro.png"
     ],
     [
      "ct4_cultivar_fada",
@@ -9091,7 +9926,8 @@
        "ct4_botanica",
        5
       ]
-     ]
+     ],
+     "I_Cultivar Fada.png"
     ],
     [
      "ct4_cultivar_arvore",
@@ -9102,7 +9938,8 @@
        "ct4_botanica",
        5
       ]
-     ]
+     ],
+     "I_Cultivar Árvore Infernal.png"
     ]
    ]
   },
@@ -9113,7 +9950,8 @@
      "dv1_olhos_coruja",
      "Olhos de Coruja",
      10,
-     []
+     [],
+     "I_Olhos de Coruja.png"
     ],
     [
      "dv1_olhos_aguia",
@@ -9124,7 +9962,8 @@
        "dv1_olhos_coruja",
        3
       ]
-     ]
+     ],
+     "I_Olhos de Águia.png"
     ],
     [
      "dv1_concentrar",
@@ -9135,7 +9974,8 @@
        "dv1_olhos_coruja",
        3
       ]
-     ]
+     ],
+     "I_Concentrar.png"
     ],
     [
      "dv1_rajada",
@@ -9146,7 +9986,8 @@
        "dv1_olhos_aguia",
        1
       ]
-     ]
+     ],
+     "I_Rajada de Flechas.png"
     ],
     [
      "dv1_chuva",
@@ -9157,7 +9998,8 @@
        "dv1_rajada",
        5
       ]
-     ]
+     ],
+     "I_Chuva de Flechas.png"
     ]
    ]
   },
@@ -9168,7 +10010,8 @@
      "fv2_flagelo_feras",
      "Flagelo das Feras",
      10,
-     []
+     [],
+     "I_Flagelo das Feras.png"
     ],
     [
      "fv2_adestrar_ave",
@@ -9179,7 +10022,8 @@
        "fv2_flagelo_feras",
        1
       ]
-     ]
+     ],
+     "I_Adestrar Ave.png"
     ],
     [
      "fv2_garras_aco",
@@ -9190,7 +10034,8 @@
        "fv2_adestrar_ave",
        1
       ]
-     ]
+     ],
+     "I_Garras de Aço.png"
     ],
     [
      "fv2_ataque_aereo",
@@ -9201,13 +10046,15 @@
        "fv2_adestrar_ave",
        1
       ]
-     ]
+     ],
+     "I_Ataque Aéreo.png"
     ],
     [
      "fv2_instalar_armadilha",
      "Instalar Armadilha",
      1,
-     []
+     [],
+     "I_Instalar Armadilha.png"
     ],
     [
      "fv2_armadilha_atordoante",
@@ -9218,7 +10065,8 @@
        "fv2_instalar_armadilha",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Atordoante.png"
     ],
     [
      "fv2_armadilha_explosiva",
@@ -9229,7 +10077,8 @@
        "fv2_instalar_armadilha",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Explosiva.png"
     ],
     [
      "fv2_armadilha_congelante",
@@ -9240,7 +10089,8 @@
        "fv2_instalar_armadilha",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Congelante.png"
     ],
     [
      "fv2_alerta",
@@ -9251,7 +10101,8 @@
        "fv2_flagelo_feras",
        5
       ]
-     ]
+     ],
+     "I_Alerta.png"
     ],
     [
      "fv2_tiro_preciso",
@@ -9262,7 +10113,8 @@
        "dv1_rajada",
        10
       ]
-     ]
+     ],
+     "I_Tiro Preciso.png"
     ],
     [
      "fv2_assalto_falcao",
@@ -9277,7 +10129,8 @@
        "fv2_garras_aco",
        10
       ]
-     ]
+     ],
+     "I_Assalto do Falcão.png"
     ],
     [
      "fv2_visao_real",
@@ -9288,7 +10141,8 @@
        "dv1_olhos_aguia",
        10
       ]
-     ]
+     ],
+     "I_Visão Real.png"
     ],
     [
      "fv2_caminho_vento",
@@ -9299,7 +10153,8 @@
        "fv2_visao_real",
        5
       ]
-     ]
+     ],
+     "I_Caminho do Vento.png"
     ]
    ]
   },
@@ -9310,7 +10165,8 @@
      "fv3_taticas",
      "Táticas de Sobrevivência",
      10,
-     []
+     [],
+     "I_Táticas de Sobrevivência.png"
     ],
     [
      "fv3_camuflagem",
@@ -9321,7 +10177,8 @@
        "fv3_taticas",
        1
       ]
-     ]
+     ],
+     "I_Camuflagem.png"
     ],
     [
      "fv3_disparo_certeiro",
@@ -9332,7 +10189,8 @@
        "fv2_armadilha_atordoante",
        5
       ]
-     ]
+     ],
+     "I_Disparo Certeiro.png"
     ],
     [
      "fv3_tempestade",
@@ -9343,7 +10201,8 @@
        "fv3_disparo_certeiro",
        5
       ]
-     ]
+     ],
+     "I_Tempestade de Flechas.png"
     ],
     [
      "fv3_disparo_selvagem",
@@ -9358,19 +10217,22 @@
        "fv3_tempestade",
        5
       ]
-     ]
+     ],
+     "I_Disparo Selvagem.png"
     ],
     [
      "fv3_ilimitado",
      "Ilimitar",
      5,
-     []
+     [],
+     "I_Ilimitar.png"
     ],
     [
      "fv3_adestrar_worg",
      "Adestrar Worg",
      1,
-     []
+     [],
+     "I_Adestrar Worg.png"
     ],
     [
      "fv3_montaria_worg",
@@ -9381,7 +10243,8 @@
        "fv3_adestrar_worg",
        1
       ]
-     ]
+     ],
+     "I_Montaria em Worg.png"
     ],
     [
      "fv3_presas",
@@ -9392,7 +10255,8 @@
        "fv3_adestrar_worg",
        1
       ]
-     ]
+     ],
+     "I_Presas Afiadas.png"
     ],
     [
      "fv3_investida_worg",
@@ -9403,7 +10267,8 @@
        "fv3_adestrar_worg",
        1
       ]
-     ]
+     ],
+     "I_Investida de Worg.png"
     ],
     [
      "fv3_mordida_feroz",
@@ -9414,7 +10279,8 @@
        "fv3_investida_worg",
        1
       ]
-     ]
+     ],
+     "I_Mordida Feroz.png"
     ],
     [
      "fv3_faro",
@@ -9425,13 +10291,15 @@
        "fv3_presas",
        3
       ]
-     ]
+     ],
+     "I_Faro Aguçado.png"
     ],
     [
      "fv3_pericia_armadilha",
      "Perícia com Armadilha",
      10,
-     []
+     [],
+     "I_Perícia com Armadilha.png"
     ],
     [
      "fv3_bomba_relogio",
@@ -9442,7 +10310,8 @@
        "fv3_pericia_armadilha",
        3
       ]
-     ]
+     ],
+     "I_Bomba Relógio.png"
     ],
     [
      "fv3_detonador",
@@ -9453,7 +10322,8 @@
        "fv3_bomba_relogio",
        3
       ]
-     ]
+     ],
+     "I_Detonador.png"
     ],
     [
      "fv3_armadilha_energizada",
@@ -9464,7 +10334,8 @@
        "fv3_pericia_armadilha",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Energizada.png"
     ]
    ]
   },
@@ -9475,7 +10346,8 @@
      "fv4_amigo_natureza",
      "Amigo da Natureza",
      5,
-     []
+     [],
+     "I_Amigo da Natureza.png"
     ],
     [
      "fv4_chamar_ave",
@@ -9486,7 +10358,8 @@
        "fv2_garras_aco",
        1
       ]
-     ]
+     ],
+     "I_Chamar Ave.png"
     ],
     [
      "fv4_mergulho_aereo",
@@ -9497,7 +10370,8 @@
        "fv4_chamar_ave",
        1
       ]
-     ]
+     ],
+     "I_Mergulho Aéreo.png"
     ],
     [
      "fv4_aterrissagem",
@@ -9508,7 +10382,8 @@
        "fv4_mergulho_aereo",
        5
       ]
-     ]
+     ],
+     "I_Aterrissagem.png"
     ],
     [
      "fv4_sinal_vento",
@@ -9519,7 +10394,8 @@
        "fv4_amigo_natureza",
        5
       ]
-     ]
+     ],
+     "I_Sinal do Vento.png"
     ],
     [
      "fv4_tiro_crescente",
@@ -9530,7 +10406,8 @@
        "fv3_disparo_certeiro",
        5
       ]
-     ]
+     ],
+     "I_Tiro Crescente.png"
     ],
     [
      "fv4_vendaval",
@@ -9541,7 +10418,8 @@
        "fv4_tiro_crescente",
        3
       ]
-     ]
+     ],
+     "I_Vendaval de Flechas.png"
     ],
     [
      "fv4_ventos_sinistros",
@@ -9556,7 +10434,8 @@
        "fv4_sinal_vento",
        5
       ]
-     ]
+     ],
+     "I_Ventos Sinistros.png"
     ],
     [
      "fv4_armadilha_avancada",
@@ -9567,7 +10446,8 @@
        "fv3_pericia_armadilha",
        3
       ]
-     ]
+     ],
+     "I_Armadilha Avançada.png"
     ],
     [
      "fv4_armadilha_sombria",
@@ -9578,7 +10458,8 @@
        "fv4_armadilha_avancada",
        3
       ]
-     ]
+     ],
+     "I_Armadilha Sombria.png"
     ],
     [
      "fv4_armadilha_terrestre",
@@ -9589,7 +10470,8 @@
        "fv4_armadilha_avancada",
        3
       ]
-     ]
+     ],
+     "I_Armadilha Terrestre.png"
     ],
     [
      "fv4_armadilha_zefira",
@@ -9600,7 +10482,8 @@
        "fv4_armadilha_sombria",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Zéfira.png"
     ],
     [
      "fv4_armadilha_ardente",
@@ -9611,7 +10494,8 @@
        "fv4_armadilha_terrestre",
        1
       ]
-     ]
+     ],
+     "I_Armadilha Ardente.png"
     ]
    ]
   },
@@ -9622,7 +10506,8 @@
      "ma2_vocacao",
      "Vocação Musical",
      10,
-     []
+     [],
+     "I_Vocação Musical.png"
     ],
     [
      "ma2_flecha_melodica",
@@ -9633,7 +10518,8 @@
        "ma2_vocacao",
        3
       ]
-     ]
+     ],
+     "I_Flecha Melódica.png"
     ],
     [
      "ma2_canto_desafinado",
@@ -9644,7 +10530,8 @@
        "ma2_vocacao",
        5
       ]
-     ]
+     ],
+     "I_Canto Desafinado.png"
     ],
     [
      "ma2_macas_idun",
@@ -9655,7 +10542,8 @@
        "ma2_vocacao",
        5
       ]
-     ]
+     ],
+     "I_Maçãs de Idun.png"
     ],
     [
      "ma2_ritmo_batalha",
@@ -9666,7 +10554,8 @@
        "ma2_vocacao",
        5
       ]
-     ]
+     ],
+     "I_Ritmo de Batalha.png"
     ],
     [
      "ma2_silencio",
@@ -9677,7 +10566,8 @@
        "ma2_vocacao",
        3
       ]
-     ]
+     ],
+     "I_Silêncio.png"
     ],
     [
      "ma2_piada_infame",
@@ -9688,7 +10578,8 @@
        "ma2_vocacao",
        5
       ]
-     ]
+     ],
+     "I_Piada Infame.png"
     ],
     [
      "ma2_destino_cartas",
@@ -9699,7 +10590,8 @@
        "ma2_vocacao",
        5
       ]
-     ]
+     ],
+     "I_Destino nas Cartas.png"
     ],
     [
      "ma2_vulcao_flechas",
@@ -9710,7 +10602,8 @@
        "ma2_flecha_melodica",
        5
       ]
-     ]
+     ],
+     "I_Vulcão de Flechas.png"
     ],
     [
      "ma2_escandalo",
@@ -9721,7 +10614,8 @@
        "ma2_vocacao",
        7
       ]
-     ]
+     ],
+     "I_Escândalo.png"
     ]
    ]
   },
@@ -9732,7 +10626,8 @@
      "ma3_dominio",
      "Domínio Musical",
      10,
-     []
+     [],
+     "I_Domínio Musical.png"
     ],
     [
      "ma3_temporal",
@@ -9743,7 +10638,8 @@
        "ma2_flecha_melodica",
        5
       ]
-     ]
+     ],
+     "I_Temporal de Flechas.png"
     ],
     [
      "ma3_ressonancia",
@@ -9754,7 +10650,8 @@
        "ma2_canto_desafinado",
        5
       ]
-     ]
+     ],
+     "I_Ressonância.png"
     ],
     [
      "ma3_requiem_orfeu",
@@ -9765,7 +10662,8 @@
        "ma3_ressonancia",
        1
       ]
-     ]
+     ],
+     "I_Réquiem de Orfeu.png"
     ],
     [
      "ma3_ruido",
@@ -9776,7 +10674,8 @@
        "ma3_requiem_orfeu",
        1
       ]
-     ]
+     ],
+     "I_Ruído Estridente.png"
     ],
     [
      "ma3_improviso",
@@ -9787,7 +10686,8 @@
        "ma3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Improviso.png"
     ],
     [
      "ma3_melodia_morfeu",
@@ -9798,7 +10698,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Melodia de Morfeu.png"
     ],
     [
      "ma3_canto_sereia",
@@ -9809,7 +10710,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Canto da Sereia.png"
     ],
     [
      "ma3_poema_nifflheim",
@@ -9820,7 +10722,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Poema de Nifflheim.png"
     ],
     [
      "ma3_sinfonia_ventos",
@@ -9831,7 +10734,8 @@
        "ma3_melodia_morfeu",
        1
       ]
-     ]
+     ],
+     "I_Sinfonia dos Ventos.png"
     ],
     [
      "ma3_harmonizar",
@@ -9842,7 +10746,8 @@
        "ma3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Harmonizar.png"
     ],
     [
      "ma3_cancao_balder",
@@ -9853,7 +10758,8 @@
        "ma3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Canção de Balder.png"
     ],
     [
      "ma3_brado_odin",
@@ -9864,7 +10770,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Brado de Odin.png"
     ],
     [
      "ma3_cantico_iluminacao",
@@ -9875,7 +10782,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Cântico da Iluminação.png"
     ],
     [
      "ma3_danca_lobos",
@@ -9886,7 +10794,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Dança com Lobos.png"
     ],
     [
      "ma3_embalos_sabado",
@@ -9897,7 +10806,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Embalos de Sábado a Noite.png"
     ],
     [
      "ma3_murmuro_perene",
@@ -9908,7 +10818,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Murmúrio Perene.png"
     ],
     [
      "ma3_orvalho_idun",
@@ -9919,7 +10830,8 @@
        "ma3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Orvalho de Idun.png"
     ]
    ]
   },
@@ -9930,7 +10842,8 @@
      "ma4_presenca_palco",
      "Presença de Palco",
      5,
-     []
+     [],
+     "I_Presença de Palco.png"
     ],
     [
      "ma4_retrospectiva",
@@ -9941,13 +10854,15 @@
        "ma4_presenca_palco",
        1
       ]
-     ]
+     ],
+     "I_Retrospectiva.png"
     ],
     [
      "ma4_disparo_ritmico",
      "Disparo Rítmico",
      5,
-     []
+     [],
+     "I_Disparo Rítmico.png"
     ],
     [
      "ma4_atirar_rosas",
@@ -9958,7 +10873,8 @@
        "ma4_disparo_ritmico",
        3
       ]
-     ]
+     ],
+     "I_Atirar Rosas.png"
     ],
     [
      "ma4_arranjo",
@@ -9969,7 +10885,8 @@
        "ma3_ruido",
        5
       ]
-     ]
+     ],
+     "I_Arranjo Musical.png"
     ],
     [
      "ma4_furia_estridente",
@@ -9980,7 +10897,8 @@
        "ma4_arranjo",
        1
       ]
-     ]
+     ],
+     "I_Fúria Estridente.png"
     ],
     [
      "ma4_sinfonia_mistica",
@@ -9995,7 +10913,8 @@
        "ma4_atirar_rosas",
        5
       ]
-     ]
+     ],
+     "I_Sinfonia Mística.png"
     ],
     [
      "ma4_rapsodia_minerador",
@@ -10006,7 +10925,8 @@
        "ma4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Rapsódia do Minerador.png"
     ],
     [
      "ma4_recital_geffenia",
@@ -10017,7 +10937,8 @@
        "ma4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Recital de Geffenia.png"
     ],
     [
      "ma4_interludio",
@@ -10028,7 +10949,8 @@
        "ma4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Interlúdio.png"
     ],
     [
      "ma4_marcha_prontera",
@@ -10039,7 +10961,8 @@
        "ma4_rapsodia_minerador",
        1
       ]
-     ]
+     ],
+     "I_Marcha de Prontera.png"
     ],
     [
      "ma4_serenata_jawaii",
@@ -10050,7 +10973,8 @@
        "ma4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Serenata de Jawaii.png"
     ],
     [
      "ma4_caprichos_loki",
@@ -10061,7 +10985,8 @@
        "ma4_serenata_jawaii",
        1
       ]
-     ]
+     ],
+     "I_Caprichos de Loki.png"
     ],
     [
      "ma4_requiem_niflheim",
@@ -10076,7 +11001,8 @@
        "ma4_marcha_prontera",
        1
       ]
-     ]
+     ],
+     "I_Réquiem de Niflheim.png"
     ],
     [
      "ma4_sonata_kvasir",
@@ -10091,7 +11017,8 @@
        "ma4_requiem_niflheim",
        1
       ]
-     ]
+     ],
+     "I_Sonata de Kvasir.png"
     ]
    ]
   },
@@ -10102,7 +11029,8 @@
      "dv2_danca",
      "Vocação para Dança",
      10,
-     []
+     [],
+     "I_Vocação para Dança.png"
     ],
     [
      "dv2_arremesso_flechas",
@@ -10113,7 +11041,8 @@
        "dv2_danca",
        3
       ]
-     ]
+     ],
+     "I_Arremesso de Flechas.png"
     ],
     [
      "dv2_rebolado",
@@ -10124,7 +11053,8 @@
        "dv2_danca",
        5
       ]
-     ]
+     ],
+     "I_Rebolado.png"
     ],
     [
      "dv2_beijo_cigana",
@@ -10135,7 +11065,8 @@
        "dv2_danca",
        5
       ]
-     ]
+     ],
+     "I_Beijo da Cigana.png"
     ],
     [
      "dv2_sorte_cigana",
@@ -10146,7 +11077,8 @@
        "dv2_danca",
        5
       ]
-     ]
+     ],
+     "I_Sorte da Cigana.png"
     ],
     [
      "dv2_servico_ajuda",
@@ -10157,7 +11089,8 @@
        "dv2_danca",
        5
       ]
-     ]
+     ],
+     "I_Serviço de Ajuda.png"
     ],
     [
      "dv2_escandalo",
@@ -10168,7 +11101,8 @@
        "dv2_danca",
        7
       ]
-     ]
+     ],
+     "I_Escândalo.png"
     ],
     [
      "dv2_destino_cartas",
@@ -10179,7 +11113,8 @@
        "dv2_danca",
        5
       ]
-     ]
+     ],
+     "I_Destino nas Cartas.png"
     ],
     [
      "dv2_vulcao_flechas",
@@ -10190,7 +11125,8 @@
        "dv2_arremesso_flechas",
        5
       ]
-     ]
+     ],
+     "I_Vulcão de Flechas.png"
     ]
    ]
   },
@@ -10201,7 +11137,8 @@
      "dv3_dominio",
      "Domínio Musical",
      10,
-     []
+     [],
+     "I_Domínio Musical.png"
     ],
     [
      "dv3_temporal",
@@ -10212,7 +11149,8 @@
        "dv2_arremesso_flechas",
        5
       ]
-     ]
+     ],
+     "I_Temporal de Flechas.png"
     ],
     [
      "dv3_ressonancia",
@@ -10223,7 +11161,8 @@
        "dv2_rebolado",
        5
       ]
-     ]
+     ],
+     "I_Ressonância.png"
     ],
     [
      "dv3_requiem_orfeu",
@@ -10234,7 +11173,8 @@
        "dv3_ressonancia",
        1
       ]
-     ]
+     ],
+     "I_Réquiem de Orfeu.png"
     ],
     [
      "dv3_ruido",
@@ -10245,7 +11185,8 @@
        "dv3_requiem_orfeu",
        1
       ]
-     ]
+     ],
+     "I_Ruído Estridente.png"
     ],
     [
      "dv3_improviso",
@@ -10256,7 +11197,8 @@
        "dv3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Improviso.png"
     ],
     [
      "dv3_melodia_morfeu",
@@ -10267,7 +11209,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Melodia de Morfeu.png"
     ],
     [
      "dv3_canto_sereia",
@@ -10278,7 +11221,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Canto da Sereia.png"
     ],
     [
      "dv3_poema_nifflheim",
@@ -10289,7 +11233,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Poema de Nifflheim.png"
     ],
     [
      "dv3_serenata_luar",
@@ -10300,7 +11245,8 @@
        "dv3_melodia_morfeu",
        1
       ]
-     ]
+     ],
+     "I_Serenata ao Luar.png"
     ],
     [
      "dv3_ritmo_contagiante",
@@ -10311,7 +11257,8 @@
        "dv3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Ritmo Contagiante.png"
     ],
     [
      "dv3_balada_sinfonica",
@@ -10322,7 +11269,8 @@
        "dv3_dominio",
        5
       ]
-     ]
+     ],
+     "I_Balada Sinfônica.png"
     ],
     [
      "dv3_brado_odin",
@@ -10333,7 +11281,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Brado de Odin.png"
     ],
     [
      "dv3_cantico_iluminacao",
@@ -10344,7 +11293,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Cântico da Iluminação.png"
     ],
     [
      "dv3_danca_lobos",
@@ -10355,7 +11305,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Dança com Lobos.png"
     ],
     [
      "dv3_embalos_sabado",
@@ -10366,7 +11317,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Embalos de Sábado a Noite.png"
     ],
     [
      "dv3_murmuro_perene",
@@ -10377,7 +11329,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Murmúrio Perene.png"
     ],
     [
      "dv3_orvalho_idun",
@@ -10388,7 +11341,8 @@
        "dv3_dominio",
        1
       ]
-     ]
+     ],
+     "I_Orvalho de Idun.png"
     ]
    ]
   },
@@ -10399,7 +11353,8 @@
      "dv4_presenca_palco",
      "Presença de Palco",
      5,
-     []
+     [],
+     "I_Presença de Palco.png"
     ],
     [
      "dv4_retrospectiva",
@@ -10410,13 +11365,15 @@
        "dv4_presenca_palco",
        1
       ]
-     ]
+     ],
+     "I_Retrospectiva.png"
     ],
     [
      "dv4_disparo_ritmico",
      "Disparo Rítmico",
      5,
-     []
+     [],
+     "I_Disparo Rítmico.png"
     ],
     [
      "dv4_atirar_rosas",
@@ -10427,7 +11384,8 @@
        "dv4_disparo_ritmico",
        3
       ]
-     ]
+     ],
+     "I_Atirar Rosas.png"
     ],
     [
      "dv4_arranjo",
@@ -10438,7 +11396,8 @@
        "dv3_ruido",
        5
       ]
-     ]
+     ],
+     "I_Arranjo Musical.png"
     ],
     [
      "dv4_furia_estridente",
@@ -10449,7 +11408,8 @@
        "dv4_arranjo",
        1
       ]
-     ]
+     ],
+     "I_Fúria Estridente.png"
     ],
     [
      "dv4_sinfonia_mistica",
@@ -10464,7 +11424,8 @@
        "dv4_atirar_rosas",
        5
       ]
-     ]
+     ],
+     "I_Sinfonia Mística.png"
     ],
     [
      "dv4_rapsodia_minerador",
@@ -10475,7 +11436,8 @@
        "dv4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Rapsódia do Minerador.png"
     ],
     [
      "dv4_recital_geffenia",
@@ -10486,7 +11448,8 @@
        "dv4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Recital de Geffenia.png"
     ],
     [
      "dv4_interludio",
@@ -10497,7 +11460,8 @@
        "dv4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Interlúdio.png"
     ],
     [
      "dv4_marcha_prontera",
@@ -10508,7 +11472,8 @@
        "dv4_rapsodia_minerador",
        1
       ]
-     ]
+     ],
+     "I_Marcha de Prontera.png"
     ],
     [
      "dv4_serenata_jawaii",
@@ -10519,7 +11484,8 @@
        "dv4_presenca_palco",
        3
       ]
-     ]
+     ],
+     "I_Serenata de Jawaii.png"
     ],
     [
      "dv4_caprichos_loki",
@@ -10530,7 +11496,8 @@
        "dv4_serenata_jawaii",
        1
       ]
-     ]
+     ],
+     "I_Caprichos de Loki.png"
     ],
     [
      "dv4_requiem_niflheim",
@@ -10545,7 +11512,8 @@
        "dv4_marcha_prontera",
        1
       ]
-     ]
+     ],
+     "I_Réquiem de Niflheim.png"
     ],
     [
      "dv4_sonata_kvasir",
@@ -10560,7 +11528,8 @@
        "dv4_requiem_niflheim",
        1
       ]
-     ]
+     ],
+     "I_Sonata de Kvasir.png"
     ]
    ]
   }

@@ -90,7 +90,7 @@ export function criarCalculadora(db) {
     etapasDe(stageId).forEach((id) => {
       const e = SKILLS[id];
       if (e) e.skills.forEach((sk) => {
-        m[sk[0]] = { id: sk[0], name: sk[1], max: sk[2], req: sk[3] || [], etapa: id };
+        m[sk[0]] = { id: sk[0], name: sk[1], max: sk[2], req: sk[3] || [], icone: sk[4] || "", etapa: id };
       });
     });
     return m;
