@@ -7,32 +7,50 @@
 <!--
   Calculadora de Builds — Todas as Classes | Ragnarok LATAM
   Arquitetura modular (definida pelo Brunno em 23/12/2026): nada de monólito.
-  - css/estilo.css ......... visual
-  - js/app.js .............. navegação, estado e telas
+  - css/estilo.css ......... visual estilo janela do Ragnarok Online clássico
+  - js/app.js .............. navegação por botões/telas, estado e telas
   - js/calculadora.js ...... fórmulas e pontos
   - js/equipamentos.js ..... janela de equipamentos
   - js/dados.js ............ carregamento da base de dados
   - data/*.json ............ base de dados (classes, skills, equipamentos, regras)
+  Navegação: botões Atributos / Habilidades / Equipamentos, cada um abre sua
+  tela (SPA, sem recarregar). O cabeçalho do personagem fica sempre visível.
   Fontes dos dados: ver data/classes.json (_meta) e README-ARQUITETURA.md.
 -->
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<header>
-<h1>⚔️ Calculadora de Builds — Todas as Classes</h1>
-<div class="sub">Ragnarok LATAM: escolha a classe, distribua atributos, talentos e skills, registre os equipamentos e veja os resultados estimados antes de aplicar no jogo. Tudo fica salvo neste navegador, por classe.</div>
-</header>
-<main>
-<section class="card">
-<h2>Classe</h2>
-<div class="selgrid">
-<input type="text" id="busca" placeholder="🔎 Buscar classe… (ex.: Magus, Sicário, Doram)">
-<select id="classeSel" aria-label="Escolher classe"></select>
-</div>
-<div class="path" id="path"></div>
-</section>
-<section id="app"><div class="card"><p class="meta">Carregando a base de dados (classes, skills e equipamentos)…</p></div></section>
-<footer>Resultados são <b>estimativas só de status</b>, sem equipamentos, cartas, buffs ou bônus de classe. A janela de equipamentos é um <b>registro visual</b> da build (nome, refino e carta digitados por você) — bônus de item não são calculados nesta versão. Sprites: bROWiki. Ragnarok Online © Gravity.</footer>
+<main class="palco">
+  <!-- Janela do personagem: sempre visível, em todas as telas -->
+  <section class="janela personagem">
+    <div class="titulo"><span>Personagem</span><span class="titulo-icone">⚔️</span></div>
+    <div class="corpo">
+      <div class="chargrid">
+        <div class="char-sprite" id="charSprite" aria-hidden="true"></div>
+        <div class="char-info">
+          <h1>Calculadora de Builds — Todas as Classes</h1>
+          <div class="sub">Ragnarok LATAM · monte a build e veja os resultados estimados antes de aplicar no jogo. Tudo fica salvo neste navegador, por classe.</div>
+          <div class="selgrid">
+            <input type="text" id="busca" placeholder="🔎 Buscar classe… (ex.: Magus, Sicário, Doram)">
+            <select id="classeSel" aria-label="Escolher classe"></select>
+          </div>
+          <div class="path" id="path"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu de botões estilo jogo: cada botão abre uma tela -->
+  <nav class="menu-jogo" aria-label="Telas da calculadora">
+    <button type="button" class="menu-btn ativo" data-tela="atributos"><span class="menu-ico">📊</span>Atributos</button>
+    <button type="button" class="menu-btn" data-tela="habilidades"><span class="menu-ico">✨</span>Habilidades</button>
+    <button type="button" class="menu-btn" data-tela="equipamentos"><span class="menu-ico">🛡️</span>Equipamentos</button>
+  </nav>
+
+  <div id="avisoBar"></div>
+  <section id="app"><div class="janela"><div class="titulo"><span>Carregando</span></div><div class="corpo"><p class="meta">Carregando a base de dados (classes, skills e equipamentos)…</p></div></div></section>
+
+  <footer>Resultados são <b>estimativas só de status</b>, sem equipamentos, cartas, buffs ou bônus de classe. A janela de equipamentos é um <b>registro visual</b> da build (nome, refino e carta digitados por você) — bônus de item não são calculados nesta versão. Sprites: bROWiki. Ragnarok Online © Gravity.</footer>
 </main>
 <script type="module" src="js/app.js"></script>
 </body>
