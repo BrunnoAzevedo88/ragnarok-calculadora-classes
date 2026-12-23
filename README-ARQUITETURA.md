@@ -22,6 +22,9 @@ ragnarok-calculadora-classes/
 │   ├── classes.json            ← linhas de evolução, etapas e sprites de cada classe
 │   ├── skills.json             ← skills/magias por etapa: nome, nível máximo, pré-requisitos, pontos
 │   ├── equipamentos.json       ← estrutura da janela de equipamentos (slots e campos)
+│   ├── itens-equipamentos.json ← base de equipamentos por slot, com sprite (img) de cada item
+│   ├── cartas.json             ← base de cartas por slot onde encaixam
+│   ├── encantamentos.json      ← base de encantamentos/módulos por grupo e slot
 │   └── regras.json             ← regras numéricas: atributos, talentos, tetos, pontos iniciais
 ├── _backup/
 │   └── index-monolito-v1.html  ← cópia do arquivo antigo (antes da refatoração), só segurança
@@ -56,6 +59,9 @@ Para mudar cores, texturas, tamanhos ou o estilo das janelas/botões, mexa só e
 | Corrigir/adicionar uma classe ou sprite | `data/classes.json` |
 | Corrigir/adicionar uma skill, máximo ou pré-requisito | `data/skills.json` |
 | Mudar slot/campo da janela de equipamentos | `data/equipamentos.json` |
+| Adicionar equipamento à busca (com sprite) | `data/itens-equipamentos.json` |
+| Adicionar carta à busca | `data/cartas.json` |
+| Adicionar encantamento/módulo à busca | `data/encantamentos.json` |
 | Ajustar teto, pontos iniciais ou regra de talento | `data/regras.json` |
 | Mudar uma fórmula (ATQ, conjuração, custo…) | `js/calculadora.js` |
 | Mudar a tela, o seletor ou o comportamento | `js/app.js` |
@@ -103,3 +109,26 @@ centro e os slots ao redor. O ícone de cada skill é o 5º campo de cada
 skill em `data/skills.json` (nome do arquivo na bROWiki, padrão
 `I_<Nome da skill>.png`); se o arquivo não existir lá, aparece um
 placeholder com a inicial da skill, sem quebrar o layout.
+
+
+## Busca de equipamentos, cartas e encantamentos (23/12/2026)
+
+Pedido do Brunno: em vez de digitar o nome (nem todo mundo sabe o nome do
+equipamento), a pessoa **seleciona** a partir da base de dados. Na janela de
+Equipamentos, cada slot tem busca com autocomplete:
+
+- **Equipamento**: digitar parte do nome filtra `data/itens-equipamentos.json`
+  (555 itens por slot, coletados da bROWiki e guias do LATAM em 23/12/2026);
+  clicar seleciona. A **sprite do item** (campo `img`, padrão Divine Pride por
+  ID do item) aparece na lista de busca e no slot equipado; item sem ID
+  confirmado mostra placeholder.
+- **Carta**: busca em `data/cartas.json` (270 cartas), filtrando pelas que
+  encaixam naquele slot.
+- **Encantamento/módulo**: campo próprio por slot, busca em
+  `data/encantamentos.json` (437 encantamentos: módulos Ilusión, automódulos
+  Automatron, Botas Temporais, Malangdo, Mora, Diadema Temporal, Ilusionais,
+  Essências de Morroc etc.), filtrando pelos que encaixam no slot.
+- **Texto livre continua valendo** como reserva, se o item não estiver na base.
+- A base **não é a lista completa do jogo**: é a cobertura ampla dos itens
+  relevantes/atuais. Para expandir, é só adicionar o item no JSON do slot/grupo
+  (instruções no `_meta` de cada arquivo) — sem mexer no código.
