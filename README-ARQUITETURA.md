@@ -93,3 +93,13 @@ Cada JSON também carrega essa informação no campo `_meta`, junto com o format
 3. Publique no fluxo combinado: branch → merge → GitHub Pages atualizado.
 
 Nenhum passo exige mexer no JavaScript — essa é a vantagem de separar dado de código.
+
+## Janelas compactas e ícones de skills (23/12/2026)
+
+Para diminuir o scrolling, as telas viraram janelas compactas estilo jogo:
+atributos em grade de status, habilidades em grade de ícones com abas por
+etapa e rolagem interna da própria janela, e equipamentos com a sprite no
+centro e os slots ao redor. O ícone de cada skill é o 5º campo de cada
+skill em `data/skills.json` (nome do arquivo na bROWiki, padrão
+`I_<Nome da skill>.png`); se o arquivo não existir lá, aparece um
+placeholder com a inicial da skill, sem quebrar o layout.
