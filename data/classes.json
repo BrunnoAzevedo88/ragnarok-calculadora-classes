@@ -1,0 +1,734 @@
+{
+ "_meta": {
+  "descricao": "Base de dados da calculadora, separada do código. Para atualizar classes/skills/equipamentos, edite os arquivos JSON desta pasta — não é preciso mexer no JavaScript.",
+  "fontes": [
+   "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
+   "iRO Wiki (árvores e pré-requisitos de skills)",
+   "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
+   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+  ],
+  "observacoes": [
+   "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
+   "Linha Druida/Karnos/Alitea não incluída: sem confirmação de disponibilidade no LATAM em dez/2026.",
+   "Skills: árvores principais; nomes/máximos/pré-requisitos podem variar com balanceamentos futuros."
+  ]
+ },
+ "linhas": [
+  {
+   "id": "dk",
+   "grupo": "Espadachim",
+   "path": [
+    "espadachim",
+    "lorde",
+    "cavaleiro-runico",
+    "cavaleiro-draconiano"
+   ]
+  },
+  {
+   "id": "ig",
+   "grupo": "Espadachim",
+   "path": [
+    "espadachim",
+    "paladino",
+    "guardiao-real",
+    "guardiao-imperial"
+   ]
+  },
+  {
+   "id": "am",
+   "grupo": "Mago",
+   "path": [
+    "mago",
+    "arquimago",
+    "arcano",
+    "magus"
+   ]
+  },
+  {
+   "id": "em",
+   "grupo": "Mago",
+   "path": [
+    "mago",
+    "professor",
+    "feiticeiro",
+    "elementalista"
+   ]
+  },
+  {
+   "id": "biolo",
+   "grupo": "Mercador",
+   "path": [
+    "mercador",
+    "criador",
+    "bioquimico",
+    "cientista"
+   ]
+  },
+  {
+   "id": "meister",
+   "grupo": "Mercador",
+   "path": [
+    "mercador",
+    "mestre-ferreiro",
+    "mecanico",
+    "engenheiro"
+   ]
+  },
+  {
+   "id": "cardinal",
+   "grupo": "Noviço",
+   "path": [
+    "novico",
+    "sumo-sacerdote",
+    "arcebispo",
+    "cardeal"
+   ]
+  },
+  {
+   "id": "inquisitor",
+   "grupo": "Noviço",
+   "path": [
+    "novico",
+    "mestre",
+    "shura",
+    "inquisidor"
+   ]
+  },
+  {
+   "id": "sc",
+   "grupo": "Gatuno",
+   "path": [
+    "gatuno",
+    "algoz",
+    "sicario",
+    "executor"
+   ]
+  },
+  {
+   "id": "ac",
+   "grupo": "Gatuno",
+   "path": [
+    "gatuno",
+    "desordeiro",
+    "renegado",
+    "mandraque"
+   ]
+  },
+  {
+   "id": "wh",
+   "grupo": "Arqueiro",
+   "path": [
+    "arqueiro",
+    "atirador-de-elite",
+    "sentinela",
+    "falcao-dos-ventos"
+   ]
+  },
+  {
+   "id": "maestro",
+   "grupo": "Arqueiro",
+   "path": [
+    "arqueiro",
+    "menestrel",
+    "trovador",
+    "maestro"
+   ]
+  },
+  {
+   "id": "diva",
+   "grupo": "Arqueiro",
+   "path": [
+    "arqueiro",
+    "cigana",
+    "musa",
+    "diva"
+   ]
+  },
+  {
+   "id": "se",
+   "grupo": "Expandida — Taekwon",
+   "path": [
+    "taekwon",
+    "mestre-taekwon",
+    "mestre-estelar",
+    "mestre-celestial"
+   ]
+  },
+  {
+   "id": "sa",
+   "grupo": "Expandida — Taekwon",
+   "path": [
+    "taekwon",
+    "espiritualista",
+    "ceifador-de-almas",
+    "asceta-das-almas"
+   ]
+  },
+  {
+   "id": "shinkiro",
+   "grupo": "Expandida — Ninja",
+   "path": [
+    "ninja",
+    "kagerou",
+    "shinkiro"
+   ]
+  },
+  {
+   "id": "shiranui",
+   "grupo": "Expandida — Ninja",
+   "path": [
+    "ninja",
+    "oboro",
+    "shiranui"
+   ]
+  },
+  {
+   "id": "nw",
+   "grupo": "Expandida — Justiceiro",
+   "path": [
+    "justiceiro",
+    "insurgente",
+    "guerrilheiro"
+   ]
+  },
+  {
+   "id": "hn",
+   "grupo": "Expandida — Superaprendiz",
+   "path": [
+    "superaprendiz",
+    "superaprendiz-ex",
+    "hiperaprendiz"
+   ]
+  },
+  {
+   "id": "animista",
+   "grupo": "Expandida — Doram",
+   "path": [
+    "invocador",
+    "animista"
+   ]
+  }
+ ],
+ "etapas": {
+  "espadachim": {
+   "nome": "Espadachim",
+   "tier": 1,
+   "sprite": "Espadachimssprite.png",
+   "aspd": 156,
+   "hp": 1.15,
+   "sp": 0.8
+  },
+  "lorde": {
+   "nome": "Lorde",
+   "tier": 2,
+   "sprite": "Lordessprite.png",
+   "aspd": 157,
+   "hp": 1.2,
+   "sp": 0.85
+  },
+  "cavaleiro-runico": {
+   "nome": "Cavaleiro Rúnico",
+   "tier": 3,
+   "sprite": "Cavaleiros_Rúnicossprite.png",
+   "aspd": 158,
+   "hp": 1.25,
+   "sp": 0.9
+  },
+  "cavaleiro-draconiano": {
+   "nome": "Cavaleiro Draconiano",
+   "tier": 4,
+   "sprite": "Cavaleiros_Draconianossprite.png",
+   "aspd": 159,
+   "hp": 1.3,
+   "sp": 0.95
+  },
+  "paladino": {
+   "nome": "Paladino",
+   "tier": 2,
+   "sprite": "Paladinossprite.png",
+   "aspd": 155,
+   "hp": 1.25,
+   "sp": 0.95
+  },
+  "guardiao-real": {
+   "nome": "Guardião Real",
+   "tier": 3,
+   "sprite": "Guardiões_Reaissprite.png",
+   "aspd": 156,
+   "hp": 1.3,
+   "sp": 1
+  },
+  "guardiao-imperial": {
+   "nome": "Guardião Imperial",
+   "tier": 4,
+   "sprite": "Guardiões_Imperiaissprite.png",
+   "aspd": 157,
+   "hp": 1.35,
+   "sp": 1.05
+  },
+  "mago": {
+   "nome": "Mago",
+   "tier": 1,
+   "sprite": "Magossprite.png",
+   "aspd": 146,
+   "hp": 0.7,
+   "sp": 1.2
+  },
+  "arquimago": {
+   "nome": "Arquimago",
+   "tier": 2,
+   "sprite": "Arquimagossprite.png",
+   "aspd": 147,
+   "hp": 0.72,
+   "sp": 1.25
+  },
+  "arcano": {
+   "nome": "Arcano",
+   "tier": 3,
+   "sprite": "Arcanossprite.png",
+   "aspd": 148,
+   "hp": 0.75,
+   "sp": 1.3
+  },
+  "magus": {
+   "nome": "Magus",
+   "tier": 4,
+   "sprite": "Magussprite.png",
+   "aspd": 149,
+   "hp": 0.8,
+   "sp": 1.35
+  },
+  "professor": {
+   "nome": "Professor",
+   "tier": 2,
+   "sprite": "Professoressprite.png",
+   "aspd": 148,
+   "hp": 0.8,
+   "sp": 1.2
+  },
+  "feiticeiro": {
+   "nome": "Feiticeiro",
+   "tier": 3,
+   "sprite": "Feiticeirossprite.png",
+   "aspd": 149,
+   "hp": 0.85,
+   "sp": 1.25
+  },
+  "elementalista": {
+   "nome": "Elementalista",
+   "tier": 4,
+   "sprite": "Elementalistassprite.png",
+   "aspd": 150,
+   "hp": 0.9,
+   "sp": 1.3
+  },
+  "mercador": {
+   "nome": "Mercador",
+   "tier": 1,
+   "sprite": "Mercadoressprite.png",
+   "aspd": 152,
+   "hp": 0.95,
+   "sp": 0.85
+  },
+  "criador": {
+   "nome": "Criador",
+   "tier": 2,
+   "sprite": "Criadoressprite.png",
+   "aspd": 153,
+   "hp": 1,
+   "sp": 0.9
+  },
+  "bioquimico": {
+   "nome": "Bioquímico",
+   "tier": 3,
+   "sprite": "Bioquímicossprite.png",
+   "aspd": 154,
+   "hp": 1.05,
+   "sp": 0.95
+  },
+  "cientista": {
+   "nome": "Cientista",
+   "tier": 4,
+   "sprite": "Cientistassprite.png",
+   "aspd": 155,
+   "hp": 1.1,
+   "sp": 1
+  },
+  "mestre-ferreiro": {
+   "nome": "Mestre-Ferreiro",
+   "tier": 2,
+   "sprite": "Mestres-Ferreirossprite.png",
+   "aspd": 154,
+   "hp": 1.05,
+   "sp": 0.8
+  },
+  "mecanico": {
+   "nome": "Mecânico",
+   "tier": 3,
+   "sprite": "Mecânicossprite.png",
+   "aspd": 155,
+   "hp": 1.1,
+   "sp": 0.85
+  },
+  "engenheiro": {
+   "nome": "Engenheiro",
+   "tier": 4,
+   "sprite": "Engenheirossprite.png",
+   "aspd": 156,
+   "hp": 1.15,
+   "sp": 0.9
+  },
+  "novico": {
+   "nome": "Noviço",
+   "tier": 1,
+   "sprite": "Noviçossprite.png",
+   "aspd": 148,
+   "hp": 0.85,
+   "sp": 1.1
+  },
+  "sumo-sacerdote": {
+   "nome": "Sumo Sacerdote",
+   "tier": 2,
+   "sprite": "Sumos_Sacerdotessprite.png",
+   "aspd": 149,
+   "hp": 0.9,
+   "sp": 1.2
+  },
+  "arcebispo": {
+   "nome": "Arcebispo",
+   "tier": 3,
+   "sprite": "Arcebispossprite.png",
+   "aspd": 150,
+   "hp": 0.95,
+   "sp": 1.25
+  },
+  "cardeal": {
+   "nome": "Cardeal",
+   "tier": 4,
+   "sprite": "Cardeaissprite.png",
+   "aspd": 151,
+   "hp": 1,
+   "sp": 1.3
+  },
+  "mestre": {
+   "nome": "Mestre",
+   "tier": 2,
+   "sprite": "Mestressprite.png",
+   "aspd": 156,
+   "hp": 1,
+   "sp": 0.95
+  },
+  "shura": {
+   "nome": "Shura",
+   "tier": 3,
+   "sprite": "Shurassprite.png",
+   "aspd": 157,
+   "hp": 1.05,
+   "sp": 1
+  },
+  "inquisidor": {
+   "nome": "Inquisidor",
+   "tier": 4,
+   "sprite": "Inquisidoressprite.png",
+   "aspd": 158,
+   "hp": 1.1,
+   "sp": 1.05
+  },
+  "gatuno": {
+   "nome": "Gatuno",
+   "tier": 1,
+   "sprite": "Gatunossprite.png",
+   "aspd": 156,
+   "hp": 0.85,
+   "sp": 0.8
+  },
+  "algoz": {
+   "nome": "Algoz",
+   "tier": 2,
+   "sprite": "Algozessprite.png",
+   "aspd": 158,
+   "hp": 0.9,
+   "sp": 0.85
+  },
+  "sicario": {
+   "nome": "Sicário",
+   "tier": 3,
+   "sprite": "Sicáriossprite.png",
+   "aspd": 159,
+   "hp": 0.95,
+   "sp": 0.9
+  },
+  "executor": {
+   "nome": "Executor",
+   "tier": 4,
+   "sprite": "Executoressprite.png",
+   "aspd": 160,
+   "hp": 1,
+   "sp": 0.95
+  },
+  "desordeiro": {
+   "nome": "Desordeiro",
+   "tier": 2,
+   "sprite": "Desordeirossprite.png",
+   "aspd": 157,
+   "hp": 0.9,
+   "sp": 0.9
+  },
+  "renegado": {
+   "nome": "Renegado",
+   "tier": 3,
+   "sprite": "Renegadossprite.png",
+   "aspd": 158,
+   "hp": 0.95,
+   "sp": 0.95
+  },
+  "mandraque": {
+   "nome": "Mandraque",
+   "tier": 4,
+   "sprite": "Mandraquessprite.png",
+   "aspd": 159,
+   "hp": 1,
+   "sp": 1
+  },
+  "arqueiro": {
+   "nome": "Arqueiro",
+   "tier": 1,
+   "sprite": "Arqueirossprite.png",
+   "aspd": 154,
+   "hp": 0.85,
+   "sp": 0.85
+  },
+  "atirador-de-elite": {
+   "nome": "Atirador de Elite",
+   "tier": 2,
+   "sprite": "Atiradores_de_Elitesprite.png",
+   "aspd": 156,
+   "hp": 0.9,
+   "sp": 0.9
+  },
+  "sentinela": {
+   "nome": "Sentinela",
+   "tier": 3,
+   "sprite": "Sentinelassprite.png",
+   "aspd": 157,
+   "hp": 0.95,
+   "sp": 0.95
+  },
+  "falcao-dos-ventos": {
+   "nome": "Falcão dos Ventos",
+   "tier": 4,
+   "sprite": "Falcões_dos_Ventossprite.png",
+   "aspd": 158,
+   "hp": 1,
+   "sp": 1
+  },
+  "menestrel": {
+   "nome": "Menestrel",
+   "tier": 2,
+   "sprite": "Menestréissprite.png",
+   "aspd": 154,
+   "hp": 0.88,
+   "sp": 1
+  },
+  "trovador": {
+   "nome": "Trovador",
+   "tier": 3,
+   "sprite": "Trovadoressprite.png",
+   "aspd": 155,
+   "hp": 0.93,
+   "sp": 1.05
+  },
+  "maestro": {
+   "nome": "Maestro",
+   "tier": 4,
+   "sprite": "Maestrossprite.png",
+   "aspd": 156,
+   "hp": 0.98,
+   "sp": 1.1
+  },
+  "cigana": {
+   "nome": "Cigana",
+   "tier": 2,
+   "sprite": "Ciganassprite.png",
+   "aspd": 154,
+   "hp": 0.88,
+   "sp": 1
+  },
+  "musa": {
+   "nome": "Musa",
+   "tier": 3,
+   "sprite": "Musassprite.png",
+   "aspd": 155,
+   "hp": 0.93,
+   "sp": 1.05
+  },
+  "diva": {
+   "nome": "Diva",
+   "tier": 4,
+   "sprite": "Divassprite.png",
+   "aspd": 156,
+   "hp": 0.98,
+   "sp": 1.1
+  },
+  "taekwon": {
+   "nome": "Taekwon",
+   "tier": 1,
+   "sprite": "Taekwonssprite.png",
+   "aspd": 156,
+   "hp": 0.95,
+   "sp": 0.85
+  },
+  "mestre-taekwon": {
+   "nome": "Mestre Taekwon",
+   "tier": 2,
+   "sprite": "Mestres_Taekwonssprite.png",
+   "aspd": 157,
+   "hp": 1,
+   "sp": 0.9
+  },
+  "mestre-estelar": {
+   "nome": "Mestre Estelar",
+   "tier": 3,
+   "sprite": "Mestres_Estelaressprite.png",
+   "aspd": 158,
+   "hp": 1.05,
+   "sp": 0.95
+  },
+  "mestre-celestial": {
+   "nome": "Mestre Celestial",
+   "tier": 4,
+   "sprite": "Mestres_Celestiaissprite.png",
+   "aspd": 159,
+   "hp": 1.1,
+   "sp": 1
+  },
+  "espiritualista": {
+   "nome": "Espiritualista",
+   "tier": 2,
+   "sprite": "Espiritualistassprite.png",
+   "aspd": 150,
+   "hp": 0.85,
+   "sp": 1.15
+  },
+  "ceifador-de-almas": {
+   "nome": "Ceifador de Almas",
+   "tier": 3,
+   "sprite": "Ceifadores_de_Almassprite.png",
+   "aspd": 151,
+   "hp": 0.9,
+   "sp": 1.2
+  },
+  "asceta-das-almas": {
+   "nome": "Asceta das Almas",
+   "tier": 4,
+   "sprite": "Ascetas_das_Almassprite.png",
+   "aspd": 152,
+   "hp": 0.95,
+   "sp": 1.25
+  },
+  "ninja": {
+   "nome": "Ninja",
+   "tier": 1,
+   "sprite": "Ninjassprite.png",
+   "aspd": 156,
+   "hp": 0.85,
+   "sp": 0.95
+  },
+  "kagerou": {
+   "nome": "Kagerou",
+   "tier": 3,
+   "sprite": "Kagerousprite.png",
+   "aspd": 158,
+   "hp": 0.92,
+   "sp": 1.05
+  },
+  "shiranui": {
+   "nome": "Shiranui",
+   "tier": 4,
+   "sprite": "Shiranuisprite.png",
+   "aspd": 159,
+   "hp": 0.97,
+   "sp": 1.1
+  },
+  "oboro": {
+   "nome": "Oboro",
+   "tier": 3,
+   "sprite": "Oborosprite.png",
+   "aspd": 158,
+   "hp": 0.92,
+   "sp": 1.05
+  },
+  "shinkiro": {
+   "nome": "Shinkiro",
+   "tier": 4,
+   "sprite": "Shinkirosprite.png",
+   "aspd": 159,
+   "hp": 0.97,
+   "sp": 1.1
+  },
+  "justiceiro": {
+   "nome": "Justiceiro",
+   "tier": 1,
+   "sprite": "Justiceirossprite.png",
+   "aspd": 154,
+   "hp": 0.88,
+   "sp": 0.85
+  },
+  "insurgente": {
+   "nome": "Insurgente",
+   "tier": 3,
+   "sprite": "Insurgentessprite.png",
+   "aspd": 156,
+   "hp": 0.95,
+   "sp": 0.95
+  },
+  "guerrilheiro": {
+   "nome": "Guerrilheiro",
+   "tier": 4,
+   "sprite": "Guerrilheirossprite.png",
+   "aspd": 157,
+   "hp": 1,
+   "sp": 1
+  },
+  "superaprendiz": {
+   "nome": "Superaprendiz",
+   "tier": 1,
+   "sprite": "Superaprendizessprite.png",
+   "aspd": 150,
+   "hp": 0.8,
+   "sp": 0.9
+  },
+  "superaprendiz-ex": {
+   "nome": "Superaprendiz EX",
+   "tier": 3,
+   "sprite": "Superaprendizes_EXsprite.png",
+   "aspd": 152,
+   "hp": 0.9,
+   "sp": 1
+  },
+  "hiperaprendiz": {
+   "nome": "Hiperaprendiz",
+   "tier": 4,
+   "sprite": "Hiperaprendizessprite.png",
+   "aspd": 154,
+   "hp": 1,
+   "sp": 1.1
+  },
+  "invocador": {
+   "nome": "Invocador (Doram)",
+   "tier": 3,
+   "sprite": "Invocadoressprite.png",
+   "aspd": 152,
+   "hp": 0.9,
+   "sp": 1.1
+  },
+  "animista": {
+   "nome": "Animista",
+   "tier": 4,
+   "sprite": "Animistassprite.png",
+   "aspd": 154,
+   "hp": 1,
+   "sp": 1.2
+  }
+ }
+}
