@@ -5,7 +5,7 @@
    "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
    "iRO Wiki (árvores e pré-requisitos de skills)",
    "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
-   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+   "Sprites das classes: assets.latam-tools.com.br (ragassets) por jobId (spriteClasseUrl), conferido 65/65 em 28/12/2026; bROWiki (spriteBaseUrl) virou reserva após passar a responder 403. Ragnarok Online © Gravity."
   ],
   "observacoes": [
    "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
@@ -72,6 +72,7 @@
   "pontosPorNivelApos200": 3,
   "bonusACada5Niveis": 4
  },
+ "spriteClasseUrl": "https://assets.latam-tools.com.br/image?job={job}&action=0&frame=0",
  "spriteBaseUrl": "https://browiki.org/index.php?title=Especial:FilePath/",
  "localStorageKey": "ragnarok-calculadora-classes-v1"
 }
