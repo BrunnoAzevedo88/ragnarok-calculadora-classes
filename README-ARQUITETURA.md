@@ -132,3 +132,24 @@ Equipamentos, cada slot tem busca com autocomplete:
 - A base **não é a lista completa do jogo**: é a cobertura ampla dos itens
   relevantes/atuais. Para expandir, é só adicionar o item no JSON do slot/grupo
   (instruções no `_meta` de cada arquivo) — sem mexer no código.
+
+## Tela de Equipamentos nas posições do jogo (28/12/2026)
+
+Pedido do Brunno com print da janela de equipamentos do Ragnarok: os itens
+ficam **nas posições do jogo**, em duas listas laterais com a sprite grande
+da classe no centro (nome da classe e nível embaixo):
+
+- **Coluna esquerda** (de cima para baixo): Topo, Baixo, Arma, Capa,
+  Acessório 1.
+- **Coluna direita** (de cima para baixo): Meio, Armadura, Escudo, Calçado,
+  Acessório 2.
+- Cada linha mostra a sprite do item, o nome com refino (ex.: "+10 Colete
+  Ilusión B") e, embaixo, carta e encantamento/módulo. Slot vazio aparece
+  apagado (ex.: "Topo — vazio").
+- **Clicar num slot** abre a janelinha de busca/seleção da base
+  (equipamento, carta, encantamento/módulo e refino), igual à busca descrita
+  acima; fechar volta para a lista. As posições ficam em `POSICOES`, no topo
+  de `js/equipamentos.js`.
+- A aba **Título** foi desconsiderada pelo Brunno (não existe na calculadora).
+- A aba **Especial** (itens visuais) é **plano futuro**: será adicionada
+  depois, com sua própria base de visuais; nesta versão ela não é exibida.
