@@ -7,6 +7,7 @@
 import { carregarBaseDeDados, mostrarErroDeCarregamento } from "./dados.js";
 import { criarCalculadora, clamp, esc } from "./calculadora.js";
 import { htmlEquipamentos, ligarEquipamentos } from "./equipamentos.js";
+import { htmlSpriteClasse } from "./sprites.js";
 
 const app = document.getElementById("app");
 
@@ -94,8 +95,7 @@ function render() {
   pathEl.innerHTML = calc.etapasDe(atual)
     .map((id) => `<span class="${id === atual ? "on" : ""}">${STAGE_META[id].nome}</span>`)
     .join("<i>→</i>");
-  const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
-  spriteEl.innerHTML = `<img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\'ph\'>${esc(meta.nome[0])}</div>'">`;
+  spriteEl.innerHTML = htmlSpriteClasse(db, meta);
   avisoBar.innerHTML = aviso ? `<div class="alert show">⚠️ ${esc(aviso)}</div>` : "";
   const disp = calc.pontosDisponiveis(s.nivel, calc.ehTrans(atual));
   const gasto = STATS.reduce((t, k) => t + calc.custoAtributo(s.attr[k]), 0),
