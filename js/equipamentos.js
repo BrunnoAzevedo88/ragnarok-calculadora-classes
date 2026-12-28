@@ -14,8 +14,9 @@
 // (js/calculadora.js: somarBonus). Aqui, item/carta/encantamento sem bônus
 // cadastrado ganha um aviso discreto no slot e no editor.
 // Arma de duas mãos (campo "maos": 2 na base) ocupa Arma + Escudo, igual ao
-// jogo (decisão do Brunno em 28/12/2026): trava o slot Escudo, limpa o
-// escudo equipado ao equipar e o bônus dele não conta. Dual wield
+// jogo (decisão do Brunno em 28/12/2026): o slot Escudo repete o mesmo
+// equipamento (sprite, nome e refino), fica não editável, limpa o escudo
+// equipado ao equipar e bônus nenhum conta em dobro. Dual wield
 // (Sicário/Renegada) fica para depois.
 import { clamp, esc } from "./calculadora.js";
 import { htmlSpriteClasse } from "./sprites.js";
@@ -93,7 +94,7 @@ function semBonus(db, e) {
   return faltam;
 }
 
-function linhaSlot(db, id, ico, e, bloqueado = false) {
+function linhaSlot(db, id, ico, e, bloqueado = false, arma = null) {
   const rotulo = ROTULOS[id] || id;
   const tem = !!(e && e.nome);
   const refino = e && e.refino !== "" && e.refino != null && +e.refino > 0 ? `+${+e.refino} ` : "";
@@ -102,10 +103,16 @@ function linhaSlot(db, id, ico, e, bloqueado = false) {
   const sub = [maos, e && e.carta, e && e.encantamento].filter(Boolean).join(" · ");
   const faltam = semBonus(db, e);
   if (bloqueado) {
-    return `<button type="button" class="equip-linha bloqueada" data-slot-row="${id}" disabled aria-disabled="true" aria-label="Escudo ocupado pela arma de duas mãos" title="Arma de duas mãos ocupa os slots de arma e escudo">
-  <span class="item-ico ph slot-emoji">🔒</span>
-  <span class="equip-txt"><span class="equip-nome">Escudo — ocupado pela arma de duas mãos</span>
-  <span class="equip-sub">troque para uma arma de uma mão para liberar</span></span></button>`;
+    // Igual ao jogo: a arma de duas mãos aparece repetida no slot Escudo
+    // (sprite, nome e refino). É só exibição — não é editável e o bônus
+    // continua contando uma vez só (equipEfetivo remove o escudo).
+    const refinoArma = arma && arma.refino !== "" && arma.refino != null && +arma.refino > 0 ? `+${+arma.refino} ` : "";
+    const itemArma = arma && arma.nome ? itemSelecionado(db, "arma", arma) : null;
+    const nomeArma = arma && arma.nome ? refinoArma + arma.nome : "Arma de duas mãos";
+    return `<button type="button" class="equip-linha bloqueada repetida" data-slot-row="${id}" disabled aria-disabled="true" aria-label="Escudo ocupado por ${esc(nomeArma)}, arma de duas mãos" title="Arma de duas mãos ocupa os slots de arma e escudo">
+  ${imgItem(itemArma, "item-ico")}
+  <span class="equip-txt"><span class="equip-nome">${esc(nomeArma)}</span>
+  <span class="equip-sub">🔒 duas mãos · ocupa arma + escudo</span></span></button>`;
   }
   return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}" aria-label="Editar ${rotulo}">
   ${tem ? imgItem(item, "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
@@ -118,7 +125,7 @@ export function htmlEquipamentos(db, meta, s) {
   const porId = {};
   db.SLOTS.forEach(([id, nome, ico]) => { porId[id] = ico; });
   const bloqueado = escudoBloqueado(db, s);
-  const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {}, id === "escudo" && bloqueado)).join("");
+  const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {}, id === "escudo" && bloqueado, s.equip.arma || {})).join("");
   return `<div class="janela equip-janela"><div class="titulo"><span>🛡️ Equipamentos — ${esc(meta.nome)}</span></div><div class="corpo">
  <div class="equip-palco">
   <div class="equip-col equip-esq">${coluna(POSICOES.esquerda)}</div>
@@ -160,7 +167,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     if (!linha) return;
     const ico = (db.SLOTS.find(([sid]) => sid === id) || [])[2] || "•";
     const tmp = document.createElement("div");
-    tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {}, id === "escudo" && escudoBloqueado(db, s));
+    tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {}, id === "escudo" && escudoBloqueado(db, s), s.equip.arma || {});
     const nova = tmp.firstElementChild;
     nova.onclick = () => abrirEditor(id);
     linha.replaceWith(nova);
