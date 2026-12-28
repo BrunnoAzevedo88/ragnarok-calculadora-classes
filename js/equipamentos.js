@@ -1,12 +1,28 @@
-// Janela de equipamentos estilo jogo: sprite da classe no centro e os slots
-// (topo, meio, baixo, armadura, arma, escudo, capa, calçado, acessórios).
-// Seleção por busca a partir da base de dados (data/itens-equipamentos.json,
-// data/cartas.json, data/encantamentos.json): digitar parte do nome filtra a
-// lista; clicar seleciona. Texto livre continua valendo como reserva.
-// Equipamentos mostram a sprite do item (campo "img" da base) na lista de
-// busca e no slot equipado, com placeholder se a imagem falhar.
+// Janela de equipamentos estilo jogo, nas posições da janela do Ragnarok
+// (print do Brunno em 28/12/2026):
+//   Coluna esquerda: Topo, Baixo, Arma, Capa, Acessório 1
+//   Coluna direita:  Meio, Armadura, Escudo, Calçado, Acessório 2
+//   Centro: sprite grande da classe, nome e nível embaixo.
+// Cada linha mostra ícone/sprite do item + nome com refino e, em linha menor,
+// carta e encantamento/módulo. Clicar num slot abre a janelinha de
+// busca/seleção da base (data/itens-equipamentos.json, data/cartas.json,
+// data/encantamentos.json): digitar parte do nome filtra; clicar seleciona.
+// Texto livre continua valendo como reserva.
+// Aba Título: desconsiderada pelo Brunno. Aba Especial (itens visuais):
+// plano futuro, não exibida nesta versão — só a parte Equip.
 // Registro visual: bônus de item não são calculados nesta versão.
 import { clamp, esc } from "./calculadora.js";
+
+export const POSICOES = {
+  esquerda: ["topo", "baixo", "arma", "capa", "acessorio1"],
+  direita: ["meio", "armadura", "escudo", "calcado", "acessorio2"],
+};
+
+const ROTULOS = {
+  topo: "Topo", meio: "Meio", baixo: "Baixo", armadura: "Armadura",
+  arma: "Arma", escudo: "Escudo", capa: "Capa", calcado: "Calçado",
+  acessorio1: "Acessório 1", acessorio2: "Acessório 2",
+};
 
 export function normalizar(txt) {
   return String(txt || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -32,83 +48,145 @@ function imgItem(item, classe) {
   return `<span class="${classe}"><img src="${esc(item.img)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('ph');this.parentNode.textContent='?'"></span>`;
 }
 
-function campoBusca(id, campo, valor, placeholder, itemSelecionado) {
-  return `<div class="buscawrap">${campo === "nome" ? imgItem(itemSelecionado, "item-ico slot-ico") : ""}
+function itemSelecionado(db, id, e) {
+  if (!e || !e.nome) return null;
+  return db.itensDoSlot(id).find((i) => i.nome === e.nome) || (e.img ? { nome: e.nome, img: e.img } : null);
+}
+
+function linhaSlot(db, id, ico, e) {
+  const rotulo = ROTULOS[id] || id;
+  const tem = !!(e && e.nome);
+  const refino = e && e.refino !== "" && e.refino != null && +e.refino > 0 ? `+${+e.refino} ` : "";
+  const sub = [e && e.carta, e && e.encantamento].filter(Boolean).join(" · ");
+  return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}" aria-label="Editar ${rotulo}">
+  ${tem ? imgItem(itemSelecionado(db, id, e), "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
+  <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + e.nome) : `${rotulo} — vazio`}</span>
+  ${sub ? `<span class="equip-sub">${esc(sub)}</span>` : ""}</span></button>`;
+}
+
+export function htmlEquipamentos(db, meta, s) {
+  const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
+  const porId = {};
+  db.SLOTS.forEach(([id, nome, ico]) => { porId[id] = ico; });
+  const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {})).join("");
+  return `<div class="janela equip-janela"><div class="titulo"><span>🛡️ Equipamentos — ${esc(meta.nome)}</span></div><div class="corpo">
+ <div class="equip-palco">
+  <div class="equip-col equip-esq">${coluna(POSICOES.esquerda)}</div>
+  <div class="spritebox equip-centro">
+   <img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\\'ph\\'>${esc(meta.nome[0])}</div>'">
+   <div class="cn">${esc(meta.nome)}</div><div class="ct">nível ${s.nivel}</div>
+  </div>
+  <div class="equip-col equip-dir">${coluna(POSICOES.direita)}</div>
+ </div>
+ <div class="equip-editor" hidden></div>
+ <div class="equip-rodape"><span class="equip-exibir">☑ Exibir Equip.</span>
+  <span class="hint">Clique num slot para buscar na base (bROWiki) ou escrever livremente.</span>
+  <button type="button" data-act="resetEquip" class="warn equip-limpar">Limpar equipamentos</button></div>
+ </div></div>`;
+}
+
+function campoBusca(id, campo, valor, placeholder, itemSel) {
+  return `<div class="buscawrap">${campo === "nome" ? imgItem(itemSel, "item-ico slot-ico") : ""}
   <input type="text" autocomplete="off" placeholder="${placeholder}" value="${esc(valor || "")}"
    data-equip="${id}" data-campo="${campo}" data-busca="${campo}" aria-label="${placeholder}">
   <div class="sugestoes" hidden></div></div>`;
 }
 
-export function htmlEquipamentos(db, meta, s) {
-  const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
-  let h = `<div class="janela"><div class="titulo"><span>🛡️ Equipamentos — ${esc(meta.nome)}</span></div><div class="corpo">
- <div class="equipgrid">
- <div class="spritebox" style="grid-area:sprite">
- <img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\\'ph\\'>${esc(meta.nome[0])}</div>'">
- <div class="cn">${meta.nome}</div><div class="ct">nível ${s.nivel} · sprite: bROWiki</div></div>
- `;
-  db.SLOTS.forEach(([id, nome, ico]) => {
-    const e = s.equip[id] || {};
-    const area = { topo:"topo", meio:"meio", baixo:"baixo", armadura:"armadura", arma:"arma", escudo:"escudo", capa:"capa", calcado:"calcado", acessorio1:"acc1", acessorio2:"acc2" }[id] || "auto";
-    const itemSel = e.nome ? (db.itensDoSlot(id).find((i) => i.nome === e.nome) || (e.img ? { nome: e.nome, img: e.img } : null)) : null;
-    h += `<div class="slot" style="grid-area:${area}"><label><span class="ico">${ico}</span>${nome}</label>
-  ${campoBusca(id, "nome", e.nome, "🔎 Buscar equipamento", itemSel)}
-  <div class="mini"><input type="number" min="0" max="20" placeholder="+refino" value="${e.refino ?? ""}" data-equip="${id}" data-campo="refino" aria-label="Refino">
-  ${campoBusca(id, "carta", e.carta, "🃏 Carta")}</div>
-  ${campoBusca(id, "encantamento", e.encantamento, "✨ Encantamento/módulo")}</div>`;
-  });
-  h += `</div><div class="hint" style="margin-top:4px">Digite parte do nome e clique para selecionar da base (bROWiki). Se o item não estiver na base, pode escrever o nome livremente.</div></div></div>`;
-  return h;
-}
-
 export function ligarEquipamentos(raiz, s, salvar, db) {
-  const fecharTodas = (exceto) => raiz.querySelectorAll(".sugestoes").forEach((d) => {
-    if (d !== exceto) d.hidden = true;
-  });
-  raiz.querySelectorAll("[data-equip]").forEach((i) => {
-    const id = i.dataset.equip, campo = i.dataset.campo;
-    const gravar = (valor, item) => {
-      s.equip[id] = s.equip[id] || {};
-      s.equip[id][campo] = campo === "refino"
-        ? (valor === "" ? "" : clamp(valor, 0, 20))
-        : valor;
-      if (campo === "nome") s.equip[id].img = item && item.img ? item.img : "";
-      salvar();
-    };
-    i.onchange = () => gravar(i.value, null);
-    if (!i.dataset.busca || !db) return;
-    const caixa = i.parentNode.querySelector(".sugestoes");
-    const fonte = () => campo === "nome" ? db.itensDoSlot(id)
-      : campo === "carta" ? db.cartasDoSlot(id)
-      : db.encantamentosDoSlot(id);
-    const mostrar = () => {
-      const resultados = filtrarItens(fonte(), i.value);
-      fecharTodas(caixa);
-      if (!resultados.length) {
-        caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente</div>`;
-      } else {
-        caixa.innerHTML = resultados.map((item, idx) =>
-          `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
-        ).join("");
-        caixa.querySelectorAll(".sug").forEach((b) => {
-          // mousedown (antes do blur) para o clique não se perder
-          b.onmousedown = (ev) => {
-            ev.preventDefault();
-            const item = resultados[+b.dataset.idx];
-            i.value = item.nome;
-            gravar(item.nome, item);
-            caixa.hidden = true;
-            if (campo === "nome") {
-              const ico = i.parentNode.querySelector(".slot-ico");
-              if (ico) ico.outerHTML = imgItem(item, "item-ico slot-ico");
-            }
-          };
-        });
-      }
-      caixa.hidden = false;
-    };
-    i.onfocus = mostrar;
-    i.oninput = () => { gravar(i.value, null); mostrar(); };
-    i.onblur = () => setTimeout(() => { caixa.hidden = true; }, 120);
+  const editor = raiz.querySelector(".equip-editor");
+  if (!editor) return;
+
+  const atualizarLinha = (id) => {
+    const linha = raiz.querySelector(`[data-slot-row="${id}"]`);
+    if (!linha) return;
+    const ico = (db.SLOTS.find(([sid]) => sid === id) || [])[2] || "•";
+    const tmp = document.createElement("div");
+    tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {});
+    const nova = tmp.firstElementChild;
+    nova.onclick = () => abrirEditor(id);
+    linha.replaceWith(nova);
+  };
+
+  const ligarCampos = () => {
+    const fecharTodas = (exceto) => editor.querySelectorAll(".sugestoes").forEach((d) => {
+      if (d !== exceto) d.hidden = true;
+    });
+    editor.querySelectorAll("[data-equip]").forEach((i) => {
+      const id = i.dataset.equip, campo = i.dataset.campo;
+      const gravar = (valor, item) => {
+        s.equip[id] = s.equip[id] || {};
+        s.equip[id][campo] = campo === "refino"
+          ? (valor === "" ? "" : clamp(valor, 0, 20))
+          : valor;
+        if (campo === "nome") s.equip[id].img = item && item.img ? item.img : "";
+        salvar();
+        atualizarLinha(id);
+      };
+      i.onchange = () => gravar(i.value, null);
+      if (!i.dataset.busca || !db) return;
+      const caixa = i.parentNode.querySelector(".sugestoes");
+      const fonte = () => campo === "nome" ? db.itensDoSlot(id)
+        : campo === "carta" ? db.cartasDoSlot(id)
+        : db.encantamentosDoSlot(id);
+      const mostrar = () => {
+        const resultados = filtrarItens(fonte(), i.value);
+        fecharTodas(caixa);
+        if (!resultados.length) {
+          caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente</div>`;
+        } else {
+          caixa.innerHTML = resultados.map((item, idx) =>
+            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
+          ).join("");
+          caixa.querySelectorAll(".sug").forEach((b) => {
+            // mousedown (antes do blur) para o clique não se perder
+            b.onmousedown = (ev) => {
+              ev.preventDefault();
+              const item = resultados[+b.dataset.idx];
+              i.value = item.nome;
+              gravar(item.nome, item);
+              caixa.hidden = true;
+              if (campo === "nome") {
+                const ico = i.parentNode.querySelector(".slot-ico");
+                if (ico) ico.outerHTML = imgItem(item, "item-ico slot-ico");
+              }
+            };
+          });
+        }
+        caixa.hidden = false;
+      };
+      i.onfocus = mostrar;
+      i.oninput = () => { gravar(i.value, null); mostrar(); };
+      i.onblur = () => setTimeout(() => { caixa.hidden = true; }, 120);
+    });
+  };
+
+  function abrirEditor(id) {
+    const e = s.equip[id] || {};
+    const rotulo = ROTULOS[id] || id;
+    raiz.querySelectorAll("[data-slot-row]").forEach((l) =>
+      l.classList.toggle("editando", l.dataset.slotRow === id));
+    editor.innerHTML = `<div class="equip-editor-titulo"><span>${esc(rotulo)}</span>
+     <button type="button" class="equip-fechar" aria-label="Fechar">✕</button></div>
+    ${campoBusca(id, "nome", e.nome, "🔎 Buscar equipamento", itemSelecionado(db, id, e))}
+    <div class="mini"><input type="number" min="0" max="20" placeholder="+refino" value="${e.refino ?? ""}" data-equip="${id}" data-campo="refino" aria-label="Refino">
+    ${campoBusca(id, "carta", e.carta, "🃏 Carta")}</div>
+    ${campoBusca(id, "encantamento", e.encantamento, "✨ Encantamento/módulo")}
+    <div class="hint">Digite parte do nome e clique para selecionar da base. Se não estiver na base, pode escrever livremente.</div>`;
+    editor.hidden = false;
+    editor.querySelector(".equip-fechar").onclick = fecharEditor;
+    ligarCampos();
+    const primeiro = editor.querySelector("[data-campo='nome']");
+    if (primeiro) primeiro.focus();
+    editor.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  function fecharEditor() {
+    editor.hidden = true;
+    editor.innerHTML = "";
+    raiz.querySelectorAll("[data-slot-row]").forEach((l) => l.classList.remove("editando"));
+  }
+
+  raiz.querySelectorAll("[data-slot-row]").forEach((l) => {
+    l.onclick = () => abrirEditor(l.dataset.slotRow);
   });
 }

@@ -135,7 +135,6 @@ function render() {
   /* Tela Equipamentos (js/equipamentos.js) */
   if (telaAtual === "equipamentos") {
     h += htmlEquipamentos(db, meta, s);
-    h += `<div class="janela"><div class="corpo"><div class="actions" style="margin-top:0"><button data-act="resetEquip" class="warn">Limpar equipamentos</button></div></div></div>`;
   }
   /* Tela Habilidades */
   if (telaAtual === "habilidades") {
