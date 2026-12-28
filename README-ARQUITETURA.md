@@ -120,7 +120,7 @@ equipamento), a pessoa **seleciona** a partir da base de dados. Na janela de
 Equipamentos, cada slot tem busca com autocomplete:
 
 - **Equipamento**: digitar parte do nome filtra `data/itens-equipamentos.json`
-  (897 itens por slot, coletados da bROWiki/Divine Pride com critério só-LATAM; base inicial em 23/12/2026 e expansão em 28/12/2026);
+  (954 itens por slot, coletados da bROWiki/Divine Pride com critério só-LATAM; base inicial em 23/12/2026 e expansão em 28/12/2026);
   clicar seleciona. A **sprite do item** (campo `img`, padrão Divine Pride por
   ID do item) aparece na lista de busca e no slot equipado; item sem ID
   confirmado mostra placeholder.
@@ -238,7 +238,7 @@ Temporais). Campo `fonte` opcional por item.
 
 | Base | Com bônus estruturado | Só nota (soma 0) | Total |
 |---|---|---|---|
-| Equipamentos | 106 | 78 | 897 |
+| Equipamentos | 155 | 87 | 954 |
 | Cartas | 52 | 95 | 270 |
 | Encantamentos (nomes únicos) | 96 | 140 | 367 (437 entradas com repetições entre grupos) |
 
@@ -315,3 +315,35 @@ bROWiki. Itens antigos sem confirmação LATAM localizada foram **mantidos** e
 listados para revisão do Brunno, sem remoção automática. Bônus estruturados
 novos: 27 entradas em `data/bonus.json` (só valores confirmados). Levantamento
 bruto por frente em `rascunhos/expansao-latam/` (não publicado).
+
+
+## Equipamentos de apoio do evento Booster (28/12/2026)
+
+Pedido do Brunno: faltavam os **equipamentos de apoio do evento Booster**
+(Evento de Evolução). Fonte: bROWiki (página do evento, seção
+"Equipamentos de Apoio") + Divine Pride (páginas dos itens, servidor LATAM).
+
+Entraram **57 itens novos** (base de 897 → **954**, sprites 879/954):
+
+- **37 armas de apoio** por classe (a Clava de Apoio Químico já estava na
+  base; são 38 no total, 2 por classe 3/expandida), nível requerido 100,
+  obtidas no Comerciante do Centro de Apoio (prt_in 40 95) por 1x Ticket de
+  Armas de Apoio. Bônus estruturados de 34 delas (ATQ base, ATQ/ATQM %,
+  por refino, por nível até 195 e marcos +9/+11 genéricos); dano de
+  habilidade/elemento/tamanho e bônus por nível de habilidade ficam em
+  `nota`. Maça de Apoio Mecânico, Clava de Apoio Químico, Espada de Apoio
+  Botânico e Katar de Apoio Crítico ficaram só com `nota` (limite de
+  requisições do Divine Pride na coleta).
+- **10 peças (Apoio) Ilusión** (colete/motor/perna/turbina/soquete A e B,
+  nível 130, 1x Ticket de Ilusión) e **10 peças (Apoio) Automatron**
+  (nível 160, 1x Ticket de Automatron), com bônus iguais aos das versões
+  normais conferidos no Divine Pride (acessórios Ilusión: Turbina A/B =
+  ATQ +5%, Soquete A/B = ATQM +5%). Perna Automatron B e Turbinas/Soquetes
+  Automatron de apoio ficaram só com `nota` pelo mesmo limite.
+- Mecânica registrada, sem cálculo inventado: armas de apoio encantam pela
+  Lenore (slot 4: 180 Moedas de Apoio; slot 3: 80) e refinam com Refinador
+  de Apoio +13; Ilusión/Automatron de apoio refinam com cubos próprios e
+  recebem os mesmos módulos das versões normais (slot 4 → 3 → 2, sem reset).
+- **Manoplas Sombrias de Apoio ficaram fora**: são equipamento sombrio
+  (aba Especial), e a calculadora ainda não tem slots sombrios/Especial —
+  entram quando essa aba for feita.
