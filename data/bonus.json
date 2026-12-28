@@ -20,9 +20,9 @@
   ],
   "cobertura": {
    "equipamentos": {
-    "comBonusEstruturado": 83,
-    "soNota": 74,
-    "totalBase": 555
+    "comBonusEstruturado": 106,
+    "soNota": 78,
+    "totalBase": 897
    },
    "cartas": {
     "comBonusEstruturado": 52,
@@ -1980,6 +1980,249 @@
   },
   "Violino Vivatus Fides": {
    "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Vestes de Schmidt": {
+   "nota": "Divine Pride (LATAM): dano físico/mágico contra médios e grandes +10%; refino +7: dano contra Fogo/Sombrio +10%; +9: dano físico recebido de Dragão/Amorfo -15%; +11: dano físico/mágico recebido de médios/grandes -10%; com Manto de Schmidt HP/SP máx. +5%; soma de refinos 22+: pós-conjuração -15%.",
+   "fonte": "bROWiki 'Edda de Glastheim' (versão atual, 28/12/2026) + Divine Pride item 15388 listando servidor LATAM"
+  },
+  "Espada Ancestral": {
+   "atq": 180,
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+  },
+  "Revólver Ancestral": {
+   "atq": 160,
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+  },
+  "Pêndulo Ancestral": {
+   "atq": 60,
+   "atqm": 170,
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+  },
+  "Faca Ancestral": {
+   "atq": 200,
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+  },
+  "Espada Primordial": {
+   "atq": 240,
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+  },
+  "Cetro Primordial": {
+   "atq": 100,
+   "atqm": 235,
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+  },
+  "Maça Primordial": {
+   "atq": 320,
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+  },
+  "Espada Primordial-LT": {
+   "atq": 240,
+   "fonte": "bROWiki Reforma (Equipe Lighth); anúncios de comércio no grupo Ragnarok LATAM (Katar Primordial-LT 26/09/2026, Cetro Primordial-LT 13/10/2026); ressalva: sem flag LATAM no Divine Pride"
+  },
+  "Espada de Cinzas-AD": {
+   "atq": 190,
+   "fonte": "bROWiki Reforma; Divine Pride: Espada de Cinzas-AD 500024 com flag LATAM"
+  },
+  "AC-B44-OSAD": {
+   "atq": 190,
+   "atqm": 135,
+   "fonte": "bROWiki Reforma; Divine Pride: AC-B44-OSAD 700056 com flag LATAM"
+  },
+  "Claymore Inicial": {
+   "atq": 170,
+   "fonte": "bROWiki Equipamento Inicial; Divine Pride: Claymore Inicial 21037 com flag LATAM"
+  },
+  "Gelerdria Ilusional": {
+   "atq": 170,
+   "fonte": "bROWiki Ilusão das Gêmeas (fabricação)"
+  },
+  "Excalibur Ilusional": {
+   "atq": 120,
+   "atqm": 180,
+   "fonte": "bROWiki Ilusão das Gêmeas (fabricação)"
+  },
+  "Diadema Temporal Rúnico": {
+   "def": 10,
+   "porRefino": {
+    "hp": 125
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "11": {
+     "posConjPct": -5
+    }
+   },
+   "nota": "Divine Pride (servidores incluem LATAM): HP máx +250 a cada 2 refinos; SP máx +2% a cada 3 refinos; dano de Sopro do Dragão/Sopro de Água +15% a cada 3 refinos; dano físico à distância +5% a cada 4 refinos; refino +11 ou mais: pós-conjuração -5%. Nv. 170, topo. porRefino hp=125 com porRefinoCada=2 aproxima +250/2 refinos.",
+   "fonte": "Divine Pride item 19474 (lista de servidores inclui LATAM)"
+  },
+  "Diadema Temporal Real": {
+   "def": 10,
+   "porRefino": {
+    "atq": 7.5
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "11": {
+     "danoFisicoPct": 5
+    }
+   },
+   "nota": "Descrição conferida via busca (ragnaplace): ATQ +15 a cada 2 refinos; a cada 3 refinos ASPD (atraso pós-ataque -2%) e dano de Toque do Oblívio/Lança Canhão +15%; a cada 4 refinos dano físico à distância +5%; +11: ATQ +5% (estruturado como danoFisicoPct aprox.). Nv. 170, topo.",
+   "fonte": "bROWiki Glastheim + descrição do item 19475"
+  },
+  "Chapéu de Oficial-LT": {
+   "def": 35,
+   "porRefino": {
+    "atq": 5,
+    "atqm": 5
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoFisicoPct": 5,
+     "danoMagicoPct": 5
+    },
+    "11": {
+     "aspdPct": 10,
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "Divine Pride (Officer's Hat-LT): ATQ/ATQM +10 a cada 2 refinos; +7 ATQ/ATQM +5%; +9 leech de HP/SP físico e regen mágico; +11 ASPD +10% e conjuração variável -10%. Nv. 100, topo.",
+   "fonte": "Divine Pride item 400445 + bROWiki Encantamento"
+  },
+  "Gálea Guerreira de Cinzas-LT": {
+   "def": 10,
+   "porRefino": {
+    "danoFisicoPct": 5
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    },
+    "9": {
+     "danoFisicoPct": 15
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "Divine Pride (Thanos): ATQ +5% a cada 3 refinos (estruturado como danoFisicoPct aprox.); +7 ASPD +15%; +9 dano físico corpo a corpo +15%; +11 dano físico vs todas as propriedades +15% e conjuração fixa -0,2s. Nv. 190, topo. Bônus de grau D/C não estruturados.",
+   "fonte": "Divine Pride item 400135 + bROWiki Encantamento"
+  },
+  "Gálea Afiada de Cinzas-LT": {
+   "def": 10,
+   "porRefino": {
+    "danoFisicoPct": 5
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    },
+    "9": {
+     "danoFisicoPct": 15
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "Divine Pride (Thanos): ATQ +5% a cada 3 refinos (estruturado como danoFisicoPct aprox.); +7 ASPD +15%; +9 dano físico à distância +15%; +11 dano físico vs todas as propriedades +15% e conjuração fixa -0,2s. Nv. 190, topo. Bônus de grau D/C não estruturados.",
+   "fonte": "Divine Pride item 400142 + bROWiki Encantamento"
+  },
+  "Gálea Mágica de Cinzas-LT": {
+   "def": 10,
+   "porRefino": {
+    "danoMagicoPct": 5
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -15
+    },
+    "9": {
+     "danoMagicoPct": 15
+    },
+    "11": {
+     "danoMagicoPct": 15
+    }
+   },
+   "nota": "Divine Pride (Thanos Magic): ATQM +5% a cada 3 refinos (estruturado como danoMagicoPct aprox.); +7 conjuração variável -15%; +9 dano mágico de todas as propriedades +15%; +11 dano mágico vs todas as propriedades +15% e conjuração fixa -0,2s. Nv. 190, topo. Bônus de grau D/C não estruturados.",
+   "fonte": "Divine Pride item 400145 + bROWiki Encantamento"
+  },
+  "Gálea Lutadora de Cinzas-LT": {
+   "def": 10,
+   "porRefino": {
+    "danoFisicoPct": 5
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    },
+    "9": {
+     "danoFisicoPct": 15
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "Divine Pride (Thanos): ATQ +5% a cada 3 refinos (estruturado como danoFisicoPct aprox.); +7 ASPD +15%; +9 dano físico corpo a corpo +15%; +11 dano físico vs todas as propriedades +15% e conjuração fixa -0,2s. Nv. 190, topo. Bônus de grau D/C não estruturados.",
+   "fonte": "Divine Pride item 400151 + bROWiki Encantamento"
+  },
+  "Marionete de Thanatos-LT": {
+   "def": 30,
+   "hpPct": 10,
+   "spPct": 7,
+   "refinoMinimo": {
+    "7": {
+     "danoFisicoPct": 5,
+     "danoMagicoPct": 5
+    },
+    "9": {
+     "conjVariavelPct": -15
+    },
+    "11": {
+     "posConjPct": -15
+    }
+   },
+   "nota": "Divine Pride: dano físico/mágico vs sagrado/sombrio e raças dragão/anjo +10% (+2% a cada 3 refinos); HP máx +10%, SP máx +7%; +7 ATQ/ATQM +5%; +9 conjuração variável -15%; +11 pós-conjuração -15%. Nv. 210, topo.",
+   "fonte": "Divine Pride item 400465 (LATAM na lista de servidores)"
+  },
+  "Elmo Ambivalente": {
+   "def": 10,
+   "porRefino": {
+    "danoFisicoPct": 5
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "9": {
+     "posConjPct": -5,
+     "aspdPct": 5
+    },
+    "11": {
+     "danoFisicoPct": 5
+    }
+   },
+   "nota": "Coroa de classe 4 (Divine Pride: Crown of Good and Evil, variante Cavaleiro Draconiano, id 400374); nome PT genérico na bROWiki Encantamento — variantes por classe não levantadas. Dano físico vs todas as raças +5% a cada 3 refinos; dano corpo a corpo/à distância +7% a cada 4; +7 Res +50; +9 pós-conjuração -5% e ASPD +5%; +11 ATQ +5% e conjuração fixa -0,3s. Nv. 215, topo.",
+   "fonte": "Divine Pride item 400374 + bROWiki Encantamento"
+  },
+  "Jardinzinho": {
+   "atq": 80,
+   "critico": 15,
+   "nota": "Divine Pride (Little Garden-LT, meio): ATQ +80, dano crítico +20%, CRI +15; SOR pura 90+: ATQ +120, dano crítico +20%, ASPD +7%; SOR 120+: ATQ +160, dano crítico +30%, C.RATE +15; conjunto com Carta Orc Herói: pós-conjuração -15% etc. Nv. 100.",
+   "fonte": "Divine Pride item 410615 + bROWiki Liga dos Desbravadores"
+  },
+  "Moranguinho": {
+   "nota": "Divine Pride (baixo): chance de se transformar em Poring ao atacar com magia. Nv. 30. Utilidade/transformação, sem bônus numérico estruturado.",
+   "fonte": "Divine Pride item 420752 + bROWiki Liga dos Desbravadores"
+  },
+  "Selo de Espadas": {
+   "nota": "Conjunto com Selo de Loki (já na base, meio). Bônus numéricos não estruturados nesta pesquisa.",
+   "fonte": "bROWiki id=420213 + MeuRag guia de Magus LATAM"
+  },
+  "Competidor Poring": {
+   "nota": "MeuRag: pós-conjuração e dano mágico de todas as propriedades (valores não estruturados nesta pesquisa).",
+   "fonte": "bROWiki id=420820 + MeuRag guia de Magus LATAM"
   }
  },
  "cartas": {

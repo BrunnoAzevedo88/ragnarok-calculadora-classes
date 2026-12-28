@@ -120,7 +120,7 @@ equipamento), a pessoa **seleciona** a partir da base de dados. Na janela de
 Equipamentos, cada slot tem busca com autocomplete:
 
 - **Equipamento**: digitar parte do nome filtra `data/itens-equipamentos.json`
-  (555 itens por slot, coletados da bROWiki e guias do LATAM em 23/12/2026);
+  (897 itens por slot, coletados da bROWiki/Divine Pride com critério só-LATAM; base inicial em 23/12/2026 e expansão em 28/12/2026);
   clicar seleciona. A **sprite do item** (campo `img`, padrão Divine Pride por
   ID do item) aparece na lista de busca e no slot equipado; item sem ID
   confirmado mostra placeholder.
@@ -238,7 +238,7 @@ Temporais). Campo `fonte` opcional por item.
 
 | Base | Com bônus estruturado | Só nota (soma 0) | Total |
 |---|---|---|---|
-| Equipamentos | 83 | 74 | 555 |
+| Equipamentos | 106 | 78 | 897 |
 | Cartas | 52 | 95 | 270 |
 | Encantamentos (nomes únicos) | 96 | 140 | 367 (437 entradas com repetições entre grupos) |
 
@@ -253,7 +253,7 @@ Mutante) + clássicas de raça/elemento/tamanho/atributo.
 ### Limitações honestas
 
 - **Nunca inventamos número**: sem valor confirmado na fonte, o item fica sem
-  entrada (soma 0, com aviso) ou só com `nota`. A maioria das 250 armas e dos
+  entrada (soma 0, com aviso) ou só com `nota`. A maioria das 435 armas e dos
   trajes Grácil de classe ainda está assim.
 - Bônus aleatórios (moduladores de armas OS etc.) não são estruturados:
   variam de item para item.
@@ -273,3 +273,45 @@ Mutante) + clássicas de raça/elemento/tamanho/atributo.
 ## Sprites de itens e cartas (28/12/2026)
 
 Com o Divine Pride (https://www.divine-pride.net/) como database de referência indicada pelo Brunno, junto da bROWiki, os IDs/sprites faltantes foram confirmados item a item (nenhum ID inventado; URLs testadas 528/528): **equipamentos 468/555** com sprite (87 sem ID confirmado mantêm placeholder — genéricos sem ID único, como Diadema Temporal só por classe, e itens sem correspondente localizável) e **cartas 267/270** com sprite, exibido na busca/seleção da carta. O mapa completo com fonte por item ficou em `rascunhos/mapa-sprites.json` (não publicado).
+
+
+## Expansão da base só com itens do LATAM (28/12/2026)
+
+Pedido do Brunno: ainda faltavam muitos equipamentos (nome e sprite) e, na
+pesquisa do Divine Pride, o foco é **apenas equipamentos disponíveis no
+LATAM**. Critério aplicado: item só entra com disponibilidade no LATAM
+confirmada (Divine Pride com servidor LATAM e/ou bROWiki, nome em português
+como no servidor); sem confirmação, fica fora — melhor faltar que entrar item
+de outro servidor. Nenhum ID inventado.
+
+Resultado: **342 equipamentos novos** (base de 555 → **897**), todos com
+sprite confirmada e URL testada com requisição real:
+
+| Slot | Antes | Novos | Total | Com sprite |
+|---|---|---|---|---|
+| Topo | 43 | 32 | 75 | 60 |
+| Meio | 25 | 1 | 26 | 8 |
+| Baixo | 22 | 3 | 25 | 7 |
+| Armadura | 67 | 21 | 88 | 85 |
+| Arma | 250 | 185 | 435 | 432 |
+| Escudo | 16 | 5 | 21 | 19 |
+| Capa | 37 | 17 | 54 | 50 |
+| Calçado | 42 | 28 | 70 | 64 |
+| Acessório | 53 | 50 | 103 | 97 |
+| **Total** | **555** | **342** | **897** | **822** |
+
+Entraram, entre outros: armas Ancestrais/Primordiais/Primordial-LT, Cinzas e
+Cinzas-AD, OSAD, Iniciais e Ilusionais; Relíquias de Mora, Schmidt, Ecosfera
+nv. 230 e Botas Ambivalentes de classe 4; Diademas Temporais de classe,
+Gáleas de Cinzas-LT e Elmo Ambivalente; Brasões de Schmidt, Thanatos
+Profanos/Radiantes e escudos Ilusionais. Também foram preenchidos IDs/sprites
+de 12 itens que já estavam na base sem ID e corrigida a entrada 28612
+(Apocalipse Ilusional, livro; o machado Apocalíptico Ilusional é 620010).
+
+Ressalvas registradas: Primordial-LT (36 armas) entraram pela bROWiki
+(Reforma) e comércio no LATAM, sem flag LATAM no Divine Pride; Casaco de
+Wolfchev confirmado por manutenção do LATAM, sem página no Divine Pride/
+bROWiki. Itens antigos sem confirmação LATAM localizada foram **mantidos** e
+listados para revisão do Brunno, sem remoção automática. Bônus estruturados
+novos: 27 entradas em `data/bonus.json` (só valores confirmados). Levantamento
+bruto por frente em `rascunhos/expansao-latam/` (não publicado).
