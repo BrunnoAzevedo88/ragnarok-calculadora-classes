@@ -6,7 +6,8 @@
    "bROWiki — Equipamentos Ilusión/Automatron, Lista de Cartas, Encantamento, consultada em 28/12/2026",
    "iRO Wiki — Issgard (Invernal/Snow Flower) e Temporal Boots, consultada em 28/12/2026",
    "Wikis MuhRO/ChronoRO — Éden/Paradise e Grácil/Grace, consultadas em 28/12/2026",
-   "Divine Pride + bROWiki Evento de Evolução — equipamentos de apoio do Booster, consultados em 28/12/2026 (4 armas e 5 peças Automatron de apoio ficaram só com nota por limite de requisições do Divine Pride)"
+   "Divine Pride + bROWiki Evento de Evolução — equipamentos de apoio do Booster, consultados em 28/12/2026 (4 armas e 5 peças Automatron de apoio ficaram só com nota por limite de requisições do Divine Pride)",
+   "Divine Pride + bROWiki — cachecóis, Máscara Dínamo A/B/C e Cachecol de Apoio A/B/C do Booster e itens meio/baixo, 28/12/2026"
   ],
   "convencoes": [
    "Percentuais são números (5 = +5%). conjVariavelPct e posConjPct NEGATIVOS = redução (ex.: -10 = conjuração 10% mais rápida). conjFixaSeg negativo = redução em segundos.",
@@ -21,9 +22,9 @@
   ],
   "cobertura": {
    "equipamentos": {
-    "comBonusEstruturado": 155,
-    "soNota": 87,
-    "totalBase": 954
+    "comBonusEstruturado": 171,
+    "soNota": 109,
+    "totalBase": 959
    },
    "cartas": {
     "comBonusEstruturado": 52,
@@ -3473,6 +3474,221 @@
   "(Apoio) Soquete Automatron B": {
    "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
    "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "Cachecol Físico de Schmidt": {
+   "conjunto": [
+    {
+     "nome": "Cachecol Físico + Brasão de Schmidt SOR",
+     "pecas": [
+      "Cachecol Físico de Schmidt",
+      "Brasão de Schmidt SOR"
+     ],
+     "bonus": {
+      "atq": 25
+     }
+    }
+   ],
+   "nota": "Headgear baixo, DEF 0, peso 30, nv. 130, todas as classes. Regenera 150 HP a cada 5s. Conjunto c/ Brasão FOR: precisão perfeita +25; FOR base 125+ anula penalidade de tamanho da arma. Conjunto c/ Brasão AGI: CRIT de longo alcance +25; AGI base 125+ aumenta velocidade de movimento. Conjunto c/ Brasão SOR: ATQ +25 (estruturado); SOR base 125+ dano físico corpo a corpo +10% (condição de atributo não estruturada aqui). Sprite testada GET 28/12/2026: HTTP 200 image/png, 594 bytes.",
+   "fonte": "https://www.divine-pride.net/database/item/420748 ; https://guia-sicario-executor.vercel.app/ (lista em Baixo) ; https://ro.gnjoyamericas.com/en/news/probability/26 (oficial LATAM, Schmidt's Physical Scarf 0,3500%) (levantamento 28/12/2026)"
+  },
+  "Cachecol Mágico de Schmidt": {
+   "conjunto": [
+    {
+     "nome": "Cachecol Mágico + Brasão de Schmidt VIT",
+     "pecas": [
+      "Cachecol Mágico de Schmidt",
+      "Brasão de Schmidt VIT"
+     ],
+     "bonus": {
+      "defm": 40
+     }
+    },
+    {
+     "nome": "Cachecol Mágico + Brasão de Schmidt DES",
+     "pecas": [
+      "Cachecol Mágico de Schmidt",
+      "Brasão de Schmidt DES"
+     ],
+     "bonus": {
+      "posConjPct": -4
+     }
+    }
+   ],
+   "nota": "Grafia correta é Schmidt (com t); a base tem 'Cachecol Mágico de Schmid' no slot meio — corrigir nome e MOVER para baixo (Divine Pride: Equip on Lower; o par físico também é baixo em guia LATAM; um guia de Canhão de Prótons lista o mágico em Meio, divergência registrada). Headgear baixo, DEF 0, peso 30, nv. 130. Regenera 15 SP a cada 5s. Conjunto c/ Brasão INT: armadura indestrutível; INT base 125+ conjuração fixa -0,2s. Conjunto c/ Brasão VIT: DEFM +40 (estruturado); VIT base 125+ impede empurrão. Conjunto c/ Brasão DES: pós-conjuração -4% (estruturado); DES base 125+ conjuração variável -20%. Condições de atributo 125 não estruturadas aqui. Sprite GET 28/12/2026: HTTP 200, 604 bytes. | CORREÇÃO: grafia Schmidt (com t) e slot BAIXO (base tem em meio). Schmidt's Magic Scarf, nv.130. Regenera 15 SP/5s. Conjuntos c/ Brasões de Schmidt: INT=armadura indestrutível, INT base 125+ conj. fixa -0,2s; VIT=DEFM +40, VIT 125+ sem empurrão; DES=pós -4%, DES 125+ conj. variável -20%. Detalhe na frente de cachecóis (rascunhos/cachecois-latam.json). Sprite HEAD 200 em 28/12/2026.",
+   "fonte": "https://www.divine-pride.net/database/item/420749 ; https://www.meurag.com/builds/magus/122 ; https://ro.gnjoyamericas.com/en/news/probability/26 (oficial LATAM, Schmidt's Magic Scarf 0,3500%) (levantamento 28/12/2026)"
+  },
+  "Cachecol Camuflado": {
+   "porNivel": {
+    "cada": 10,
+    "bonus": {
+     "danoFisicoPct": 1,
+     "danoMagicoPct": 1
+    }
+   },
+   "nota": "Old Camouflage Scarf no Divine Pride (servidores incluem LATAM): headgear baixo, DEF 0, peso 10, nv. 100, todas as classes. Dano físico e mágico contra monstros pequenos/médios/grandes +1% a cada 10 níveis de base (estruturado como porNivel; a restrição por tamanho fica nesta nota). Nome: base e algumas fontes usam 'Cachecol Camuflado' (id=420110 associado a esse nome); outras fontes chamam 'Cachecol Camuflado Antigo' — nome pt-BR exato no LATAM não confirmado em fonte oficial, manter o nome da base e considerar alias 'cachecol camuflado antigo'. Sprite GET 28/12/2026: HTTP 200, 525 bytes. | Old Camouflage Scarf; Divine Pride lista LATAM, baixo, nv.100. Dano físico e mágico contra todos tamanhos +1% a cada 10 níveis de base. Sem slot (no bRO tinha slot oculto bugado). Detalhe na frente de cachecóis. Sprite HEAD 200.",
+   "fonte": "https://divine-pride.net/database/item/420110 (levantamento 28/12/2026)"
+  },
+  "Cachecol de Apoio A": {
+   "conjVariavelPct": -3,
+   "danoFisicoPct": 5,
+   "nota": "Booster Scarf A-type. Headgear baixo [0], DEF 0, peso 0, nv. 130. Conjuração variável -3%; dano físico corpo a corpo e a distância +5%. Nome pt-BR confirmado no print do Divine Pride do Brunno (28/12/2026). Sprite GET 28/12/2026: HTTP 200, 421 bytes. | Conjuração variável -3%; dano físico corpo a corpo e a distância +5%. Headgear baixo [0], nv. 130, DEF 0. Nome pt-BR confirmado no print do Divine Pride enviado pelo Brunno em 28/12/2026 (busca web em pt não indexou o nome). Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png.",
+   "fonte": "Print Divine Pride (Brunno, 28/12/2026) ; https://browiki.org/wiki/Booster (Cachecóis Dínamo Selecionáveis id=101457, 300 Moedas de Apoio) ; Divine Pride Booster Scarf A-type LATAM (levantamento 28/12/2026)"
+  },
+  "Cachecol de Apoio B": {
+   "conjVariavelPct": -3,
+   "danoMagicoPct": 5,
+   "nota": "Booster Scarf B-type. Headgear baixo [0], DEF 0, peso 0, nv. 130. Conjuração variável -3%; dano mágico de todas as propriedades +5%. Sprite GET 28/12/2026: HTTP 200, 407 bytes. | Conjuração variável -3%; dano mágico de todas as propriedades +5% (cachecol azul na descrição). Headgear baixo [0], nv. 130, DEF 0. Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png.",
+   "fonte": "Print Divine Pride (Brunno, 28/12/2026) ; https://browiki.org/wiki/Booster ; Divine Pride Booster Scarf B-type LATAM (levantamento 28/12/2026)"
+  },
+  "Cachecol de Apoio C": {
+   "critico": 3,
+   "nota": "Booster Scarf C-type. Headgear baixo [0], DEF 0, peso 0, nv. 130. CRIT +3 e dano crítico +5% (dano crítico sem campo estruturado, fica na nota). Sprite GET 28/12/2026: HTTP 200, 407 bytes (mesmo tamanho do B, hash diferente). | CRI +3 e dano crítico +5% (dano crítico sem campo estruturado no schema atual, fica nesta nota). Cachecol preto na descrição. Headgear baixo [0], nv. 130, DEF 0. Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png.",
+   "fonte": "Print Divine Pride (Brunno, 28/12/2026) ; https://browiki.org/wiki/Booster ; Divine Pride Booster Scarf C-type LATAM (levantamento 28/12/2026)"
+  },
+  "Lenço Infame": {
+   "nota": "É o Mob Scarf (cachecol em EN) — já está na base como 'Lenço Infame' em baixo, sem id/img; NÃO duplicar como cachecol. Headgear baixo, DEF 0, peso 10, nv. 100. Habilita Desconcentrar nv. 2. Conjunto c/ Óculos ou Óculos Escuros, por soma de atributos base: a cada 80 AGI+VIT: HP máx. +5%, ASPD +5%, resistência a Humano/Doram +2% (além de 2% base); a cada 80 FOR+SOR: dano físico +6%, CRIT +5, dano crítico +10%; a cada 80 INT+DES: ATQM +120, conjuração variável -3%, recuperação de cura +10%. Bônus não estruturado (soma de dois atributos + conjunto alternativo). Sprite GET 28/12/2026: HTTP 200, 412 bytes. | Mob Scarf, baixo (diff bROWiki Espaço Infinito). Conjunto c/ Óculos Escuros [0]/[1]; ATQM alto c/ INT/DES 120. Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/database/item/28502 (LATAM, Lower) ; bROWiki arquivo Espaço Infinito (id=28502 Lenço Infame) (levantamento 28/12/2026)"
+  },
+  "Máscara Dínamo A": {
+   "posConjPct": -8,
+   "nota": "Pós-conjuração -8%. Headgear meio [1], nv. 130, DEF 0. Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png. | Meio [1], evento booster (500 Moedas de Apoio, bROWiki Evento de Evolução). Pós-conjuração -8% (guia LATAM). Detalhe na frente Dínamo (rascunhos/dinamo-apoio-latam.json). Sprite HEAD 200; ícone próprio por ID (não compartilhar img entre A/B).",
+   "fonte": "https://browiki.org/wiki/Booster (loja: Máscaras Dínamo Selecionáveis, 150 Moedas de Apoio; edição anterior listava id=410018 Máscara Dínamo A por 500 moedas) ; http://www.divine-pride.net/database/item/101456/ (Booster Mask Selection Box, servidores incluem LATAM, opções Booster Mask A/B/C) (levantamento 28/12/2026)"
+  },
+  "Máscara Dínamo B": {
+   "conjVariavelPct": -8,
+   "nota": "Conjuração variável -8%. Headgear meio [1], nv. 130, DEF 0. Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png. | Meio [1], evento booster (500 Moedas de Apoio). Bônus detalhado na frente Dínamo. Sprite HEAD 200; ícone próprio por ID.",
+   "fonte": "https://www.divine-pride.net/database/item/410019/kRO (Booster Mask B-type, Location: Middle, servidores incluem LATAM) ; https://browiki.org/wiki/Booster (levantamento 28/12/2026)"
+  },
+  "Máscara Dínamo C": {
+   "aspdPct": 8,
+   "nota": "Velocidade de ataque +8% (atraso pós-ataque -8%). Headgear meio [1], nv. 130, DEF 0. NÃO estava na base (só A e B). Sprite testada por requisição HEAD em 28/12/2026: HTTP 200 image/png.",
+   "fonte": "https://browiki.org/wiki/Booster (edição anterior listava id=410020 Máscara Dínamo C; loja atual vende Máscaras Dínamo Selecionáveis) ; http://www.divine-pride.net/database/item/101456/ (opções Booster Mask A/B/C, LATAM) (levantamento 28/12/2026)"
+  },
+  "Cesta de Mascotes": {
+   "danoFisicoPct": 5,
+   "danoMagicoPct": 5,
+   "nota": "Pet Basket [1], meio, nv.100 (RagnaPlace LATAM). Dano físico e mágico +5%. Bônus por mascote: Orc Herói/Bafomé/Abelha-Rainha=dano físico a distância +10%; Kiel-D-01/Freeoni/Moonlight=corpo a corpo +10%; Abelha... (lista completa na fonte); alguns pets dão pós -5% e variável -5%. Veio do Festival das Mascotes. Sprite HEAD 200.",
+   "fonte": "https://ragnaplace.com/en/ro/latam/item/410599/cesta-de-mascotes-1 (levantamento 28/12/2026)"
+  },
+  "Chip de Batalha": {
+   "nota": "Versão [1] (convenção da base); [0]=410016. Meio no LATAM, ATQ/ATQM simples, encantamentos de dano corpo a corpo, combinador Bateria JET-01 (bônus aleatórios). ID via diff bROWiki JoyCoins. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff JoyCoins: id=410016/410017) (levantamento 28/12/2026)"
+  },
+  "Diadema Profano": {
+   "nota": "Profane Circlet [1] (Sin_Circlet), meio. Conjunto c/ acessórios Profanos (Torre de Thanatos): conj. fixa -0,3s no conjunto; foco dano Anjo/Dragão. Oficial LATAM lista Profane Circlet [1] em probabilidade de ovo. Sprite HEAD 200.",
+   "fonte": "https://ro.gnjoyamericas.com/en/news/probability/25 ; https://ragnaplace.com/en/laro-en/item/107223/undefined (levantamento 28/12/2026)"
+  },
+  "Diadema Radiante": {
+   "nota": "Radiant Circlet [1] (Shine_Circlet), meio. Conjunto c/ acessórios Radiantes: conj. fixa -0,2s no conjunto; foco dano Demônio/Anjo. Oficial LATAM lista Radiant Circlet [1]. Sprite HEAD 200.",
+   "fonte": "https://ro.gnjoyamericas.com/en/news/probability/25 ; https://ragnaplace.com/en/laro-en/item/107223/undefined (levantamento 28/12/2026)"
+  },
+  "Fones COR": {
+   "conjVariavelPct": -5,
+   "posConjPct": -5,
+   "nota": "Cor Core Booster [1], meio, nv.150, DEF 5; Divine Pride lista LATAM. Variável -5%, pós -5%; conjunto c/ CD Antiquado (CD in Mouth): dano mágico de todas propriedades +5%. Versão [0]=410091 tem -8%/-8% e +8% no conjunto (guias LATAM citam 'Fones COR' -8% e também 'Fone COR' singular; manter nome da base). Não confundir c/ Cor Core Headphone 410014/410015. Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/database/item/410092 (levantamento 28/12/2026)"
+  },
+  "Máscara Esquisita": {
+   "nota": "Versão [1]; [0]=18599 (diff bROWiki ROPs). Meio slotável/encantável. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff ROPs: id=18599/18603) (levantamento 28/12/2026)"
+  },
+  "Óculos": {
+   "nota": "Glasses [1]; [0]=2203 (diff bROWiki ROPs). Meio. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff ROPs: id=2203/2204) (levantamento 28/12/2026)"
+  },
+  "Óculos de Segurança": {
+   "posConjPct": -10,
+   "nota": "Safety Glasses, meio, nv.100 (Divine Pride). Pós -10%. Conjunto c/ arma das Minas de Einbech: ATQ +200, ATQM +200 e 2% de autocast Kyrie Eleison nv.10 por 10s ao causar dano físico/mágico. Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/database/item/410376/bRO (levantamento 28/12/2026)"
+  },
+  "Óculos Escuros": {
+   "nota": "Sunglasses [1]; [0]=2201 (diff bROWiki ROPs; tooltip confirma Item ID 2202, meio). Conjunto c/ Lenço Infame (Mob Scarf). Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff ROPs: id=2201/2202) (levantamento 28/12/2026)"
+  },
+  "Óculos Neon": {
+   "nota": "Versão [1]; [0]=410079 (diff bROWiki JoyCoins). Meio; reduz conj. variável ([1] perde 5% da redução, recebe bônus aleatórios via Jóia Neon). Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff JoyCoins: id=410079/410080) (levantamento 28/12/2026)"
+  },
+  "Óculos Retrofuturistas": {
+   "nota": "Versão [1]; [0]=18813 (diff bROWiki ROPs). Meio; usado p/ fechar pós-conjuração. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff ROPs: id=18813/19181) (levantamento 28/12/2026)"
+  },
+  "Olho da Cecil": {
+   "danoFisicoPct": 10,
+   "attr": {
+    "DES": 2
+   },
+   "nota": "CORREÇÃO DE SLOT: é TOPO (Upper), não meio — Divine Pride: Location Upper, servidores incluem LATAM (Laser_Of_Eagle). DES +2, dano a distância +10% (estruturado como danoFisicoPct; restrição 'a distância' nesta nota), chance de autocast Lex Aeterna nv.1 / proc de pós -100% por 5s (fontes divergem no proc). Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/database/item/19111/ (levantamento 28/12/2026)"
+  },
+  "Selo de Loki": {
+   "nota": "Gambler's Seal [1], meio, nv.150; bônus aleatórios via Moedas de Loki (combinador na bROWiki). Conjunto c/ Selo de Espadas (420213, já na base). Guias LATAM listam em meio. Sprite HEAD 200.",
+   "fonte": "https://www.meurag.com/builds/magus/122 ; bROWiki Bônus Aleatórios (Moeda de Loki) (levantamento 28/12/2026)"
+  },
+  "Tapa-Olho Cósmico": {
+   "nota": "Versão [1]; [0]=19443 (diff bROWiki ROPs). Meio. Conjunto c/ Carta Orc Herói: a cada 10 VIT base ATQ/ATQM +30; a cada 10 SOR base VIT/SOR +3; DEF/DEFM do conjunto divergem entre fontes (não estruturado). Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff ROPs: id=19443/19444) (levantamento 28/12/2026)"
+  },
+  "Balão de Poring": {
+   "nota": "Nome da base é da FAMÍLIA; representante Balão de Poring 19143 (baixo, DROP +5%, EXP +5%). Variantes: Marin 19146, Drops 19147, Natalino 19148, Poporing 19149, Metaling 19150, Deviling 19151, Angeling 19152, Ghostring 19153, Arch Angeling 19154 — cada um c/ bônus extra próprio; considerar cadastrar separados. Sprite HEAD 200.",
+   "fonte": "MuhRO Poring Family Balloons; nomes PT Lumini/PrimeRO (levantamento 28/12/2026)"
+  },
+  "Broto Temporal FOR": {
+   "nota": "Temporal Sprout STR, baixo (RagnaPlace LATAM). Família: DES 420018, AGI 420019, SOR 420020, VIT 420021, INT 420022. Atenção: fórum bRO chamava 'Broto dos Anciões'; nome LATAM a confirmar no cliente. Sprite HEAD 200.",
+   "fonte": "https://ragnaplace.com/ (LATAM, Temporal Sprout STR 420017) (levantamento 28/12/2026)"
+  },
+  "Broto Temporal INT": {
+   "nota": "Temporal Sprout INT, baixo, nv.100 (RagnaPlace LATAM). Conjunto c/ Armadura/Manto Temporal INT: variável -10%; refino total do conjunto 14+ ATQM +80; 18+ pós -7% e dano mágico todas propriedades +10%; 22+ dano mágico contra todos tamanhos +10%. Sprite HEAD 200.",
+   "fonte": "https://ragnaplace.com/ (LATAM, Temporal Sprout INT 420022) (levantamento 28/12/2026)"
+  },
+  "CD Antiquado": {
+   "danoMagicoPct": 5,
+   "nota": "CD in Mouth (Type K), baixo, nv.10; Divine Pride lista LATAM. Dano mágico de todas propriedades +5%; chance de autocast Soul Strike nv.10 em ataque corpo a corpo; conjunto c/ Fones COR e c/ Old Parasol (ATQM +50, chance Campo Gravitacional nv.3). Não confundir c/ CD In Mouth antigo 18666. Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/database/item/420003 (levantamento 28/12/2026)"
+  },
+  "Coleira de Espinhos": {
+   "nota": "Baixo (diff bROWiki Espaço Infinito). A cada 50 de FOR+SOR: dano físico contra todos tamanhos +4% e precisão perfeita +5. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=420006) (levantamento 28/12/2026)"
+  },
+  "Echarpe do Paraíso": {
+   "nota": "Baixo (diff bROWiki Espaço Infinito). Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=19381) (levantamento 28/12/2026)"
+  },
+  "Familiar de Combate": {
+   "danoFisicoPct": 2,
+   "posConjPct": -5,
+   "nota": "Baixo, nv.80. Pós -5%, dano físico contra todas raças +2% (changelog bRO Divine Pride; guias LATAM confirmam uso). Sprite HEAD 200.",
+   "fonte": "https://www.divine-pride.net/forum/index.php?/topic/2840-bro-changelog-october-17-2017/ (levantamento 28/12/2026)"
+  },
+  "Fone Descolado": {
+   "nota": "Baixo (diff bROWiki Espaço Infinito); reduz pós e recupera SP. Singular na bROWiki (um guia escreveu plural). Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=19274) (levantamento 28/12/2026)"
+  },
+  "Hálito de Verme com Rosto": {
+   "nota": "Baixo, DEF 2 (ROLA Tools LATAM confirma nome PT). Dano mágico de Fogo +1%; conjunto c/ Pele da Rainha Verme: a cada 20 atributo base — FOR ATQ +5, AGI ASPD +3%, VIT resistência Neutro +1%, INT variável -4%, DES dano físico a distância +1%, SOR dano crítico +3%. Sprite HEAD 200.",
+   "fonte": "https://rolatools.com/ (LATAM, Hálito de Verme com Rosto 19268) (levantamento 28/12/2026)"
+  },
+  "Ombreiras da Glória": {
+   "nota": "Baixo (diff bROWiki Espaço Infinito). Pós -3% a cada 50 de AGI+VIT. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=420028) (levantamento 28/12/2026)"
+  },
+  "Pena de Águia": {
+   "nota": "Identificação provável: Feather in Mouth (Falconer_Flute_C), baixo, dano físico a distância +5%, item de Kachua — bate c/ guia LATAM (baixo, troca por cupons Kachua). Nome PT exato não confirmado em fonte oficial; validar no cliente antes de fechar bônus. Sprite HEAD 200.",
+   "fonte": "https://ragnaplace.com/pt/rol/item/420030/feather-in-mouth ; https://www.meurag.com/builds/cientistas/124 (levantamento 28/12/2026)"
+  },
+  "Presas Vampíricas": {
+   "nota": "Blood Sucker, baixo (diff bROWiki Espaço Infinito); sustain HP/SP em ataques. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=18754) (levantamento 28/12/2026)"
+  },
+  "Rabo de Gato": {
+   "atqm": 10,
+   "conjFixaSeg": -0.1,
+   "nota": "Foxtail, baixo, nv.1 (RagnaPlace bRO). ATQM +10, conj. fixa -0,1s. Não confundir c/ Rabo de Gato Preto (acessório). Sprite HEAD 200.",
+   "fonte": "https://ragnaplace.com/th/bro/item/18536/rabo-de-gato (levantamento 28/12/2026)"
+  },
+  "Vacina da Cura": {
+   "nota": "Baixo (diff bROWiki Espaço Infinito); melhora efetividade de Poções Compactas. Sprite HEAD 200.",
+   "fonte": "https://browiki.org/ (diff Espaço Infinito: id=5978) (levantamento 28/12/2026)"
   }
  },
  "cartas": {
