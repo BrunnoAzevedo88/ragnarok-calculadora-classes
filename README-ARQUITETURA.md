@@ -153,3 +153,21 @@ da classe no centro (nome da classe e nível embaixo):
 - A aba **Título** foi desconsiderada pelo Brunno (não existe na calculadora).
 - A aba **Especial** (itens visuais) é **plano futuro**: será adicionada
   depois, com sua própria base de visuais; nesta versão ela não é exibida.
+
+## Sprite da classe: troca de fonte (28/12/2026)
+
+O Brunno reportou que os sprites das classes pararam de aparecer. Causa: a
+bROWiki (`Especial:FilePath`) passou a responder **403** (desafio Cloudflare /
+bloqueio de hotlink), então a imagem não carregava nem no cabeçalho nem no
+centro da janela de Equipamentos.
+
+Correção: os sprites agora vêm do serviço público
+`assets.latam-tools.com.br` (projeto ragassets), por **ID da classe** — campo
+`jobId` de cada etapa em `data/classes.json` (linhas femininas
+Cigana/Musa/Diva/Oboro/Shiranui têm `spriteGenero: "female"`, pois o sprite
+masculino delas não existe). A URL modelo fica em `data/regras.json`
+(`spriteClasseUrl`) e a montagem em `js/sprites.js`, com cadeia de reserva:
+fonte nova → arquivo antigo da bROWiki (campo `sprite`) → placeholder com a
+inicial da classe. Cobertura conferida em 28/12/2026: **65/65 etapas**
+respondendo PNG. O CSS fixa a altura do sprite (o PNG da fonte é pequeno,
+~40x95) para ele aparecer grande no centro, sem distorcer.
