@@ -23,17 +23,19 @@
    "https://browiki.org/wiki/Edda_de_Glastheim",
    "https://browiki.org/wiki/Ecosfera",
    "https://browiki.org/wiki/Glastheim",
-   "https://www.divine-pride.net/ (servidor LATAM conferido por item/conjunto na expansão de 28/12/2026)"
+   "https://www.divine-pride.net/ (servidor LATAM conferido por item/conjunto na expansão de 28/12/2026)",
+   "https://browiki.org/wiki/Booster (Evento de Evolução/Booster, equipamentos de apoio, consultada em 28/12/2026)"
   ],
   "sprites": "Divine Pride (static.divine-pride.net/images/items/item/<id>.png), padrão público por ID do item; IDs coletados da bROWiki ({{Item List|id=...}}) e guias citados. Ragnarok Online © Gravity.",
-  "coleta": "23/12/2026; expansão LATAM em 28/12/2026",
-  "cobertura": "897 equipamentos disponíveis no LATAM (critério do Brunno em 28/12/2026: só entra item com disponibilidade no LATAM confirmada no Divine Pride — servidor LATAM — e/ou bROWiki, nome em português). Conjuntos: Éden/Inicial, Grácil/Honra, Ilusión/Automatron, Lobo Cinzento, Invernal, Temporais/Diademas de classe, Excelion, Mora, Schmidt, Ecosfera, Thanatos, Ancestrais/Primordiais, Cinzas, OS/OSAD, Fides de classe 4 e populares de builds atuais. Não é a lista completa de todos os itens do jogo.",
+  "coleta": "23/12/2026; expansão LATAM e equipamentos de apoio do Booster em 28/12/2026",
+  "cobertura": "954 equipamentos disponíveis no LATAM (critério do Brunno em 28/12/2026: só entra item com disponibilidade no LATAM confirmada no Divine Pride — servidor LATAM — e/ou bROWiki, nome em português). Conjuntos: Éden/Inicial, Grácil/Honra, Ilusión/Automatron, Lobo Cinzento, Invernal, Temporais/Diademas de classe, Excelion, Mora, Schmidt, Ecosfera, Thanatos, Ancestrais/Primordiais, Cinzas, OS/OSAD, Fides de classe 4, populares de builds atuais e equipamentos de apoio do evento Booster (Evento de Evolução). Não é a lista completa de todos os itens do jogo.",
   "comoExpandir": "Adicione {\"nome\":\"Nome do item\",\"id\":12345,\"img\":\"https://static.divine-pride.net/images/items/item/12345.png\"} na lista do slot (arma também aceita \"tipo\"). Sem ID confirmado, adicione só {\"nome\":\"...\"} — a busca funciona e a sprite vira placeholder.",
   "observacoes": [
-   "Sprites: 822/897 equipamentos com img (468 anteriores + novos confirmados em 28/12/2026 via Divine Pride/bROWiki, URLs testadas em lote com requisição real).",
+   "Sprites: 879/954 equipamentos com img (468 anteriores + novos confirmados em 28/12/2026 via Divine Pride/bROWiki, URLs testadas em lote com requisição real).",
    "Expansão 28/12/2026 focada só no LATAM: Ancestrais/Primordiais/Cinzas/OSAD/Iniciais/Ilusionais (armas), Mora/Schmidt/Ecosfera/Botas Ambivalentes, Diademas Temporais de classe, Brasões de Schmidt, Thanatos Profanos/Radiantes e escudos Ilusionais. Primordial-LT incluídas pela bROWiki (Reforma) e comércio no LATAM, sem flag LATAM no Divine Pride — bloco a rever se o critério apertar.",
    "Correção 28/12/2026: entrada 28612 era 'Apocalíptico Ilusional' (machado) mas é Apocalipse Ilusional (livro); o machado Apocalíptico Ilusional é 620010 e foi adicionado.",
-   "Itens antigos sem ID/confirmação LATAM localizada foram mantidos e listados para revisão do Brunno (não removidos)."
+   "Itens antigos sem ID/confirmação LATAM localizada foram mantidos e listados para revisão do Brunno (não removidos).",
+   "Equipamentos de apoio do Booster (28/12/2026, pedido do Brunno): 57 itens novos — 37 armas de apoio por classe (a Clava de Apoio Químico já estava; total 38 armas, nível 100, 1x Ticket de Armas de Apoio), 10 peças (Apoio) Ilusión (nível 130, 1x Ticket de Ilusión) e 10 peças (Apoio) Automatron (nível 160, 1x Ticket de Automatron), obtidos no Comerciante do Centro de Apoio (prt_in 40 95). Sprites 58/58 testadas (inclui a Clava). Manoplas Sombrias de Apoio (equipamento sombrio/Especial) ficaram fora: a calculadora ainda não tem slots sombrios/Especial. Armas de apoio podem ser encantadas pela Lenore (slot 4: 180 Moedas de Apoio; slot 3: 80) e refinadas com Refinador de Apoio +13; Ilusión/Automatron de apoio refinam com cubos próprios e recebem os mesmos módulos das versões normais (ordem slot 4→3→2, sem reset)."
   ]
  },
  "slots": {
@@ -573,6 +575,30 @@
   ],
   "armadura": [
    {
+    "nome": "(Apoio) Colete Automatron A",
+    "id": 450218,
+    "img": "https://static.divine-pride.net/images/items/item/450218.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Colete Automatron B",
+    "id": 450219,
+    "img": "https://static.divine-pride.net/images/items/item/450219.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Colete Ilusión A",
+    "id": 450147,
+    "img": "https://static.divine-pride.net/images/items/item/450147.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Colete Ilusión B",
+    "id": 450148,
+    "img": "https://static.divine-pride.net/images/items/item/450148.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Armadura das Valquírias",
     "id": 2357,
     "img": "https://static.divine-pride.net/images/items/item/2357.png"
@@ -1051,6 +1077,13 @@
     "img": "https://static.divine-pride.net/images/items/item/510036.png"
    },
    {
+    "nome": "Adaga de Apoio Versátil",
+    "tipo": "adaga",
+    "id": 510018,
+    "img": "https://static.divine-pride.net/images/items/item/510018.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Adaga de Cinzas",
     "tipo": "adaga",
     "id": 13093,
@@ -1139,6 +1172,27 @@
     "tipo": "arco",
     "id": 700037,
     "img": "https://static.divine-pride.net/images/items/item/700037.png"
+   },
+   {
+    "nome": "Arco de Apoio Certeiro",
+    "tipo": "arco",
+    "id": 700016,
+    "img": "https://static.divine-pride.net/images/items/item/700016.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Arco de Apoio de Elite",
+    "tipo": "arco",
+    "id": 700015,
+    "img": "https://static.divine-pride.net/images/items/item/700015.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Arco de Apoio Triplo",
+    "tipo": "arco",
+    "id": 700014,
+    "img": "https://static.divine-pride.net/images/items/item/700014.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Arco de Caça Ilusional",
@@ -1249,6 +1303,20 @@
     "img": "https://static.divine-pride.net/images/items/item/550040.png"
    },
    {
+    "nome": "Báculo de Apoio Mágico",
+    "tipo": "cajado",
+    "id": 640010,
+    "img": "https://static.divine-pride.net/images/items/item/640010.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Báculo de Apoio Místico",
+    "tipo": "cajado",
+    "id": 640009,
+    "img": "https://static.divine-pride.net/images/items/item/640009.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Báculo Invernal",
     "tipo": "cajado",
     "id": 640033,
@@ -1343,6 +1411,20 @@
     "tipo": "cajado",
     "id": 550080,
     "img": "https://static.divine-pride.net/images/items/item/550080.png"
+   },
+   {
+    "nome": "Bastão de Apoio Ceifeiro",
+    "tipo": "cajado",
+    "id": 550052,
+    "img": "https://static.divine-pride.net/images/items/item/550052.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Bastão de Apoio Necromante",
+    "tipo": "cajado",
+    "id": 550053,
+    "img": "https://static.divine-pride.net/images/items/item/550053.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Bastão Espiritual",
@@ -1525,6 +1607,13 @@
     "img": "https://static.divine-pride.net/images/items/item/550035.png"
    },
    {
+    "nome": "Cajado de Apoio Exorcista",
+    "tipo": "cajado",
+    "id": 550011,
+    "img": "https://static.divine-pride.net/images/items/item/550011.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Cajado de Cinzas",
     "tipo": "cajado",
     "id": 1669,
@@ -1603,6 +1692,20 @@
     "img": "https://static.divine-pride.net/images/items/item/26155.png"
    },
    {
+    "nome": "Cauda de Gato de Apoio Animal",
+    "tipo": "cajado",
+    "id": 550050,
+    "img": "https://static.divine-pride.net/images/items/item/550050.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Cauda de Gato de Apoio Florestal",
+    "tipo": "cajado",
+    "id": 550051,
+    "img": "https://static.divine-pride.net/images/items/item/550051.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Cauda de Gato Inicial",
     "tipo": "cajado",
     "id": 26120,
@@ -1669,6 +1772,13 @@
     "img": "https://static.divine-pride.net/images/items/item/550034.png"
    },
    {
+    "nome": "Cetro de Apoio Elemental",
+    "tipo": "cajado",
+    "id": 550010,
+    "img": "https://static.divine-pride.net/images/items/item/550010.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Cetro Primordial",
     "tipo": "cajado",
     "id": 640011,
@@ -1729,6 +1839,20 @@
     "img": "https://static.divine-pride.net/images/items/item/580022.png"
    },
    {
+    "nome": "Chicote de Apoio Musical",
+    "tipo": "chicote",
+    "id": 580010,
+    "img": "https://static.divine-pride.net/images/items/item/580010.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Chicote de Apoio Temporal",
+    "tipo": "chicote",
+    "id": 580024,
+    "img": "https://static.divine-pride.net/images/items/item/580024.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Chicote de Cinzas",
     "tipo": "chicote",
     "id": 1988,
@@ -1780,7 +1904,8 @@
     "nome": "Clava de Apoio Químico",
     "tipo": "maça",
     "id": 590009,
-    "img": "https://static.divine-pride.net/images/items/item/590009.png"
+    "img": "https://static.divine-pride.net/images/items/item/590009.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Clava Inicial",
@@ -1999,6 +2124,27 @@
     "img": "https://static.divine-pride.net/images/items/item/600020.png"
    },
    {
+    "nome": "Espada de Apoio Botânico",
+    "tipo": "espada",
+    "id": 500016,
+    "img": "https://static.divine-pride.net/images/items/item/500016.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Espada de Apoio Crítico",
+    "tipo": "espada",
+    "id": 600012,
+    "img": "https://static.divine-pride.net/images/items/item/600012.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Espada de Apoio Divino",
+    "tipo": "espada",
+    "id": 500015,
+    "img": "https://static.divine-pride.net/images/items/item/500015.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Espada de Cinzas",
     "tipo": "espada",
     "id": 13441,
@@ -2069,6 +2215,13 @@
     "tipo": "espada",
     "id": 500027,
     "img": "https://static.divine-pride.net/images/items/item/500027.png"
+   },
+   {
+    "nome": "Espadim de Apoio",
+    "tipo": "adaga",
+    "id": 510069,
+    "img": "https://static.divine-pride.net/images/items/item/510069.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Espingarda Adulter Fides",
@@ -2239,6 +2392,13 @@
     "img": "https://static.divine-pride.net/images/items/item/28258.png"
    },
    {
+    "nome": "Gatling de Apoio",
+    "tipo": "gatling",
+    "id": 830007,
+    "img": "https://static.divine-pride.net/images/items/item/830007.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Gatling Primordial",
     "tipo": "gatling",
     "id": 830002,
@@ -2291,6 +2451,20 @@
     "tipo": "livro",
     "id": 540019,
     "img": "https://static.divine-pride.net/images/items/item/540019.png"
+   },
+   {
+    "nome": "Grimório de Apoio Lunar",
+    "tipo": "livro",
+    "id": 540039,
+    "img": "https://static.divine-pride.net/images/items/item/540039.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Grimório de Apoio Solar",
+    "tipo": "livro",
+    "id": 540040,
+    "img": "https://static.divine-pride.net/images/items/item/540040.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Grimório Feiticeiro",
@@ -2369,6 +2543,20 @@
     "tipo": "shuriken",
     "id": 650008,
     "img": "https://static.divine-pride.net/images/items/item/650008.png"
+   },
+   {
+    "nome": "Huuma de Apoio Ninpou",
+    "tipo": "shuriken",
+    "id": 650017,
+    "img": "https://static.divine-pride.net/images/items/item/650017.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Huuma de Apoio Togatana",
+    "tipo": "shuriken",
+    "id": 650018,
+    "img": "https://static.divine-pride.net/images/items/item/650018.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Huuma Ilusional",
@@ -2459,6 +2647,20 @@
     "tipo": "katar",
     "id": 28039,
     "img": "https://static.divine-pride.net/images/items/item/28039.png"
+   },
+   {
+    "nome": "Katar de Apoio Corporal",
+    "tipo": "katar",
+    "id": 610028,
+    "img": "https://static.divine-pride.net/images/items/item/610028.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Katar de Apoio Crítico",
+    "tipo": "katar",
+    "id": 610013,
+    "img": "https://static.divine-pride.net/images/items/item/610013.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Katar de Cinzas",
@@ -2621,6 +2823,20 @@
     "img": "https://static.divine-pride.net/images/items/item/630014.png"
    },
    {
+    "nome": "Lança de Apoio Draconiano",
+    "tipo": "lança",
+    "id": 630008,
+    "img": "https://static.divine-pride.net/images/items/item/630008.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Lança de Apoio Hoplita",
+    "tipo": "lança",
+    "id": 530005,
+    "img": "https://static.divine-pride.net/images/items/item/530005.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Lança de Cinzas",
     "tipo": "lança",
     "id": 1438,
@@ -2735,6 +2951,13 @@
     "img": "https://static.divine-pride.net/images/items/item/540020.png"
    },
    {
+    "nome": "Livro de Apoio Mágico",
+    "tipo": "livro",
+    "id": 540009,
+    "img": "https://static.divine-pride.net/images/items/item/540009.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Livro Feiticeiro",
     "tipo": "livro",
     "id": 540031,
@@ -2799,6 +3022,20 @@
     "img": "https://static.divine-pride.net/images/items/item/590028.png"
    },
    {
+    "nome": "Maça de Apoio Divino",
+    "tipo": "maça",
+    "id": 590010,
+    "img": "https://static.divine-pride.net/images/items/item/590010.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Maça de Apoio Mecânico",
+    "tipo": "maça",
+    "id": 590008,
+    "img": "https://static.divine-pride.net/images/items/item/590008.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Maça de Cinzas",
     "tipo": "maça",
     "id": 16028,
@@ -2839,6 +3076,13 @@
     "tipo": "maça",
     "id": 590024,
     "img": "https://static.divine-pride.net/images/items/item/590024.png"
+   },
+   {
+    "nome": "Machado de Apoio Corporal",
+    "tipo": "machado",
+    "id": 620003,
+    "img": "https://static.divine-pride.net/images/items/item/620003.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Machado de Cinzas",
@@ -3105,6 +3349,13 @@
     "img": "https://static.divine-pride.net/images/items/item/560025.png"
    },
    {
+    "nome": "Punho de Apoio Corporal",
+    "tipo": "soqueira",
+    "id": 560007,
+    "img": "https://static.divine-pride.net/images/items/item/560007.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Punho de Cinzas",
     "tipo": "soqueira",
     "id": 1836,
@@ -3181,6 +3432,13 @@
     "tipo": "pistola",
     "id": 32302,
     "img": "https://static.divine-pride.net/images/items/item/32302.png"
+   },
+   {
+    "nome": "Revólver de Apoio",
+    "tipo": "pistola",
+    "id": 800008,
+    "img": "https://static.divine-pride.net/images/items/item/800008.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Revólver Inicial",
@@ -3381,6 +3639,13 @@
     "img": "https://static.divine-pride.net/images/items/item/560002.png"
    },
    {
+    "nome": "Soqueira de Apoio Espiritual",
+    "tipo": "soqueira",
+    "id": 560006,
+    "img": "https://static.divine-pride.net/images/items/item/560006.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Soqueira de Combo",
     "tipo": "soqueira",
     "id": 560022,
@@ -3493,6 +3758,13 @@
     "img": "https://static.divine-pride.net/images/items/item/640025.png"
    },
    {
+    "nome": "Varinha de Apoio",
+    "tipo": "cajado",
+    "id": 550079,
+    "img": "https://static.divine-pride.net/images/items/item/550079.png",
+    "alias": "booster evento de evolução"
+   },
+   {
     "nome": "Varinha Invernal",
     "tipo": "cajado",
     "id": 550069,
@@ -3527,6 +3799,20 @@
     "tipo": "instrumento",
     "id": 570017,
     "img": "https://static.divine-pride.net/images/items/item/570017.png"
+   },
+   {
+    "nome": "Violino de Apoio Musical",
+    "tipo": "instrumento",
+    "id": 570010,
+    "img": "https://static.divine-pride.net/images/items/item/570010.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "Violino de Apoio Temporal",
+    "tipo": "instrumento",
+    "id": 570024,
+    "img": "https://static.divine-pride.net/images/items/item/570024.png",
+    "alias": "booster evento de evolução"
    },
    {
     "nome": "Violino de Cinzas",
@@ -3717,6 +4003,30 @@
    }
   ],
   "capa": [
+   {
+    "nome": "(Apoio) Motor Automatron A",
+    "id": 480185,
+    "img": "https://static.divine-pride.net/images/items/item/480185.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Motor Automatron B",
+    "id": 480186,
+    "img": "https://static.divine-pride.net/images/items/item/480186.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Motor Ilusión A",
+    "id": 480062,
+    "img": "https://static.divine-pride.net/images/items/item/480062.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Motor Ilusión B",
+    "id": 480063,
+    "img": "https://static.divine-pride.net/images/items/item/480063.png",
+    "alias": "booster evento de evolução"
+   },
    {
     "nome": "Asa de Arcanjo Caído",
     "id": 2589,
@@ -3981,6 +4291,30 @@
    }
   ],
   "calcado": [
+   {
+    "nome": "(Apoio) Perna Automatron A",
+    "id": 470125,
+    "img": "https://static.divine-pride.net/images/items/item/470125.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Perna Automatron B",
+    "id": 470126,
+    "img": "https://static.divine-pride.net/images/items/item/470126.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Perna Ilusión A",
+    "id": 470054,
+    "img": "https://static.divine-pride.net/images/items/item/470054.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Perna Ilusión B",
+    "id": 470055,
+    "img": "https://static.divine-pride.net/images/items/item/470055.png",
+    "alias": "booster evento de evolução"
+   },
    {
     "nome": "Bota Ambivalente Abissal",
     "id": 470224,
@@ -4321,6 +4655,54 @@
    }
   ],
   "acessorio": [
+   {
+    "nome": "(Apoio) Soquete Automatron A",
+    "id": 490216,
+    "img": "https://static.divine-pride.net/images/items/item/490216.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Soquete Automatron B",
+    "id": 490217,
+    "img": "https://static.divine-pride.net/images/items/item/490217.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Soquete Ilusión A",
+    "id": 490074,
+    "img": "https://static.divine-pride.net/images/items/item/490074.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Soquete Ilusión B",
+    "id": 490075,
+    "img": "https://static.divine-pride.net/images/items/item/490075.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Turbina Automatron A",
+    "id": 490214,
+    "img": "https://static.divine-pride.net/images/items/item/490214.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Turbina Automatron B",
+    "id": 490215,
+    "img": "https://static.divine-pride.net/images/items/item/490215.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Turbina Ilusión A",
+    "id": 490072,
+    "img": "https://static.divine-pride.net/images/items/item/490072.png",
+    "alias": "booster evento de evolução"
+   },
+   {
+    "nome": "(Apoio) Turbina Ilusión B",
+    "id": 490073,
+    "img": "https://static.divine-pride.net/images/items/item/490073.png",
+    "alias": "booster evento de evolução"
+   },
    {
     "nome": "Anel Corredor Ilusional",
     "id": 490120,
