@@ -6,7 +6,7 @@
 // Dados: data/*.json (js/dados.js) · Fórmulas: js/calculadora.js · Equipamentos: js/equipamentos.js
 import { carregarBaseDeDados, mostrarErroDeCarregamento } from "./dados.js";
 import { criarCalculadora, clamp, esc } from "./calculadora.js";
-import { htmlEquipamentos, ligarEquipamentos, equipEfetivo, escudoBloqueado } from "./equipamentos.js";
+import { htmlEquipamentos, ligarEquipamentos, equipEfetivo, escudoBloqueado, migrarEquip } from "./equipamentos.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
 const app = document.getElementById("app");
@@ -32,6 +32,7 @@ function st(stageId) {
   if (!estado[stageId]) estado[stageId] = padrao(stageId);
   const s = estado[stageId];
   s.traits = s.traits || {}; s.skills = s.skills || {}; s.equip = s.equip || {};
+  migrarEquip(s.equip); // encantamento único antigo -> Encant. 2/3/4
   return s;
 }
 function salvar() {
@@ -106,7 +107,8 @@ function render() {
   // conflito não conta bônus (equipEfetivo), sem apagar a build.
   const equipConta = equipEfetivo(db, s.equip);
   const bonus = calc.somarBonus(equipConta, db.BONUS, { nivel: s.nivel, attrBase: s.attr });
-  const temEquip = Object.values(equipConta).some((e) => e && (e.nome || e.carta || e.encantamento));
+  const temEquip = Object.values(equipConta).some((e) => e && (e.nome || e.carta
+    || e.encantamento || (Array.isArray(e.encantamentos) && e.encantamentos.some(Boolean))));
   const sinal = (v) => (v > 0 ? ` <span class="bonus-eq">+${v}</span>` : v < 0 ? ` <span class="bonus-eq neg">${v}</span>` : "");
   let h = "";
   if (telaAtual === "atributos") {
