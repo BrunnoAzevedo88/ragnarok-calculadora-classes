@@ -18,14 +18,22 @@
    "https://www.meurag.com/builds/arcebispos/120",
    "https://www.meurag.com/builds/mestres_estelares/130",
    "https://www.divulgantemorte.com/2026/06/guia-vida-de-mecanico-de-mercador.html",
-   "https://www.divine-pride.net/ (database de referência indicada pelo Brunno em 28/12/2026; IDs/sprites confirmados nas páginas públicas e na bROWiki, URLs testadas 528/528 em 28/12/2026)"
+   "https://www.divine-pride.net/ (database de referência indicada pelo Brunno em 28/12/2026; IDs/sprites confirmados nas páginas públicas e na bROWiki, URLs testadas 528/528 em 28/12/2026)",
+   "https://browiki.org/wiki/Encantamentos_de_Mora",
+   "https://browiki.org/wiki/Edda_de_Glastheim",
+   "https://browiki.org/wiki/Ecosfera",
+   "https://browiki.org/wiki/Glastheim",
+   "https://www.divine-pride.net/ (servidor LATAM conferido por item/conjunto na expansão de 28/12/2026)"
   ],
   "sprites": "Divine Pride (static.divine-pride.net/images/items/item/<id>.png), padrão público por ID do item; IDs coletados da bROWiki ({{Item List|id=...}}) e guias citados. Ragnarok Online © Gravity.",
-  "coleta": "23/12/2026",
-  "cobertura": "555 equipamentos relevantes/atualizados do LATAM (Éden, Grácil/Honra, Ilusión A/B, Automatron A/B, Lobo Cinzento, Invernal, Temporais, Excelion, armas OS e Fides de classe 4, populares de builds atuais). Não é a lista completa de todos os itens do jogo.",
+  "coleta": "23/12/2026; expansão LATAM em 28/12/2026",
+  "cobertura": "897 equipamentos disponíveis no LATAM (critério do Brunno em 28/12/2026: só entra item com disponibilidade no LATAM confirmada no Divine Pride — servidor LATAM — e/ou bROWiki, nome em português). Conjuntos: Éden/Inicial, Grácil/Honra, Ilusión/Automatron, Lobo Cinzento, Invernal, Temporais/Diademas de classe, Excelion, Mora, Schmidt, Ecosfera, Thanatos, Ancestrais/Primordiais, Cinzas, OS/OSAD, Fides de classe 4 e populares de builds atuais. Não é a lista completa de todos os itens do jogo.",
   "comoExpandir": "Adicione {\"nome\":\"Nome do item\",\"id\":12345,\"img\":\"https://static.divine-pride.net/images/items/item/12345.png\"} na lista do slot (arma também aceita \"tipo\"). Sem ID confirmado, adicione só {\"nome\":\"...\"} — a busca funciona e a sprite vira placeholder.",
   "observacoes": [
-   "Sprites: 468/555 equipamentos com img (205 anteriores + 263 confirmados em 28/12/2026 via Divine Pride/bROWiki); 87 sem ID confirmado mantêm placeholder (lista em rascunhos/mapa-sprites.json, não publicado)."
+   "Sprites: 822/897 equipamentos com img (468 anteriores + novos confirmados em 28/12/2026 via Divine Pride/bROWiki, URLs testadas em lote com requisição real).",
+   "Expansão 28/12/2026 focada só no LATAM: Ancestrais/Primordiais/Cinzas/OSAD/Iniciais/Ilusionais (armas), Mora/Schmidt/Ecosfera/Botas Ambivalentes, Diademas Temporais de classe, Brasões de Schmidt, Thanatos Profanos/Radiantes e escudos Ilusionais. Primordial-LT incluídas pela bROWiki (Reforma) e comércio no LATAM, sem flag LATAM no Divine Pride — bloco a rever se o critério apertar.",
+   "Correção 28/12/2026: entrada 28612 era 'Apocalíptico Ilusional' (machado) mas é Apocalipse Ilusional (livro); o machado Apocalíptico Ilusional é 620010 e foi adicionado.",
+   "Itens antigos sem ID/confirmação LATAM localizada foram mantidos e listados para revisão do Brunno (não removidos)."
   ]
  },
  "slots": {
@@ -51,7 +59,9 @@
     "img": "https://static.divine-pride.net/images/items/item/400140.png"
    },
    {
-    "nome": "Capuz de Esquilo"
+    "nome": "Capuz de Esquilo",
+    "id": 19316,
+    "img": "https://static.divine-pride.net/images/items/item/19316.png"
    },
    {
     "nome": "Cartola Mascarada-OS",
@@ -70,7 +80,19 @@
     "nome": "Chapéu de Aventura"
    },
    {
-    "nome": "Chapéu de Jibóia"
+    "nome": "Chapéu de Jibóia",
+    "id": 5388,
+    "img": "https://static.divine-pride.net/images/items/item/5388.png"
+   },
+   {
+    "nome": "Chapéu de Kiwawa",
+    "id": 401147,
+    "img": "https://static.divine-pride.net/images/items/item/401147.png"
+   },
+   {
+    "nome": "Chapéu de Oficial-LT",
+    "id": 400445,
+    "img": "https://static.divine-pride.net/images/items/item/400445.png"
    },
    {
     "nome": "Chapéu de Rideword",
@@ -89,6 +111,16 @@
     "nome": "Chapéu Símbolo do Poder"
    },
    {
+    "nome": "Chapéu Transformacento",
+    "id": 19265,
+    "img": "https://static.divine-pride.net/images/items/item/19265.png"
+   },
+   {
+    "nome": "Chapéu Transformacento-LT",
+    "id": 400152,
+    "img": "https://static.divine-pride.net/images/items/item/400152.png"
+   },
+   {
     "nome": "Chifres Majestosos Malignos",
     "id": 18522,
     "img": "https://static.divine-pride.net/images/items/item/18522.png"
@@ -105,12 +137,119 @@
     "nome": "Diadema Temporal"
    },
    {
+    "nome": "Diadema Temporal Aprendiz",
+    "id": 19491,
+    "img": "https://static.divine-pride.net/images/items/item/19491.png"
+   },
+   {
+    "nome": "Diadema Temporal Arcano",
+    "id": 19482,
+    "img": "https://static.divine-pride.net/images/items/item/19482.png"
+   },
+   {
+    "nome": "Diadema Temporal Atirador",
+    "id": 19484,
+    "img": "https://static.divine-pride.net/images/items/item/19484.png"
+   },
+   {
+    "nome": "Diadema Temporal Doram",
+    "id": 19492,
+    "img": "https://static.divine-pride.net/images/items/item/19492.png"
+   },
+   {
+    "nome": "Diadema Temporal Estelar",
+    "id": 19486,
+    "img": "https://static.divine-pride.net/images/items/item/19486.png"
+   },
+   {
+    "nome": "Diadema Temporal Kagerou",
+    "id": 19490,
+    "img": "https://static.divine-pride.net/images/items/item/19490.png"
+   },
+   {
+    "nome": "Diadema Temporal Lutador",
+    "id": 19481,
+    "img": "https://static.divine-pride.net/images/items/item/19481.png"
+   },
+   {
+    "nome": "Diadema Temporal Mágico",
+    "id": 19483,
+    "img": "https://static.divine-pride.net/images/items/item/19483.png"
+   },
+   {
+    "nome": "Diadema Temporal Mecânico",
+    "id": 19476,
+    "img": "https://static.divine-pride.net/images/items/item/19476.png"
+   },
+   {
+    "nome": "Diadema Temporal Mortal",
+    "id": 19478,
+    "img": "https://static.divine-pride.net/images/items/item/19478.png"
+   },
+   {
+    "nome": "Diadema Temporal Musical",
+    "id": 19485,
+    "img": "https://static.divine-pride.net/images/items/item/19485.png"
+   },
+   {
+    "nome": "Diadema Temporal Oboro",
+    "id": 19489,
+    "img": "https://static.divine-pride.net/images/items/item/19489.png"
+   },
+   {
+    "nome": "Diadema Temporal Químico",
+    "id": 19477,
+    "img": "https://static.divine-pride.net/images/items/item/19477.png"
+   },
+   {
+    "nome": "Diadema Temporal Real",
+    "id": 19475,
+    "img": "https://static.divine-pride.net/images/items/item/19475.png"
+   },
+   {
+    "nome": "Diadema Temporal Rebelde",
+    "id": 19488,
+    "img": "https://static.divine-pride.net/images/items/item/19488.png"
+   },
+   {
+    "nome": "Diadema Temporal Renegado",
+    "id": 19479,
+    "img": "https://static.divine-pride.net/images/items/item/19479.png"
+   },
+   {
+    "nome": "Diadema Temporal Rúnico",
+    "id": 19474,
+    "img": "https://static.divine-pride.net/images/items/item/19474.png"
+   },
+   {
+    "nome": "Diadema Temporal Sagrado",
+    "id": 19480,
+    "img": "https://static.divine-pride.net/images/items/item/19480.png"
+   },
+   {
+    "nome": "Diadema Temporal Xamânico",
+    "id": 19487,
+    "img": "https://static.divine-pride.net/images/items/item/19487.png"
+   },
+   {
+    "nome": "Elmo Ambivalente",
+    "id": 400374,
+    "img": "https://static.divine-pride.net/images/items/item/400374.png"
+   },
+   {
+    "nome": "Elmo Bravio de Cinzas",
+    "id": 401255,
+    "img": "https://static.divine-pride.net/images/items/item/401255.png"
+   },
+   {
     "nome": "Elmo Certeiro de Cinzas",
     "id": 401256,
     "img": "https://static.divine-pride.net/images/items/item/401256.png"
    },
    {
-    "nome": "Elmo Cobiçado de Cinzas"
+    "nome": "Elmo Cobiçado de Cinzas",
+    "id": 401254,
+    "img": "https://static.divine-pride.net/images/items/item/401254.png"
    },
    {
     "nome": "Elmo da Fé"
@@ -122,10 +261,17 @@
     "nome": "Elmo da Fé Mecânica I"
    },
    {
-    "nome": "Elmo Divino de Cinzas"
+    "nome": "Elmo Divino de Cinzas",
+    "id": 401253,
+    "img": "https://static.divine-pride.net/images/items/item/401253.png"
    },
    {
     "nome": "Elmo do Xogunato"
+   },
+   {
+    "nome": "Elmo Mágico de Cinzas",
+    "id": 401252,
+    "img": "https://static.divine-pride.net/images/items/item/401252.png"
    },
    {
     "nome": "Elmo Mortal de Cinzas",
@@ -147,17 +293,44 @@
     "nome": "Espólio de Margaretha"
    },
    {
+    "nome": "Espólio dos Artistas",
+    "id": 400117,
+    "img": "https://static.divine-pride.net/images/items/item/400117.png"
+   },
+   {
     "nome": "Faixa de Morpheus Ilusional",
     "id": 19428,
     "img": "https://static.divine-pride.net/images/items/item/19428.png"
    },
    {
-    "nome": "Ferramentas Agrícolas"
+    "nome": "Ferramentas Agrícolas",
+    "id": 401250,
+    "img": "https://static.divine-pride.net/images/items/item/401250.png"
    },
    {
     "nome": "Florzinha Ilusional",
     "id": 19247,
     "img": "https://static.divine-pride.net/images/items/item/19247.png"
+   },
+   {
+    "nome": "Gálea Afiada de Cinzas-LT",
+    "id": 400142,
+    "img": "https://static.divine-pride.net/images/items/item/400142.png"
+   },
+   {
+    "nome": "Gálea Guerreira de Cinzas-LT",
+    "id": 400135,
+    "img": "https://static.divine-pride.net/images/items/item/400135.png"
+   },
+   {
+    "nome": "Gálea Lutadora de Cinzas-LT",
+    "id": 400151,
+    "img": "https://static.divine-pride.net/images/items/item/400151.png"
+   },
+   {
+    "nome": "Gálea Mágica de Cinzas-LT",
+    "id": 400145,
+    "img": "https://static.divine-pride.net/images/items/item/400145.png"
    },
    {
     "nome": "Ignis-OS",
@@ -168,6 +341,11 @@
     "nome": "Laço da Celine",
     "id": 18849,
     "img": "https://static.divine-pride.net/images/items/item/18849.png"
+   },
+   {
+    "nome": "Marionete de Thanatos-LT",
+    "id": 400465,
+    "img": "https://static.divine-pride.net/images/items/item/400465.png"
    },
    {
     "nome": "Memorável Mistério da Mágia",
@@ -246,6 +424,11 @@
     "img": "https://static.divine-pride.net/images/items/item/19245.png"
    },
    {
+    "nome": "Jardinzinho",
+    "id": 410615,
+    "img": "https://static.divine-pride.net/images/items/item/410615.png"
+   },
+   {
     "nome": "Máscara Dínamo A"
    },
    {
@@ -253,6 +436,21 @@
    },
    {
     "nome": "Máscara Esquisita"
+   },
+   {
+    "nome": "Óculos"
+   },
+   {
+    "nome": "Óculos de Segurança"
+   },
+   {
+    "nome": "Óculos Escuros"
+   },
+   {
+    "nome": "Óculos Neon"
+   },
+   {
+    "nome": "Óculos Retrofuturistas"
    },
    {
     "nome": "Olho da Cecil"
@@ -280,21 +478,6 @@
    },
    {
     "nome": "Tapa-Olho Cósmico"
-   },
-   {
-    "nome": "Óculos"
-   },
-   {
-    "nome": "Óculos de Segurança"
-   },
-   {
-    "nome": "Óculos Escuros"
-   },
-   {
-    "nome": "Óculos Neon"
-   },
-   {
-    "nome": "Óculos Retrofuturistas"
    }
   ],
   "baixo": [
@@ -320,6 +503,11 @@
     "nome": "Competidor Bebê Selvagem",
     "id": 420821,
     "img": "https://static.divine-pride.net/images/items/item/420821.png"
+   },
+   {
+    "nome": "Competidor Poring",
+    "id": 420820,
+    "img": "https://static.divine-pride.net/images/items/item/420820.png"
    },
    {
     "nome": "Drainiliar de Combate"
@@ -355,6 +543,11 @@
     "img": "https://static.divine-pride.net/images/items/item/18716.png"
    },
    {
+    "nome": "Moranguinho",
+    "id": 420752,
+    "img": "https://static.divine-pride.net/images/items/item/420752.png"
+   },
+   {
     "nome": "Nadadeiras Verdes"
    },
    {
@@ -368,6 +561,11 @@
    },
    {
     "nome": "Rabo de Gato"
+   },
+   {
+    "nome": "Selo de Espadas",
+    "id": 420213,
+    "img": "https://static.divine-pride.net/images/items/item/420213.png"
    },
    {
     "nome": "Vacina da Cura"
@@ -388,6 +586,36 @@
     "nome": "Armadura de Peuz",
     "id": 15037,
     "img": "https://static.divine-pride.net/images/items/item/15037.png"
+   },
+   {
+    "nome": "Armadura de Runas",
+    "id": 450199,
+    "img": "https://static.divine-pride.net/images/items/item/450199.png"
+   },
+   {
+    "nome": "Armadura de Runas Flamejantes",
+    "id": 450200,
+    "img": "https://static.divine-pride.net/images/items/item/450200.png"
+   },
+   {
+    "nome": "Armadura de Runas Gélidas",
+    "id": 450203,
+    "img": "https://static.divine-pride.net/images/items/item/450203.png"
+   },
+   {
+    "nome": "Armadura de Runas Mortais",
+    "id": 450202,
+    "img": "https://static.divine-pride.net/images/items/item/450202.png"
+   },
+   {
+    "nome": "Armadura de Runas Vicejantes",
+    "id": 450201,
+    "img": "https://static.divine-pride.net/images/items/item/450201.png"
+   },
+   {
+    "nome": "Armadura de Ur",
+    "id": 15036,
+    "img": "https://static.divine-pride.net/images/items/item/15036.png"
    },
    {
     "nome": "Armadura do Dragão Vermelho",
@@ -455,6 +683,16 @@
     "img": "https://static.divine-pride.net/images/items/item/15347.png"
    },
    {
+    "nome": "Bata de Orleans",
+    "id": 2365,
+    "img": "https://static.divine-pride.net/images/items/item/2365.png"
+   },
+   {
+    "nome": "Bata de Orleans Runificada",
+    "id": 450191,
+    "img": "https://static.divine-pride.net/images/items/item/450191.png"
+   },
+   {
     "nome": "Colete Automatron A",
     "id": 450127,
     "img": "https://static.divine-pride.net/images/items/item/450127.png"
@@ -478,6 +716,16 @@
     "nome": "Colete Ilusión B",
     "id": 15377,
     "img": "https://static.divine-pride.net/images/items/item/15377.png"
+   },
+   {
+    "nome": "Cota de Escamas de Naga",
+    "id": 2389,
+    "img": "https://static.divine-pride.net/images/items/item/2389.png"
+   },
+   {
+    "nome": "Cota de Naga Runificada",
+    "id": 450192,
+    "img": "https://static.divine-pride.net/images/items/item/450192.png"
    },
    {
     "nome": "Couraça de Boitatá",
@@ -545,6 +793,11 @@
     "img": "https://static.divine-pride.net/images/items/item/450104.png"
    },
    {
+    "nome": "Grácil Traje Físico",
+    "id": 450125,
+    "img": "https://static.divine-pride.net/images/items/item/450125.png"
+   },
+   {
     "nome": "Grácil Traje Flamejante",
     "id": 450087,
     "img": "https://static.divine-pride.net/images/items/item/450087.png"
@@ -558,11 +811,6 @@
     "nome": "Grácil Traje Furacão",
     "id": 450098,
     "img": "https://static.divine-pride.net/images/items/item/450098.png"
-   },
-   {
-    "nome": "Grácil Traje Físico",
-    "id": 450125,
-    "img": "https://static.divine-pride.net/images/items/item/450125.png"
    },
    {
     "nome": "Grácil Traje Gélido",
@@ -595,6 +843,11 @@
     "img": "https://static.divine-pride.net/images/items/item/450097.png"
    },
    {
+    "nome": "Grácil Traje Mágico",
+    "id": 450126,
+    "img": "https://static.divine-pride.net/images/items/item/450126.png"
+   },
+   {
     "nome": "Grácil Traje Mecânico",
     "id": 450099,
     "img": "https://static.divine-pride.net/images/items/item/450099.png"
@@ -608,11 +861,6 @@
     "nome": "Grácil Traje Musical",
     "id": 450093,
     "img": "https://static.divine-pride.net/images/items/item/450093.png"
-   },
-   {
-    "nome": "Grácil Traje Mágico",
-    "id": 450126,
-    "img": "https://static.divine-pride.net/images/items/item/450126.png"
    },
    {
     "nome": "Grácil Traje Ninpou",
@@ -670,6 +918,36 @@
     "img": "https://static.divine-pride.net/images/items/item/450182.png"
    },
    {
+    "nome": "Malha das Asas da Luz",
+    "id": 15042,
+    "img": "https://static.divine-pride.net/images/items/item/15042.png"
+   },
+   {
+    "nome": "Malha das Asas das Sombras",
+    "id": 15043,
+    "img": "https://static.divine-pride.net/images/items/item/15043.png"
+   },
+   {
+    "nome": "Manto Aquático",
+    "id": 15026,
+    "img": "https://static.divine-pride.net/images/items/item/15026.png"
+   },
+   {
+    "nome": "Manto do Açoite de Ouro",
+    "id": 15025,
+    "img": "https://static.divine-pride.net/images/items/item/15025.png"
+   },
+   {
+    "nome": "Manto Florestal",
+    "id": 15028,
+    "img": "https://static.divine-pride.net/images/items/item/15028.png"
+   },
+   {
+    "nome": "Manto Vermelho",
+    "id": 15027,
+    "img": "https://static.divine-pride.net/images/items/item/15027.png"
+   },
+   {
     "nome": "Placas Heroicas",
     "id": 15093,
     "img": "https://static.divine-pride.net/images/items/item/15093.png"
@@ -686,6 +964,16 @@
     "img": "https://static.divine-pride.net/images/items/item/450177.png"
    },
    {
+    "nome": "Túnica da Afeição",
+    "id": 15029,
+    "img": "https://static.divine-pride.net/images/items/item/15029.png"
+   },
+   {
+    "nome": "Túnica do Julgamento",
+    "id": 15030,
+    "img": "https://static.divine-pride.net/images/items/item/15030.png"
+   },
+   {
     "nome": "Uniforme de Presidiário"
    },
    {
@@ -699,9 +987,24 @@
     "img": "https://static.divine-pride.net/images/items/item/450207.png"
    },
    {
+    "nome": "Vestes de Schmidt",
+    "id": 15388,
+    "img": "https://static.divine-pride.net/images/items/item/15388.png"
+   },
+   {
     "nome": "Vestido Abissal",
     "id": 450179,
     "img": "https://static.divine-pride.net/images/items/item/450179.png"
+   },
+   {
+    "nome": "Vestimenta de Nab",
+    "id": 15039,
+    "img": "https://static.divine-pride.net/images/items/item/15039.png"
+   },
+   {
+    "nome": "Vestimenta dos Manuks",
+    "id": 15038,
+    "img": "https://static.divine-pride.net/images/items/item/15038.png"
    }
   ],
   "arma": [
@@ -712,10 +1015,34 @@
     "img": "https://static.divine-pride.net/images/items/item/18180.png"
    },
    {
+    "nome": "AC-B44-OSAD",
+    "tipo": "arco",
+    "id": 700056,
+    "img": "https://static.divine-pride.net/images/items/item/700056.png"
+   },
+   {
+    "nome": "Açoite Adulter Fides",
+    "tipo": "chicote",
+    "id": 580017,
+    "img": "https://static.divine-pride.net/images/items/item/580017.png"
+   },
+   {
+    "nome": "Açoite Vivatus Fides",
+    "tipo": "chicote",
+    "id": 580019,
+    "img": "https://static.divine-pride.net/images/items/item/580019.png"
+   },
+   {
     "nome": "Adaga Adulter Fides",
     "tipo": "adaga",
     "id": 510032,
     "img": "https://static.divine-pride.net/images/items/item/510032.png"
+   },
+   {
+    "nome": "Adaga Ancestral",
+    "tipo": "adaga",
+    "id": 510006,
+    "img": "https://static.divine-pride.net/images/items/item/510006.png"
    },
    {
     "nome": "Adaga Arruaceira",
@@ -724,10 +1051,40 @@
     "img": "https://static.divine-pride.net/images/items/item/510036.png"
    },
    {
+    "nome": "Adaga de Cinzas",
+    "tipo": "adaga",
+    "id": 13093,
+    "img": "https://static.divine-pride.net/images/items/item/13093.png"
+   },
+   {
+    "nome": "Adaga de Cinzas-AD",
+    "tipo": "adaga",
+    "id": 510030,
+    "img": "https://static.divine-pride.net/images/items/item/510030.png"
+   },
+   {
     "nome": "Adaga Espiritual",
     "tipo": "adaga",
     "id": 510037,
     "img": "https://static.divine-pride.net/images/items/item/510037.png"
+   },
+   {
+    "nome": "Adaga Inicial",
+    "tipo": "adaga",
+    "id": 28740,
+    "img": "https://static.divine-pride.net/images/items/item/28740.png"
+   },
+   {
+    "nome": "Adaga Primordial",
+    "tipo": "adaga",
+    "id": 510020,
+    "img": "https://static.divine-pride.net/images/items/item/510020.png"
+   },
+   {
+    "nome": "Adaga Primordial-LT",
+    "tipo": "adaga",
+    "id": 510041,
+    "img": "https://static.divine-pride.net/images/items/item/510041.png"
    },
    {
     "nome": "Adaga Renegada",
@@ -748,10 +1105,22 @@
     "img": "https://static.divine-pride.net/images/items/item/510033.png"
    },
    {
-    "nome": "Apocalíptico Ilusional",
-    "tipo": "machado",
+    "nome": "Apocalipse Ilusional",
+    "tipo": "livro",
     "id": 28612,
     "img": "https://static.divine-pride.net/images/items/item/28612.png"
+   },
+   {
+    "nome": "Apocalíptico Ilusional",
+    "tipo": "machado",
+    "id": 620010,
+    "img": "https://static.divine-pride.net/images/items/item/620010.png"
+   },
+   {
+    "nome": "Arbaleste Inicial",
+    "tipo": "arco",
+    "id": 18165,
+    "img": "https://static.divine-pride.net/images/items/item/18165.png"
    },
    {
     "nome": "Arco Adulter Fides",
@@ -760,16 +1129,34 @@
     "img": "https://static.divine-pride.net/images/items/item/700032.png"
    },
    {
+    "nome": "Arco Ancestral",
+    "tipo": "arco",
+    "id": 18170,
+    "img": "https://static.divine-pride.net/images/items/item/18170.png"
+   },
+   {
     "nome": "Arco Arruaceiro",
     "tipo": "arco",
     "id": 700037,
     "img": "https://static.divine-pride.net/images/items/item/700037.png"
    },
    {
+    "nome": "Arco de Caça Ilusional",
+    "tipo": "arco",
+    "id": 18174,
+    "img": "https://static.divine-pride.net/images/items/item/18174.png"
+   },
+   {
     "nome": "Arco de Cinzas",
     "tipo": "arco",
     "id": 18119,
     "img": "https://static.divine-pride.net/images/items/item/18119.png"
+   },
+   {
+    "nome": "Arco de Cinzas-AD",
+    "tipo": "arco",
+    "id": 700029,
+    "img": "https://static.divine-pride.net/images/items/item/700029.png"
    },
    {
     "nome": "Arco Gigante",
@@ -784,10 +1171,28 @@
     "img": "https://static.divine-pride.net/images/items/item/700040.png"
    },
    {
+    "nome": "Arco Inicial",
+    "tipo": "arco",
+    "id": 18166,
+    "img": "https://static.divine-pride.net/images/items/item/18166.png"
+   },
+   {
     "nome": "Arco Invernal",
     "tipo": "arco",
     "id": 700052,
     "img": "https://static.divine-pride.net/images/items/item/700052.png"
+   },
+   {
+    "nome": "Arco Primordial",
+    "tipo": "arco",
+    "id": 700013,
+    "img": "https://static.divine-pride.net/images/items/item/700013.png"
+   },
+   {
+    "nome": "Arco Primordial-LT",
+    "tipo": "arco",
+    "id": 700049,
+    "img": "https://static.divine-pride.net/images/items/item/700049.png"
    },
    {
     "nome": "Arco Renegado",
@@ -826,22 +1231,70 @@
     "img": "https://static.divine-pride.net/images/items/item/630013.png"
    },
    {
-    "nome": "Açoite Adulter Fides",
-    "tipo": "chicote",
-    "id": 580017,
-    "img": "https://static.divine-pride.net/images/items/item/580017.png"
+    "nome": "Báculo Adulter Fides",
+    "tipo": "cajado",
+    "id": 640020,
+    "img": "https://static.divine-pride.net/images/items/item/640020.png"
    },
    {
-    "nome": "Açoite Vivatus Fides",
-    "tipo": "chicote",
-    "id": 580019,
-    "img": "https://static.divine-pride.net/images/items/item/580019.png"
+    "nome": "Báculo Ancestral",
+    "tipo": "cajado",
+    "id": 640004,
+    "img": "https://static.divine-pride.net/images/items/item/640004.png"
+   },
+   {
+    "nome": "Báculo Aprendiz",
+    "tipo": "cajado",
+    "id": 550040,
+    "img": "https://static.divine-pride.net/images/items/item/550040.png"
+   },
+   {
+    "nome": "Báculo Invernal",
+    "tipo": "cajado",
+    "id": 640033,
+    "img": "https://static.divine-pride.net/images/items/item/640033.png"
+   },
+   {
+    "nome": "Báculo Primordial",
+    "tipo": "cajado",
+    "id": 640012,
+    "img": "https://static.divine-pride.net/images/items/item/640012.png"
+   },
+   {
+    "nome": "Báculo Primordial-LT",
+    "tipo": "cajado",
+    "id": 640028,
+    "img": "https://static.divine-pride.net/images/items/item/640028.png"
+   },
+   {
+    "nome": "Báculo Superaprendiz",
+    "tipo": "cajado",
+    "id": 550044,
+    "img": "https://static.divine-pride.net/images/items/item/550044.png"
+   },
+   {
+    "nome": "Báculo Vil Invernal",
+    "tipo": "cajado",
+    "id": 640034,
+    "img": "https://static.divine-pride.net/images/items/item/640034.png"
+   },
+   {
+    "nome": "Báculo Vivatus Fides",
+    "tipo": "cajado",
+    "id": 640022,
+    "img": "https://static.divine-pride.net/images/items/item/640022.png"
    },
    {
     "nome": "Balista Adulter Fides",
     "tipo": "arco",
     "id": 700031,
     "img": "https://static.divine-pride.net/images/items/item/700031.png"
+   },
+   {
+    "nome": "Balista Ancestral",
+    "tipo": "arco",
+    "id": 18164,
+    "img": "https://static.divine-pride.net/images/items/item/18164.png"
    },
    {
     "nome": "Balista Caçadora",
@@ -856,6 +1309,18 @@
     "img": "https://static.divine-pride.net/images/items/item/18149.png"
    },
    {
+    "nome": "Balista Primordial",
+    "tipo": "arco",
+    "id": 700018,
+    "img": "https://static.divine-pride.net/images/items/item/700018.png"
+   },
+   {
+    "nome": "Balista Primordial-LT",
+    "tipo": "arco",
+    "id": 700045,
+    "img": "https://static.divine-pride.net/images/items/item/700045.png"
+   },
+   {
     "nome": "Balista Vivatus Fides",
     "tipo": "arco",
     "id": 700034,
@@ -868,22 +1333,16 @@
     "img": "https://static.divine-pride.net/images/items/item/32005.png"
    },
    {
-    "nome": "Bastarda Adulter Fides",
-    "tipo": "espada",
-    "id": 600017,
-    "img": "https://static.divine-pride.net/images/items/item/600017.png"
-   },
-   {
-    "nome": "Bastarda Vivatus Fides",
-    "tipo": "espada",
-    "id": 600018,
-    "img": "https://static.divine-pride.net/images/items/item/600018.png"
-   },
-   {
     "nome": "Bastão Adulter Fides",
     "tipo": "cajado",
     "id": 640019,
     "img": "https://static.divine-pride.net/images/items/item/640019.png"
+   },
+   {
+    "nome": "Bastão Ancestral",
+    "tipo": "cajado",
+    "id": 550080,
+    "img": "https://static.divine-pride.net/images/items/item/550080.png"
    },
    {
     "nome": "Bastão Espiritual",
@@ -892,10 +1351,70 @@
     "img": "https://static.divine-pride.net/images/items/item/550037.png"
    },
    {
+    "nome": "Bastão Ilusional",
+    "tipo": "cajado",
+    "id": 2051,
+    "img": "https://static.divine-pride.net/images/items/item/2051.png"
+   },
+   {
+    "nome": "Bastão Inicial",
+    "tipo": "cajado",
+    "id": 2046,
+    "img": "https://static.divine-pride.net/images/items/item/2046.png"
+   },
+   {
+    "nome": "Bastão Primordial",
+    "tipo": "cajado",
+    "id": 550081,
+    "img": "https://static.divine-pride.net/images/items/item/550081.png"
+   },
+   {
+    "nome": "Bastão Primordial-LT",
+    "tipo": "cajado",
+    "id": 550082,
+    "img": "https://static.divine-pride.net/images/items/item/550082.png"
+   },
+   {
     "nome": "Bastão Vivatus Fides",
     "tipo": "cajado",
     "id": 640021,
     "img": "https://static.divine-pride.net/images/items/item/640021.png"
+   },
+   {
+    "nome": "Bastarda Adulter Fides",
+    "tipo": "espada",
+    "id": 600017,
+    "img": "https://static.divine-pride.net/images/items/item/600017.png"
+   },
+   {
+    "nome": "Bastarda Ancestral",
+    "tipo": "espada",
+    "id": 600004,
+    "img": "https://static.divine-pride.net/images/items/item/600004.png"
+   },
+   {
+    "nome": "Bastarda Primordial",
+    "tipo": "espada",
+    "id": 21058,
+    "img": "https://static.divine-pride.net/images/items/item/21058.png"
+   },
+   {
+    "nome": "Bastarda Primordial-LT",
+    "tipo": "espada",
+    "id": 600024,
+    "img": "https://static.divine-pride.net/images/items/item/600024.png"
+   },
+   {
+    "nome": "Bastarda Vivatus Fides",
+    "tipo": "espada",
+    "id": 600018,
+    "img": "https://static.divine-pride.net/images/items/item/600018.png"
+   },
+   {
+    "nome": "Bazerald Ilusional",
+    "tipo": "adaga",
+    "id": 28762,
+    "img": "https://static.divine-pride.net/images/items/item/28762.png"
    },
    {
     "nome": "Berdiche Invernal",
@@ -934,58 +1453,16 @@
     "img": "https://static.divine-pride.net/images/items/item/700033.png"
    },
    {
-    "nome": "Blasti-OS",
-    "tipo": "instrumento",
-    "id": 28136,
-    "img": "https://static.divine-pride.net/images/items/item/28136.png"
-   },
-   {
-    "nome": "Byeollungum",
-    "tipo": "espada",
-    "id": 1140,
-    "img": "https://static.divine-pride.net/images/items/item/1140.png"
-   },
-   {
-    "nome": "Báculo Adulter Fides",
-    "tipo": "cajado",
-    "id": 640020,
-    "img": "https://static.divine-pride.net/images/items/item/640020.png"
-   },
-   {
-    "nome": "Báculo Aprendiz",
-    "tipo": "cajado",
-    "id": 550040,
-    "img": "https://static.divine-pride.net/images/items/item/550040.png"
-   },
-   {
-    "nome": "Báculo Invernal",
-    "tipo": "cajado",
-    "id": 640033,
-    "img": "https://static.divine-pride.net/images/items/item/640033.png"
-   },
-   {
-    "nome": "Báculo Superaprendiz",
-    "tipo": "cajado",
-    "id": 550044,
-    "img": "https://static.divine-pride.net/images/items/item/550044.png"
-   },
-   {
-    "nome": "Báculo Vil Invernal",
-    "tipo": "cajado",
-    "id": 640034,
-    "img": "https://static.divine-pride.net/images/items/item/640034.png"
-   },
-   {
-    "nome": "Báculo Vivatus Fides",
-    "tipo": "cajado",
-    "id": 640022,
-    "img": "https://static.divine-pride.net/images/items/item/640022.png"
-   },
-   {
     "nome": "Bíblia Adulter Fides",
     "tipo": "livro",
     "id": 540021,
     "img": "https://static.divine-pride.net/images/items/item/540021.png"
+   },
+   {
+    "nome": "Bíblia Inicial",
+    "tipo": "livro",
+    "id": 28616,
+    "img": "https://static.divine-pride.net/images/items/item/28616.png"
    },
    {
     "nome": "Bíblia Vivatus Fides",
@@ -994,10 +1471,46 @@
     "img": "https://static.divine-pride.net/images/items/item/540026.png"
    },
    {
+    "nome": "Blasti-OS",
+    "tipo": "instrumento",
+    "id": 28136,
+    "img": "https://static.divine-pride.net/images/items/item/28136.png"
+   },
+   {
+    "nome": "Blasti-OSAD",
+    "tipo": "machado",
+    "id": 620018,
+    "img": "https://static.divine-pride.net/images/items/item/620018.png"
+   },
+   {
+    "nome": "Brilho Ilusional",
+    "tipo": "pistola",
+    "id": 32301,
+    "img": "https://static.divine-pride.net/images/items/item/32301.png"
+   },
+   {
+    "nome": "Brionac Ilusional",
+    "tipo": "lança",
+    "id": 630006,
+    "img": "https://static.divine-pride.net/images/items/item/630006.png"
+   },
+   {
+    "nome": "Byeollungum",
+    "tipo": "espada",
+    "id": 1140,
+    "img": "https://static.divine-pride.net/images/items/item/1140.png"
+   },
+   {
     "nome": "Cajado Adulter Fides",
     "tipo": "cajado",
     "id": 550025,
     "img": "https://static.divine-pride.net/images/items/item/550025.png"
+   },
+   {
+    "nome": "Cajado Ancestral",
+    "tipo": "cajado",
+    "id": 26118,
+    "img": "https://static.divine-pride.net/images/items/item/26118.png"
    },
    {
     "nome": "Cajado Arcanista",
@@ -1010,6 +1523,54 @@
     "tipo": "cajado",
     "id": 550035,
     "img": "https://static.divine-pride.net/images/items/item/550035.png"
+   },
+   {
+    "nome": "Cajado de Cinzas",
+    "tipo": "cajado",
+    "id": 1669,
+    "img": "https://static.divine-pride.net/images/items/item/1669.png"
+   },
+   {
+    "nome": "Cajado de Cinzas-AD",
+    "tipo": "cajado",
+    "id": 550023,
+    "img": "https://static.divine-pride.net/images/items/item/550023.png"
+   },
+   {
+    "nome": "Cajado do Maestro Ilusional",
+    "tipo": "cajado",
+    "id": 26109,
+    "img": "https://static.divine-pride.net/images/items/item/26109.png"
+   },
+   {
+    "nome": "Cajado Duplo de Cinzas",
+    "tipo": "cajado",
+    "id": 2023,
+    "img": "https://static.divine-pride.net/images/items/item/2023.png"
+   },
+   {
+    "nome": "Cajado Duplo de Cinzas-AD",
+    "tipo": "cajado",
+    "id": 640017,
+    "img": "https://static.divine-pride.net/images/items/item/640017.png"
+   },
+   {
+    "nome": "Cajado Inicial",
+    "tipo": "cajado",
+    "id": 26119,
+    "img": "https://static.divine-pride.net/images/items/item/26119.png"
+   },
+   {
+    "nome": "Cajado Primordial",
+    "tipo": "cajado",
+    "id": 550012,
+    "img": "https://static.divine-pride.net/images/items/item/550012.png"
+   },
+   {
+    "nome": "Cajado Primordial-LT",
+    "tipo": "cajado",
+    "id": 550045,
+    "img": "https://static.divine-pride.net/images/items/item/550045.png"
    },
    {
     "nome": "Cajado Vivatus Fides",
@@ -1036,10 +1597,34 @@
     "img": "https://static.divine-pride.net/images/items/item/550028.png"
    },
    {
+    "nome": "Cauda de Gato Ancestral",
+    "tipo": "cajado",
+    "id": 26155,
+    "img": "https://static.divine-pride.net/images/items/item/26155.png"
+   },
+   {
+    "nome": "Cauda de Gato Inicial",
+    "tipo": "cajado",
+    "id": 26120,
+    "img": "https://static.divine-pride.net/images/items/item/26120.png"
+   },
+   {
     "nome": "Cauda de Gato Invernal",
     "tipo": "cajado",
     "id": 550070,
     "img": "https://static.divine-pride.net/images/items/item/550070.png"
+   },
+   {
+    "nome": "Cauda de Gato Primordial",
+    "tipo": "cajado",
+    "id": 550014,
+    "img": "https://static.divine-pride.net/images/items/item/550014.png"
+   },
+   {
+    "nome": "Cauda de Gato Primordial-LT",
+    "tipo": "cajado",
+    "id": 550067,
+    "img": "https://static.divine-pride.net/images/items/item/550067.png"
    },
    {
     "nome": "Cauda de Gato Vil Invernal",
@@ -1052,6 +1637,18 @@
     "tipo": "cajado",
     "id": 550066,
     "img": "https://static.divine-pride.net/images/items/item/550066.png"
+   },
+   {
+    "nome": "Certeira Ilusional",
+    "tipo": "adaga",
+    "id": 28745,
+    "img": "https://static.divine-pride.net/images/items/item/28745.png"
+   },
+   {
+    "nome": "Cetro Ancestral",
+    "tipo": "cajado",
+    "id": 2048,
+    "img": "https://static.divine-pride.net/images/items/item/2048.png"
    },
    {
     "nome": "Cetro Arcanista",
@@ -1070,6 +1667,18 @@
     "tipo": "cajado",
     "id": 550034,
     "img": "https://static.divine-pride.net/images/items/item/550034.png"
+   },
+   {
+    "nome": "Cetro Primordial",
+    "tipo": "cajado",
+    "id": 640011,
+    "img": "https://static.divine-pride.net/images/items/item/640011.png"
+   },
+   {
+    "nome": "Cetro Primordial-LT",
+    "tipo": "cajado",
+    "id": 640027,
+    "img": "https://static.divine-pride.net/images/items/item/640027.png"
    },
    {
     "nome": "Cetro Sacerdotal",
@@ -1120,6 +1729,18 @@
     "img": "https://static.divine-pride.net/images/items/item/580022.png"
    },
    {
+    "nome": "Chicote de Cinzas",
+    "tipo": "chicote",
+    "id": 1988,
+    "img": "https://static.divine-pride.net/images/items/item/1988.png"
+   },
+   {
+    "nome": "Chicote de Cinzas-AD",
+    "tipo": "chicote",
+    "id": 580016,
+    "img": "https://static.divine-pride.net/images/items/item/580016.png"
+   },
+   {
     "nome": "Chicote Invernal",
     "tipo": "chicote",
     "id": 580030,
@@ -1150,16 +1771,40 @@
     "img": "https://static.divine-pride.net/images/items/item/590021.png"
    },
    {
+    "nome": "Clava Ancestral",
+    "tipo": "maça",
+    "id": 590003,
+    "img": "https://static.divine-pride.net/images/items/item/590003.png"
+   },
+   {
     "nome": "Clava de Apoio Químico",
     "tipo": "maça",
     "id": 590009,
     "img": "https://static.divine-pride.net/images/items/item/590009.png"
    },
    {
+    "nome": "Clava Inicial",
+    "tipo": "maça",
+    "id": 16076,
+    "img": "https://static.divine-pride.net/images/items/item/16076.png"
+   },
+   {
     "nome": "Clava Invernal",
     "tipo": "maça",
     "id": 590039,
     "img": "https://static.divine-pride.net/images/items/item/590039.png"
+   },
+   {
+    "nome": "Clava Primordial",
+    "tipo": "maça",
+    "id": 590012,
+    "img": "https://static.divine-pride.net/images/items/item/590012.png"
+   },
+   {
+    "nome": "Clava Primordial-LT",
+    "tipo": "maça",
+    "id": 590030,
+    "img": "https://static.divine-pride.net/images/items/item/590030.png"
    },
    {
     "nome": "Clava Vil Invernal",
@@ -1174,10 +1819,28 @@
     "img": "https://static.divine-pride.net/images/items/item/590023.png"
    },
    {
+    "nome": "Claymore Inicial",
+    "tipo": "espada",
+    "id": 21037,
+    "img": "https://static.divine-pride.net/images/items/item/21037.png"
+   },
+   {
     "nome": "Claymore-OS",
     "tipo": "espada",
     "id": 21047,
     "img": "https://static.divine-pride.net/images/items/item/21047.png"
+   },
+   {
+    "nome": "Claymore-OSAD",
+    "tipo": "espada",
+    "id": 600028,
+    "img": "https://static.divine-pride.net/images/items/item/600028.png"
+   },
+   {
+    "nome": "Combo Ilusional",
+    "tipo": "soqueira",
+    "id": 1846,
+    "img": "https://static.divine-pride.net/images/items/item/1846.png"
    },
    {
     "nome": "Compêndio Adulter Fides",
@@ -1192,6 +1855,24 @@
     "img": "https://static.divine-pride.net/images/items/item/540045.png"
    },
    {
+    "nome": "Concertina Ancestral",
+    "tipo": "chicote",
+    "id": 580002,
+    "img": "https://static.divine-pride.net/images/items/item/580002.png"
+   },
+   {
+    "nome": "Concertina Primordial",
+    "tipo": "chicote",
+    "id": 580009,
+    "img": "https://static.divine-pride.net/images/items/item/580009.png"
+   },
+   {
+    "nome": "Concertina Primordial-LT",
+    "tipo": "chicote",
+    "id": 580027,
+    "img": "https://static.divine-pride.net/images/items/item/580027.png"
+   },
+   {
     "nome": "Cordame Bailarino",
     "tipo": "chicote",
     "id": 580021,
@@ -1199,7 +1880,9 @@
    },
    {
     "nome": "Cutelo Ancestral",
-    "tipo": "machado"
+    "tipo": "machado",
+    "id": 28130,
+    "img": "https://static.divine-pride.net/images/items/item/28130.png"
    },
    {
     "nome": "Cutelo Primordial",
@@ -1208,14 +1891,76 @@
     "img": "https://static.divine-pride.net/images/items/item/620004.png"
    },
    {
+    "nome": "Cutelo Primordial-LT",
+    "tipo": "machado",
+    "id": 620015,
+    "img": "https://static.divine-pride.net/images/items/item/620015.png"
+   },
+   {
+    "nome": "Dea Ilusional",
+    "tipo": "cajado",
+    "id": 550031,
+    "img": "https://static.divine-pride.net/images/items/item/550031.png"
+   },
+   {
     "nome": "Eletricauda-OS",
     "tipo": "chicote",
     "id": 26164,
     "img": "https://static.divine-pride.net/images/items/item/26164.png"
    },
    {
+    "nome": "Eletricauda-OSAD",
+    "tipo": "chicote",
+    "id": 550076,
+    "img": "https://static.divine-pride.net/images/items/item/550076.png"
+   },
+   {
     "nome": "Enciclopédia Ancestral",
-    "tipo": "livro"
+    "tipo": "livro",
+    "id": 28631,
+    "img": "https://static.divine-pride.net/images/items/item/28631.png"
+   },
+   {
+    "nome": "Enciclopédia Primordial",
+    "tipo": "livro",
+    "id": 540010,
+    "img": "https://static.divine-pride.net/images/items/item/540010.png"
+   },
+   {
+    "nome": "Enciclopédia Primordial-LT",
+    "tipo": "livro",
+    "id": 540048,
+    "img": "https://static.divine-pride.net/images/items/item/540048.png"
+   },
+   {
+    "nome": "Enguia Ilusional",
+    "tipo": "chicote",
+    "id": 580008,
+    "img": "https://static.divine-pride.net/images/items/item/580008.png"
+   },
+   {
+    "nome": "Escopeta Ancestral",
+    "tipo": "escopeta",
+    "id": 28256,
+    "img": "https://static.divine-pride.net/images/items/item/28256.png"
+   },
+   {
+    "nome": "Escopeta Primordial",
+    "tipo": "escopeta",
+    "id": 820001,
+    "img": "https://static.divine-pride.net/images/items/item/820001.png"
+   },
+   {
+    "nome": "Escopeta Primordial-LT",
+    "tipo": "escopeta",
+    "id": 820007,
+    "img": "https://static.divine-pride.net/images/items/item/820007.png"
+   },
+   {
+    "nome": "Esfíngico Ilusional",
+    "tipo": "cajado",
+    "id": 2039,
+    "img": "https://static.divine-pride.net/images/items/item/2039.png"
    },
    {
     "nome": "Espada Adulter Fides",
@@ -1228,6 +1973,12 @@
     "tipo": "espada",
     "id": 500034,
     "img": "https://static.divine-pride.net/images/items/item/500034.png"
+   },
+   {
+    "nome": "Espada Ancestral",
+    "tipo": "espada",
+    "id": 21038,
+    "img": "https://static.divine-pride.net/images/items/item/21038.png"
    },
    {
     "nome": "Espada Aprendiz",
@@ -1248,6 +1999,18 @@
     "img": "https://static.divine-pride.net/images/items/item/600020.png"
    },
    {
+    "nome": "Espada de Cinzas",
+    "tipo": "espada",
+    "id": 13441,
+    "img": "https://static.divine-pride.net/images/items/item/13441.png"
+   },
+   {
+    "nome": "Espada de Cinzas-AD",
+    "tipo": "espada",
+    "id": 500024,
+    "img": "https://static.divine-pride.net/images/items/item/500024.png"
+   },
+   {
     "nome": "Espada Guardiã",
     "tipo": "espada",
     "id": 500036,
@@ -1255,13 +2018,33 @@
    },
    {
     "nome": "Espada Ilusional",
-    "tipo": "espada"
+    "tipo": "espada",
+    "id": 13469,
+    "img": "https://static.divine-pride.net/images/items/item/13469.png"
+   },
+   {
+    "nome": "Espada Inicial",
+    "tipo": "espada",
+    "id": 13483,
+    "img": "https://static.divine-pride.net/images/items/item/13483.png"
    },
    {
     "nome": "Espada Invernal",
     "tipo": "espada",
     "id": 500050,
     "img": "https://static.divine-pride.net/images/items/item/500050.png"
+   },
+   {
+    "nome": "Espada Primordial",
+    "tipo": "espada",
+    "id": 600009,
+    "img": "https://static.divine-pride.net/images/items/item/600009.png"
+   },
+   {
+    "nome": "Espada Primordial-LT",
+    "tipo": "espada",
+    "id": 600023,
+    "img": "https://static.divine-pride.net/images/items/item/600023.png"
    },
    {
     "nome": "Espada Rúnica",
@@ -1318,16 +2101,58 @@
     "img": "https://static.divine-pride.net/images/items/item/530034.png"
    },
    {
+    "nome": "Excalibur Ilusional",
+    "tipo": "espada",
+    "id": 500030,
+    "img": "https://static.divine-pride.net/images/items/item/500030.png"
+   },
+   {
+    "nome": "Faca Ancestral",
+    "tipo": "adaga",
+    "id": 510070,
+    "img": "https://static.divine-pride.net/images/items/item/510070.png"
+   },
+   {
     "nome": "Faca Invernal",
     "tipo": "adaga",
     "id": 510062,
     "img": "https://static.divine-pride.net/images/items/item/510062.png"
    },
    {
+    "nome": "Faca Primordial",
+    "tipo": "adaga",
+    "id": 510071,
+    "img": "https://static.divine-pride.net/images/items/item/510071.png"
+   },
+   {
+    "nome": "Faca Primordial-LT",
+    "tipo": "adaga",
+    "id": 510072,
+    "img": "https://static.divine-pride.net/images/items/item/510072.png"
+   },
+   {
     "nome": "Faca Vil Invernal",
     "tipo": "adaga",
     "id": 510076,
     "img": "https://static.divine-pride.net/images/items/item/510076.png"
+   },
+   {
+    "nome": "Feitiço Ancestral",
+    "tipo": "cajado",
+    "id": 550007,
+    "img": "https://static.divine-pride.net/images/items/item/550007.png"
+   },
+   {
+    "nome": "Feitiço Primordial",
+    "tipo": "cajado",
+    "id": 550013,
+    "img": "https://static.divine-pride.net/images/items/item/550013.png"
+   },
+   {
+    "nome": "Feitiço Primordial-LT",
+    "tipo": "cajado",
+    "id": 550046,
+    "img": "https://static.divine-pride.net/images/items/item/550046.png"
    },
    {
     "nome": "Flambergue Invernal",
@@ -1354,10 +2179,34 @@
     "img": "https://static.divine-pride.net/images/items/item/820011.png"
    },
    {
+    "nome": "Gakkung Ancestral",
+    "tipo": "arco",
+    "id": 700003,
+    "img": "https://static.divine-pride.net/images/items/item/700003.png"
+   },
+   {
+    "nome": "Gakkung Primordial",
+    "tipo": "arco",
+    "id": 700019,
+    "img": "https://static.divine-pride.net/images/items/item/700019.png"
+   },
+   {
+    "nome": "Gakkung Primordial-LT",
+    "tipo": "arco",
+    "id": 700046,
+    "img": "https://static.divine-pride.net/images/items/item/700046.png"
+   },
+   {
     "nome": "Garra Adulter Fides",
     "tipo": "soqueira",
     "id": 560019,
     "img": "https://static.divine-pride.net/images/items/item/560019.png"
+   },
+   {
+    "nome": "Garra Ancestral",
+    "tipo": "soqueira",
+    "id": 1847,
+    "img": "https://static.divine-pride.net/images/items/item/1847.png"
    },
    {
     "nome": "Garra de Esferas",
@@ -1366,10 +2215,52 @@
     "img": "https://static.divine-pride.net/images/items/item/560023.png"
    },
    {
+    "nome": "Garra Primordial",
+    "tipo": "soqueira",
+    "id": 560008,
+    "img": "https://static.divine-pride.net/images/items/item/560008.png"
+   },
+   {
+    "nome": "Garra Primordial-LT",
+    "tipo": "soqueira",
+    "id": 560026,
+    "img": "https://static.divine-pride.net/images/items/item/560026.png"
+   },
+   {
     "nome": "Garra Vivatus Fides",
     "tipo": "soqueira",
     "id": 560021,
     "img": "https://static.divine-pride.net/images/items/item/560021.png"
+   },
+   {
+    "nome": "Gatling Ancestral",
+    "tipo": "gatling",
+    "id": 28258,
+    "img": "https://static.divine-pride.net/images/items/item/28258.png"
+   },
+   {
+    "nome": "Gatling Primordial",
+    "tipo": "gatling",
+    "id": 830002,
+    "img": "https://static.divine-pride.net/images/items/item/830002.png"
+   },
+   {
+    "nome": "Gatling Primordial-LT",
+    "tipo": "gatling",
+    "id": 830012,
+    "img": "https://static.divine-pride.net/images/items/item/830012.png"
+   },
+   {
+    "nome": "Gelerdria Ilusional",
+    "tipo": "lança",
+    "id": 530015,
+    "img": "https://static.divine-pride.net/images/items/item/530015.png"
+   },
+   {
+    "nome": "Gélida Ilusional",
+    "tipo": "katar",
+    "id": 610012,
+    "img": "https://static.divine-pride.net/images/items/item/610012.png"
    },
    {
     "nome": "Granadeira Adulter Fides",
@@ -1382,6 +2273,18 @@
     "tipo": "granada",
     "id": 840007,
     "img": "https://static.divine-pride.net/images/items/item/840007.png"
+   },
+   {
+    "nome": "Grande Espada de Cinzas",
+    "tipo": "espada",
+    "id": 21009,
+    "img": "https://static.divine-pride.net/images/items/item/21009.png"
+   },
+   {
+    "nome": "Grande Espada de Cinzas-AD",
+    "tipo": "espada",
+    "id": 600016,
+    "img": "https://static.divine-pride.net/images/items/item/600016.png"
    },
    {
     "nome": "Grimório Adulter Fides",
@@ -1420,10 +2323,16 @@
     "img": "https://static.divine-pride.net/images/items/item/540024.png"
    },
    {
-    "nome": "Gélida Ilusional",
-    "tipo": "katar",
-    "id": 610012,
-    "img": "https://static.divine-pride.net/images/items/item/610012.png"
+    "nome": "Guia Ilusional",
+    "tipo": "espada",
+    "id": 600011,
+    "img": "https://static.divine-pride.net/images/items/item/600011.png"
+   },
+   {
+    "nome": "Guitarra Ilusional",
+    "tipo": "instrumento",
+    "id": 570008,
+    "img": "https://static.divine-pride.net/images/items/item/570008.png"
    },
    {
     "nome": "Harpa Adulter Fides",
@@ -1448,6 +2357,12 @@
     "tipo": "rifle",
     "id": 28253,
     "img": "https://static.divine-pride.net/images/items/item/28253.png"
+   },
+   {
+    "nome": "HR-S55-OSAD",
+    "tipo": "rifle",
+    "id": 810013,
+    "img": "https://static.divine-pride.net/images/items/item/810013.png"
    },
    {
     "nome": "Huuma Adulter Fides",
@@ -1498,6 +2413,12 @@
     "img": "https://static.divine-pride.net/images/items/item/1862.png"
    },
    {
+    "nome": "Incendiária-OSAD",
+    "tipo": "machado",
+    "id": 560034,
+    "img": "https://static.divine-pride.net/images/items/item/560034.png"
+   },
+   {
     "nome": "Infiltrador Ilusional",
     "tipo": "katar",
     "id": 28022,
@@ -1510,16 +2431,52 @@
     "img": "https://static.divine-pride.net/images/items/item/16093.png"
    },
    {
+    "nome": "Jur Ancestral",
+    "tipo": "katar",
+    "id": 610003,
+    "img": "https://static.divine-pride.net/images/items/item/610003.png"
+   },
+   {
+    "nome": "Jur Primordial",
+    "tipo": "katar",
+    "id": 610009,
+    "img": "https://static.divine-pride.net/images/items/item/610009.png"
+   },
+   {
+    "nome": "Jur Primordial-LT",
+    "tipo": "katar",
+    "id": 610034,
+    "img": "https://static.divine-pride.net/images/items/item/610034.png"
+   },
+   {
     "nome": "Katar Adulter Fides",
     "tipo": "katar",
     "id": 610021,
     "img": "https://static.divine-pride.net/images/items/item/610021.png"
    },
    {
+    "nome": "Katar Ancestral",
+    "tipo": "katar",
+    "id": 28039,
+    "img": "https://static.divine-pride.net/images/items/item/28039.png"
+   },
+   {
     "nome": "Katar de Cinzas",
     "tipo": "katar",
     "id": 28000,
     "img": "https://static.divine-pride.net/images/items/item/28000.png"
+   },
+   {
+    "nome": "Katar de Cinzas-AD",
+    "tipo": "katar",
+    "id": 610019,
+    "img": "https://static.divine-pride.net/images/items/item/610019.png"
+   },
+   {
+    "nome": "Katar Inicial",
+    "tipo": "katar",
+    "id": 28027,
+    "img": "https://static.divine-pride.net/images/items/item/28027.png"
    },
    {
     "nome": "Katar Invernal",
@@ -1532,6 +2489,18 @@
     "tipo": "katar",
     "id": 610025,
     "img": "https://static.divine-pride.net/images/items/item/610025.png"
+   },
+   {
+    "nome": "Katar Primordial",
+    "tipo": "katar",
+    "id": 610008,
+    "img": "https://static.divine-pride.net/images/items/item/610008.png"
+   },
+   {
+    "nome": "Katar Primordial-LT",
+    "tipo": "katar",
+    "id": 610033,
+    "img": "https://static.divine-pride.net/images/items/item/610033.png"
    },
    {
     "nome": "Katar Sicário",
@@ -1558,110 +2527,10 @@
     "img": "https://static.divine-pride.net/images/items/item/28755.png"
    },
    {
-    "nome": "Lança Adulter Fides",
-    "tipo": "lança",
-    "id": 530013,
-    "img": "https://static.divine-pride.net/images/items/item/530013.png"
-   },
-   {
-    "nome": "Lança Cavaleira",
-    "tipo": "lança",
-    "id": 630014,
-    "img": "https://static.divine-pride.net/images/items/item/630014.png"
-   },
-   {
-    "nome": "Lança Guardiã",
-    "tipo": "lança",
-    "id": 530018,
-    "img": "https://static.divine-pride.net/images/items/item/530018.png"
-   },
-   {
-    "nome": "Lança Invernal",
-    "tipo": "lança",
-    "id": 630018,
-    "img": "https://static.divine-pride.net/images/items/item/630018.png"
-   },
-   {
-    "nome": "Lança Rúnica",
-    "tipo": "lança",
-    "id": 630015,
-    "img": "https://static.divine-pride.net/images/items/item/630015.png"
-   },
-   {
-    "nome": "Lança Templária",
-    "tipo": "lança",
-    "id": 530017,
-    "img": "https://static.divine-pride.net/images/items/item/530017.png"
-   },
-   {
-    "nome": "Lança Vil Invernal",
-    "tipo": "lança",
-    "id": 630019,
-    "img": "https://static.divine-pride.net/images/items/item/630019.png"
-   },
-   {
-    "nome": "Lança Vivatus Fides",
-    "tipo": "lança",
-    "id": 530014,
-    "img": "https://static.divine-pride.net/images/items/item/530014.png"
-   },
-   {
-    "nome": "Lança-Granadas Invernal",
-    "tipo": "granada",
-    "id": 840009,
-    "img": "https://static.divine-pride.net/images/items/item/840009.png"
-   },
-   {
-    "nome": "Lança-Granadas Vil Invernal",
-    "tipo": "granada",
-    "id": 840010,
-    "img": "https://static.divine-pride.net/images/items/item/840010.png"
-   },
-   {
-    "nome": "Livro Adulter Fides",
-    "tipo": "livro",
-    "id": 540020,
-    "img": "https://static.divine-pride.net/images/items/item/540020.png"
-   },
-   {
-    "nome": "Livro Feiticeiro",
-    "tipo": "livro",
-    "id": 540031,
-    "img": "https://static.divine-pride.net/images/items/item/540031.png"
-   },
-   {
-    "nome": "Livro Lunar",
-    "tipo": "livro",
-    "id": 540034,
-    "img": "https://static.divine-pride.net/images/items/item/540034.png"
-   },
-   {
-    "nome": "Livro Mestre",
-    "tipo": "livro",
-    "id": 540029,
-    "img": "https://static.divine-pride.net/images/items/item/540029.png"
-   },
-   {
-    "nome": "Livro Muscular",
-    "tipo": "livro"
-   },
-   {
-    "nome": "Livro Solar",
-    "tipo": "livro",
-    "id": 540033,
-    "img": "https://static.divine-pride.net/images/items/item/540033.png"
-   },
-   {
-    "nome": "Livro Sábio",
-    "tipo": "livro",
-    "id": 540027,
-    "img": "https://static.divine-pride.net/images/items/item/540027.png"
-   },
-   {
-    "nome": "Livro Vivatus Fides",
-    "tipo": "livro",
-    "id": 540025,
-    "img": "https://static.divine-pride.net/images/items/item/540025.png"
+    "nome": "Kuroiro-OSAD",
+    "tipo": "shuriken",
+    "id": 510066,
+    "img": "https://static.divine-pride.net/images/items/item/510066.png"
    },
    {
     "nome": "Lábris Adulter Fides",
@@ -1700,6 +2569,12 @@
     "img": "https://static.divine-pride.net/images/items/item/520009.png"
    },
    {
+    "nome": "Lâmina Ancestral",
+    "tipo": "espada",
+    "id": 500004,
+    "img": "https://static.divine-pride.net/images/items/item/500004.png"
+   },
+   {
     "nome": "Lâmina Azulada",
     "tipo": "espada"
    },
@@ -1722,10 +2597,260 @@
     "img": "https://static.divine-pride.net/images/items/item/500014.png"
    },
    {
+    "nome": "Lâmina Primordial-LT",
+    "tipo": "espada",
+    "id": 500040,
+    "img": "https://static.divine-pride.net/images/items/item/500040.png"
+   },
+   {
+    "nome": "Lança Adulter Fides",
+    "tipo": "lança",
+    "id": 530013,
+    "img": "https://static.divine-pride.net/images/items/item/530013.png"
+   },
+   {
+    "nome": "Lança Ancestral",
+    "tipo": "lança",
+    "id": 32018,
+    "img": "https://static.divine-pride.net/images/items/item/32018.png"
+   },
+   {
+    "nome": "Lança Cavaleira",
+    "tipo": "lança",
+    "id": 630014,
+    "img": "https://static.divine-pride.net/images/items/item/630014.png"
+   },
+   {
+    "nome": "Lança de Cinzas",
+    "tipo": "lança",
+    "id": 1438,
+    "img": "https://static.divine-pride.net/images/items/item/1438.png"
+   },
+   {
+    "nome": "Lança de Cinzas-AD",
+    "tipo": "lança",
+    "id": 530012,
+    "img": "https://static.divine-pride.net/images/items/item/530012.png"
+   },
+   {
+    "nome": "Lança Espectral Ilusional",
+    "tipo": "lança",
+    "id": 26007,
+    "img": "https://static.divine-pride.net/images/items/item/26007.png"
+   },
+   {
+    "nome": "Lança Guardiã",
+    "tipo": "lança",
+    "id": 530018,
+    "img": "https://static.divine-pride.net/images/items/item/530018.png"
+   },
+   {
+    "nome": "Lança Inicial",
+    "tipo": "lança",
+    "id": 26015,
+    "img": "https://static.divine-pride.net/images/items/item/26015.png"
+   },
+   {
+    "nome": "Lança Invernal",
+    "tipo": "lança",
+    "id": 630018,
+    "img": "https://static.divine-pride.net/images/items/item/630018.png"
+   },
+   {
+    "nome": "Lança Primordial",
+    "tipo": "lança",
+    "id": 530006,
+    "img": "https://static.divine-pride.net/images/items/item/530006.png"
+   },
+   {
+    "nome": "Lança Primordial-LT",
+    "tipo": "lança",
+    "id": 530019,
+    "img": "https://static.divine-pride.net/images/items/item/530019.png"
+   },
+   {
+    "nome": "Lança Rúnica",
+    "tipo": "lança",
+    "id": 630015,
+    "img": "https://static.divine-pride.net/images/items/item/630015.png"
+   },
+   {
+    "nome": "Lança Templária",
+    "tipo": "lança",
+    "id": 530017,
+    "img": "https://static.divine-pride.net/images/items/item/530017.png"
+   },
+   {
+    "nome": "Lança Vil Invernal",
+    "tipo": "lança",
+    "id": 630019,
+    "img": "https://static.divine-pride.net/images/items/item/630019.png"
+   },
+   {
+    "nome": "Lança Vivatus Fides",
+    "tipo": "lança",
+    "id": 530014,
+    "img": "https://static.divine-pride.net/images/items/item/530014.png"
+   },
+   {
+    "nome": "Lança-Granadas Ancestral",
+    "tipo": "granada",
+    "id": 28257,
+    "img": "https://static.divine-pride.net/images/items/item/28257.png"
+   },
+   {
+    "nome": "Lança-Granadas Invernal",
+    "tipo": "granada",
+    "id": 840009,
+    "img": "https://static.divine-pride.net/images/items/item/840009.png"
+   },
+   {
+    "nome": "Lança-Granadas Primordial",
+    "tipo": "granada",
+    "id": 840001,
+    "img": "https://static.divine-pride.net/images/items/item/840001.png"
+   },
+   {
+    "nome": "Lança-Granadas Primordial-LT",
+    "tipo": "granada",
+    "id": 840008,
+    "img": "https://static.divine-pride.net/images/items/item/840008.png"
+   },
+   {
+    "nome": "Lança-Granadas Vil Invernal",
+    "tipo": "granada",
+    "id": 840010,
+    "img": "https://static.divine-pride.net/images/items/item/840010.png"
+   },
+   {
+    "nome": "Leão-de-Chácara Ilusional",
+    "tipo": "escopeta",
+    "id": 28244,
+    "img": "https://static.divine-pride.net/images/items/item/28244.png"
+   },
+   {
+    "nome": "Livro Adulter Fides",
+    "tipo": "livro",
+    "id": 540020,
+    "img": "https://static.divine-pride.net/images/items/item/540020.png"
+   },
+   {
+    "nome": "Livro Feiticeiro",
+    "tipo": "livro",
+    "id": 540031,
+    "img": "https://static.divine-pride.net/images/items/item/540031.png"
+   },
+   {
+    "nome": "Livro Lunar",
+    "tipo": "livro",
+    "id": 540034,
+    "img": "https://static.divine-pride.net/images/items/item/540034.png"
+   },
+   {
+    "nome": "Livro Mestre",
+    "tipo": "livro",
+    "id": 540029,
+    "img": "https://static.divine-pride.net/images/items/item/540029.png"
+   },
+   {
+    "nome": "Livro Muscular",
+    "tipo": "livro"
+   },
+   {
+    "nome": "Livro Sábio",
+    "tipo": "livro",
+    "id": 540027,
+    "img": "https://static.divine-pride.net/images/items/item/540027.png"
+   },
+   {
+    "nome": "Livro Solar",
+    "tipo": "livro",
+    "id": 540033,
+    "img": "https://static.divine-pride.net/images/items/item/540033.png"
+   },
+   {
+    "nome": "Livro Vivatus Fides",
+    "tipo": "livro",
+    "id": 540025,
+    "img": "https://static.divine-pride.net/images/items/item/540025.png"
+   },
+   {
+    "nome": "Maça Adulter Fides",
+    "tipo": "maça",
+    "id": 590022,
+    "img": "https://static.divine-pride.net/images/items/item/590022.png"
+   },
+   {
+    "nome": "Maça Alquímica",
+    "tipo": "maça",
+    "id": 590026,
+    "img": "https://static.divine-pride.net/images/items/item/590026.png"
+   },
+   {
+    "nome": "Maça Ancestral",
+    "tipo": "maça",
+    "id": 590002,
+    "img": "https://static.divine-pride.net/images/items/item/590002.png"
+   },
+   {
+    "nome": "Maça Bioquímica",
+    "tipo": "maça",
+    "id": 590028,
+    "img": "https://static.divine-pride.net/images/items/item/590028.png"
+   },
+   {
+    "nome": "Maça de Cinzas",
+    "tipo": "maça",
+    "id": 16028,
+    "img": "https://static.divine-pride.net/images/items/item/16028.png"
+   },
+   {
+    "nome": "Maça de Cinzas-AD",
+    "tipo": "maça",
+    "id": 590020,
+    "img": "https://static.divine-pride.net/images/items/item/590020.png"
+   },
+   {
+    "nome": "Maça Inicial",
+    "tipo": "maça",
+    "id": 16075,
+    "img": "https://static.divine-pride.net/images/items/item/16075.png"
+   },
+   {
+    "nome": "Maça Longa Ilusional",
+    "tipo": "maça",
+    "id": 16063,
+    "img": "https://static.divine-pride.net/images/items/item/16063.png"
+   },
+   {
+    "nome": "Maça Primordial",
+    "tipo": "maça",
+    "id": 590011,
+    "img": "https://static.divine-pride.net/images/items/item/590011.png"
+   },
+   {
+    "nome": "Maça Primordial-LT",
+    "tipo": "maça",
+    "id": 590034,
+    "img": "https://static.divine-pride.net/images/items/item/590034.png"
+   },
+   {
+    "nome": "Maça Vivatus Fides",
+    "tipo": "maça",
+    "id": 590024,
+    "img": "https://static.divine-pride.net/images/items/item/590024.png"
+   },
+   {
     "nome": "Machado de Cinzas",
     "tipo": "machado",
     "id": 28100,
     "img": "https://static.divine-pride.net/images/items/item/28100.png"
+   },
+   {
+    "nome": "Machado de Cinzas-AD",
+    "tipo": "machado",
+    "id": 620009,
+    "img": "https://static.divine-pride.net/images/items/item/620009.png"
    },
    {
     "nome": "Machado Ferreiro",
@@ -1788,36 +2913,6 @@
     "img": "https://static.divine-pride.net/images/items/item/590027.png"
    },
    {
-    "nome": "Maça Adulter Fides",
-    "tipo": "maça",
-    "id": 590022,
-    "img": "https://static.divine-pride.net/images/items/item/590022.png"
-   },
-   {
-    "nome": "Maça Alquímica",
-    "tipo": "maça",
-    "id": 590026,
-    "img": "https://static.divine-pride.net/images/items/item/590026.png"
-   },
-   {
-    "nome": "Maça Bioquímica",
-    "tipo": "maça",
-    "id": 590028,
-    "img": "https://static.divine-pride.net/images/items/item/590028.png"
-   },
-   {
-    "nome": "Maça de Cinzas",
-    "tipo": "maça",
-    "id": 16028,
-    "img": "https://static.divine-pride.net/images/items/item/16028.png"
-   },
-   {
-    "nome": "Maça Vivatus Fides",
-    "tipo": "maça",
-    "id": 590024,
-    "img": "https://static.divine-pride.net/images/items/item/590024.png"
-   },
-   {
     "nome": "Metralhadora Adulter Fides",
     "tipo": "gatling",
     "id": 830003,
@@ -1854,10 +2949,22 @@
     "img": "https://static.divine-pride.net/images/items/item/28038.png"
    },
    {
+    "nome": "Meuchler-OSAD",
+    "tipo": "katar",
+    "id": 610039,
+    "img": "https://static.divine-pride.net/images/items/item/610039.png"
+   },
+   {
     "nome": "MH-P89-OS",
     "tipo": "arco",
     "id": 18179,
     "img": "https://static.divine-pride.net/images/items/item/18179.png"
+   },
+   {
+    "nome": "MH-P89-OSAD",
+    "tipo": "arco",
+    "id": 700055,
+    "img": "https://static.divine-pride.net/images/items/item/700055.png"
    },
    {
     "nome": "Montante Invernal",
@@ -1884,10 +2991,58 @@
     "img": "https://static.divine-pride.net/images/items/item/13337.png"
    },
    {
+    "nome": "Ocarina Ancestral",
+    "tipo": "instrumento",
+    "id": 570002,
+    "img": "https://static.divine-pride.net/images/items/item/570002.png"
+   },
+   {
+    "nome": "Ocarina Primordial",
+    "tipo": "instrumento",
+    "id": 570009,
+    "img": "https://static.divine-pride.net/images/items/item/570009.png"
+   },
+   {
+    "nome": "Ocarina Primordial-LT",
+    "tipo": "instrumento",
+    "id": 570027,
+    "img": "https://static.divine-pride.net/images/items/item/570027.png"
+   },
+   {
+    "nome": "Osso Afiado Ilusional",
+    "tipo": "katar",
+    "id": 28023,
+    "img": "https://static.divine-pride.net/images/items/item/28023.png"
+   },
+   {
+    "nome": "Pêndulo Ancestral",
+    "tipo": "cajado",
+    "id": 26154,
+    "img": "https://static.divine-pride.net/images/items/item/26154.png"
+   },
+   {
+    "nome": "Pêndulo Primordial",
+    "tipo": "cajado",
+    "id": 550015,
+    "img": "https://static.divine-pride.net/images/items/item/550015.png"
+   },
+   {
+    "nome": "Pêndulo Primordial-LT",
+    "tipo": "cajado",
+    "id": 550068,
+    "img": "https://static.divine-pride.net/images/items/item/550068.png"
+   },
+   {
     "nome": "Placa-Mãe-OS",
     "tipo": "livro",
     "id": 28629,
     "img": "https://static.divine-pride.net/images/items/item/28629.png"
+   },
+   {
+    "nome": "Placa-Mãe-OSAD",
+    "tipo": "livro",
+    "id": 540051,
+    "img": "https://static.divine-pride.net/images/items/item/540051.png"
    },
    {
     "nome": "Planta de Fauna",
@@ -1902,10 +3057,40 @@
     "img": "https://static.divine-pride.net/images/items/item/550039.png"
    },
    {
+    "nome": "Propulsora-OS",
+    "tipo": "lança",
+    "id": 32019,
+    "img": "https://static.divine-pride.net/images/items/item/32019.png"
+   },
+   {
+    "nome": "Propulsora-OSAD",
+    "tipo": "lança",
+    "id": 530031,
+    "img": "https://static.divine-pride.net/images/items/item/530031.png"
+   },
+   {
+    "nome": "Punhal Ancestral",
+    "tipo": "adaga",
+    "id": 28744,
+    "img": "https://static.divine-pride.net/images/items/item/28744.png"
+   },
+   {
     "nome": "Punhal Invernal",
     "tipo": "adaga",
     "id": 510061,
     "img": "https://static.divine-pride.net/images/items/item/510061.png"
+   },
+   {
+    "nome": "Punhal Primordial",
+    "tipo": "adaga",
+    "id": 510019,
+    "img": "https://static.divine-pride.net/images/items/item/510019.png"
+   },
+   {
+    "nome": "Punhal Primordial-LT",
+    "tipo": "adaga",
+    "id": 510040,
+    "img": "https://static.divine-pride.net/images/items/item/510040.png"
    },
    {
     "nome": "Punhal Vil Invernal",
@@ -1918,6 +3103,18 @@
     "tipo": "soqueira",
     "id": 560025,
     "img": "https://static.divine-pride.net/images/items/item/560025.png"
+   },
+   {
+    "nome": "Punho de Cinzas",
+    "tipo": "soqueira",
+    "id": 1836,
+    "img": "https://static.divine-pride.net/images/items/item/1836.png"
+   },
+   {
+    "nome": "Punho de Cinzas-AD",
+    "tipo": "soqueira",
+    "id": 560017,
+    "img": "https://static.divine-pride.net/images/items/item/560017.png"
    },
    {
     "nome": "Rabo-de-Gato Adulter Fides",
@@ -1962,10 +3159,34 @@
     "img": "https://static.divine-pride.net/images/items/item/13493.png"
    },
    {
+    "nome": "Rapieira-OSAD",
+    "tipo": "espada",
+    "id": 500051,
+    "img": "https://static.divine-pride.net/images/items/item/500051.png"
+   },
+   {
+    "nome": "Retalhadora Ilusional",
+    "tipo": "gatling",
+    "id": 28254,
+    "img": "https://static.divine-pride.net/images/items/item/28254.png"
+   },
+   {
     "nome": "Revólver Adulter Fides",
     "tipo": "pistola",
     "id": 800003,
     "img": "https://static.divine-pride.net/images/items/item/800003.png"
+   },
+   {
+    "nome": "Revólver Ancestral",
+    "tipo": "pistola",
+    "id": 32302,
+    "img": "https://static.divine-pride.net/images/items/item/32302.png"
+   },
+   {
+    "nome": "Revólver Inicial",
+    "tipo": "pistola",
+    "id": 13144,
+    "img": "https://static.divine-pride.net/images/items/item/13144.png"
    },
    {
     "nome": "Revólver Insurgente",
@@ -1986,6 +3207,18 @@
     "img": "https://static.divine-pride.net/images/items/item/800005.png"
    },
    {
+    "nome": "Revólver Primordial",
+    "tipo": "pistola",
+    "id": 800002,
+    "img": "https://static.divine-pride.net/images/items/item/800002.png"
+   },
+   {
+    "nome": "Revólver Primordial-LT",
+    "tipo": "pistola",
+    "id": 800013,
+    "img": "https://static.divine-pride.net/images/items/item/800013.png"
+   },
+   {
     "nome": "Revólver Vil Invernal",
     "tipo": "pistola",
     "id": 800015,
@@ -2004,10 +3237,28 @@
     "img": "https://static.divine-pride.net/images/items/item/810002.png"
    },
    {
+    "nome": "Rifle Ancestral",
+    "tipo": "rifle",
+    "id": 28255,
+    "img": "https://static.divine-pride.net/images/items/item/28255.png"
+   },
+   {
     "nome": "Rifle Justiceiro",
     "tipo": "rifle",
     "id": 810003,
     "img": "https://static.divine-pride.net/images/items/item/810003.png"
+   },
+   {
+    "nome": "Rifle Primordial",
+    "tipo": "rifle",
+    "id": 810001,
+    "img": "https://static.divine-pride.net/images/items/item/810001.png"
+   },
+   {
+    "nome": "Rifle Primordial-LT",
+    "tipo": "rifle",
+    "id": 810009,
+    "img": "https://static.divine-pride.net/images/items/item/810009.png"
    },
    {
     "nome": "Rifle Vivatus Fides",
@@ -2016,14 +3267,28 @@
     "img": "https://static.divine-pride.net/images/items/item/810008.png"
    },
    {
+    "nome": "Ritualística Ilusional",
+    "tipo": "adaga",
+    "id": 510034,
+    "img": "https://static.divine-pride.net/images/items/item/510034.png"
+   },
+   {
     "nome": "Rutilus-OS",
     "tipo": "adaga",
     "id": 26151,
     "img": "https://static.divine-pride.net/images/items/item/26151.png"
    },
    {
+    "nome": "Rutilus-OSAD",
+    "tipo": "adaga",
+    "id": 550075,
+    "img": "https://static.divine-pride.net/images/items/item/550075.png"
+   },
+   {
     "nome": "Sabre Ancestral",
-    "tipo": "espada"
+    "tipo": "espada",
+    "id": 13485,
+    "img": "https://static.divine-pride.net/images/items/item/13485.png"
    },
    {
     "nome": "Sabre Iluminado",
@@ -2038,16 +3303,52 @@
     "img": "https://static.divine-pride.net/images/items/item/500013.png"
    },
    {
+    "nome": "Sabre Primordial-LT",
+    "tipo": "espada",
+    "id": 500039,
+    "img": "https://static.divine-pride.net/images/items/item/500039.png"
+   },
+   {
     "nome": "Safira-OS",
     "tipo": "maça",
     "id": 16088,
     "img": "https://static.divine-pride.net/images/items/item/16088.png"
    },
    {
+    "nome": "Safira-OSAD",
+    "tipo": "maça",
+    "id": 590043,
+    "img": "https://static.divine-pride.net/images/items/item/590043.png"
+   },
+   {
     "nome": "Shuriken Adulter Fides",
     "tipo": "shuriken",
     "id": 650009,
     "img": "https://static.divine-pride.net/images/items/item/650009.png"
+   },
+   {
+    "nome": "Shuriken Huuma Ancestral",
+    "tipo": "shuriken",
+    "id": 13345,
+    "img": "https://static.divine-pride.net/images/items/item/13345.png"
+   },
+   {
+    "nome": "Shuriken Huuma Inicial",
+    "tipo": "shuriken",
+    "id": 13341,
+    "img": "https://static.divine-pride.net/images/items/item/13341.png"
+   },
+   {
+    "nome": "Shuriken Huuma Primordial",
+    "tipo": "shuriken",
+    "id": 650004,
+    "img": "https://static.divine-pride.net/images/items/item/650004.png"
+   },
+   {
+    "nome": "Shuriken Huuma Primordial-LT",
+    "tipo": "shuriken",
+    "id": 650024,
+    "img": "https://static.divine-pride.net/images/items/item/650024.png"
    },
    {
     "nome": "Shuriken Ninpou",
@@ -2074,10 +3375,22 @@
     "img": "https://static.divine-pride.net/images/items/item/560024.png"
    },
    {
+    "nome": "Soqueira Ancestral",
+    "tipo": "soqueira",
+    "id": 560002,
+    "img": "https://static.divine-pride.net/images/items/item/560002.png"
+   },
+   {
     "nome": "Soqueira de Combo",
     "tipo": "soqueira",
     "id": 560022,
     "img": "https://static.divine-pride.net/images/items/item/560022.png"
+   },
+   {
+    "nome": "Soqueira Inicial",
+    "tipo": "soqueira",
+    "id": 1848,
+    "img": "https://static.divine-pride.net/images/items/item/1848.png"
    },
    {
     "nome": "Soqueira Invernal",
@@ -2086,20 +3399,64 @@
     "img": "https://static.divine-pride.net/images/items/item/560032.png"
    },
    {
+    "nome": "Soqueira Primordial",
+    "tipo": "soqueira",
+    "id": 560009,
+    "img": "https://static.divine-pride.net/images/items/item/560009.png"
+   },
+   {
+    "nome": "Soqueira Primordial-LT",
+    "tipo": "soqueira",
+    "id": 560027,
+    "img": "https://static.divine-pride.net/images/items/item/560027.png"
+   },
+   {
     "nome": "Soqueira Vil Invernal",
     "tipo": "soqueira",
     "id": 560037,
     "img": "https://static.divine-pride.net/images/items/item/560037.png"
    },
    {
+    "nome": "Tábula Ilusional",
+    "tipo": "livro",
+    "id": 28626,
+    "img": "https://static.divine-pride.net/images/items/item/28626.png"
+   },
+   {
     "nome": "Taco Ilusional",
-    "tipo": "maça"
+    "tipo": "maça",
+    "id": 16065,
+    "img": "https://static.divine-pride.net/images/items/item/16065.png"
+   },
+   {
+    "nome": "Tae Goo Lyeon Ilusional",
+    "tipo": "espada",
+    "id": 21050,
+    "img": "https://static.divine-pride.net/images/items/item/21050.png"
    },
    {
     "nome": "Tiro Rapina",
     "tipo": "arco",
     "id": 18187,
     "img": "https://static.divine-pride.net/images/items/item/18187.png"
+   },
+   {
+    "nome": "Tomo Ancestral",
+    "tipo": "livro",
+    "id": 28630,
+    "img": "https://static.divine-pride.net/images/items/item/28630.png"
+   },
+   {
+    "nome": "Tomo Primordial",
+    "tipo": "livro",
+    "id": 540011,
+    "img": "https://static.divine-pride.net/images/items/item/540011.png"
+   },
+   {
+    "nome": "Tomo Primordial-LT",
+    "tipo": "livro",
+    "id": 540035,
+    "img": "https://static.divine-pride.net/images/items/item/540035.png"
    },
    {
     "nome": "Tufão",
@@ -2110,6 +3467,12 @@
     "tipo": "maça",
     "id": 16089,
     "img": "https://static.divine-pride.net/images/items/item/16089.png"
+   },
+   {
+    "nome": "Ultio-OSAD",
+    "tipo": "maça",
+    "id": 590044,
+    "img": "https://static.divine-pride.net/images/items/item/590044.png"
    },
    {
     "nome": "Vareta Necromante",
@@ -2148,10 +3511,34 @@
     "img": "https://static.divine-pride.net/images/items/item/550063.png"
    },
    {
+    "nome": "Vingadora Ancestral",
+    "tipo": "espada",
+    "id": 500003,
+    "img": "https://static.divine-pride.net/images/items/item/500003.png"
+   },
+   {
+    "nome": "Vingadora Primordial",
+    "tipo": "espada",
+    "id": 500017,
+    "img": "https://static.divine-pride.net/images/items/item/500017.png"
+   },
+   {
     "nome": "Violino Adulter Fides",
     "tipo": "instrumento",
     "id": 570017,
     "img": "https://static.divine-pride.net/images/items/item/570017.png"
+   },
+   {
+    "nome": "Violino de Cinzas",
+    "tipo": "instrumento",
+    "id": 1933,
+    "img": "https://static.divine-pride.net/images/items/item/1933.png"
+   },
+   {
+    "nome": "Violino de Cinzas-AD",
+    "tipo": "instrumento",
+    "id": 570016,
+    "img": "https://static.divine-pride.net/images/items/item/570016.png"
    },
    {
     "nome": "Violino Invernal",
@@ -2188,9 +3575,50 @@
     "tipo": "arco",
     "id": 18178,
     "img": "https://static.divine-pride.net/images/items/item/18178.png"
+   },
+   {
+    "nome": "Virtual-OSAD",
+    "tipo": "arco",
+    "id": 700054,
+    "img": "https://static.divine-pride.net/images/items/item/700054.png"
+   },
+   {
+    "nome": "Wakizashi Ancestral",
+    "tipo": "adaga",
+    "id": 28764,
+    "img": "https://static.divine-pride.net/images/items/item/28764.png"
+   },
+   {
+    "nome": "Wakizashi Primordial",
+    "tipo": "adaga",
+    "id": 510022,
+    "img": "https://static.divine-pride.net/images/items/item/510022.png"
+   },
+   {
+    "nome": "Wakizashi Primordial-LT",
+    "tipo": "adaga",
+    "id": 510060,
+    "img": "https://static.divine-pride.net/images/items/item/510060.png"
+   },
+   {
+    "nome": "Walgwanggum Ilusional",
+    "tipo": "adaga",
+    "id": 28725,
+    "img": "https://static.divine-pride.net/images/items/item/28725.png"
+   },
+   {
+    "nome": "Zéfiro Ilusional",
+    "tipo": "lança",
+    "id": 630007,
+    "img": "https://static.divine-pride.net/images/items/item/630007.png"
    }
   ],
   "escudo": [
+   {
+    "nome": "Bíblia da Promessa (Vol. 1)",
+    "id": 2156,
+    "img": "https://static.divine-pride.net/images/items/item/2156.png"
+   },
    {
     "nome": "Escudo Automatron A",
     "id": 460157,
@@ -2220,7 +3648,9 @@
     "img": "https://static.divine-pride.net/images/items/item/2138.png"
    },
    {
-    "nome": "Escudo de Cinzas"
+    "nome": "Escudo de Cinzas",
+    "id": 2187,
+    "img": "https://static.divine-pride.net/images/items/item/2187.png"
    },
    {
     "nome": "Escudo Encouraçado"
@@ -2261,9 +3691,29 @@
     "img": "https://static.divine-pride.net/images/items/item/28922.png"
    },
    {
+    "nome": "Spiritus Sancti",
+    "id": 2128,
+    "img": "https://static.divine-pride.net/images/items/item/2128.png"
+   },
+   {
     "nome": "Travessa de Orleans",
     "id": 2123,
     "img": "https://static.divine-pride.net/images/items/item/2123.png"
+   },
+   {
+    "nome": "Vembrassa",
+    "id": 2101,
+    "img": "https://static.divine-pride.net/images/items/item/2101.png"
+   },
+   {
+    "nome": "Vembrassa Ilusional",
+    "id": 460017,
+    "img": "https://static.divine-pride.net/images/items/item/460017.png"
+   },
+   {
+    "nome": "Vembrassa Prateada",
+    "id": 2146,
+    "img": "https://static.divine-pride.net/images/items/item/2146.png"
    }
   ],
   "capa": [
@@ -2286,6 +3736,16 @@
     "img": "https://static.divine-pride.net/images/items/item/480091.png"
    },
    {
+    "nome": "Capa do Sobrevivente",
+    "id": 2509,
+    "img": "https://static.divine-pride.net/images/items/item/2509.png"
+   },
+   {
+    "nome": "Capa do Sobrevivente Runificada",
+    "id": 480138,
+    "img": "https://static.divine-pride.net/images/items/item/480138.png"
+   },
+   {
     "nome": "Capa Física do Éden",
     "id": 480103,
     "img": "https://static.divine-pride.net/images/items/item/480103.png"
@@ -2304,6 +3764,21 @@
     "nome": "Capa Mágica do Éden II",
     "id": 480106,
     "img": "https://static.divine-pride.net/images/items/item/480106.png"
+   },
+   {
+    "nome": "Capuz de Nab",
+    "id": 2578,
+    "img": "https://static.divine-pride.net/images/items/item/2578.png"
+   },
+   {
+    "nome": "Capuz dos Manuks",
+    "id": 2577,
+    "img": "https://static.divine-pride.net/images/items/item/2577.png"
+   },
+   {
+    "nome": "Casaco de Wolfchev",
+    "id": 481046,
+    "img": "https://static.divine-pride.net/images/items/item/481046.png"
    },
    {
     "nome": "Espinho Violeta"
@@ -2334,9 +3809,19 @@
     "img": "https://static.divine-pride.net/images/items/item/2575.png"
    },
    {
+    "nome": "Manteau de Ur",
+    "id": 2574,
+    "img": "https://static.divine-pride.net/images/items/item/2574.png"
+   },
+   {
     "nome": "Manto Branco Físico",
     "id": 480812,
     "img": "https://static.divine-pride.net/images/items/item/480812.png"
+   },
+   {
+    "nome": "Manto Branco Mágico",
+    "id": 480813,
+    "img": "https://static.divine-pride.net/images/items/item/480813.png"
    },
    {
     "nome": "Manto das Valquírias",
@@ -2345,6 +3830,36 @@
    },
    {
     "nome": "Manto de Aventura"
+   },
+   {
+    "nome": "Manto de Runas",
+    "id": 480144,
+    "img": "https://static.divine-pride.net/images/items/item/480144.png"
+   },
+   {
+    "nome": "Manto de Runas Flamejantes",
+    "id": 480146,
+    "img": "https://static.divine-pride.net/images/items/item/480146.png"
+   },
+   {
+    "nome": "Manto de Runas Gélidas",
+    "id": 480148,
+    "img": "https://static.divine-pride.net/images/items/item/480148.png"
+   },
+   {
+    "nome": "Manto de Runas Mortais",
+    "id": 480147,
+    "img": "https://static.divine-pride.net/images/items/item/480147.png"
+   },
+   {
+    "nome": "Manto de Runas Vicejantes",
+    "id": 480145,
+    "img": "https://static.divine-pride.net/images/items/item/480145.png"
+   },
+   {
+    "nome": "Manto de Schmidt",
+    "id": 15389,
+    "img": "https://static.divine-pride.net/images/items/item/15389.png"
    },
    {
     "nome": "Manto Invernal",
@@ -2435,6 +3950,16 @@
     "img": "https://static.divine-pride.net/images/items/item/20718.png"
    },
    {
+    "nome": "Sobrepeliz das Asas da Luz",
+    "id": 2580,
+    "img": "https://static.divine-pride.net/images/items/item/2580.png"
+   },
+   {
+    "nome": "Sobrepeliz das Asas das Sombras",
+    "id": 2581,
+    "img": "https://static.divine-pride.net/images/items/item/2581.png"
+   },
+   {
     "nome": "Sobrepeliz do Lobo Cinzento",
     "id": 480090,
     "img": "https://static.divine-pride.net/images/items/item/480090.png"
@@ -2443,9 +3968,79 @@
     "nome": "Sobrepeliz Invernal",
     "id": 480160,
     "img": "https://static.divine-pride.net/images/items/item/480160.png"
+   },
+   {
+    "nome": "Xale da Afeição",
+    "id": 2569,
+    "img": "https://static.divine-pride.net/images/items/item/2569.png"
+   },
+   {
+    "nome": "Xale do Julgamento",
+    "id": 2570,
+    "img": "https://static.divine-pride.net/images/items/item/2570.png"
    }
   ],
   "calcado": [
+   {
+    "nome": "Bota Ambivalente Abissal",
+    "id": 470224,
+    "img": "https://static.divine-pride.net/images/items/item/470224.png"
+   },
+   {
+    "nome": "Bota Ambivalente Arcana",
+    "id": 470237,
+    "img": "https://static.divine-pride.net/images/items/item/470237.png"
+   },
+   {
+    "nome": "Bota Ambivalente Cientista",
+    "id": 470210,
+    "img": "https://static.divine-pride.net/images/items/item/470210.png"
+   },
+   {
+    "nome": "Bota Ambivalente Divina",
+    "id": 470207,
+    "img": "https://static.divine-pride.net/images/items/item/470207.png"
+   },
+   {
+    "nome": "Bota Ambivalente Elemental",
+    "id": 470213,
+    "img": "https://static.divine-pride.net/images/items/item/470213.png"
+   },
+   {
+    "nome": "Bota Ambivalente Executora",
+    "id": 470222,
+    "img": "https://static.divine-pride.net/images/items/item/470222.png"
+   },
+   {
+    "nome": "Bota Ambivalente Falcoeira",
+    "id": 470214,
+    "img": "https://static.divine-pride.net/images/items/item/470214.png"
+   },
+   {
+    "nome": "Bota Ambivalente Harmônica",
+    "id": 470225,
+    "img": "https://static.divine-pride.net/images/items/item/470225.png"
+   },
+   {
+    "nome": "Bota Ambivalente Imperial",
+    "id": 470236,
+    "img": "https://static.divine-pride.net/images/items/item/470236.png"
+   },
+   {
+    "nome": "Bota Ambivalente Inquisidora",
+    "id": 470208,
+    "img": "https://static.divine-pride.net/images/items/item/470208.png"
+   },
+   {
+    "nome": "Bota Ambivalente Mecânica",
+    "id": 470221,
+    "img": "https://static.divine-pride.net/images/items/item/470221.png"
+   },
+   {
+    "nome": "Bota Ambivalente Oriental",
+    "id": 470223,
+    "img": "https://static.divine-pride.net/images/items/item/470223.png"
+   },
    {
     "nome": "Bota de ArchAngeling"
    },
@@ -2546,19 +4141,19 @@
     "nome": "Botas Ancestrais"
    },
    {
+    "nome": "Botas de Nab",
+    "id": 2478,
+    "img": "https://static.divine-pride.net/images/items/item/2478.png"
+   },
+   {
     "nome": "Botas do Lobo Cinzento",
     "id": 470087,
     "img": "https://static.divine-pride.net/images/items/item/470087.png"
    },
    {
-    "nome": "Grevas de Peuz",
-    "id": 2476,
-    "img": "https://static.divine-pride.net/images/items/item/2476.png"
-   },
-   {
-    "nome": "Grilhões",
-    "id": 2408,
-    "img": "https://static.divine-pride.net/images/items/item/2408.png"
+    "nome": "Botas dos Manuks",
+    "id": 2477,
+    "img": "https://static.divine-pride.net/images/items/item/2477.png"
    },
    {
     "nome": "Grácil Bota Física",
@@ -2569,6 +4164,46 @@
     "nome": "Grácil Bota Mágica",
     "id": 470021,
     "img": "https://static.divine-pride.net/images/items/item/470021.png"
+   },
+   {
+    "nome": "Greva de Runas",
+    "id": 470107,
+    "img": "https://static.divine-pride.net/images/items/item/470107.png"
+   },
+   {
+    "nome": "Greva de Runas Flamejantes",
+    "id": 470109,
+    "img": "https://static.divine-pride.net/images/items/item/470109.png"
+   },
+   {
+    "nome": "Greva de Runas Gélidas",
+    "id": 470111,
+    "img": "https://static.divine-pride.net/images/items/item/470111.png"
+   },
+   {
+    "nome": "Greva de Runas Mortais",
+    "id": 470110,
+    "img": "https://static.divine-pride.net/images/items/item/470110.png"
+   },
+   {
+    "nome": "Greva de Runas Vicejantes",
+    "id": 470108,
+    "img": "https://static.divine-pride.net/images/items/item/470108.png"
+   },
+   {
+    "nome": "Grevas de Peuz",
+    "id": 2476,
+    "img": "https://static.divine-pride.net/images/items/item/2476.png"
+   },
+   {
+    "nome": "Grevas de Ur",
+    "id": 2475,
+    "img": "https://static.divine-pride.net/images/items/item/2475.png"
+   },
+   {
+    "nome": "Grilhões",
+    "id": 2408,
+    "img": "https://static.divine-pride.net/images/items/item/2408.png"
    },
    {
     "nome": "Ilustre Bota Física",
@@ -2626,7 +4261,27 @@
     "img": "https://static.divine-pride.net/images/items/item/470116.png"
    },
    {
+    "nome": "Sapatos Aquáticos",
+    "id": 2468,
+    "img": "https://static.divine-pride.net/images/items/item/2468.png"
+   },
+   {
     "nome": "Sapatos Convergentes"
+   },
+   {
+    "nome": "Sapatos da Afeição",
+    "id": 2471,
+    "img": "https://static.divine-pride.net/images/items/item/2471.png"
+   },
+   {
+    "nome": "Sapatos das Asas da Luz",
+    "id": 2479,
+    "img": "https://static.divine-pride.net/images/items/item/2479.png"
+   },
+   {
+    "nome": "Sapatos das Asas das Sombras",
+    "id": 2480,
+    "img": "https://static.divine-pride.net/images/items/item/2480.png"
    },
    {
     "nome": "Sapatos de Corrida",
@@ -2637,12 +4292,32 @@
     "nome": "Sapatos Divergentes"
    },
    {
+    "nome": "Sapatos do Açoite de Ouro",
+    "id": 2467,
+    "img": "https://static.divine-pride.net/images/items/item/2467.png"
+   },
+   {
+    "nome": "Sapatos do Julgamento",
+    "id": 2472,
+    "img": "https://static.divine-pride.net/images/items/item/2472.png"
+   },
+   {
     "nome": "Sapatos do Lobo Cinzento",
     "id": 470088,
     "img": "https://static.divine-pride.net/images/items/item/470088.png"
    },
    {
+    "nome": "Sapatos Florestais",
+    "id": 2470,
+    "img": "https://static.divine-pride.net/images/items/item/2470.png"
+   },
+   {
     "nome": "Sapatos Inteligentes"
+   },
+   {
+    "nome": "Sapatos Vermelhos",
+    "id": 2469,
+    "img": "https://static.divine-pride.net/images/items/item/2469.png"
    }
   ],
   "acessorio": [
@@ -2652,9 +4327,29 @@
     "img": "https://static.divine-pride.net/images/items/item/490120.png"
    },
    {
+    "nome": "Anel de Caveira",
+    "id": 2715,
+    "img": "https://static.divine-pride.net/images/items/item/2715.png"
+   },
+   {
+    "nome": "Anel de Caveira Ilusional",
+    "id": 28508,
+    "img": "https://static.divine-pride.net/images/items/item/28508.png"
+   },
+   {
     "nome": "Anel de Corrida",
     "id": 2744,
     "img": "https://static.divine-pride.net/images/items/item/2744.png"
+   },
+   {
+    "nome": "Anel de Morpheus",
+    "id": 2648,
+    "img": "https://static.divine-pride.net/images/items/item/2648.png"
+   },
+   {
+    "nome": "Anel do Arcebispo",
+    "id": 2866,
+    "img": "https://static.divine-pride.net/images/items/item/2866.png"
    },
    {
     "nome": "Anel do Lobo Cinzento",
@@ -2670,7 +4365,9 @@
     "nome": "Anel do Taekwon"
    },
    {
-    "nome": "Anel dos Manuks"
+    "nome": "Anel dos Manuks",
+    "id": 2886,
+    "img": "https://static.divine-pride.net/images/items/item/2886.png"
    },
    {
     "nome": "Anel Físico do Éden",
@@ -2703,6 +4400,71 @@
     "img": "https://static.divine-pride.net/images/items/item/490128.png"
    },
    {
+    "nome": "Anel Morpheus Ilusional",
+    "id": 32238,
+    "img": "https://static.divine-pride.net/images/items/item/32238.png"
+   },
+   {
+    "nome": "Anel Profano Ametista",
+    "id": 490050,
+    "img": "https://static.divine-pride.net/images/items/item/490050.png"
+   },
+   {
+    "nome": "Anel Profano Esmeralda",
+    "id": 490046,
+    "img": "https://static.divine-pride.net/images/items/item/490046.png"
+   },
+   {
+    "nome": "Anel Profano Opala",
+    "id": 490054,
+    "img": "https://static.divine-pride.net/images/items/item/490054.png"
+   },
+   {
+    "nome": "Anel Profano Rubi",
+    "id": 490044,
+    "img": "https://static.divine-pride.net/images/items/item/490044.png"
+   },
+   {
+    "nome": "Anel Profano Safira",
+    "id": 490052,
+    "img": "https://static.divine-pride.net/images/items/item/490052.png"
+   },
+   {
+    "nome": "Anel Profano Topázio",
+    "id": 490048,
+    "img": "https://static.divine-pride.net/images/items/item/490048.png"
+   },
+   {
+    "nome": "Anel Radiante Ametista",
+    "id": 490058,
+    "img": "https://static.divine-pride.net/images/items/item/490058.png"
+   },
+   {
+    "nome": "Anel Radiante Aquamarina",
+    "id": 490066,
+    "img": "https://static.divine-pride.net/images/items/item/490066.png"
+   },
+   {
+    "nome": "Anel Radiante Esmeralda",
+    "id": 490060,
+    "img": "https://static.divine-pride.net/images/items/item/490060.png"
+   },
+   {
+    "nome": "Anel Radiante Rubi",
+    "id": 490056,
+    "img": "https://static.divine-pride.net/images/items/item/490056.png"
+   },
+   {
+    "nome": "Anel Radiante Safira",
+    "id": 490064,
+    "img": "https://static.divine-pride.net/images/items/item/490064.png"
+   },
+   {
+    "nome": "Anel Radiante Zircônio",
+    "id": 490062,
+    "img": "https://static.divine-pride.net/images/items/item/490062.png"
+   },
+   {
     "nome": "Anulus Ira",
     "id": 490110,
     "img": "https://static.divine-pride.net/images/items/item/490110.png"
@@ -2711,9 +4473,49 @@
     "nome": "Bola de Ferro Ensanguentada"
    },
    {
+    "nome": "Bracelete de Morpheus",
+    "id": 2649,
+    "img": "https://static.divine-pride.net/images/items/item/2649.png"
+   },
+   {
+    "nome": "Bracelete Morpheus Ilusional",
+    "id": 32239,
+    "img": "https://static.divine-pride.net/images/items/item/32239.png"
+   },
+   {
+    "nome": "Brasão de Prontera",
+    "id": 28356,
+    "img": "https://static.divine-pride.net/images/items/item/28356.png"
+   },
+   {
+    "nome": "Brasão de Schmidt AGI",
+    "id": 32232,
+    "img": "https://static.divine-pride.net/images/items/item/32232.png"
+   },
+   {
     "nome": "Brasão de Schmidt DES",
     "id": 32233,
     "img": "https://static.divine-pride.net/images/items/item/32233.png"
+   },
+   {
+    "nome": "Brasão de Schmidt FOR",
+    "id": 32228,
+    "img": "https://static.divine-pride.net/images/items/item/32228.png"
+   },
+   {
+    "nome": "Brasão de Schmidt INT",
+    "id": 32229,
+    "img": "https://static.divine-pride.net/images/items/item/32229.png"
+   },
+   {
+    "nome": "Brasão de Schmidt SOR",
+    "id": 32230,
+    "img": "https://static.divine-pride.net/images/items/item/32230.png"
+   },
+   {
+    "nome": "Brasão de Schmidt VIT",
+    "id": 32231,
+    "img": "https://static.divine-pride.net/images/items/item/32231.png"
    },
    {
     "nome": "Brinco Invernal",
@@ -2726,6 +4528,16 @@
     "img": "https://static.divine-pride.net/images/items/item/490108.png"
    },
    {
+    "nome": "Broche das Asas da Luz",
+    "id": 2890,
+    "img": "https://static.divine-pride.net/images/items/item/2890.png"
+   },
+   {
+    "nome": "Broche das Asas das Sombras",
+    "id": 2891,
+    "img": "https://static.divine-pride.net/images/items/item/2891.png"
+   },
+   {
     "nome": "Chifre de Bisão",
     "id": 2702,
     "img": "https://static.divine-pride.net/images/items/item/2702.png"
@@ -2734,6 +4546,16 @@
     "nome": "Chifre de Búfalo",
     "id": 2874,
     "img": "https://static.divine-pride.net/images/items/item/2874.png"
+   },
+   {
+    "nome": "Cinto de Morrigane",
+    "id": 2650,
+    "img": "https://static.divine-pride.net/images/items/item/2650.png"
+   },
+   {
+    "nome": "Cinto Morrigane Ilusional",
+    "id": 490069,
+    "img": "https://static.divine-pride.net/images/items/item/490069.png"
    },
    {
     "nome": "Colar do Lobo Cinzento",
@@ -2754,6 +4576,66 @@
     "nome": "Colar Mágico do Éden II",
     "id": 490129,
     "img": "https://static.divine-pride.net/images/items/item/490129.png"
+   },
+   {
+    "nome": "Colar Profano Ametista",
+    "id": 490051,
+    "img": "https://static.divine-pride.net/images/items/item/490051.png"
+   },
+   {
+    "nome": "Colar Profano Esmeralda",
+    "id": 490047,
+    "img": "https://static.divine-pride.net/images/items/item/490047.png"
+   },
+   {
+    "nome": "Colar Profano Opala",
+    "id": 490055,
+    "img": "https://static.divine-pride.net/images/items/item/490055.png"
+   },
+   {
+    "nome": "Colar Profano Rubi",
+    "id": 490045,
+    "img": "https://static.divine-pride.net/images/items/item/490045.png"
+   },
+   {
+    "nome": "Colar Profano Safira",
+    "id": 490053,
+    "img": "https://static.divine-pride.net/images/items/item/490053.png"
+   },
+   {
+    "nome": "Colar Profano Topázio",
+    "id": 490049,
+    "img": "https://static.divine-pride.net/images/items/item/490049.png"
+   },
+   {
+    "nome": "Colar Radiante Ametista",
+    "id": 490059,
+    "img": "https://static.divine-pride.net/images/items/item/490059.png"
+   },
+   {
+    "nome": "Colar Radiante Aquamarina",
+    "id": 490067,
+    "img": "https://static.divine-pride.net/images/items/item/490067.png"
+   },
+   {
+    "nome": "Colar Radiante Esmeralda",
+    "id": 490061,
+    "img": "https://static.divine-pride.net/images/items/item/490061.png"
+   },
+   {
+    "nome": "Colar Radiante Rubi",
+    "id": 490057,
+    "img": "https://static.divine-pride.net/images/items/item/490057.png"
+   },
+   {
+    "nome": "Colar Radiante Safira",
+    "id": 490065,
+    "img": "https://static.divine-pride.net/images/items/item/490065.png"
+   },
+   {
+    "nome": "Colar Radiante Zircônio",
+    "id": 490063,
+    "img": "https://static.divine-pride.net/images/items/item/490063.png"
    },
    {
     "nome": "Cordão do Executor"
@@ -2807,6 +4689,11 @@
     "img": "https://static.divine-pride.net/images/items/item/2935.png"
    },
    {
+    "nome": "Luz da Cura",
+    "id": 2864,
+    "img": "https://static.divine-pride.net/images/items/item/2864.png"
+   },
+   {
     "nome": "Mapa da Capital",
     "id": 28354,
     "img": "https://static.divine-pride.net/images/items/item/28354.png"
@@ -2827,12 +4714,37 @@
     "img": "https://static.divine-pride.net/images/items/item/490015.png"
    },
    {
+    "nome": "Orbe Aquático",
+    "id": 2860,
+    "img": "https://static.divine-pride.net/images/items/item/2860.png"
+   },
+   {
+    "nome": "Orbe do Açoite de Ouro",
+    "id": 2859,
+    "img": "https://static.divine-pride.net/images/items/item/2859.png"
+   },
+   {
+    "nome": "Orbe Florestal",
+    "id": 2862,
+    "img": "https://static.divine-pride.net/images/items/item/2862.png"
+   },
+   {
+    "nome": "Orbe Vermelho",
+    "id": 2861,
+    "img": "https://static.divine-pride.net/images/items/item/2861.png"
+   },
+   {
     "nome": "Pingente da Celine",
     "id": 32237,
     "img": "https://static.divine-pride.net/images/items/item/32237.png"
    },
    {
     "nome": "Pingente da Voragem"
+   },
+   {
+    "nome": "Pingente de Morrigane",
+    "id": 2651,
+    "img": "https://static.divine-pride.net/images/items/item/2651.png"
    },
    {
     "nome": "Pingente do Lobo Cinzento",
@@ -2845,12 +4757,27 @@
     "img": "https://static.divine-pride.net/images/items/item/490176.png"
    },
    {
+    "nome": "Pingente Morrigane Ilusional",
+    "id": 490070,
+    "img": "https://static.divine-pride.net/images/items/item/490070.png"
+   },
+   {
     "nome": "Rabo de Gato Preto"
+   },
+   {
+    "nome": "Selo da Catedral",
+    "id": 2865,
+    "img": "https://static.divine-pride.net/images/items/item/2865.png"
    },
    {
     "nome": "Selo de Peuz",
     "id": 2884,
     "img": "https://static.divine-pride.net/images/items/item/2884.png"
+   },
+   {
+    "nome": "Selo de Ur",
+    "id": 2883,
+    "img": "https://static.divine-pride.net/images/items/item/2883.png"
    },
    {
     "nome": "Soquete Automatron A",
