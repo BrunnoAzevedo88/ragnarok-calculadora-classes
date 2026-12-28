@@ -79,9 +79,28 @@ function aplicarBonus(total, entrada, ctx) {
   }
 }
 
-// Soma os bônus de tudo que está equipado: item + carta + encantamento de
-// cada slot (com o refino do slot) + conjuntos completos.
-// equip: estado salvo {slotId: {nome, refino, carta, encantamento, img}}
+// Encantamentos de um slot equipado, sempre como lista de 3 posições
+// (Encant. 2, 3 e 4 — o slot 1 é a carta, como no jogo/simulador).
+// Builds antigas tinham um único campo "encantamento": ele migra para a
+// primeira posição livre (Encant. 2) sem perder nada e sem contar em dobro
+// se o mesmo nome já estiver na lista nova.
+export function listaEncantamentos(e) {
+  const lista = ["", "", ""];
+  if (!e) return lista;
+  if (Array.isArray(e.encantamentos)) {
+    e.encantamentos.slice(0, 3).forEach((nome, i) => { lista[i] = nome || ""; });
+  }
+  if (e.encantamento && !lista.includes(e.encantamento)) {
+    const livre = lista.indexOf("");
+    if (livre >= 0) lista[livre] = e.encantamento;
+  }
+  return lista;
+}
+
+// Soma os bônus de tudo que está equipado: item + carta + encantamentos
+// (Encant. 2/3/4) de cada slot (com o refino do slot) + conjuntos completos.
+// equip: estado salvo {slotId: {nome, refino, carta, encantamentos, img}}
+// (formato antigo com "encantamento" único continua aceito via migração)
 // bonusDb: db.BONUS ({equipamentos, cartas, encantamentos} por nome exato)
 // contexto: {nivel, attrBase} — nível e atributos BASE (sem bônus).
 // Retorna o total (ver bonusVazio) + naoCadastrados: [{slot, tipo, nome}]
@@ -101,7 +120,9 @@ export function somarBonus(equip, bonusDb, contexto = {}) {
     const partes = [
       ["equipamento", e.nome, (base.equipamentos || {})[e.nome]],
       ["carta", e.carta, (base.cartas || {})[e.carta]],
-      ["encantamento", e.encantamento, (base.encantamentos || {})[e.encantamento]],
+      // Todos os encantamentos do slot somam, cada um uma vez só.
+      ...listaEncantamentos(e).map((nome) =>
+        ["encantamento", nome, (base.encantamentos || {})[nome]]),
     ];
     partes.forEach(([tipo, nome, entrada]) => {
       if (!nome) return;

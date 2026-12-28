@@ -467,3 +467,32 @@ input[type=number]{width:68px;height:42px}
 .equip-linha.bloqueada{opacity:.8;cursor:not-allowed;background:repeating-linear-gradient(45deg,#f3ead2,#f3ead2 10px,#ece0c4 10px,#ece0c4 20px)}
 .equip-linha.bloqueada:hover{border-color:var(--linha)}
 .equip-linha.bloqueada .equip-sub{font-style:italic}
+
+/* ===== Chips de refino/carta/encantamentos (28/12/2026) =====
+   Inspirado no simulador (print do Brunno): caixinhas discretas na linha
+   do slot — refino, Carta, Encant. 2, Encant. 3, Encant. 4. Preenchido
+   mostra nome curto; vazio fica apagado. Quebra controlada no celular. */
+.equip-chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px;min-width:0}
+.equip-chip{display:inline-flex;align-items:center;gap:3px;max-width:118px;
+ font-size:.66rem;font-weight:700;line-height:1.25;padding:1px 5px;border-radius:4px;
+ border:1px dashed var(--linha2);color:var(--tinta2);background:rgba(255,255,255,.35);
+ white-space:nowrap;overflow:hidden}
+.equip-chip .chip-txt{overflow:hidden;text-overflow:ellipsis}
+.equip-chip.cheio{border-style:solid;color:var(--azul3);background:linear-gradient(180deg,#fffdf4,#f3ead2)}
+.equip-chip.refino{border-style:solid;color:var(--tinta);background:linear-gradient(180deg,#fff,#ece0c4)}
+.equip-chip.vazio{opacity:.55;font-weight:600}
+.equip-chip .chip-ico{width:14px;height:14px;flex-basis:14px}
+.equip-chip .chip-ico img{width:14px;height:14px}
+.equip-editor .enc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
+.equip-editor .enc-grid .buscawrap{margin-bottom:0;min-width:0}
+.equip-editor .buscawrap{position:relative}
+.campo-limpar{position:absolute;right:5px;top:50%;transform:translateY(-50%);z-index:2;
+ width:24px;height:24px;border-radius:50%;border:1px solid var(--linha2);cursor:pointer;
+ font-family:inherit;font-weight:800;font-size:.7rem;color:var(--tinta2);
+ background:linear-gradient(180deg,#fffdf4,var(--bege2));padding:0}
+.campo-limpar:hover{color:var(--vermelho)}
+.equip-editor .buscawrap input{padding-right:34px}
+@media(max-width:700px){
+  .equip-chip{max-width:82px;font-size:.6rem;padding:1px 4px}
+  .equip-editor .enc-grid{grid-template-columns:1fr}
+}
