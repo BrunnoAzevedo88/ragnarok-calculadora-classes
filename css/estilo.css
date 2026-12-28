@@ -448,3 +448,14 @@ input[type=number]{width:68px;height:42px}
 @media(max-width:420px){
   .equip-centro .sprite-classe{height:104px}
 }
+
+/* ===== Bônus de equipamentos (28/12/2026) =====
+   Verde = bônus vindo de equipamento/carta/encantamento (data/bonus.json),
+   ao lado do valor base na tela de Atributos. Avisos discretos para o que
+   não tem bônus cadastrado (soma 0) e para efeitos não somados (nota). */
+.bonus-eq{color:#1e7d32;font-weight:800}
+.bonus-eq.neg{color:var(--vermelho)}
+.bonus-aviso{margin-top:8px;line-height:1.4}
+.equip-sub.bonus-falta{color:#9a7b2d;font-style:italic}
+.bonus-editor-aviso{color:#9a7b2d}
+.bonus-editor-aviso:empty{display:none}
