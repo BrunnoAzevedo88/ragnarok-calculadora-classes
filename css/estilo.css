@@ -459,3 +459,8 @@ input[type=number]{width:68px;height:42px}
 .equip-sub.bonus-falta{color:#9a7b2d;font-style:italic}
 .bonus-editor-aviso{color:#9a7b2d}
 .bonus-editor-aviso:empty{display:none}
+
+/* ===== Arma de duas mãos trava o escudo (28/12/2026) ===== */
+.equip-linha.bloqueada{opacity:.65;cursor:not-allowed;background:repeating-linear-gradient(45deg,#f3ead2,#f3ead2 10px,#ece0c4 10px,#ece0c4 20px)}
+.equip-linha.bloqueada:hover{border-color:var(--linha)}
+.equip-linha.bloqueada .equip-nome{color:var(--tinta2)}
