@@ -126,7 +126,8 @@ Equipamentos, cada slot tem busca com autocomplete:
   confirmado mostra placeholder.
 - **Carta**: busca em `data/cartas.json` (270 cartas), filtrando pelas que
   encaixam naquele slot.
-- **Encantamento/módulo**: campo próprio por slot, busca em
+- **Encantamento/módulo**: três campos por slot (Encant. 2, 3 e 4; ver
+  seção própria no fim), busca em
   `data/encantamentos.json` (437 encantamentos: módulos Ilusión, automódulos
   Automatron, Botas Temporais, Malangdo, Mora, Diadema Temporal, Ilusionais,
   Essências de Morroc etc.), filtrando pelos que encaixam no slot.
@@ -146,7 +147,7 @@ da classe no centro (nome da classe e nível embaixo):
 - **Coluna direita** (de cima para baixo): Meio, Armadura, Escudo, Calçado,
   Acessório 2.
 - Cada linha mostra a sprite do item, o nome com refino (ex.: "+10 Colete
-  Ilusión B") e, embaixo, carta e encantamento/módulo. Slot vazio aparece
+  Ilusión B") e, embaixo, os chips de refino/carta/encantamentos. Slot vazio aparece
   apagado (ex.: "Topo — vazio").
 - **Clicar num slot** abre a janelinha de busca/seleção da base
   (equipamento, carta, encantamento/módulo e refino), igual à busca descrita
@@ -214,8 +215,8 @@ Temporais). Campo `fonte` opcional por item.
 - `js/dados.js` carrega `data/bonus.json`; se falhar, a calculadora abre sem
   bônus e avisa na tela (não derruba o resto).
 - `js/calculadora.js` ganhou `somarBonus(equip, bonusDb, {nivel, attrBase})`:
-  soma item + carta + encantamento de cada slot (encantamento usa o refino
-  do slot) + conjuntos completos, sem duplicar conjunto definido em mais de
+  soma item + carta + os três encantamentos de cada slot (encantamento usa
+  o refino do slot) + conjuntos completos, sem duplicar conjunto definido em mais de
   uma peça. Item equipado sem entrada no `bonus.json` soma **0** e volta em
   `naoCadastrados`.
 - `derivados(stageId, s, bonus?)`: sem o 3º argumento, comportamento antigo
@@ -230,9 +231,9 @@ Temporais). Campo `fonte` opcional por item.
   equipado, conjuntos ativos são listados, e o que não tem bônus cadastrado
   (ou só tem `nota`) aparece em aviso discreto — também no slot e no editor
   da janela de Equipamentos ("bônus não cadastrado").
-- **Nada mudou no salvamento**: mesma chave de `localStorage` e mesmo formato
-  por slot (`{nome, refino, carta, encantamento, img}`); builds antigas
-  carregam igual e já ganham os bônus.
+- **Salvamento**: mesma chave de `localStorage`; o formato por slot ganhou
+  a lista `encantamentos` (ver migração na seção de chips no fim) e builds
+  antigas carregam migrando sem perder nada.
 
 ### Cobertura (28/12/2026)
 
@@ -423,3 +424,35 @@ igual ao jogo — trava o escudo.
   mostram "uma mão"/"duas mãos".
 - **Dual wield** (Sicário, Renegada etc. com duas armas) fica para depois;
   nada foi implementado para a mão esquerda além do escudo.
+
+## Chips de refino, carta e encantamentos por slot (28/12/2026)
+
+Pedido do Brunno com print do simulador de dano
+(https://simulador.latam-tools.com.br/#/): cada equipamento mostra, como
+na imagem, **refino, carta e os slots de encantamento**.
+
+- **Linha do slot**: chips discretos estilo jogo embaixo do nome —
+  `+refino`, `Carta`, `Encant. 2`, `Encant. 3`, `Encant. 4` (o slot 1 é a
+  carta, como no jogo). Preenchido mostra nome curto (carta com sprite,
+  nome inteiro no `title`); vazio fica apagado com o rótulo. Chips quebram
+  de linha de forma controlada e encolhem no celular, sem poluir as
+  colunas. A arma de duas mãos repetida no Escudo mostra os mesmos chips —
+  só exibição, bônus nenhum conta em dobro.
+- **Estado/migração**: cada slot guarda
+  `{nome, refino, carta, encantamentos: [enc2, enc3, enc4], img}`, na
+  **mesma chave** de `localStorage`. Build antiga com o campo único
+  `encantamento` migra na carga (`migrarEquip` em `js/equipamentos.js`,
+  chamado em `js/app.js`) para a primeira posição livre (Encant. 2), o
+  campo antigo é removido e `listaEncantamentos` (em `js/calculadora.js`)
+  garante que legado + lista nova nunca contem em dobro.
+- **Editor do slot**: carta e cada encantamento têm campo próprio com
+  busca na base filtrada pelo slot e botão ✕ para limpar só aquele campo
+  (limpar um não apaga os outros). Sistema conhecido pelo nome do item
+  rotula os campos e põe os encantamentos do sistema primeiro nas
+  sugestões: Ilusión → "Módulo 2/3/4", Automatron → "Automódulo 2/3/4",
+  Botas/Diadema Temporal → grupo Temporal. Sem sistema conhecido, os três
+  slots ficam livres — a base ainda não sabe quantos slots de encantamento
+  cada um dos 959 itens tem de verdade, então nenhuma regra é inventada;
+  só entram equipamentos já registrados na base LATAM atual.
+- **Cálculo**: `somarBonus` soma carta + **os três encantamentos** de cada
+  slot (cada um uma vez, com o refino do slot), junto de item e conjuntos.
