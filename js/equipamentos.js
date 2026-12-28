@@ -41,7 +41,7 @@ export function filtrarItens(itens, termo, limite = 30) {
   for (const i of lista) {
     const n = normalizar(i.nome);
     if (n.startsWith(t)) comeca.push(i);
-    else if (n.includes(t)) contem.push(i);
+    else if (n.includes(t) || normalizar(i.alias).includes(t)) contem.push(i);
   }
   return comeca.concat(contem).slice(0, limite);
 }

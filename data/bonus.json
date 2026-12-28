@@ -5,7 +5,8 @@
    "Divine Pride (https://www.divine-pride.net/) — páginas públicas dos itens, consultadas em 28/12/2026 (a API exige chave; foram usadas as páginas públicas)",
    "bROWiki — Equipamentos Ilusión/Automatron, Lista de Cartas, Encantamento, consultada em 28/12/2026",
    "iRO Wiki — Issgard (Invernal/Snow Flower) e Temporal Boots, consultada em 28/12/2026",
-   "Wikis MuhRO/ChronoRO — Éden/Paradise e Grácil/Grace, consultadas em 28/12/2026"
+   "Wikis MuhRO/ChronoRO — Éden/Paradise e Grácil/Grace, consultadas em 28/12/2026",
+   "Divine Pride + bROWiki Evento de Evolução — equipamentos de apoio do Booster, consultados em 28/12/2026 (4 armas e 5 peças Automatron de apoio ficaram só com nota por limite de requisições do Divine Pride)"
   ],
   "convencoes": [
    "Percentuais são números (5 = +5%). conjVariavelPct e posConjPct NEGATIVOS = redução (ex.: -10 = conjuração 10% mais rápida). conjFixaSeg negativo = redução em segundos.",
@@ -20,9 +21,9 @@
   ],
   "cobertura": {
    "equipamentos": {
-    "comBonusEstruturado": 106,
-    "soNota": 78,
-    "totalBase": 897
+    "comBonusEstruturado": 155,
+    "soNota": 87,
+    "totalBase": 954
    },
    "cartas": {
     "comBonusEstruturado": 52,
@@ -41,7 +42,8 @@
    "Efeitos de proc (+200 de atributo, L-*/F-*), dano de habilidade específica (automódulos H-*, armas Fides), dano/resistência por raça/elemento/tamanho e cura ficam em 'nota', sem somar nos resultados.",
    "Conjuntos que dependem de soma de refinos (Grácil) ou de grau (grade) não são estruturados.",
    "Alguns encantamentos clássicos sem valor confirmado nesta coleta ficaram fora (Pedra de Encantamento 2/3, Pedra de Crítico, Fatal 1-3, Super Força e similares, Joias/Insígnias Temporais, Essências de Morroc, Runas Ilusionais).",
-   "Valores são das fontes acima em 28/12/2026; balanceamentos do LATAM podem divergir."
+   "Valores são das fontes acima em 28/12/2026; balanceamentos do LATAM podem divergir.",
+   "Equipamentos de apoio do Booster: dano de habilidade específica, elemento, tamanho e bônus por nível de habilidade ficam em nota; 4 armas (Maça de Apoio Mecânico, Clava de Apoio Químico, Espada de Apoio Botânico, Katar de Apoio Crítico) e 5 peças (Apoio) Automatron (Perna B, Turbinas e Soquetes) estão só com nota aguardando conferência no Divine Pride."
   ]
  },
  "equipamentos": {
@@ -2223,6 +2225,1254 @@
   "Competidor Poring": {
    "nota": "MeuRag: pós-conjuração e dano mágico de todas as propriedades (valores não estruturados nesta pesquisa).",
    "fonte": "bROWiki id=420820 + MeuRag guia de Magus LATAM"
+  },
+  "Espada de Apoio Crítico": {
+   "atq": 250,
+   "critico": 15,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "nota": "dano crítico +10%"
+    },
+    "11": {
+     "critico": 15
+    }
+   },
+   "nota": "+7: atraso pós-ataque -1% por nível de Two Hand Quicken; +9: Ignition Break/Sonic Wave +25% e autocast de Sonic Wave; +11: dano físico contra todos os tamanhos +15%; +13: Ignition Break/Sonic Wave +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Lança de Apoio Draconiano": {
+   "atq": 250,
+   "atqPct": 2,
+   "porRefino": {
+    "hp": 250,
+    "sp": 20
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqPct": 1
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "+7: pós-conjuração -3% por nível de Dragon Training; +9: Dragon Breath/Dragon Breath - Water/Hundred Spears +25%; +11: dano físico é a distância, recarga de Hundred Spears -2s; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Lança de Apoio Hoplita": {
+   "atq": 200,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "aspd": 1
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "+7: atraso pós-ataque -1% por nível de Spear Quicken; +9: Vanishing Point/Cannon Spear +25%; +11: dano físico é a distância; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Espada de Apoio Divino": {
+   "atq": 150,
+   "atqm": 180,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: dano mágico sagrado +1% por nível de Faith; +9: Gloria Domini/Genesis Ray +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Báculo de Apoio Místico": {
+   "atq": 150,
+   "atqm": 230,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: dano mágico de fogo/terra +1% por nível de Mystical Amplification; +9: Crimson Rock/Earth Strain +25%; +11: dano mágico contra todos os tamanhos +15% e fogo/terra +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Báculo de Apoio Mágico": {
+   "atq": 150,
+   "atqm": 230,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "+7: dano mágico de vento/água +1% por nível de Mystical Amplification; +9: Chain Lightning/Jack Frost +25%; +11: dano mágico contra todos os tamanhos +15% e vento/água +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Livro de Apoio Mágico": {
+   "atq": 150,
+   "atqm": 160,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "aspd": 1
+    },
+    "11": {
+     "aspd": 1
+    }
+   },
+   "nota": "+7: dano mágico de água/vento/terra/fogo +1% por nível de Hindsight; +9: Fire/Cold/Lightning Bolt, Earth Spike/Heaven's Drive +25%; +11: esses elementos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Cetro de Apoio Elemental": {
+   "atq": 150,
+   "atqm": 160,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: dano mágico de água/vento/terra/neutro +1% por nível de Magnetic Earth; +9: Psychic Wave/Diamond Dust/Earth Grave/Varetyr Spear +25%; +11: dano mágico contra todos os tamanhos +15% e esses elementos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Arco de Apoio de Elite": {
+   "atq": 205,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "spPct": 10
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Owl's Eye; +9: Arrow Storm +25%; +11: recarga de Arrow Storm -0,7s e dano físico contra todos os tamanhos +15%; +13: Arrow Storm +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Arco de Apoio Certeiro": {
+   "atq": 200,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "posConjPct": -10
+    },
+    "11": {
+     "atqPct": 10
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Vulture's Eye; +9: Focused Arrow Strike/Aimed Bolt +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Violino de Apoio Temporal": {
+   "atq": 150,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "nota": "+7: dano físico a distância +2% por nível de Music Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Chicote de Apoio Temporal": {
+   "atq": 150,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "nota": "+7: dano físico a distância +2% por nível de Dance Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Violino de Apoio Musical": {
+   "atq": 150,
+   "atqm": 180,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqmPct": 1
+    }
+   },
+   "refinoMinimo": {
+    "11": {
+     "danoMagicoPct": 15
+    }
+   },
+   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Music Lessons; +9: recarga de Metallic Sound -2s e Reverberation/Metallic Sound +25%; +11: conjuração fixa de Reverberation -0,5s; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Chicote de Apoio Musical": {
+   "atq": 150,
+   "atqm": 180,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqmPct": 1
+    }
+   },
+   "refinoMinimo": {
+    "11": {
+     "danoMagicoPct": 15
+    }
+   },
+   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Dance Lessons; +9: recarga de Metallic Sound -2s e Reverberation/Metallic Sound +25%; +11: conjuração fixa de Reverberation -0,5s; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Machado de Apoio Corporal": {
+   "atq": 300,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "11": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Weaponry Research; +9: recarga de Axe Tornado -1s e Axe Tornado/Power Swing +25%; +11: dano físico contra todos os tamanhos +20%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Katar de Apoio Corporal": {
+   "atq": 240,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Katar Mastery; +9: dano físico é corpo a corpo, Meteor Assault/Counter Slash +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Arco de Apoio Triplo": {
+   "atq": 210,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Vulture's Eye; +9: Triangle Shot/Feint Bomb +25%; +11: dano físico é a distância e contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Adaga de Apoio Versátil": {
+   "atq": 190,
+   "atqPct": 2,
+   "atqm": 180,
+   "atqmPct": 2,
+   "porRefino": {
+    "atq": 3,
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3,
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "aspd": 1
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "+7: pós-conjuração -1% por nível de Back Stab e dano mágico neutro +1% por nível de Intimidate; +9: Fatal Menace +25%; +11: dano físico é corpo a corpo e dano físico/mágico contra todos os tamanhos +15%; +13: Fatal Menace +15% adicional e Psychic Wave +15%",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Cajado de Apoio Exorcista": {
+   "atq": 150,
+   "atqm": 160,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: dano mágico sagrado +1% por nível de Meditation; +9: Magnus Exorcismus/Adoramus +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Maça de Apoio Divino": {
+   "atq": 190,
+   "atqPct": 2,
+   "atqm": 160,
+   "atqmPct": 2,
+   "porRefino": {
+    "atq": 3,
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3,
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10,
+     "posConjPct": -10
+    }
+   },
+   "nota": "+7: dano físico corpo a corpo e mágico sagrado +1% por nível de Meditation; +9: Judex/Duple Light +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Soqueira de Apoio Espiritual": {
+   "atq": 190,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "spPct": 10
+    },
+    "11": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Summon Spirit Sphere; +9: Rampage Blast/Knuckle Arrow +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Punho de Apoio Corporal": {
+   "atq": 190,
+   "atqPct": 2,
+   "porRefino": {
+    "hp": 250,
+    "sp": 20
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqPct": 1
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "atqPct": 5
+    },
+    "11": {
+     "danoFisicoPct": 15
+    }
+   },
+   "nota": "+7: SP máx. +2% por nível de Raging Quadruple Blow; +9: Sky Blow/Tiger Cannon +25%; +11: dano físico é corpo a corpo, recarga de Tiger Cannon -1s; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Grimório de Apoio Lunar": {
+   "atq": 230,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "atqPct": 10
+    }
+   },
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Full Moon Kick/New Moon Kick/Falling Star +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Grimório de Apoio Solar": {
+   "atq": 230,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "atqPct": 10
+    }
+   },
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Prominence Kick/Solar Burst +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Bastão de Apoio Ceifeiro": {
+   "atq": 110,
+   "atqm": 175,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoMagicoPct": 10
+    },
+    "11": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: conjuração variável -1% por nível de Happy Break; +9: Espa/Eswhoo +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Bastão de Apoio Necromante": {
+   "atq": 110,
+   "atqm": 175,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoMagicoPct": 10
+    }
+   },
+   "nota": "+7: conjuração variável -1% por nível de Happy Break; +9: Curse Explosion +25%; +11: recarga de Evil Spirit's Curse -2s e dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e Curse Explosion +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Revólver de Apoio": {
+   "atq": 220,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "posConjPct": -15
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Chain Action; +9: dano físico é a distância, Desperado/Fire Dance +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Gatling de Apoio": {
+   "atq": 220,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "danoFisicoPct": 10
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Single Action; +9/+11: dano físico é a distância, Fire Rain/Round Trip +25% e recarga de Fire Rain -1s; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Huuma de Apoio Ninpou": {
+   "atq": 150,
+   "atqm": 220,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "11": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "+7: conjuração variável -1% por nível de Ninja Mastery; +9: dano mágico fogo/água/vento +10% e Flaming Petals/Freezing Spear/Wind Blade +25%; +11: dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Huuma de Apoio Togatana": {
+   "atq": 250,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    }
+   },
+   "nota": "+7: dano físico a distância +1% por nível de Dagger Throwing Practice; +9: dano físico é a distância, recarga de Cross Slash -2s e Cross Slash/Swirling Petal +25%; +11: recarga de Swirling Petal -2s e dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Varinha de Apoio": {
+   "atq": 130,
+   "atqm": 200,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoMagicoPct": 10
+    },
+    "11": {
+     "atqmPct": 10
+    }
+   },
+   "nota": "+7: conjuração variável -1% por nível de Increase SP Recovery; +9: Fire/Cold/Lightning Bolt +15%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Espadim de Apoio": {
+   "atq": 210,
+   "atqPct": 3,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "atqPct": 10
+    }
+   },
+   "nota": "+7: velocidade de ataque +1% por nível de Sword Mastery; +9: dano físico corpo a corpo e a distância, Back Stab/Sightless Mind +15%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Cauda de Gato de Apoio Florestal": {
+   "atq": 120,
+   "atqm": 280,
+   "atqmPct": 2,
+   "porRefino": {
+    "atqm": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atqm": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoMagicoPct": 10
+    },
+    "11": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "recarga de Catnip Meteor -1,5s; +7: ATQM +2% por nível de Silvervine Stem Spear; +9: Silvervine Stem Spear/Catnip Meteor +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Cauda de Gato de Apoio Animal": {
+   "atq": 280,
+   "atqPct": 2,
+   "porRefino": {
+    "atq": 3
+   },
+   "porNivel": {
+    "cada": 15,
+    "ate": 195,
+    "bonus": {
+     "atq": 3
+    }
+   },
+   "refinoMinimo": {
+    "9": {
+     "danoFisicoPct": 10
+    },
+    "11": {
+     "danoFisicoPct": 10
+    }
+   },
+   "nota": "+7: dano físico a distância +2% por nível de Picky Peck; +9/+11: dano físico é a distância, Picky Peck/Lunatic Carrot Beat +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Maça de Apoio Mecânico": {
+   "nota": "Arma de Apoio do evento Booster (nível 100, 1x Ticket de Armas de Apoio); bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "Clava de Apoio Químico": {
+   "nota": "Arma de Apoio do evento Booster (nível 100, 1x Ticket de Armas de Apoio); bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "Espada de Apoio Botânico": {
+   "nota": "Arma de Apoio do evento Booster (nível 100, 1x Ticket de Armas de Apoio); bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "Katar de Apoio Crítico": {
+   "nota": "Arma de Apoio do evento Booster (nível 100, 1x Ticket de Armas de Apoio); bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "(Apoio) Colete Ilusión A": {
+   "atq": 100,
+   "def": 105,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 10
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete A + Motor A (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Ilusión A",
+      "(Apoio) Motor Ilusión A"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Colete A + Motor B (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Ilusión A",
+      "(Apoio) Motor Ilusión B"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Colete Ilusión B": {
+   "atqm": 100,
+   "def": 105,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -10
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete B + Motor A (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Ilusión B",
+      "(Apoio) Motor Ilusión A"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Colete B + Motor B (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Ilusión B",
+      "(Apoio) Motor Ilusión B"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Motor Ilusión A": {
+   "hp": 1000,
+   "def": 50,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor A + Perna A (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Ilusión A",
+      "(Apoio) Perna Ilusión A"
+     ],
+     "bonus": {
+      "nota": "dano crítico +10%"
+     }
+    },
+    {
+     "nome": "Motor A + Perna B (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Ilusión A",
+      "(Apoio) Perna Ilusión B"
+     ],
+     "bonus": {
+      "conjVariavelPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Motor Ilusión B": {
+   "hp": 1000,
+   "def": 50,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor B + Perna A (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Ilusión B",
+      "(Apoio) Perna Ilusión A"
+     ],
+     "bonus": {
+      "nota": "dano físico a distância +5%"
+     }
+    },
+    {
+     "nome": "Motor B + Perna B (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Ilusión B",
+      "(Apoio) Perna Ilusión B"
+     ],
+     "bonus": {
+      "danoMagicoPct": 10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Perna Ilusión A": {
+   "sp": 200,
+   "def": 20,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "nota": "dano físico a distância +5%"
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna A + Colete A (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Ilusión A",
+      "(Apoio) Colete Ilusión A"
+     ],
+     "bonus": {
+      "atqPct": 5
+     }
+    },
+    {
+     "nome": "Perna A + Colete B (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Ilusión A",
+      "(Apoio) Colete Ilusión B"
+     ],
+     "bonus": {
+      "aspdPct": 5
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Perna Ilusión B": {
+   "sp": 200,
+   "def": 20,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoMagicoPct": 5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna B + Colete A (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Ilusión B",
+      "(Apoio) Colete Ilusión A"
+     ],
+     "bonus": {
+      "spPct": 5
+     }
+    },
+    {
+     "nome": "Perna B + Colete B (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Ilusión B",
+      "(Apoio) Colete Ilusión B"
+     ],
+     "bonus": {
+      "atqmPct": 5
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Turbina Ilusión A": {
+   "atqPct": 5,
+   "nota": "Equipamento de Apoio do evento Booster; acessório direito",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "(Apoio) Turbina Ilusión B": {
+   "atqPct": 5,
+   "nota": "Equipamento de Apoio do evento Booster; acessório esquerdo",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "(Apoio) Soquete Ilusión A": {
+   "atqmPct": 5,
+   "nota": "Equipamento de Apoio do evento Booster; acessório direito",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "(Apoio) Soquete Ilusión B": {
+   "atqmPct": 5,
+   "nota": "Equipamento de Apoio do evento Booster; acessório esquerdo",
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "(Apoio) Colete Automatron A": {
+   "atq": 125,
+   "def": 135,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete A + Motor A (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Automatron A",
+      "(Apoio) Motor Automatron A"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Colete A + Motor B (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Automatron A",
+      "(Apoio) Motor Automatron B"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Colete Automatron B": {
+   "atqm": 125,
+   "def": 135,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete B + Motor A (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Automatron B",
+      "(Apoio) Motor Automatron A"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Colete B + Motor B (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Colete Automatron B",
+      "(Apoio) Motor Automatron B"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Motor Automatron A": {
+   "hp": 1500,
+   "def": 70,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 7
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor A + Perna A (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Automatron A",
+      "(Apoio) Perna Automatron A"
+     ],
+     "bonus": {
+      "nota": "dano crítico +15%"
+     }
+    },
+    {
+     "nome": "Motor A + Perna B (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Automatron A",
+      "(Apoio) Perna Automatron B"
+     ],
+     "bonus": {
+      "conjVariavelPct": -15
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Motor Automatron B": {
+   "hp": 1500,
+   "def": 70,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -7
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor B + Perna A (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Automatron B",
+      "(Apoio) Perna Automatron A"
+     ],
+     "bonus": {
+      "nota": "dano físico a distância +7%"
+     }
+    },
+    {
+     "nome": "Motor B + Perna B (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Motor Automatron B",
+      "(Apoio) Perna Automatron B"
+     ],
+     "bonus": {
+      "danoMagicoPct": 15
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Perna Automatron A": {
+   "sp": 250,
+   "def": 70,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "nota": "dano físico a distância +7%"
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna A + Colete A (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Automatron A",
+      "(Apoio) Colete Automatron A"
+     ],
+     "bonus": {
+      "atqPct": 7
+     }
+    },
+    {
+     "nome": "Perna A + Colete B (Automatron) (Apoio)",
+     "pecas": [
+      "(Apoio) Perna Automatron A",
+      "(Apoio) Colete Automatron B"
+     ],
+     "bonus": {
+      "aspdPct": 7
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026",
+   "nota": "Equipamento de Apoio do evento Booster; bônus igual ao da versão normal (Divine Pride)"
+  },
+  "(Apoio) Perna Automatron B": {
+   "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "(Apoio) Turbina Automatron A": {
+   "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "(Apoio) Turbina Automatron B": {
+   "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "(Apoio) Soquete Automatron A": {
+   "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
+  },
+  "(Apoio) Soquete Automatron B": {
+   "nota": "Equipamento de Apoio do evento Booster; bônus ainda não conferido no Divine Pride (limite de requisições em 28/12/2026)",
+   "fonte": "bROWiki Evento de Evolução, consultada em 28/12/2026"
   }
  },
  "cartas": {
