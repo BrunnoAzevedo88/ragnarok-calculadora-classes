@@ -13,6 +13,10 @@
 // Bônus: somados na tela de Atributos a partir de data/bonus.json
 // (js/calculadora.js: somarBonus). Aqui, item/carta/encantamento sem bônus
 // cadastrado ganha um aviso discreto no slot e no editor.
+// Arma de duas mãos (campo "maos": 2 na base) ocupa Arma + Escudo, igual ao
+// jogo (decisão do Brunno em 28/12/2026): trava o slot Escudo, limpa o
+// escudo equipado ao equipar e o bônus dele não conta. Dual wield
+// (Sicário/Renegada) fica para depois.
 import { clamp, esc } from "./calculadora.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
@@ -56,6 +60,29 @@ function itemSelecionado(db, id, e) {
   return db.itensDoSlot(id).find((i) => i.nome === e.nome) || (e.img ? { nome: e.nome, img: e.img } : null);
 }
 
+// Mãos da arma pelo nome exato na base (1, 2 ou null se fora da base).
+export function maosDaArma(db, nome) {
+  if (!db || !nome) return null;
+  const item = db.itensDoSlot("arma").find((i) => i.nome === nome);
+  return item && (item.maos === 1 || item.maos === 2) ? item.maos : null;
+}
+
+export function escudoBloqueado(db, s) {
+  return maosDaArma(db, s && s.equip && s.equip.arma && s.equip.arma.nome) === 2;
+}
+
+// Equipamentos que contam de verdade: com arma de duas mãos, o escudo
+// (build antiga salva com conflito) não conta bônus nem conjunto.
+export function equipEfetivo(db, equip) {
+  const copia = { ...(equip || {}) };
+  if (maosDaArma(db, copia.arma && copia.arma.nome) === 2) delete copia.escudo;
+  return copia;
+}
+
+function rotuloMaos(maos) {
+  return maos === 2 ? "duas mãos" : maos === 1 ? "uma mão" : "";
+}
+
 // Nomes equipados neste slot sem bônus cadastrado em data/bonus.json.
 function semBonus(db, e) {
   if (!e || !db.BONUS) return [];
@@ -66,14 +93,22 @@ function semBonus(db, e) {
   return faltam;
 }
 
-function linhaSlot(db, id, ico, e) {
+function linhaSlot(db, id, ico, e, bloqueado = false) {
   const rotulo = ROTULOS[id] || id;
   const tem = !!(e && e.nome);
   const refino = e && e.refino !== "" && e.refino != null && +e.refino > 0 ? `+${+e.refino} ` : "";
-  const sub = [e && e.carta, e && e.encantamento].filter(Boolean).join(" · ");
+  const item = tem ? itemSelecionado(db, id, e) : null;
+  const maos = id === "arma" && item ? rotuloMaos(item.maos) : "";
+  const sub = [maos, e && e.carta, e && e.encantamento].filter(Boolean).join(" · ");
   const faltam = semBonus(db, e);
+  if (bloqueado) {
+    return `<button type="button" class="equip-linha bloqueada" data-slot-row="${id}" disabled aria-disabled="true" aria-label="Escudo ocupado pela arma de duas mãos" title="Arma de duas mãos ocupa os slots de arma e escudo">
+  <span class="item-ico ph slot-emoji">🔒</span>
+  <span class="equip-txt"><span class="equip-nome">Escudo — ocupado pela arma de duas mãos</span>
+  <span class="equip-sub">troque para uma arma de uma mão para liberar</span></span></button>`;
+  }
   return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}" aria-label="Editar ${rotulo}">
-  ${tem ? imgItem(itemSelecionado(db, id, e), "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
+  ${tem ? imgItem(item, "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
   <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + e.nome) : `${rotulo} — vazio`}</span>
   ${sub ? `<span class="equip-sub">${esc(sub)}</span>` : ""}
   ${faltam.length ? `<span class="equip-sub bonus-falta" title="Sem bônus cadastrado na base (soma 0): ${esc(faltam.join(" · "))}">bônus não cadastrado</span>` : ""}</span></button>`;
@@ -82,7 +117,8 @@ function linhaSlot(db, id, ico, e) {
 export function htmlEquipamentos(db, meta, s) {
   const porId = {};
   db.SLOTS.forEach(([id, nome, ico]) => { porId[id] = ico; });
-  const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {})).join("");
+  const bloqueado = escudoBloqueado(db, s);
+  const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {}, id === "escudo" && bloqueado)).join("");
   return `<div class="janela equip-janela"><div class="titulo"><span>🛡️ Equipamentos — ${esc(meta.nome)}</span></div><div class="corpo">
  <div class="equip-palco">
   <div class="equip-col equip-esq">${coluna(POSICOES.esquerda)}</div>
@@ -124,7 +160,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     if (!linha) return;
     const ico = (db.SLOTS.find(([sid]) => sid === id) || [])[2] || "•";
     const tmp = document.createElement("div");
-    tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {});
+    tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {}, id === "escudo" && escudoBloqueado(db, s));
     const nova = tmp.firstElementChild;
     nova.onclick = () => abrirEditor(id);
     linha.replaceWith(nova);
@@ -137,13 +173,20 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     editor.querySelectorAll("[data-equip]").forEach((i) => {
       const id = i.dataset.equip, campo = i.dataset.campo;
       const gravar = (valor, item) => {
+        if (id === "escudo" && escudoBloqueado(db, s)) return;
         s.equip[id] = s.equip[id] || {};
         s.equip[id][campo] = campo === "refino"
           ? (valor === "" ? "" : clamp(valor, 0, 20))
           : valor;
-        if (campo === "nome") s.equip[id].img = item && item.img ? item.img : "";
+        if (campo === "nome") {
+          const daBase = item || db.itensDoSlot(id).find((x) => x.nome === valor);
+          s.equip[id].img = daBase && daBase.img ? daBase.img : "";
+          // Arma de duas mãos ocupa arma + escudo: limpa o escudo equipado.
+          if (id === "arma" && daBase && daBase.maos === 2) s.equip.escudo = {};
+        }
         salvar();
         atualizarLinha(id);
+        if (id === "arma") atualizarLinha("escudo");
         atualizarAvisoBonus(id);
       };
       i.onchange = () => gravar(i.value, null);
@@ -159,7 +202,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
           caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente</div>`;
         } else {
           caixa.innerHTML = resultados.map((item, idx) =>
-            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
+            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}${item.maos ? " · " + rotuloMaos(item.maos) : ""}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
           ).join("");
           caixa.querySelectorAll(".sug").forEach((b) => {
             // mousedown (antes do blur) para o clique não se perder
@@ -185,6 +228,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
   };
 
   function abrirEditor(id) {
+    if (id === "escudo" && escudoBloqueado(db, s)) return;
     const e = s.equip[id] || {};
     const rotulo = ROTULOS[id] || id;
     raiz.querySelectorAll("[data-slot-row]").forEach((l) =>
