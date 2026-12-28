@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "descricao": "Base de cartas selecionáveis por slot onde encaixam (busca com autocomplete na janela de equipamentos).",
+  "descricao": "Base de cartas selecionáveis por slot onde encaixam (busca com autocomplete na janela de equipamentos). Campo \"img\" é o sprite da carta (padrão Divine Pride por ID).",
   "fontes": [
    "https://browiki.org/index.php?title=Cartas&oldid=45480",
    "https://browiki.org/wiki/Carta",
@@ -14,835 +14,1373 @@
    "https://www.meurag.com/builds/arcebispos/120",
    "https://www.meurag.com/builds/cientistas/124",
    "https://www.meurag.com/builds/arcebispos/13",
-   "https://topragnarok.com/blog/2026/10/27/cartas-ragnarok-online/"
+   "https://topragnarok.com/blog/2026/10/27/cartas-ragnarok-online/",
+   "https://www.divine-pride.net/ (database de referência indicada pelo Brunno em 28/12/2026; IDs/sprites confirmados nas páginas públicas e na bROWiki, URLs testadas 528/528 em 28/12/2026)"
   ],
   "coleta": "23/12/2026",
   "cobertura": "270 cartas mais usadas/relevantes por slot (clássicas, atuais, MVP e seladas populares). Não é a lista completa de todas as cartas do jogo.",
-  "comoExpandir": "Adicione {\"nome\":\"Carta X\"} na lista do slot onde a carta encaixa (topo, armadura, arma, escudo, capa, calcado, acessorio)."
+  "comoExpandir": "Adicione {\"nome\":\"Carta X\"} na lista do slot onde a carta encaixa (topo, armadura, arma, escudo, capa, calcado, acessorio).",
+  "observacoes": [
+   "Sprites: 267/270 cartas com id/img confirmados em 28/12/2026 via Divine Pride/bROWiki; 3 sem confirmação (Carta Ant Buyanne, Carta Verit Sombrio, Carta Cinzer) mantêm placeholder."
+  ]
  },
  "slots": {
   "topo": [
    {
-    "nome": "Carta Abelha-Rainha"
+    "nome": "Carta Abelha-Rainha",
+    "id": 4132,
+    "img": "https://static.divine-pride.net/images/items/item/4132.png"
    },
    {
-    "nome": "Carta Abelha-Rainha Selada"
+    "nome": "Carta Abelha-Rainha Selada",
+    "id": 4484,
+    "img": "https://static.divine-pride.net/images/items/item/4484.png"
    },
    {
-    "nome": "Carta Arquimaga Kathryne"
+    "nome": "Carta Arquimaga Kathryne",
+    "id": 4678,
+    "img": "https://static.divine-pride.net/images/items/item/4678.png"
    },
    {
-    "nome": "Carta Bungisngis"
+    "nome": "Carta Bungisngis",
+    "id": 4582,
+    "img": "https://static.divine-pride.net/images/items/item/4582.png"
    },
    {
-    "nome": "Carta Celacanto Violento"
+    "nome": "Carta Celacanto Violento",
+    "id": 4529,
+    "img": "https://static.divine-pride.net/images/items/item/4529.png"
    },
    {
-    "nome": "Carta Cendrawasih"
+    "nome": "Carta Cendrawasih",
+    "id": 4517,
+    "img": "https://static.divine-pride.net/images/items/item/4517.png"
    },
    {
-    "nome": "Carta Deviruchi"
+    "nome": "Carta Deviruchi",
+    "id": 4122,
+    "img": "https://static.divine-pride.net/images/items/item/4122.png"
    },
    {
-    "nome": "Carta Faraó"
+    "nome": "Carta Faraó",
+    "id": 4148,
+    "img": "https://static.divine-pride.net/images/items/item/4148.png"
    },
    {
-    "nome": "Carta Fenrir"
+    "nome": "Carta Fenrir",
+    "id": 4556,
+    "img": "https://static.divine-pride.net/images/items/item/4556.png"
    },
    {
-    "nome": "Carta Fenris"
+    "nome": "Carta Fenris",
+    "id": 4557,
+    "img": "https://static.divine-pride.net/images/items/item/4557.png"
    },
    {
-    "nome": "Carta Gerente"
+    "nome": "Carta Gerente",
+    "id": 4229,
+    "img": "https://static.divine-pride.net/images/items/item/4229.png"
    },
    {
-    "nome": "Carta Giearth"
+    "nome": "Carta Giearth",
+    "id": 4087,
+    "img": "https://static.divine-pride.net/images/items/item/4087.png"
    },
    {
-    "nome": "Carta Ilusão das Trevas"
+    "nome": "Carta Ilusão das Trevas",
+    "id": 4169,
+    "img": "https://static.divine-pride.net/images/items/item/4169.png"
    },
    {
-    "nome": "Carta Isilla"
+    "nome": "Carta Isilla",
+    "id": 4412,
+    "img": "https://static.divine-pride.net/images/items/item/4412.png"
    },
    {
-    "nome": "Carta Kathryne Keyron"
+    "nome": "Carta Kathryne Keyron",
+    "id": 4366,
+    "img": "https://static.divine-pride.net/images/items/item/4366.png"
    },
    {
-    "nome": "Carta Kiel-D-01"
+    "nome": "Carta Kiel-D-01",
+    "id": 4403,
+    "img": "https://static.divine-pride.net/images/items/item/4403.png"
    },
    {
-    "nome": "Carta Kiel-D-01 Selada"
+    "nome": "Carta Kiel-D-01 Selada",
+    "id": 4480,
+    "img": "https://static.divine-pride.net/images/items/item/4480.png"
    },
    {
-    "nome": "Carta Lichtern Anzus"
+    "nome": "Carta Lichtern Anzus",
+    "id": 4598,
+    "img": "https://static.divine-pride.net/images/items/item/4598.png"
    },
    {
-    "nome": "Carta Lichtern Inguz"
+    "nome": "Carta Lichtern Inguz",
+    "id": 4600,
+    "img": "https://static.divine-pride.net/images/items/item/4600.png"
    },
    {
-    "nome": "Carta Lichtern Kenaz"
+    "nome": "Carta Lichtern Kenaz",
+    "id": 4599,
+    "img": "https://static.divine-pride.net/images/items/item/4599.png"
    },
    {
-    "nome": "Carta Lichtern Laguz"
+    "nome": "Carta Lichtern Laguz",
+    "id": 4597,
+    "img": "https://static.divine-pride.net/images/items/item/4597.png"
    },
    {
-    "nome": "Carta Marduk"
+    "nome": "Carta Marduk",
+    "id": 4112,
+    "img": "https://static.divine-pride.net/images/items/item/4112.png"
    },
    {
-    "nome": "Carta Maya Púrpura"
+    "nome": "Carta Maya Púrpura",
+    "id": 4198,
+    "img": "https://static.divine-pride.net/images/items/item/4198.png"
    },
    {
-    "nome": "Carta Ninfa Perversa"
+    "nome": "Carta Ninfa Perversa",
+    "id": 4258,
+    "img": "https://static.divine-pride.net/images/items/item/4258.png"
    },
    {
-    "nome": "Carta Quimera Fillia"
+    "nome": "Carta Quimera Fillia",
+    "id": 300256,
+    "img": "https://static.divine-pride.net/images/items/item/300256.png"
    },
    {
-    "nome": "Carta Quimera Fulgor"
+    "nome": "Carta Quimera Fulgor",
+    "id": 300259,
+    "img": "https://static.divine-pride.net/images/items/item/300259.png"
    },
    {
-    "nome": "Carta Quimera Lava"
+    "nome": "Carta Quimera Lava",
+    "id": 300258,
+    "img": "https://static.divine-pride.net/images/items/item/300258.png"
    },
    {
-    "nome": "Carta Quimera Litus"
+    "nome": "Carta Quimera Litus",
+    "id": 300255,
+    "img": "https://static.divine-pride.net/images/items/item/300255.png"
    },
    {
-    "nome": "Carta Quimera Vanilaqus"
+    "nome": "Carta Quimera Vanilaqus",
+    "id": 300257,
+    "img": "https://static.divine-pride.net/images/items/item/300257.png"
    },
    {
-    "nome": "Carta Salgueiro Ancião"
+    "nome": "Carta Salgueiro Ancião",
+    "id": 4052,
+    "img": "https://static.divine-pride.net/images/items/item/4052.png"
    },
    {
-    "nome": "Carta Sanare Mutante"
+    "nome": "Carta Sanare Mutante",
+    "id": 27309,
+    "img": "https://static.divine-pride.net/images/items/item/27309.png"
    },
    {
-    "nome": "Carta Serpente Suprema"
+    "nome": "Carta Serpente Suprema",
+    "id": 4330,
+    "img": "https://static.divine-pride.net/images/items/item/4330.png"
    },
    {
-    "nome": "Carta Tikbalang"
+    "nome": "Carta Tikbalang",
+    "id": 4586,
+    "img": "https://static.divine-pride.net/images/items/item/4586.png"
    },
    {
-    "nome": "Carta Ungoliant"
+    "nome": "Carta Ungoliant",
+    "id": 4336,
+    "img": "https://static.divine-pride.net/images/items/item/4336.png"
    },
    {
-    "nome": "Carta Vanberk"
+    "nome": "Carta Vanberk",
+    "id": 4411,
+    "img": "https://static.divine-pride.net/images/items/item/4411.png"
    },
    {
-    "nome": "Carta Vesper"
+    "nome": "Carta Vesper",
+    "id": 4374,
+    "img": "https://static.divine-pride.net/images/items/item/4374.png"
    },
    {
-    "nome": "Carta Vesper Selada"
+    "nome": "Carta Vesper Selada",
+    "id": 4503,
+    "img": "https://static.divine-pride.net/images/items/item/4503.png"
    }
   ],
   "armadura": [
    {
-    "nome": "Carta Agav"
+    "nome": "Carta Agav",
+    "id": 4409,
+    "img": "https://static.divine-pride.net/images/items/item/4409.png"
    },
    {
-    "nome": "Carta Amdarais"
+    "nome": "Carta Amdarais",
+    "id": 4601,
+    "img": "https://static.divine-pride.net/images/items/item/4601.png"
    },
    {
-    "nome": "Carta Angeling"
+    "nome": "Carta Angeling",
+    "id": 4054,
+    "img": "https://static.divine-pride.net/images/items/item/4054.png"
    },
    {
     "nome": "Carta Ant Buyanne"
    },
    {
-    "nome": "Carta Arenoso"
+    "nome": "Carta Arenoso",
+    "id": 4101,
+    "img": "https://static.divine-pride.net/images/items/item/4101.png"
    },
    {
-    "nome": "Carta Argiope"
+    "nome": "Carta Argiope",
+    "id": 4114,
+    "img": "https://static.divine-pride.net/images/items/item/4114.png"
    },
    {
-    "nome": "Carta Bathory"
+    "nome": "Carta Bathory",
+    "id": 4119,
+    "img": "https://static.divine-pride.net/images/items/item/4119.png"
    },
    {
-    "nome": "Carta Bongun Ressentido"
+    "nome": "Carta Bongun Ressentido",
+    "id": 27083,
+    "img": "https://static.divine-pride.net/images/items/item/27083.png"
    },
    {
-    "nome": "Carta Cavalo-Marinho"
+    "nome": "Carta Cavalo-Marinho",
+    "id": 4105,
+    "img": "https://static.divine-pride.net/images/items/item/4105.png"
    },
    {
-    "nome": "Carta Celacanto Sombrio"
+    "nome": "Carta Celacanto Sombrio",
+    "id": 4527,
+    "img": "https://static.divine-pride.net/images/items/item/4527.png"
    },
    {
-    "nome": "Carta Detardeurus"
+    "nome": "Carta Detardeurus",
+    "id": 4386,
+    "img": "https://static.divine-pride.net/images/items/item/4386.png"
    },
    {
-    "nome": "Carta Doce Pesadelo"
+    "nome": "Carta Doce Pesadelo",
+    "id": 27101,
+    "img": "https://static.divine-pride.net/images/items/item/27101.png"
    },
    {
-    "nome": "Carta Dofle"
+    "nome": "Carta Dofle",
+    "id": 4523,
+    "img": "https://static.divine-pride.net/images/items/item/4523.png"
    },
    {
-    "nome": "Carta Dokebi"
+    "nome": "Carta Dokebi",
+    "id": 4098,
+    "img": "https://static.divine-pride.net/images/items/item/4098.png"
    },
    {
-    "nome": "Carta Druida Maligno"
+    "nome": "Carta Druida Maligno",
+    "id": 4141,
+    "img": "https://static.divine-pride.net/images/items/item/4141.png"
    },
    {
-    "nome": "Carta Ghostring"
+    "nome": "Carta Ghostring",
+    "id": 4047,
+    "img": "https://static.divine-pride.net/images/items/item/4047.png"
    },
    {
-    "nome": "Carta Hatii"
+    "nome": "Carta Hatii",
+    "id": 4324,
+    "img": "https://static.divine-pride.net/images/items/item/4324.png"
    },
    {
-    "nome": "Carta Mamute Rochoso"
+    "nome": "Carta Mamute Rochoso",
+    "id": 4462,
+    "img": "https://static.divine-pride.net/images/items/item/4462.png"
    },
    {
-    "nome": "Carta Marc"
+    "nome": "Carta Marc",
+    "id": 4105,
+    "img": "https://static.divine-pride.net/images/items/item/4105.png"
    },
    {
-    "nome": "Carta Orc Herói"
+    "nome": "Carta Orc Herói",
+    "id": 4143,
+    "img": "https://static.divine-pride.net/images/items/item/4143.png"
    },
    {
-    "nome": "Carta Pasana"
+    "nome": "Carta Pasana",
+    "id": 4099,
+    "img": "https://static.divine-pride.net/images/items/item/4099.png"
    },
    {
-    "nome": "Carta PecoPeco"
+    "nome": "Carta PecoPeco",
+    "id": 4031,
+    "img": "https://static.divine-pride.net/images/items/item/4031.png"
    },
    {
-    "nome": "Carta Peixe-Espada"
+    "nome": "Carta Peixe-Espada",
+    "id": 4089,
+    "img": "https://static.divine-pride.net/images/items/item/4089.png"
    },
    {
-    "nome": "Carta Polvo Gigante"
+    "nome": "Carta Polvo Gigante",
+    "id": 4534,
+    "img": "https://static.divine-pride.net/images/items/item/4534.png"
    },
    {
-    "nome": "Carta Porcelio"
+    "nome": "Carta Porcelio",
+    "id": 4337,
+    "img": "https://static.divine-pride.net/images/items/item/4337.png"
    },
    {
-    "nome": "Carta Pupa"
+    "nome": "Carta Pupa",
+    "id": 4003,
+    "img": "https://static.divine-pride.net/images/items/item/4003.png"
    },
    {
-    "nome": "Carta RSX-0806"
+    "nome": "Carta RSX-0806",
+    "id": 4342,
+    "img": "https://static.divine-pride.net/images/items/item/4342.png"
    },
    {
-    "nome": "Carta Senhor dos Orcs"
+    "nome": "Carta Senhor dos Orcs",
+    "id": 4135,
+    "img": "https://static.divine-pride.net/images/items/item/4135.png"
    },
    {
-    "nome": "Carta Solidificador Ominoso"
+    "nome": "Carta Solidificador Ominoso",
+    "id": 27114,
+    "img": "https://static.divine-pride.net/images/items/item/27114.png"
    },
    {
-    "nome": "Carta Sombra do Guardião"
+    "nome": "Carta Sombra do Guardião",
+    "id": 4456,
+    "img": "https://static.divine-pride.net/images/items/item/4456.png"
    },
    {
-    "nome": "Carta Tao Gunka"
+    "nome": "Carta Tao Gunka",
+    "id": 4302,
+    "img": "https://static.divine-pride.net/images/items/item/4302.png"
    },
    {
-    "nome": "Carta Tao Gunka Selada"
+    "nome": "Carta Tao Gunka Selada",
+    "id": 4493,
+    "img": "https://static.divine-pride.net/images/items/item/4493.png"
    }
   ],
   "arma": [
    {
-    "nome": "Carta Agressor"
+    "nome": "Carta Agressor",
+    "id": 4246,
+    "img": "https://static.divine-pride.net/images/items/item/4246.png"
    },
    {
-    "nome": "Carta Anaconda"
+    "nome": "Carta Anaconda",
+    "id": 4062,
+    "img": "https://static.divine-pride.net/images/items/item/4062.png"
    },
    {
-    "nome": "Carta Andre"
+    "nome": "Carta Andre",
+    "id": 4043,
+    "img": "https://static.divine-pride.net/images/items/item/4043.png"
    },
    {
-    "nome": "Carta Apocalipse Infernal"
+    "nome": "Carta Apocalipse Infernal",
+    "id": 4477,
+    "img": "https://static.divine-pride.net/images/items/item/4477.png"
    },
    {
-    "nome": "Carta Aranha Pom"
+    "nome": "Carta Aranha Pom",
+    "id": 4514,
+    "img": "https://static.divine-pride.net/images/items/item/4514.png"
    },
    {
-    "nome": "Carta Aunoe"
+    "nome": "Carta Aunoe",
+    "id": 4464,
+    "img": "https://static.divine-pride.net/images/items/item/4464.png"
    },
    {
-    "nome": "Carta Bafomé"
+    "nome": "Carta Bafomé",
+    "id": 4147,
+    "img": "https://static.divine-pride.net/images/items/item/4147.png"
    },
    {
-    "nome": "Carta Butoijo"
+    "nome": "Carta Butoijo",
+    "id": 4519,
+    "img": "https://static.divine-pride.net/images/items/item/4519.png"
    },
    {
-    "nome": "Carta Caramelo"
+    "nome": "Carta Caramelo",
+    "id": 4063,
+    "img": "https://static.divine-pride.net/images/items/item/4063.png"
    },
    {
-    "nome": "Carta Cavaleiro Branco"
+    "nome": "Carta Cavaleiro Branco",
+    "id": 4608,
+    "img": "https://static.divine-pride.net/images/items/item/4608.png"
    },
    {
-    "nome": "Carta Cavaleiro Branco Mutante"
+    "nome": "Carta Cavaleiro Branco Mutante",
+    "id": 27384,
+    "img": "https://static.divine-pride.net/images/items/item/27384.png"
    },
    {
-    "nome": "Carta Cavaleiro do Abismo"
+    "nome": "Carta Cavaleiro do Abismo",
+    "id": 4140,
+    "img": "https://static.divine-pride.net/images/items/item/4140.png"
    },
    {
-    "nome": "Carta Cavaleiro Mutante"
+    "nome": "Carta Cavaleiro Mutante",
+    "id": 27384,
+    "img": "https://static.divine-pride.net/images/items/item/27384.png"
    },
    {
-    "nome": "Carta Cientista da Regenschrim"
+    "nome": "Carta Cientista da Regenschrim",
+    "id": 300265,
+    "img": "https://static.divine-pride.net/images/items/item/300265.png"
    },
    {
-    "nome": "Carta Cobalto"
+    "nome": "Carta Cobalto",
+    "id": 4475,
+    "img": "https://static.divine-pride.net/images/items/item/4475.png"
    },
    {
-    "nome": "Carta Doppelganger"
+    "nome": "Carta Doppelganger",
+    "id": 4142,
+    "img": "https://static.divine-pride.net/images/items/item/4142.png"
    },
    {
-    "nome": "Carta Drainliar"
+    "nome": "Carta Drainliar",
+    "id": 4069,
+    "img": "https://static.divine-pride.net/images/items/item/4069.png"
    },
    {
-    "nome": "Carta Drake"
+    "nome": "Carta Drake",
+    "id": 4137,
+    "img": "https://static.divine-pride.net/images/items/item/4137.png"
    },
    {
-    "nome": "Carta Drácula"
+    "nome": "Carta Drácula",
+    "id": 4134,
+    "img": "https://static.divine-pride.net/images/items/item/4134.png"
    },
    {
-    "nome": "Carta Escorpião"
+    "nome": "Carta Escorpião",
+    "id": 4068,
+    "img": "https://static.divine-pride.net/images/items/item/4068.png"
    },
    {
-    "nome": "Carta Esqueleto Arqueiro"
+    "nome": "Carta Esqueleto Arqueiro",
+    "id": 4094,
+    "img": "https://static.divine-pride.net/images/items/item/4094.png"
    },
    {
-    "nome": "Carta Esqueleto Operário"
+    "nome": "Carta Esqueleto Operário",
+    "id": 4092,
+    "img": "https://static.divine-pride.net/images/items/item/4092.png"
    },
    {
-    "nome": "Carta Flora"
+    "nome": "Carta Flora",
+    "id": 4080,
+    "img": "https://static.divine-pride.net/images/items/item/4080.png"
    },
    {
-    "nome": "Carta Fragmento de Alma"
+    "nome": "Carta Fragmento de Alma",
+    "id": 27289,
+    "img": "https://static.divine-pride.net/images/items/item/27289.png"
    },
    {
-    "nome": "Carta General Tartaruga"
+    "nome": "Carta General Tartaruga",
+    "id": 4305,
+    "img": "https://static.divine-pride.net/images/items/item/4305.png"
    },
    {
-    "nome": "Carta Ghostring Caótico"
+    "nome": "Carta Ghostring Caótico",
+    "id": 27339,
+    "img": "https://static.divine-pride.net/images/items/item/27339.png"
    },
    {
-    "nome": "Carta Goblin"
+    "nome": "Carta Goblin",
+    "id": 4060,
+    "img": "https://static.divine-pride.net/images/items/item/4060.png"
    },
    {
-    "nome": "Carta Golem de Bradium"
+    "nome": "Carta Golem de Bradium",
+    "id": 4472,
+    "img": "https://static.divine-pride.net/images/items/item/4472.png"
    },
    {
-    "nome": "Carta Hidra"
+    "nome": "Carta Hidra",
+    "id": 4035,
+    "img": "https://static.divine-pride.net/images/items/item/4035.png"
    },
    {
-    "nome": "Carta Kaho"
+    "nome": "Carta Kaho",
+    "id": 4065,
+    "img": "https://static.divine-pride.net/images/items/item/4065.png"
    },
    {
-    "nome": "Carta Larva de Centopeia"
+    "nome": "Carta Larva de Centopeia",
+    "id": 4452,
+    "img": "https://static.divine-pride.net/images/items/item/4452.png"
    },
    {
-    "nome": "Carta Leão da Montanha"
+    "nome": "Carta Leão da Montanha",
+    "id": 4453,
+    "img": "https://static.divine-pride.net/images/items/item/4453.png"
    },
    {
-    "nome": "Carta Lobo do Deserto"
+    "nome": "Carta Lobo do Deserto",
+    "id": 4082,
+    "img": "https://static.divine-pride.net/images/items/item/4082.png"
    },
    {
-    "nome": "Carta Mandrágora"
+    "nome": "Carta Mandrágora",
+    "id": 4030,
+    "img": "https://static.divine-pride.net/images/items/item/4030.png"
    },
    {
-    "nome": "Carta Mao Guai"
+    "nome": "Carta Mao Guai",
+    "id": 4202,
+    "img": "https://static.divine-pride.net/images/items/item/4202.png"
    },
    {
-    "nome": "Carta Marca-Tempo"
+    "nome": "Carta Marca-Tempo",
+    "id": 4299,
+    "img": "https://static.divine-pride.net/images/items/item/4299.png"
    },
    {
-    "nome": "Carta Minorous"
+    "nome": "Carta Minorous",
+    "id": 4126,
+    "img": "https://static.divine-pride.net/images/items/item/4126.png"
    },
    {
-    "nome": "Carta Mosca Caçadora"
+    "nome": "Carta Mosca Caçadora",
+    "id": 4115,
+    "img": "https://static.divine-pride.net/images/items/item/4115.png"
    },
    {
-    "nome": "Carta Mímico do Pesadelo"
+    "nome": "Carta Mímico do Pesadelo",
+    "id": 4654,
+    "img": "https://static.divine-pride.net/images/items/item/4654.png"
    },
    {
-    "nome": "Carta Naga"
+    "nome": "Carta Naga",
+    "id": 4469,
+    "img": "https://static.divine-pride.net/images/items/item/4469.png"
    },
    {
-    "nome": "Carta Necromante"
+    "nome": "Carta Necromante",
+    "id": 4440,
+    "img": "https://static.divine-pride.net/images/items/item/4440.png"
    },
    {
-    "nome": "Carta Nepenthes"
+    "nome": "Carta Nepenthes",
+    "id": 4470,
+    "img": "https://static.divine-pride.net/images/items/item/4470.png"
    },
    {
-    "nome": "Carta Nihil"
+    "nome": "Carta Nihil",
+    "id": 27196,
+    "img": "https://static.divine-pride.net/images/items/item/27196.png"
    },
    {
-    "nome": "Carta Orc Esqueleto"
+    "nome": "Carta Orc Esqueleto",
+    "id": 4085,
+    "img": "https://static.divine-pride.net/images/items/item/4085.png"
    },
    {
-    "nome": "Carta Ovo de Draco"
+    "nome": "Carta Ovo de Draco",
+    "id": 4471,
+    "img": "https://static.divine-pride.net/images/items/item/4471.png"
    },
    {
-    "nome": "Carta Ovo de Pecopeco"
+    "nome": "Carta Ovo de Pecopeco",
+    "id": 4007,
+    "img": "https://static.divine-pride.net/images/items/item/4007.png"
    },
    {
-    "nome": "Carta Papel"
+    "nome": "Carta Papel",
+    "id": 4172,
+    "img": "https://static.divine-pride.net/images/items/item/4172.png"
    },
    {
-    "nome": "Carta Pesar de Thanatos"
+    "nome": "Carta Pesar de Thanatos",
+    "id": 4398,
+    "img": "https://static.divine-pride.net/images/items/item/4398.png"
    },
    {
-    "nome": "Carta Petite"
+    "nome": "Carta Petite",
+    "id": 4118,
+    "img": "https://static.divine-pride.net/images/items/item/4118.png"
    },
    {
-    "nome": "Carta Pinguicula"
+    "nome": "Carta Pinguicula",
+    "id": 4476,
+    "img": "https://static.divine-pride.net/images/items/item/4476.png"
    },
    {
-    "nome": "Carta Plaga Viciada"
+    "nome": "Carta Plaga Viciada",
+    "id": 300114,
+    "img": "https://static.divine-pride.net/images/items/item/300114.png"
    },
    {
-    "nome": "Carta Poring Noel"
+    "nome": "Carta Poring Noel",
+    "id": 4005,
+    "img": "https://static.divine-pride.net/images/items/item/4005.png"
    },
    {
-    "nome": "Carta Samurai Encarnado"
+    "nome": "Carta Samurai Encarnado",
+    "id": 4263,
+    "img": "https://static.divine-pride.net/images/items/item/4263.png"
    },
    {
-    "nome": "Carta Sedora"
+    "nome": "Carta Sedora",
+    "id": 4521,
+    "img": "https://static.divine-pride.net/images/items/item/4521.png"
    },
    {
-    "nome": "Carta Strouf"
+    "nome": "Carta Strouf",
+    "id": 4111,
+    "img": "https://static.divine-pride.net/images/items/item/4111.png"
    },
    {
-    "nome": "Carta Ursinhos Coloridos"
+    "nome": "Carta Ursinhos Coloridos",
+    "id": 27286,
+    "img": "https://static.divine-pride.net/images/items/item/27286.png"
    },
    {
-    "nome": "Carta Vadon"
+    "nome": "Carta Vadon",
+    "id": 4049,
+    "img": "https://static.divine-pride.net/images/items/item/4049.png"
    },
    {
-    "nome": "Carta Zakudam"
+    "nome": "Carta Zakudam",
+    "id": 4474,
+    "img": "https://static.divine-pride.net/images/items/item/4474.png"
    },
    {
-    "nome": "Carta Zipper"
+    "nome": "Carta Zipper",
+    "id": 4281,
+    "img": "https://static.divine-pride.net/images/items/item/4281.png"
    },
    {
-    "nome": "Carta Árvore Anciã"
+    "nome": "Carta Árvore Anciã",
+    "id": 4473,
+    "img": "https://static.divine-pride.net/images/items/item/4473.png"
    }
   ],
   "escudo": [
    {
-    "nome": "Carta Alice"
+    "nome": "Carta Alice",
+    "id": 4253,
+    "img": "https://static.divine-pride.net/images/items/item/4253.png"
    },
    {
-    "nome": "Carta Anubis"
+    "nome": "Carta Anubis",
+    "id": 4138,
+    "img": "https://static.divine-pride.net/images/items/item/4138.png"
    },
    {
-    "nome": "Carta Basilisco Guarda"
+    "nome": "Carta Basilisco Guarda",
+    "id": 4660,
+    "img": "https://static.divine-pride.net/images/items/item/4660.png"
    },
    {
-    "nome": "Carta Besouro-Ladrão Dourado"
+    "nome": "Carta Besouro-Ladrão Dourado",
+    "id": 4128,
+    "img": "https://static.divine-pride.net/images/items/item/4128.png"
    },
    {
-    "nome": "Carta Bijou"
+    "nome": "Carta Bijou",
+    "id": 4636,
+    "img": "https://static.divine-pride.net/images/items/item/4636.png"
    },
    {
-    "nome": "Carta Brasa"
+    "nome": "Carta Brasa",
+    "id": 27353,
+    "img": "https://static.divine-pride.net/images/items/item/27353.png"
    },
    {
-    "nome": "Carta Cavaleira Khalitzburg"
+    "nome": "Carta Cavaleira Khalitzburg",
+    "id": 4609,
+    "img": "https://static.divine-pride.net/images/items/item/4609.png"
    },
    {
-    "nome": "Carta Centopeia"
+    "nome": "Carta Centopeia",
+    "id": 4447,
+    "img": "https://static.divine-pride.net/images/items/item/4447.png"
    },
    {
-    "nome": "Carta Cornus"
+    "nome": "Carta Cornus",
+    "id": 4448,
+    "img": "https://static.divine-pride.net/images/items/item/4448.png"
    },
    {
-    "nome": "Carta Crânio Flamejante"
+    "nome": "Carta Crânio Flamejante",
+    "id": 4439,
+    "img": "https://static.divine-pride.net/images/items/item/4439.png"
    },
    {
-    "nome": "Carta Draco"
+    "nome": "Carta Draco",
+    "id": 4444,
+    "img": "https://static.divine-pride.net/images/items/item/4444.png"
    },
    {
-    "nome": "Carta Elemental da Água"
+    "nome": "Carta Elemental da Água",
+    "id": 4443,
+    "img": "https://static.divine-pride.net/images/items/item/4443.png"
    },
    {
-    "nome": "Carta Executor"
+    "nome": "Carta Executor",
+    "id": 4250,
+    "img": "https://static.divine-pride.net/images/items/item/4250.png"
    },
    {
-    "nome": "Carta Explosão"
+    "nome": "Carta Explosão",
+    "id": 27349,
+    "img": "https://static.divine-pride.net/images/items/item/27349.png"
    },
    {
-    "nome": "Carta Golem de Fogo"
+    "nome": "Carta Golem de Fogo",
+    "id": 27029,
+    "img": "https://static.divine-pride.net/images/items/item/27029.png"
    },
    {
-    "nome": "Carta Guerreiro Orc"
+    "nome": "Carta Guerreiro Orc",
+    "id": 4066,
+    "img": "https://static.divine-pride.net/images/items/item/4066.png"
    },
    {
-    "nome": "Carta Hodremlin"
+    "nome": "Carta Hodremlin",
+    "id": 4413,
+    "img": "https://static.divine-pride.net/images/items/item/4413.png"
    },
    {
-    "nome": "Carta Khalitzburg"
+    "nome": "Carta Khalitzburg",
+    "id": 4136,
+    "img": "https://static.divine-pride.net/images/items/item/4136.png"
    },
    {
-    "nome": "Carta Khalitzburg Mutante"
+    "nome": "Carta Khalitzburg Mutante",
+    "id": 27385,
+    "img": "https://static.divine-pride.net/images/items/item/27385.png"
    },
    {
-    "nome": "Carta Marse Abismal"
+    "nome": "Carta Marse Abismal",
+    "id": 300143,
+    "img": "https://static.divine-pride.net/images/items/item/300143.png"
    },
    {
-    "nome": "Carta Maya"
+    "nome": "Carta Maya",
+    "id": 4146,
+    "img": "https://static.divine-pride.net/images/items/item/4146.png"
    },
    {
-    "nome": "Carta Maya Selada"
+    "nome": "Carta Maya Selada",
+    "id": 27212,
+    "img": "https://static.divine-pride.net/images/items/item/27212.png"
    },
    {
-    "nome": "Carta Medusa"
+    "nome": "Carta Medusa",
+    "id": 4124,
+    "img": "https://static.divine-pride.net/images/items/item/4124.png"
    },
    {
-    "nome": "Carta Mosca Caótica"
+    "nome": "Carta Mosca Caótica",
+    "id": 27337,
+    "img": "https://static.divine-pride.net/images/items/item/27337.png"
    },
    {
-    "nome": "Carta Mysteltainn"
+    "nome": "Carta Mysteltainn",
+    "id": 4207,
+    "img": "https://static.divine-pride.net/images/items/item/4207.png"
    },
    {
-    "nome": "Carta Ovo de Andre"
+    "nome": "Carta Ovo de Andre",
+    "id": 4013,
+    "img": "https://static.divine-pride.net/images/items/item/4013.png"
    },
    {
-    "nome": "Carta Penomena"
+    "nome": "Carta Penomena",
+    "id": 4314,
+    "img": "https://static.divine-pride.net/images/items/item/4314.png"
    },
    {
-    "nome": "Carta Petite Voador"
+    "nome": "Carta Petite Voador",
+    "id": 4120,
+    "img": "https://static.divine-pride.net/images/items/item/4120.png"
    },
    {
-    "nome": "Carta Poporing Caótico"
+    "nome": "Carta Poporing Caótico",
+    "id": 27341,
+    "img": "https://static.divine-pride.net/images/items/item/27341.png"
    },
    {
-    "nome": "Carta Pé-Grande"
+    "nome": "Carta Pé-Grande",
+    "id": 4074,
+    "img": "https://static.divine-pride.net/images/items/item/4074.png"
    },
    {
-    "nome": "Carta Rafflesia Anoldi"
+    "nome": "Carta Rafflesia Anoldi",
+    "id": 4515,
+    "img": "https://static.divine-pride.net/images/items/item/4515.png"
    },
    {
-    "nome": "Carta Rafllesia"
+    "nome": "Carta Rafllesia",
+    "id": 4083,
+    "img": "https://static.divine-pride.net/images/items/item/4083.png"
    },
    {
-    "nome": "Carta Sapo de Thara"
+    "nome": "Carta Sapo de Thara",
+    "id": 4058,
+    "img": "https://static.divine-pride.net/images/items/item/4058.png"
    },
    {
-    "nome": "Carta Sombra Obscura"
+    "nome": "Carta Sombra Obscura",
+    "id": 4449,
+    "img": "https://static.divine-pride.net/images/items/item/4449.png"
    },
    {
-    "nome": "Carta Sorrateiro Caótico"
+    "nome": "Carta Sorrateiro Caótico",
+    "id": 27336,
+    "img": "https://static.divine-pride.net/images/items/item/27336.png"
    },
    {
-    "nome": "Carta Tatacho"
+    "nome": "Carta Tatacho",
+    "id": 4442,
+    "img": "https://static.divine-pride.net/images/items/item/4442.png"
    },
    {
-    "nome": "Carta Tirfing"
+    "nome": "Carta Tirfing",
+    "id": 4254,
+    "img": "https://static.divine-pride.net/images/items/item/4254.png"
    },
    {
-    "nome": "Carta Ursinho"
+    "nome": "Carta Ursinho",
+    "id": 4340,
+    "img": "https://static.divine-pride.net/images/items/item/4340.png"
    },
    {
-    "nome": "Carta Vespa Vagalume"
+    "nome": "Carta Vespa Vagalume",
+    "id": 4445,
+    "img": "https://static.divine-pride.net/images/items/item/4445.png"
    }
   ],
   "capa": [
    {
-    "nome": "Carta Algoz Eremes"
+    "nome": "Carta Algoz Eremes",
+    "id": 4674,
+    "img": "https://static.divine-pride.net/images/items/item/4674.png"
    },
    {
-    "nome": "Carta Aliot"
+    "nome": "Carta Aliot",
+    "id": 4402,
+    "img": "https://static.divine-pride.net/images/items/item/4402.png"
    },
    {
-    "nome": "Carta Ancião Ancestral"
+    "nome": "Carta Ancião Ancestral",
+    "id": 4629,
+    "img": "https://static.divine-pride.net/images/items/item/4629.png"
    },
    {
-    "nome": "Carta Antigo Livro Danificado"
+    "nome": "Carta Antigo Livro Danificado",
+    "id": 4596,
+    "img": "https://static.divine-pride.net/images/items/item/4596.png"
    },
    {
-    "nome": "Carta Arqueiro Wootan"
+    "nome": "Carta Arqueiro Wootan",
+    "id": 27296,
+    "img": "https://static.divine-pride.net/images/items/item/27296.png"
    },
    {
-    "nome": "Carta Cenere"
+    "nome": "Carta Cenere",
+    "id": 4595,
+    "img": "https://static.divine-pride.net/images/items/item/4595.png"
    },
    {
-    "nome": "Carta Deviling"
+    "nome": "Carta Deviling",
+    "id": 4174,
+    "img": "https://static.divine-pride.net/images/items/item/4174.png"
    },
    {
-    "nome": "Carta Disparador de Pedras"
+    "nome": "Carta Disparador de Pedras",
+    "id": 27295,
+    "img": "https://static.divine-pride.net/images/items/item/27295.png"
    },
    {
-    "nome": "Carta Fen Absimal"
+    "nome": "Carta Fen Absimal",
+    "id": 300149,
+    "img": "https://static.divine-pride.net/images/items/item/300149.png"
    },
    {
-    "nome": "Carta Filhote de Orc"
+    "nome": "Carta Filhote de Orc",
+    "id": 4375,
+    "img": "https://static.divine-pride.net/images/items/item/4375.png"
    },
    {
-    "nome": "Carta Gabiru"
+    "nome": "Carta Gabiru",
+    "id": 27176,
+    "img": "https://static.divine-pride.net/images/items/item/27176.png"
    },
    {
-    "nome": "Carta Galactor"
+    "nome": "Carta Galactor",
+    "id": 4152,
+    "img": "https://static.divine-pride.net/images/items/item/4152.png"
    },
    {
-    "nome": "Carta Golem Ancestral"
+    "nome": "Carta Golem Ancestral",
+    "id": 27292,
+    "img": "https://static.divine-pride.net/images/items/item/27292.png"
    },
    {
-    "nome": "Carta Harpia"
+    "nome": "Carta Harpia",
+    "id": 4325,
+    "img": "https://static.divine-pride.net/images/items/item/4325.png"
    },
    {
-    "nome": "Carta Hode"
+    "nome": "Carta Hode",
+    "id": 4081,
+    "img": "https://static.divine-pride.net/images/items/item/4081.png"
    },
    {
-    "nome": "Carta Jakk"
+    "nome": "Carta Jakk",
+    "id": 4109,
+    "img": "https://static.divine-pride.net/images/items/item/4109.png"
    },
    {
-    "nome": "Carta Jejeling"
+    "nome": "Carta Jejeling",
+    "id": 4589,
+    "img": "https://static.divine-pride.net/images/items/item/4589.png"
    },
    {
-    "nome": "Carta Larva de Verme"
+    "nome": "Carta Larva de Verme",
+    "id": 27167,
+    "img": "https://static.divine-pride.net/images/items/item/27167.png"
    },
    {
-    "nome": "Carta Marionete"
+    "nome": "Carta Marionete",
+    "id": 4113,
+    "img": "https://static.divine-pride.net/images/items/item/4113.png"
    },
    {
-    "nome": "Carta Marte"
+    "nome": "Carta Marte",
+    "id": 4095,
+    "img": "https://static.divine-pride.net/images/items/item/4095.png"
    },
    {
-    "nome": "Carta Menblatt"
+    "nome": "Carta Menblatt",
+    "id": 4593,
+    "img": "https://static.divine-pride.net/images/items/item/4593.png"
    },
    {
-    "nome": "Carta Múmia Anciã do Pesadelo"
+    "nome": "Carta Múmia Anciã do Pesadelo",
+    "id": 4657,
+    "img": "https://static.divine-pride.net/images/items/item/4657.png"
    },
    {
-    "nome": "Carta Nuvem Tóxica"
+    "nome": "Carta Nuvem Tóxica",
+    "id": 4334,
+    "img": "https://static.divine-pride.net/images/items/item/4334.png"
    },
    {
-    "nome": "Carta Névoa"
+    "nome": "Carta Névoa",
+    "id": 4108,
+    "img": "https://static.divine-pride.net/images/items/item/4108.png"
    },
    {
-    "nome": "Carta Obsidiana Sinistra"
+    "nome": "Carta Obsidiana Sinistra",
+    "id": 27290,
+    "img": "https://static.divine-pride.net/images/items/item/27290.png"
    },
    {
-    "nome": "Carta Orc Zumbi"
+    "nome": "Carta Orc Zumbi",
+    "id": 4071,
+    "img": "https://static.divine-pride.net/images/items/item/4071.png"
    },
    {
-    "nome": "Carta Petal"
+    "nome": "Carta Petal",
+    "id": 4594,
+    "img": "https://static.divine-pride.net/images/items/item/4594.png"
    },
    {
-    "nome": "Carta Pitaya Amarela"
+    "nome": "Carta Pitaya Amarela",
+    "id": 300122,
+    "img": "https://static.divine-pride.net/images/items/item/300122.png"
    },
    {
-    "nome": "Carta Pitaya Roxa"
+    "nome": "Carta Pitaya Roxa",
+    "id": 300123,
+    "img": "https://static.divine-pride.net/images/items/item/300123.png"
    },
    {
-    "nome": "Carta Poeira"
+    "nome": "Carta Poeira",
+    "id": 4056,
+    "img": "https://static.divine-pride.net/images/items/item/4056.png"
    },
    {
-    "nome": "Carta Quimera Galensis"
+    "nome": "Carta Quimera Galensis",
+    "id": 300261,
+    "img": "https://static.divine-pride.net/images/items/item/300261.png"
    },
    {
-    "nome": "Carta Quimera Napeo"
+    "nome": "Carta Quimera Napeo",
+    "id": 300260,
+    "img": "https://static.divine-pride.net/images/items/item/300260.png"
    },
    {
-    "nome": "Carta Raflésia Superior"
+    "nome": "Carta Raflésia Superior",
+    "id": 300084,
+    "img": "https://static.divine-pride.net/images/items/item/300084.png"
    },
    {
-    "nome": "Carta Raydric"
+    "nome": "Carta Raydric",
+    "id": 4133,
+    "img": "https://static.divine-pride.net/images/items/item/4133.png"
    },
    {
-    "nome": "Carta Sussurro"
+    "nome": "Carta Sussurro",
+    "id": 4102,
+    "img": "https://static.divine-pride.net/images/items/item/4102.png"
    },
    {
-    "nome": "Carta Tapuru"
+    "nome": "Carta Tapuru",
+    "id": 27177,
+    "img": "https://static.divine-pride.net/images/items/item/27177.png"
    },
    {
-    "nome": "Carta Wakwak"
+    "nome": "Carta Wakwak",
+    "id": 4588,
+    "img": "https://static.divine-pride.net/images/items/item/4588.png"
    },
    {
-    "nome": "Carta Ísis"
+    "nome": "Carta Ísis",
+    "id": 4116,
+    "img": "https://static.divine-pride.net/images/items/item/4116.png"
    }
   ],
   "calcado": [
    {
-    "nome": "Carta Acidus Dourado"
+    "nome": "Carta Acidus Dourado",
+    "id": 4378,
+    "img": "https://static.divine-pride.net/images/items/item/4378.png"
    },
    {
-    "nome": "Carta Am Mut"
+    "nome": "Carta Am Mut",
+    "id": 4245,
+    "img": "https://static.divine-pride.net/images/items/item/4245.png"
    },
    {
-    "nome": "Carta Amon Ra"
+    "nome": "Carta Amon Ra",
+    "id": 4236,
+    "img": "https://static.divine-pride.net/images/items/item/4236.png"
    },
    {
-    "nome": "Carta Assistente"
+    "nome": "Carta Assistente",
+    "id": 300081,
+    "img": "https://static.divine-pride.net/images/items/item/300081.png"
    },
    {
-    "nome": "Carta Besouro-Ladrão Macho"
+    "nome": "Carta Besouro-Ladrão Macho",
+    "id": 4050,
+    "img": "https://static.divine-pride.net/images/items/item/4050.png"
    },
    {
-    "nome": "Carta Bispo Decadente"
+    "nome": "Carta Bispo Decadente",
+    "id": 4441,
+    "img": "https://static.divine-pride.net/images/items/item/4441.png"
    },
    {
-    "nome": "Carta Chonchon"
+    "nome": "Carta Chonchon",
+    "id": 4009,
+    "img": "https://static.divine-pride.net/images/items/item/4009.png"
    },
    {
-    "nome": "Carta Cookie Natalino"
+    "nome": "Carta Cookie Natalino",
+    "id": 4235,
+    "img": "https://static.divine-pride.net/images/items/item/4235.png"
    },
    {
-    "nome": "Carta Diabinho"
+    "nome": "Carta Diabinho",
+    "id": 4204,
+    "img": "https://static.divine-pride.net/images/items/item/4204.png"
    },
    {
-    "nome": "Carta Eddga"
+    "nome": "Carta Eddga",
+    "id": 4123,
+    "img": "https://static.divine-pride.net/images/items/item/4123.png"
    },
    {
-    "nome": "Carta Eggyra"
+    "nome": "Carta Eggyra",
+    "id": 4070,
+    "img": "https://static.divine-pride.net/images/items/item/4070.png"
    },
    {
-    "nome": "Carta Esqueleto General"
+    "nome": "Carta Esqueleto General",
+    "id": 4221,
+    "img": "https://static.divine-pride.net/images/items/item/4221.png"
    },
    {
-    "nome": "Carta Estrondo"
+    "nome": "Carta Estrondo",
+    "id": 4267,
+    "img": "https://static.divine-pride.net/images/items/item/4267.png"
    },
    {
-    "nome": "Carta Ferus Verde"
+    "nome": "Carta Ferus Verde",
+    "id": 4381,
+    "img": "https://static.divine-pride.net/images/items/item/4381.png"
    },
    {
-    "nome": "Carta Flor do Luar"
+    "nome": "Carta Flor do Luar",
+    "id": 4131,
+    "img": "https://static.divine-pride.net/images/items/item/4131.png"
    },
    {
-    "nome": "Carta Freeoni"
+    "nome": "Carta Freeoni",
+    "id": 4121,
+    "img": "https://static.divine-pride.net/images/items/item/4121.png"
    },
    {
-    "nome": "Carta Gajomart"
+    "nome": "Carta Gajomart",
+    "id": 4151,
+    "img": "https://static.divine-pride.net/images/items/item/4151.png"
    },
    {
-    "nome": "Carta Gullinbursti"
+    "nome": "Carta Gullinbursti",
+    "id": 4164,
+    "img": "https://static.divine-pride.net/images/items/item/4164.png"
    },
    {
-    "nome": "Carta Lady Tanee"
+    "nome": "Carta Lady Tanee",
+    "id": 4376,
+    "img": "https://static.divine-pride.net/images/items/item/4376.png"
    },
    {
-    "nome": "Carta Matyr"
+    "nome": "Carta Matyr",
+    "id": 4097,
+    "img": "https://static.divine-pride.net/images/items/item/4097.png"
    },
    {
-    "nome": "Carta Mão de Ferro"
+    "nome": "Carta Mão de Ferro",
+    "id": 4239,
+    "img": "https://static.divine-pride.net/images/items/item/4239.png"
    },
    {
-    "nome": "Carta Sohee"
+    "nome": "Carta Sohee",
+    "id": 4100,
+    "img": "https://static.divine-pride.net/images/items/item/4100.png"
    },
    {
-    "nome": "Carta Soldado Atirador"
+    "nome": "Carta Soldado Atirador",
+    "id": 4367,
+    "img": "https://static.divine-pride.net/images/items/item/4367.png"
    },
    {
-    "nome": "Carta Verit"
+    "nome": "Carta Verit",
+    "id": 4107,
+    "img": "https://static.divine-pride.net/images/items/item/4107.png"
    },
    {
-    "nome": "Carta Verit do Pesadelo"
+    "nome": "Carta Verit do Pesadelo",
+    "id": 4658,
+    "img": "https://static.divine-pride.net/images/items/item/4658.png"
    },
    {
     "nome": "Carta Verit Sombrio"
    },
    {
-    "nome": "Carta Verme Ancião"
+    "nome": "Carta Verme Ancião",
+    "id": 4249,
+    "img": "https://static.divine-pride.net/images/items/item/4249.png"
    },
    {
-    "nome": "Carta Zumbi Prisioneiro"
+    "nome": "Carta Zumbi Prisioneiro",
+    "id": 4275,
+    "img": "https://static.divine-pride.net/images/items/item/4275.png"
    }
   ],
   "acessorio": [
    {
-    "nome": "Carta Alma Penada"
+    "nome": "Carta Alma Penada",
+    "id": 4210,
+    "img": "https://static.divine-pride.net/images/items/item/4210.png"
    },
    {
-    "nome": "Carta Atria"
+    "nome": "Carta Atria",
+    "id": 27262,
+    "img": "https://static.divine-pride.net/images/items/item/27262.png"
    },
    {
-    "nome": "Carta Barão Coruja"
+    "nome": "Carta Barão Coruja",
+    "id": 4238,
+    "img": "https://static.divine-pride.net/images/items/item/4238.png"
    },
    {
-    "nome": "Carta Barão Corvo"
+    "nome": "Carta Barão Corvo",
+    "id": 300267,
+    "img": "https://static.divine-pride.net/images/items/item/300267.png"
    },
    {
-    "nome": "Carta Belzebu"
+    "nome": "Carta Belzebu",
+    "id": 4145,
+    "img": "https://static.divine-pride.net/images/items/item/4145.png"
    },
    {
     "nome": "Carta Cinzer"
    },
    {
-    "nome": "Carta Condor de Fogo"
+    "nome": "Carta Condor de Fogo",
+    "id": 27026,
+    "img": "https://static.divine-pride.net/images/items/item/27026.png"
    },
    {
-    "nome": "Carta Cookie"
+    "nome": "Carta Cookie",
+    "id": 4293,
+    "img": "https://static.divine-pride.net/images/items/item/4293.png"
    },
    {
-    "nome": "Carta Coringa"
+    "nome": "Carta Coringa",
+    "id": 4139,
+    "img": "https://static.divine-pride.net/images/items/item/4139.png"
    },
    {
-    "nome": "Carta Creamy"
+    "nome": "Carta Creamy",
+    "id": 4040,
+    "img": "https://static.divine-pride.net/images/items/item/4040.png"
    },
    {
-    "nome": "Carta Duque Coruja"
+    "nome": "Carta Duque Coruja",
+    "id": 4237,
+    "img": "https://static.divine-pride.net/images/items/item/4237.png"
    },
    {
-    "nome": "Carta Elvira"
+    "nome": "Carta Elvira",
+    "id": 4577,
+    "img": "https://static.divine-pride.net/images/items/item/4577.png"
    },
    {
-    "nome": "Carta Esporo"
+    "nome": "Carta Esporo",
+    "id": 4022,
+    "img": "https://static.divine-pride.net/images/items/item/4022.png"
    },
    {
-    "nome": "Carta Esporo Venenoso"
+    "nome": "Carta Esporo Venenoso",
+    "id": 4048,
+    "img": "https://static.divine-pride.net/images/items/item/4048.png"
    },
    {
-    "nome": "Carta Fen"
+    "nome": "Carta Fen",
+    "id": 4077,
+    "img": "https://static.divine-pride.net/images/items/item/4077.png"
    },
    {
-    "nome": "Carta Fumacento"
+    "nome": "Carta Fumacento",
+    "id": 4044,
+    "img": "https://static.divine-pride.net/images/items/item/4044.png"
    },
    {
-    "nome": "Carta Grimório Errante"
+    "nome": "Carta Grimório Errante",
+    "id": 300105,
+    "img": "https://static.divine-pride.net/images/items/item/300105.png"
    },
    {
-    "nome": "Carta Gárgula"
+    "nome": "Carta Gárgula",
+    "id": 4149,
+    "img": "https://static.divine-pride.net/images/items/item/4149.png"
    },
    {
-    "nome": "Carta Horong"
+    "nome": "Carta Horong",
+    "id": 4103,
+    "img": "https://static.divine-pride.net/images/items/item/4103.png"
    },
    {
-    "nome": "Carta Imp"
+    "nome": "Carta Imp",
+    "id": 4433,
+    "img": "https://static.divine-pride.net/images/items/item/4433.png"
    },
    {
-    "nome": "Carta Kukre"
+    "nome": "Carta Kukre",
+    "id": 4027,
+    "img": "https://static.divine-pride.net/images/items/item/4027.png"
    },
    {
-    "nome": "Carta Mavka"
+    "nome": "Carta Mavka",
+    "id": 27161,
+    "img": "https://static.divine-pride.net/images/items/item/27161.png"
    },
    {
-    "nome": "Carta Muka"
+    "nome": "Carta Muka",
+    "id": 4036,
+    "img": "https://static.divine-pride.net/images/items/item/4036.png"
    },
    {
-    "nome": "Carta Mula-Sem-Cabeça"
+    "nome": "Carta Mula-Sem-Cabeça",
+    "id": 27125,
+    "img": "https://static.divine-pride.net/images/items/item/27125.png"
    },
    {
-    "nome": "Carta Osíris"
+    "nome": "Carta Osíris",
+    "id": 4144,
+    "img": "https://static.divine-pride.net/images/items/item/4144.png"
    },
    {
-    "nome": "Carta Poporing"
+    "nome": "Carta Poporing",
+    "id": 4033,
+    "img": "https://static.divine-pride.net/images/items/item/4033.png"
    },
    {
-    "nome": "Carta Rabo de Verme"
+    "nome": "Carta Rabo de Verme",
+    "id": 4034,
+    "img": "https://static.divine-pride.net/images/items/item/4034.png"
    },
    {
-    "nome": "Carta Sapo Cinzento"
+    "nome": "Carta Sapo Cinzento",
+    "id": 300211,
+    "img": "https://static.divine-pride.net/images/items/item/300211.png"
    },
    {
-    "nome": "Carta Sapo de Lava"
+    "nome": "Carta Sapo de Lava",
+    "id": 300216,
+    "img": "https://static.divine-pride.net/images/items/item/300216.png"
    },
    {
-    "nome": "Carta Scaraba"
+    "nome": "Carta Scaraba",
+    "id": 4505,
+    "img": "https://static.divine-pride.net/images/items/item/4505.png"
    },
    {
-    "nome": "Carta Scaraba Dourado"
+    "nome": "Carta Scaraba Dourado",
+    "id": 4508,
+    "img": "https://static.divine-pride.net/images/items/item/4508.png"
    },
    {
-    "nome": "Carta Siroma"
+    "nome": "Carta Siroma",
+    "id": 4416,
+    "img": "https://static.divine-pride.net/images/items/item/4416.png"
    },
    {
-    "nome": "Carta Tarou"
+    "nome": "Carta Tarou",
+    "id": 4028,
+    "img": "https://static.divine-pride.net/images/items/item/4028.png"
    },
    {
-    "nome": "Carta Vitata"
+    "nome": "Carta Vitata",
+    "id": 4053,
+    "img": "https://static.divine-pride.net/images/items/item/4053.png"
    },
    {
-    "nome": "Carta Yoyo"
+    "nome": "Carta Yoyo",
+    "id": 4051,
+    "img": "https://static.divine-pride.net/images/items/item/4051.png"
    },
    {
-    "nome": "Carta Zerom"
+    "nome": "Carta Zerom",
+    "id": 4064,
+    "img": "https://static.divine-pride.net/images/items/item/4064.png"
    }
   ]
  }

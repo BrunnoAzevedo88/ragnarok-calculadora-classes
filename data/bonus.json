@@ -1,0 +1,3952 @@
+{
+ "_meta": {
+  "descricao": "Bônus estruturados de equipamentos, cartas e encantamentos, indexados pelo NOME EXATO usado em itens-equipamentos.json, cartas.json e encantamentos.json. Arquivo separado de propósito: a base de itens/cartas (sprites) evolui sem conflitar com os bônus. Item sem entrada aqui = bônus 0 (a interface avisa 'bônus não cadastrado'). Nunca inventar número: só entra valor confirmado em fonte.",
+  "fontes": [
+   "Divine Pride (https://www.divine-pride.net/) — páginas públicas dos itens, consultadas em 28/12/2026 (a API exige chave; foram usadas as páginas públicas)",
+   "bROWiki — Equipamentos Ilusión/Automatron, Lista de Cartas, Encantamento, consultada em 28/12/2026",
+   "iRO Wiki — Issgard (Invernal/Snow Flower) e Temporal Boots, consultada em 28/12/2026",
+   "Wikis MuhRO/ChronoRO — Éden/Paradise e Grácil/Grace, consultadas em 28/12/2026"
+  ],
+  "convencoes": [
+   "Percentuais são números (5 = +5%). conjVariavelPct e posConjPct NEGATIVOS = redução (ex.: -10 = conjuração 10% mais rápida). conjFixaSeg negativo = redução em segundos.",
+   "atq/atqm de arma incluem o ATQ/ATQM base da arma quando confirmado (armas OS).",
+   "porRefino: valor por nível de refino; porRefinoCada (opcional, padrão 1): aplica floor(refino/cada) vezes (ex.: '+10 a cada 2 refinos').",
+   "refinoMinimo: {'7': {...}} = bônus extra a partir daquele refino (acumula com os demais marcos).",
+   "Encantamento usa o refino do slot onde está (módulos Ilusión/Automatron escalam com o refino da peça).",
+   "conjunto: objeto ou lista de objetos {nome, pecas:[nomes exatos], bonus}; aplica uma vez quando todas as peças estão equipadas (sem duplicar se definido em mais de uma peça).",
+   "Extensões além do schema combinado: porRefinoCada, porNivel {cada, ate, bonus} e nivelMinimo {nivel: bonus} (Éden), porAtributoBase {ATRIBUTO: {cada, bonus}} e atributoBaseMinimo {ATRIBUTO: {minimo: bonus}} (cartas de capa e Botas Temporais).",
+   "nota: o que NÃO foi estruturado (dano em raça/elemento/tamanho, proc temporário, dano de habilidade, cura, conversão). Entrada só com nota conta como cadastrada, mas soma 0.",
+   "Nomes de encantamento se repetem entre grupos em encantamentos.json (ex.: 'Espírito do Lutador 4'); aqui cada nome tem uma entrada só, pois o efeito é o mesmo."
+  ],
+  "cobertura": {
+   "equipamentos": {
+    "comBonusEstruturado": 83,
+    "soNota": 74,
+    "totalBase": 555
+   },
+   "cartas": {
+    "comBonusEstruturado": 52,
+    "soNota": 95,
+    "totalBase": 270
+   },
+   "encantamentos": {
+    "comBonusEstruturado": 96,
+    "soNota": 140,
+    "totalBase": 367
+   }
+  },
+  "limitacoes": [
+   "Cobertura parcial e honesta: conjuntos Ilusión/Automatron/Éden/Grácil/Lobo Cinzento/Invernal, Botas Temporais, módulos e automódulos estão completos ou quase; a maioria das 250 armas e dos trajes Grácil de classe ainda não tem bônus estruturado (só nota ou nada).",
+   "Bônus aleatórios (moduladores de armas OS, bônus aleatórios de instância) não são estruturados: variam por item.",
+   "Efeitos de proc (+200 de atributo, L-*/F-*), dano de habilidade específica (automódulos H-*, armas Fides), dano/resistência por raça/elemento/tamanho e cura ficam em 'nota', sem somar nos resultados.",
+   "Conjuntos que dependem de soma de refinos (Grácil) ou de grau (grade) não são estruturados.",
+   "Alguns encantamentos clássicos sem valor confirmado nesta coleta ficaram fora (Pedra de Encantamento 2/3, Pedra de Crítico, Fatal 1-3, Super Força e similares, Joias/Insígnias Temporais, Essências de Morroc, Runas Ilusionais).",
+   "Valores são das fontes acima em 28/12/2026; balanceamentos do LATAM podem divergir."
+  ]
+ },
+ "equipamentos": {
+  "AC-B44-OS": {
+   "atq": 190,
+   "atqm": 135,
+   "nota": "dano com arco +5%; +7: velocidade de ataque +7%; +11: dano com arco +10% (extra)",
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Adaga Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Adaga Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Anel Físico do Éden": {
+   "atqPct": 2,
+   "nota": "conjuracão ininterrupta",
+   "nivelMinimo": {
+    "30": {
+     "atqPct": 1,
+     "aspdPct": 2
+    },
+    "45": {
+     "atqPct": 1,
+     "aspdPct": 3
+    },
+    "85": {
+     "atqPct": 1,
+     "aspdPct": 5
+    }
+   },
+   "conjunto": {
+    "nome": "Anel + Luva do Éden (físico)",
+    "pecas": [
+     "Anel Físico do Éden",
+     "Luva Física do Éden"
+    ],
+    "bonus": {
+     "conjFixaSeg": -0.2
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Anel Físico do Éden II": {
+   "atqPct": 3,
+   "nota": "conjuracão ininterrupta",
+   "nivelMinimo": {
+    "105": {
+     "atqPct": 2
+    },
+    "110": {
+     "danoFisicoPct": 5
+    },
+    "120": {
+     "nota": "dano crítico +5%"
+    }
+   },
+   "conjunto": {
+    "nome": "Anel + Luva do Éden II (físico)",
+    "pecas": [
+     "Anel Físico do Éden II",
+     "Luva Física do Éden II"
+    ],
+    "bonus": {
+     "conjFixaSeg": -0.2,
+     "aspdPct": 10
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Anel Mágico do Éden": {
+   "atqmPct": 2,
+   "nota": "conjuracão ininterrupta",
+   "nivelMinimo": {
+    "30": {
+     "atqmPct": 1,
+     "conjVariavelPct": -2
+    },
+    "45": {
+     "atqmPct": 1,
+     "conjVariavelPct": -3
+    },
+    "85": {
+     "atqmPct": 1,
+     "conjVariavelPct": -5
+    }
+   },
+   "conjunto": {
+    "nome": "Anel + Colar do Éden (mágico)",
+    "pecas": [
+     "Anel Mágico do Éden",
+     "Colar Mágico do Éden"
+    ],
+    "bonus": {
+     "conjFixaSeg": -0.2
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Anel Mágico do Éden II": {
+   "atqmPct": 3,
+   "nota": "conjuracão ininterrupta",
+   "nivelMinimo": {
+    "105": {
+     "atqmPct": 2
+    },
+    "110": {
+     "danoMagicoPct": 5
+    },
+    "120": {
+     "danoMagicoPct": 5
+    }
+   },
+   "conjunto": {
+    "nome": "Anel + Colar do Éden II (mágico)",
+    "pecas": [
+     "Anel Mágico do Éden II",
+     "Colar Mágico do Éden II"
+    ],
+    "bonus": {
+     "conjFixaSeg": -0.2,
+     "conjVariavelPct": -10
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Anel do Lobo Cinzento": {
+   "atqPct": 7,
+   "spPct": 5,
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Arco Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Arco Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Armadura Física do Éden": {
+   "hp": 150,
+   "sp": 20,
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "hp": 30
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "hp": 80,
+     "sp": 20
+    },
+    "45": {
+     "hp": 150,
+     "sp": 30
+    },
+    "85": {
+     "hp": 250,
+     "sp": 50
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Armadura Física do Éden II": {
+   "hp": 1500,
+   "sp": 150,
+   "posConjPct": -5,
+   "def": 50,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "atq": 5
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "atqPct": 3
+    },
+    "110": {
+     "posConjPct": -5
+    },
+    "120": {
+     "hpPct": 3
+    },
+    "130": {
+     "atq": 40
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Armadura Invernal": {
+   "atq": 130,
+   "def": 150,
+   "porRefino": {
+    "atq": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    },
+    "9": {
+     "talentos": {
+      "POD": 2
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Armadura + Manto Invernal",
+     "pecas": [
+      "Armadura Invernal",
+      "Manto Invernal"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Armadura + Sobrepeliz Invernal",
+     "pecas": [
+      "Armadura Invernal",
+      "Sobrepeliz Invernal"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Armadura Mágica do Éden": {
+   "hp": 100,
+   "sp": 50,
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "hp": 20
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "hp": 60,
+     "sp": 30
+    },
+    "45": {
+     "hp": 100,
+     "sp": 50
+    },
+    "85": {
+     "hp": 150,
+     "sp": 70
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Armadura Mágica do Éden II": {
+   "hp": 1000,
+   "sp": 250,
+   "posConjPct": -5,
+   "def": 35,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "atqm": 5
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "atqmPct": 3
+    },
+    "110": {
+     "posConjPct": -5
+    },
+    "120": {
+     "hpPct": 3
+    },
+    "130": {
+     "atqm": 40
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Arpão Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Arpão Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Açoite Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Açoite Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Balista Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Balista Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bastarda Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bastarda Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bastão Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bastão Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Besta Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Besta Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Boina Física do Éden": {
+   "atq": 5,
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "atq": 2
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "atq": 5
+    },
+    "45": {
+     "atq": 10
+    },
+    "85": {
+     "atq": 15
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Boina Física do Éden II": {
+   "atq": 60,
+   "def": 10,
+   "nota": "chance de absorver HP/SP ao atacar",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Boina Mágica do Éden": {
+   "atqm": 5,
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "atqm": 2
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "atqm": 5
+    },
+    "45": {
+     "atqm": 10
+    },
+    "85": {
+     "atqm": 15
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Boina Mágica do Éden II": {
+   "atqm": 60,
+   "def": 7,
+   "nota": "chance de recuperar HP/SP ao usar magia",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bota Desconhecida AGI": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "aspdPct": 3
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "AGI": {
+     "120": {
+      "aspd": 1
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "nota": "versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Desconhecida DES": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "attr": {
+     "DES": 3
+    }
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "DES": {
+     "120": {
+      "conjFixaSeg": -0.5
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "nota": "com DES base 120+: dano físico a distância +5% versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Desconhecida FOR": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "atq": 7
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "FOR": {
+     "120": {
+      "atq": 50
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "nota": "versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Desconhecida INT": {
+   "hp": 300,
+   "sp": 30,
+   "def": 20,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "atqm": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "INT": {
+     "120": {
+      "atqm": 60
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "defm": 5,
+   "nota": "versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Desconhecida SOR": {
+   "hp": 300,
+   "sp": 30,
+   "def": 20,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "SOR": {
+     "120": {}
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "defm": 5,
+   "nota": "a cada 3 refinos: dano crítico +2%; com SOR base 120+: dano crítico +30% versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Desconhecida VIT": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 300,
+    "sp": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "VIT": {
+     "120": {
+      "hpPct": 8
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "nota": "versão para classes expandidas, mesmos bônus da Bota Temporal"
+  },
+  "Bota Física do Éden": {
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "critico": 1
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "danoFisicoPct": 3
+    },
+    "45": {
+     "danoFisicoPct": 4
+    },
+    "85": {
+     "conjFixaSeg": -0.3
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bota Física do Éden II": {
+   "danoFisicoPct": 10,
+   "conjFixaSeg": -0.3,
+   "def": 14,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "hp": 50,
+     "sp": 20
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "critico": 15
+    },
+    "110": {
+     "nota": "dano crítico +5%"
+    },
+    "120": {
+     "nota": "dano crítico +5% (acumula)"
+    },
+    "130": {
+     "atqPct": 5
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bota Invernal": {
+   "hpPct": 8,
+   "spPct": 4,
+   "def": 70,
+   "porRefino": {
+    "spPct": 1
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoFisicoPct": 7
+    },
+    "9": {
+     "talentos": {
+      "POD": 2
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Bota + Armadura Invernal",
+     "pecas": [
+      "Bota Invernal",
+      "Armadura Invernal"
+     ],
+     "bonus": {
+      "atqPct": 7
+     }
+    },
+    {
+     "nome": "Bota + Veste Invernal",
+     "pecas": [
+      "Bota Invernal",
+      "Veste Invernal"
+     ],
+     "bonus": {
+      "aspdPct": 7
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Bota Mágica do Éden": {
+   "danoMagicoPct": 3,
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "atqm": 2
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "danoMagicoPct": 3
+    },
+    "45": {
+     "danoMagicoPct": 4
+    },
+    "85": {
+     "conjFixaSeg": -0.3
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bota Mágica do Éden II": {
+   "danoMagicoPct": 10,
+   "conjFixaSeg": -0.3,
+   "def": 10,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "hp": 40,
+     "sp": 30
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "conjVariavelPct": -10
+    },
+    "110": {
+     "danoMagicoPct": 5
+    },
+    "120": {
+     "danoMagicoPct": 5
+    },
+    "130": {
+     "atqmPct": 5
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bota Temporal AGI": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "aspdPct": 3
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "AGI": {
+     "120": {
+      "aspd": 1
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026"
+  },
+  "Bota Temporal DES": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "attr": {
+     "DES": 3
+    }
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "DES": {
+     "120": {
+      "conjFixaSeg": -0.5
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "nota": "com DES base 120+: dano físico a distância +5%"
+  },
+  "Bota Temporal FOR": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "atq": 7
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "FOR": {
+     "120": {
+      "atq": 50
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026"
+  },
+  "Bota Temporal INT": {
+   "hp": 300,
+   "sp": 30,
+   "def": 20,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10,
+    "atqm": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "INT": {
+     "120": {
+      "atqm": 60
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "defm": 5
+  },
+  "Bota Temporal SOR": {
+   "hp": 300,
+   "sp": 30,
+   "def": 20,
+   "porRefino": {
+    "hp": 100,
+    "sp": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "SOR": {
+     "120": {}
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026",
+   "defm": 5,
+   "nota": "a cada 3 refinos: dano crítico +2%; com SOR base 120+: dano crítico +30%"
+  },
+  "Bota Temporal VIT": {
+   "hp": 300,
+   "sp": 30,
+   "def": 25,
+   "porRefino": {
+    "hp": 300,
+    "sp": 10
+   },
+   "porRefinoCada": 3,
+   "atributoBaseMinimo": {
+    "VIT": {
+     "120": {
+      "hpPct": 8
+     }
+    }
+   },
+   "fonte": "iRO Wiki (Temporal Boots Enchants), consultada em 28/12/2026"
+  },
+  "Báculo Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Báculo Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bíblia Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Bíblia Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Cajado Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Cajado Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Capa Física do Éden": {
+   "precisao": 15,
+   "resistencia": {
+    "neutro": 20
+   },
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "precisao": 1
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "aspdPct": 5
+    },
+    "45": {
+     "aspdPct": 5
+    },
+    "85": {
+     "aspd": 1
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Capa Física do Éden II": {
+   "precisao": 35,
+   "resistencia": {
+    "neutro": 20
+   },
+   "aspdPct": 10,
+   "def": 14,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "conjVariavelPct": -1
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "aspdPct": 5
+    },
+    "110": {
+     "conjVariavelPct": -5
+    },
+    "120": {
+     "posConjPct": -5
+    },
+    "130": {
+     "posConjPct": -5
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Capa Mágica do Éden": {
+   "esquiva": 20,
+   "resistencia": {
+    "neutro": 20
+   },
+   "porNivel": {
+    "cada": 5,
+    "ate": 100,
+    "bonus": {
+     "esquiva": 1
+    }
+   },
+   "nivelMinimo": {
+    "30": {
+     "conjVariavelPct": -5
+    },
+    "45": {
+     "conjVariavelPct": -5
+    },
+    "85": {
+     "conjVariavelPct": -5
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Capa Mágica do Éden II": {
+   "esquiva": 40,
+   "resistencia": {
+    "neutro": 20
+   },
+   "conjVariavelPct": -15,
+   "def": 10,
+   "porNivel": {
+    "cada": 10,
+    "ate": 150,
+    "bonus": {
+     "aspdPct": 1
+    }
+   },
+   "nivelMinimo": {
+    "105": {
+     "aspdPct": 5
+    },
+    "110": {
+     "conjVariavelPct": -5
+    },
+    "120": {
+     "posConjPct": -5
+    },
+    "130": {
+     "posConjPct": -5
+    }
+   },
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Capa do Lobo Cinzento": {
+   "porRefino": {
+    "hp": 150
+   },
+   "porRefinoCada": 2,
+   "nota": "parcial: demais bônus da peça não confirmados",
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Cauda de Gato Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Cauda de Gato Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Chakram Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Chakram Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Chicote Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Chicote Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Clava Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Clava Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Claymore-OS": {
+   "atq": 250,
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Colar Mágico do Éden": {
+   "conjVariavelPct": -10,
+   "nota": "habilita Curar nv. 1",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Colar Mágico do Éden II": {
+   "conjVariavelPct": -10,
+   "aspdPct": 5,
+   "nota": "habilita Curar nv. 1",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Colete Automatron A": {
+   "atq": 125,
+   "def": 135,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete A + Motor A (Automatron)",
+     "pecas": [
+      "Colete Automatron A",
+      "Motor Automatron A"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Colete A + Motor B (Automatron)",
+     "pecas": [
+      "Colete Automatron A",
+      "Motor Automatron B"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Colete Automatron B": {
+   "atqm": 125,
+   "def": 135,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete B + Motor A (Automatron)",
+     "pecas": [
+      "Colete Automatron B",
+      "Motor Automatron A"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Colete B + Motor B (Automatron)",
+     "pecas": [
+      "Colete Automatron B",
+      "Motor Automatron B"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Colete Ilusión A": {
+   "atq": 100,
+   "def": 105,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 10
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete A + Motor A",
+     "pecas": [
+      "Colete Ilusión A",
+      "Motor Ilusión A"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Colete A + Motor B",
+     "pecas": [
+      "Colete Ilusión A",
+      "Motor Ilusión B"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Colete Ilusión B": {
+   "atqm": 100,
+   "def": 105,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -10
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Colete B + Motor A",
+     "pecas": [
+      "Colete Ilusión B",
+      "Motor Ilusión A"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Colete B + Motor B",
+     "pecas": [
+      "Colete Ilusión B",
+      "Motor Ilusión B"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Compêndio Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Compêndio Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Espada Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Espada Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Espingarda Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Espingarda Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Garra Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Garra Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Granadeira Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Granadeira Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Grimório Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Grimório Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Grácil Anel Físico": {
+   "aspdPct": 7,
+   "conjVariavelPct": -10,
+   "def": 10,
+   "nota": "dano crítico +10%",
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Anel Mágico": {
+   "aspdPct": 7,
+   "conjVariavelPct": -10,
+   "def": 10,
+   "danoMagicoPct": 10,
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Bota Física": {
+   "atq": 20,
+   "precisao": 20,
+   "def": 30,
+   "refinoMinimo": {
+    "7": {
+     "conjFixaSeg": -0.5
+    },
+    "9": {
+     "nota": "dano físico a distância +10%"
+    }
+   },
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Bota Mágica": {
+   "atqm": 20,
+   "esquiva": 20,
+   "def": 30,
+   "refinoMinimo": {
+    "7": {
+     "conjFixaSeg": -0.5
+    },
+    "9": {
+     "danoMagicoPct": 10
+    }
+   },
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Capa Física": {
+   "aspdPct": 7,
+   "def": 30,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -5
+    },
+    "9": {
+     "nota": "dano físico contra todos os tamanhos +10%"
+    }
+   },
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Capa Mágica": {
+   "conjVariavelPct": -10,
+   "def": 30,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -5
+    },
+    "9": {
+     "danoMagicoPct": 10
+    }
+   },
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Traje Meteórico": {
+   "atqm": 100,
+   "def": 100,
+   "conjunto": {
+    "nome": "Conjunto Grácil Meteórico (traje+capa+bota+anel)",
+    "pecas": [
+     "Grácil Traje Meteórico",
+     "Grácil Capa Mágica",
+     "Grácil Bota Mágica",
+     "Grácil Anel Mágico"
+    ],
+    "bonus": {
+     "danoMagicoPct": 5,
+     "aspd": 2,
+     "nota": "dano de Chuva de Meteoros +60%"
+    }
+   },
+   "nota": "bônus de +7/+9 e de soma de refinos do traje não estruturados",
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "Grácil Traje Prótons": {
+   "atq": 100,
+   "def": 100,
+   "conjunto": {
+    "nome": "Conjunto Grácil Prótons (traje+capa+bota+anel)",
+    "pecas": [
+     "Grácil Traje Prótons",
+     "Grácil Capa Física",
+     "Grácil Bota Física",
+     "Grácil Anel Físico"
+    ],
+    "bonus": {
+     "atqPct": 5,
+     "conjVariavelPct": -30,
+     "nota": "dano de Canhão de Prótons +30%"
+    }
+   },
+   "nota": "bônus de +7/+9 e de soma de refinos do traje não estruturados",
+   "fonte": "wiki MuhRO (Grace Set) e bROWiki, consultadas em 28/12/2026"
+  },
+  "HR-S55-OS": {
+   "atq": 250,
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Harpa Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Harpa Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Huuma Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Huuma Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Incendiária-OS": {
+   "atq": 400,
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Katar Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Katar Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Kuroiro-OS": {
+   "atqm": 150,
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Lança Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Lança Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Livro Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Livro Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Luva Física do Éden": {
+   "aspdPct": 10,
+   "nota": "habilita Curar nv. 1",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Luva Física do Éden II": {
+   "aspdPct": 10,
+   "conjVariavelPct": -5,
+   "nota": "habilita Curar nv. 1",
+   "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Lábris Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Lábris Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Manto Invernal": {
+   "hp": 2500,
+   "sp": 500,
+   "def": 70,
+   "porRefino": {
+    "hp": 200,
+    "sp": 50
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 7
+    },
+    "9": {
+     "talentos": {
+      "POD": 3
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Manto + Bota Invernal",
+     "pecas": [
+      "Manto Invernal",
+      "Bota Invernal"
+     ],
+     "bonus": {
+      "nota": "dano crítico +15%"
+     }
+    },
+    {
+     "nome": "Manto + Sapato Invernal",
+     "pecas": [
+      "Manto Invernal",
+      "Sapato Invernal"
+     ],
+     "bonus": {
+      "conjVariavelPct": -15
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Manual Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Manual Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Maça Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Maça Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Metralhadora Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Metralhadora Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Motor Automatron A": {
+   "hp": 1500,
+   "def": 70,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 7
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor A + Perna A (Automatron)",
+     "pecas": [
+      "Motor Automatron A",
+      "Perna Automatron A"
+     ],
+     "bonus": {
+      "nota": "dano crítico +15%"
+     }
+    },
+    {
+     "nome": "Motor A + Perna B (Automatron)",
+     "pecas": [
+      "Motor Automatron A",
+      "Perna Automatron B"
+     ],
+     "bonus": {
+      "conjVariavelPct": -15
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Motor Automatron B": {
+   "hp": 1500,
+   "def": 70,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -7
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor B + Perna A (Automatron)",
+     "pecas": [
+      "Motor Automatron B",
+      "Perna Automatron A"
+     ],
+     "bonus": {
+      "nota": "dano físico a distância +7%"
+     }
+    },
+    {
+     "nome": "Motor B + Perna B (Automatron)",
+     "pecas": [
+      "Motor Automatron B",
+      "Perna Automatron B"
+     ],
+     "bonus": {
+      "danoMagicoPct": 15
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Motor Ilusión A": {
+   "hp": 1000,
+   "def": 50,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor A + Perna A",
+     "pecas": [
+      "Motor Ilusión A",
+      "Perna Ilusión A"
+     ],
+     "bonus": {
+      "nota": "dano crítico +10%"
+     }
+    },
+    {
+     "nome": "Motor A + Perna B",
+     "pecas": [
+      "Motor Ilusión A",
+      "Perna Ilusión B"
+     ],
+     "bonus": {
+      "conjVariavelPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Motor Ilusión B": {
+   "hp": 1000,
+   "def": 50,
+   "porRefino": {
+    "hp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Motor B + Perna A",
+     "pecas": [
+      "Motor Ilusión B",
+      "Perna Ilusión A"
+     ],
+     "bonus": {
+      "nota": "dano físico a distância +5%"
+     }
+    },
+    {
+     "nome": "Motor B + Perna B",
+     "pecas": [
+      "Motor Ilusión B",
+      "Perna Ilusión B"
+     ],
+     "bonus": {
+      "danoMagicoPct": 10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Perna Automatron A": {
+   "sp": 250,
+   "def": 70,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "nota": "dano físico a distância +7%"
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna A + Colete A (Automatron)",
+     "pecas": [
+      "Perna Automatron A",
+      "Colete Automatron A"
+     ],
+     "bonus": {
+      "atqPct": 7
+     }
+    },
+    {
+     "nome": "Perna A + Colete B (Automatron)",
+     "pecas": [
+      "Perna Automatron A",
+      "Colete Automatron B"
+     ],
+     "bonus": {
+      "aspdPct": 7
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Perna Automatron B": {
+   "sp": 250,
+   "def": 70,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoMagicoPct": 7
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna B + Colete A (Automatron)",
+     "pecas": [
+      "Perna Automatron B",
+      "Colete Automatron A"
+     ],
+     "bonus": {
+      "spPct": 7
+     }
+    },
+    {
+     "nome": "Perna B + Colete B (Automatron)",
+     "pecas": [
+      "Perna Automatron B",
+      "Colete Automatron B"
+     ],
+     "bonus": {
+      "atqmPct": 7
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Perna Ilusión A": {
+   "sp": 200,
+   "def": 20,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "nota": "dano físico a distância +5%"
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna A + Colete A",
+     "pecas": [
+      "Perna Ilusión A",
+      "Colete Ilusión A"
+     ],
+     "bonus": {
+      "atqPct": 5
+     }
+    },
+    {
+     "nome": "Perna A + Colete B",
+     "pecas": [
+      "Perna Ilusión A",
+      "Colete Ilusión B"
+     ],
+     "bonus": {
+      "aspdPct": 5
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Perna Ilusión B": {
+   "sp": 200,
+   "def": 20,
+   "porRefino": {
+    "sp": 20
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoMagicoPct": 5
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Perna B + Colete A",
+     "pecas": [
+      "Perna Ilusión B",
+      "Colete Ilusión A"
+     ],
+     "bonus": {
+      "spPct": 5
+     }
+    },
+    {
+     "nome": "Perna B + Colete B",
+     "pecas": [
+      "Perna Ilusión B",
+      "Colete Ilusión B"
+     ],
+     "bonus": {
+      "atqmPct": 5
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Rabo-de-Gato Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rabo-de-Gato Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rapieira Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rapieira Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rapieira-OS": {
+   "atq": 160,
+   "atqm": 150,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 7
+    }
+   },
+   "nota": "chance de autoconjurar Bola de Fogo",
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Revólver Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Revólver Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rifle Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rifle Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Rutilus-OS": {
+   "atqm": 175,
+   "nota": "dano mágico de Neutro/Terra +5%",
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Sapato Invernal": {
+   "hpPct": 6,
+   "spPct": 6,
+   "def": 70,
+   "porRefino": {
+    "spPct": 1
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "danoMagicoPct": 7
+    },
+    "9": {
+     "talentos": {
+      "FEI": 2
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Sapato + Armadura Invernal",
+     "pecas": [
+      "Sapato Invernal",
+      "Armadura Invernal"
+     ],
+     "bonus": {
+      "conjVariavelPct": -7
+     }
+    },
+    {
+     "nome": "Sapato + Veste Invernal",
+     "pecas": [
+      "Sapato Invernal",
+      "Veste Invernal"
+     ],
+     "bonus": {
+      "atqmPct": 7
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Sapatos do Lobo Cinzento": {
+   "def": 70,
+   "conjunto": {
+    "nome": "Sapatos + Veste do Lobo Cinzento",
+    "pecas": [
+     "Sapatos do Lobo Cinzento",
+     "Veste do Lobo Cinzento"
+    ],
+    "bonus": {
+     "atqmPct": 7
+    }
+   },
+   "nota": "parcial: demais bônus da peça não confirmados",
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Shuriken Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Shuriken Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Sobrepeliz Invernal": {
+   "hp": 2000,
+   "sp": 1000,
+   "def": 70,
+   "porRefino": {
+    "hp": 150,
+    "sp": 100
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -7
+    },
+    "9": {
+     "talentos": {
+      "FEI": 3
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Sobrepeliz + Bota Invernal",
+     "pecas": [
+      "Sobrepeliz Invernal",
+      "Bota Invernal"
+     ],
+     "bonus": {
+      "nota": "dano físico a distância +7%"
+     }
+    },
+    {
+     "nome": "Sobrepeliz + Sapato Invernal",
+     "pecas": [
+      "Sobrepeliz Invernal",
+      "Sapato Invernal"
+     ],
+     "bonus": {
+      "danoMagicoPct": 15
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Soquete Automatron A": {
+   "atqPct": 5,
+   "hpPct": 5,
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Soquete Automatron B": {
+   "atqmPct": 5,
+   "hpPct": 5,
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Soquete Ilusión A": {
+   "atqPct": 5,
+   "fonte": "guia iRO/Divine Pride, 28/12/2026"
+  },
+  "Soquete Ilusión B": {
+   "atqmPct": 5,
+   "fonte": "guia iRO/Divine Pride, 28/12/2026"
+  },
+  "Traje do Lobo Cinzento": {
+   "atq": 130,
+   "def": 160,
+   "porRefino": {
+    "atq": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Traje + Capa do Lobo Cinzento",
+     "pecas": [
+      "Traje do Lobo Cinzento",
+      "Capa do Lobo Cinzento"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    },
+    {
+     "nome": "Traje + Sobrepeliz do Lobo Cinzento",
+     "pecas": [
+      "Traje do Lobo Cinzento",
+      "Sobrepeliz do Lobo Cinzento"
+     ],
+     "bonus": {
+      "posConjPct": -10
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Turbina Automatron A": {
+   "atqPct": 5,
+   "spPct": 5,
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Turbina Automatron B": {
+   "atqmPct": 5,
+   "spPct": 5,
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Turbina Ilusión A": {
+   "atqPct": 5,
+   "fonte": "guia iRO/Divine Pride, 28/12/2026"
+  },
+  "Turbina Ilusión B": {
+   "atqmPct": 5,
+   "fonte": "guia iRO/Divine Pride, 28/12/2026"
+  },
+  "Ultio-OS": {
+   "atqm": 170,
+   "atqmPct": 3,
+   "fonte": "Divine Pride / guias de armas OS, consultados em 28/12/2026; bônus aleatórios de modulador não estruturados"
+  },
+  "Varinha Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Varinha Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Veste Invernal": {
+   "atqm": 130,
+   "def": 150,
+   "porRefino": {
+    "atqm": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -15
+    },
+    "9": {
+     "talentos": {
+      "FEI": 2
+     }
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Veste + Manto Invernal",
+     "pecas": [
+      "Veste Invernal",
+      "Manto Invernal"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Veste + Sobrepeliz Invernal",
+     "pecas": [
+      "Veste Invernal",
+      "Sobrepeliz Invernal"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "iRO Wiki (Issgard) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Veste do Lobo Cinzento": {
+   "atqm": 130,
+   "def": 160,
+   "porRefino": {
+    "atqm": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -15
+    }
+   },
+   "conjunto": [
+    {
+     "nome": "Veste + Capa do Lobo Cinzento",
+     "pecas": [
+      "Veste do Lobo Cinzento",
+      "Capa do Lobo Cinzento"
+     ],
+     "bonus": {
+      "aspdPct": 10
+     }
+    },
+    {
+     "nome": "Veste + Sobrepeliz do Lobo Cinzento",
+     "pecas": [
+      "Veste do Lobo Cinzento",
+      "Sobrepeliz do Lobo Cinzento"
+     ],
+     "bonus": {
+      "atqm": 50
+     }
+    }
+   ],
+   "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
+  },
+  "Violino Adulter Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  },
+  "Violino Vivatus Fides": {
+   "nota": "bônus principal é dano de habilidades específicas da classe e bônus por grau/refino; não estruturado nesta base"
+  }
+ },
+ "cartas": {
+  "Carta Abelha-Rainha Selada": {
+   "nota": "carta de MVP selada: efeito reduzido (metade) em relação à original; não estruturado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Agav": {
+   "atqmPct": 5,
+   "def": -10,
+   "fonte": "guia MeuRag (Magus) e bROWiki, 28/12/2026"
+  },
+  "Carta Alice": {
+   "nota": "dano recebido de chefes -40%; de monstros normais/jogadores +40%",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Am Mut": {
+   "nota": "EXP de monstros da raça Humanoide +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Anaconda": {
+   "nota": "dano físico contra oponentes de propriedade Veneno +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ancião Ancestral": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Terra +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Angeling": {
+   "nota": "encanta a armadura com a propriedade Sagrado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ant Buyanne": {
+   "atqm": 100,
+   "fonte": "guia de Ninpou (RagnaLandia), 28/12/2026"
+  },
+  "Carta Antigo Livro Danificado": {
+   "porAtributoBase": {
+    "INT": {
+     "cada": 10,
+     "bonus": {
+      "atqm": 5
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Anubis": {
+   "nota": "resistência à raça Anjo +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Apocalipse Infernal": {
+   "nota": "dano mágico contra a raça Demônio +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Aranha Pom": {
+   "nota": "dano físico contra a raça Morto-Vivo +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Arenoso": {
+   "nota": "encanta a armadura com a propriedade Terra",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Argiope": {
+   "nota": "encanta a armadura com a propriedade Veneno",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Arqueiro Wootan": {
+   "nota": "a cada 10 de DES base: dano físico a distância +1% (arcos)",
+   "atributoBaseMinimo": {
+    "DES": {
+     "120": {
+      "atq": 40
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Atria": {
+   "nota": "dano mágico de propriedade Neutro e Sombrio +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Aunoe": {
+   "nota": "dano crítico +20%",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Basilisco Guarda": {
+   "nota": "resistência a oponentes de tamanho pequeno e médio +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Bathory": {
+   "nota": "encanta a armadura com a propriedade Sombrio",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Bispo Decadente": {
+   "atqmPct": 10,
+   "spPct": -50,
+   "nota": "dano mágico contra Humanoide e Anjo +50%",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Brasa": {
+   "nota": "resistência à raça/propriedade (Demônio e Neutro) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Butoijo": {
+   "nota": "dano físico contra a raça Anjo +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Caramelo": {
+   "nota": "dano físico contra a raça Inseto +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cavaleira Khalitzburg": {
+   "nota": "resistência a oponentes de tamanho médio e grande +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cavaleiro Branco": {
+   "nota": "dano físico contra oponentes de tamanho médio e grande +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cavaleiro Mutante": {
+   "atqm": 15,
+   "nota": "dano mágico contra oponentes de tamanho médio e grande +20%",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Cenere": {
+   "porAtributoBase": {
+    "AGI": {
+     "cada": 10,
+     "bonus": {
+      "aspdPct": 2
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Centopeia": {
+   "resistencia": {
+    "veneno": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade veneno +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cobalto": {
+   "nota": "dano mágico contra a raça Amorfo +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cookie Natalino": {
+   "nota": "EXP de monstros da raça Anjo +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Cornus": {
+   "resistencia": {
+    "sagrado": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade sagrado +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Diabinho": {
+   "nota": "EXP de monstros da raça Bruto +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Disparador de Pedras": {
+   "nota": "a cada 10 de SOR base: dano crítico +1%; com 120+ de SOR base: dano crítico +5% (extra)",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Dofle": {
+   "nota": "encanta a armadura com a propriedade Água",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Dokebi": {
+   "nota": "encanta a armadura com a propriedade Vento",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Draco": {
+   "resistencia": {
+    "terra": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade terra +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Drainliar": {
+   "nota": "dano físico contra oponentes de propriedade Água +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Druida Maligno": {
+   "nota": "encanta a armadura com a propriedade Maldito",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Elemental da Água": {
+   "resistencia": {
+    "água": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade água +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Elvira": {
+   "nota": "dano mágico de propriedade Vento e Fantasma +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Escorpião": {
+   "nota": "dano físico contra a raça Planta +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Esqueleto General": {
+   "nota": "EXP de monstros da raça Inseto +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Esqueleto Operário": {
+   "nota": "dano físico contra oponentes de tamanho médio +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Estrondo": {
+   "nota": "EXP de monstros da raça Dragão +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Executor": {
+   "nota": "resistência a oponentes de tamanho grande +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Explosão": {
+   "nota": "resistência à raça/propriedade (Dragão e Fogo) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Fen Absimal": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Vento +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ferus Verde": {
+   "hpPct": 10,
+   "attr": {
+    "VIT": 1
+   },
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Flora": {
+   "nota": "dano físico contra a raça Peixe +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Fragmento de Alma": {
+   "nota": "dano mágico contra oponentes de tamanho médio +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Gabiru": {
+   "porAtributoBase": {
+    "FOR": {
+     "cada": 10,
+     "bonus": {
+      "atq": 3
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "FOR": {
+     "120": {
+      "atq": 40
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Gajomart": {
+   "nota": "EXP de monstros da raça Planta +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ghostring": {
+   "nota": "encanta a armadura com a propriedade Fantasma",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ghostring Caótico": {
+   "nota": "dano físico contra oponentes de tamanho pequeno e grande +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Goblin": {
+   "nota": "dano físico contra a raça Bruto +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Golem Ancestral": {
+   "porAtributoBase": {
+    "VIT": {
+     "cada": 10,
+     "bonus": {
+      "hp": 150
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "VIT": {
+     "120": {
+      "posConjPct": -3
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Golem de Bradium": {
+   "nota": "dano mágico contra a raça Bruto +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Golem de Fogo": {
+   "resistencia": {
+    "fogo": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade fogo +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Grimório Errante": {
+   "attr": {
+    "INT": 2,
+    "VIT": 1
+   },
+   "hpPct": 10,
+   "nota": "dano de Onda Psíquica e Tempestade de Diamante +10%",
+   "fonte": "wiki MuhRO, 28/12/2026"
+  },
+  "Carta Guerreiro Orc": {
+   "nota": "resistência à raça Bruto +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Gullinbursti": {
+   "nota": "EXP de monstros da raça Peixe +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Hidra": {
+   "nota": "dano físico contra a raça Humanoide +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Hode": {
+   "esquiva": 5,
+   "resistencia": {
+    "terra": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Hodremlin": {
+   "nota": "resistência a oponentes de tamanho todos os tamanhos +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Jakk": {
+   "esquiva": 5,
+   "resistencia": {
+    "fogo": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Jejeling": {
+   "porAtributoBase": {
+    "VIT": {
+     "cada": 10,
+     "bonus": {
+      "hp": 200
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Kaho": {
+   "nota": "dano físico contra oponentes de propriedade Terra +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Khalitzburg": {
+   "nota": "resistência à raça Demônio +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Khalitzburg Mutante": {
+   "defm": 10,
+   "nota": "resistência a oponentes de tamanho médio e grande +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Kiel-D-01 Selada": {
+   "nota": "carta de MVP selada: efeito reduzido (metade) em relação à original; não estruturado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Larva de Verme": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Água +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Lobo do Deserto": {
+   "nota": "dano físico contra oponentes de tamanho pequeno +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mamute Rochoso": {
+   "def": 5,
+   "refinoMinimo": {
+    "12": {
+     "def": 20,
+     "hpPct": 10
+    },
+    "14": {
+     "hpPct": 3
+    }
+   },
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Mandrágora": {
+   "nota": "dano físico contra oponentes de propriedade Vento +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mao Guai": {
+   "nota": "dano físico contra oponentes de propriedade Fantasma +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Marc": {
+   "nota": "imunidade a Congelamento",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Marionete": {
+   "esquiva": 5,
+   "resistencia": {
+    "fantasma": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Marse Abismal": {
+   "nota": "resistência à raça/propriedade (Inseto e Terra) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Marte": {
+   "esquiva": 5,
+   "resistencia": {
+    "água": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Matyr": {
+   "hpPct": 10,
+   "attr": {
+    "AGI": 1
+   },
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Mavka": {
+   "nota": "dano mágico de propriedade Fogo e Terra +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Maya Selada": {
+   "nota": "carta de MVP selada: efeito reduzido (metade) em relação à original; não estruturado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Menblatt": {
+   "nota": "a cada 10 de DES base: dano físico a distância +1%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Minorous": {
+   "nota": "dano físico contra oponentes de tamanho grande +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mosca Caótica": {
+   "nota": "resistência à raça/propriedade (Inseto e Vento) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mula-Sem-Cabeça": {
+   "nota": "dano mágico de propriedade Água e Sagrado +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mysteltainn": {
+   "nota": "resistência a oponentes de tamanho pequeno +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Mão de Ferro": {
+   "nota": "EXP de monstros da raça Amorfo +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Múmia Anciã do Pesadelo": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Fogo +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Naga": {
+   "nota": "dano mágico contra a raça Peixe +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Nepenthes": {
+   "nota": "dano mágico contra a raça Planta +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Nihil": {
+   "nota": "dano mágico contra oponentes de tamanho pequeno +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Névoa": {
+   "esquiva": 5,
+   "resistencia": {
+    "veneno": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Obsidiana Sinistra": {
+   "porAtributoBase": {
+    "AGI": {
+     "cada": 10,
+     "bonus": {
+      "esquiva": 3
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "AGI": {
+     "120": {
+      "aspd": 1
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Orc Esqueleto": {
+   "nota": "dano físico contra oponentes de propriedade Sagrado +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Orc Herói": {
+   "attr": {
+    "VIT": 3
+   },
+   "nota": "imunidade a Atordoamento",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Orc Zumbi": {
+   "esquiva": 5,
+   "resistencia": {
+    "maldito": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ovo de Andre": {
+   "hpPct": 5,
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Ovo de Draco": {
+   "nota": "dano mágico contra a raça Dragão +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ovo de Pecopeco": {
+   "nota": "dano físico contra a raça Amorfo +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pasana": {
+   "nota": "encanta a armadura com a propriedade Fogo",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta PecoPeco": {
+   "hpPct": 10,
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Peixe-Espada": {
+   "nota": "encanta a armadura com a propriedade Água",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Penomena": {
+   "nota": "resistência à raça Amorfo +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pesar de Thanatos": {
+   "nota": "dano mágico contra a raça Anjo +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Petal": {
+   "nota": "a cada 10 de SOR base: dano crítico +2%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Petite": {
+   "nota": "dano físico contra a raça Dragão +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Petite Voador": {
+   "nota": "resistência à raça Dragão +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pinguicula": {
+   "nota": "dano mágico contra a raça Inseto +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pitaya Amarela": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Sagrado +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pitaya Roxa": {
+   "resistencia": {
+    "neutro": 15
+   },
+   "nota": "a cada refino da capa: dano mágico de propriedade Neutro +3%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Poeira": {
+   "esquiva": 5,
+   "resistencia": {
+    "vento": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Polvo Gigante": {
+   "hpPct": 12,
+   "nota": "habilita Esfera d'Água nv. 5",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Poporing Caótico": {
+   "nota": "resistência à raça/propriedade (Peixe e Água) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Poring Noel": {
+   "nota": "dano físico contra oponentes de propriedade Sombrio +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Pé-Grande": {
+   "nota": "resistência à raça Inseto +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Quimera Galensis": {
+   "porAtributoBase": {
+    "SOR": {
+     "cada": 10,
+     "bonus": {
+      "critico": 2
+     }
+    }
+   },
+   "nota": "com 125+ de SOR base: dano crítico +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Quimera Napeo": {
+   "porAtributoBase": {
+    "INT": {
+     "cada": 10,
+     "bonus": {
+      "atqm": 5
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "INT": {
+     "125": {
+      "atqm": 60
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Rafflesia Anoldi": {
+   "nota": "resistência à raça Planta +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Rafllesia": {
+   "nota": "resistência à raça Peixe +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Raflésia Superior": {
+   "esquiva": 5,
+   "resistencia": {
+    "sagrado": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Raydric": {
+   "esquiva": 5,
+   "resistencia": {
+    "neutro": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Sapo de Thara": {
+   "nota": "resistência à raça Humanoide +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Senhor dos Orcs": {
+   "nota": "reflete 30% do dano físico corpo a corpo recebido",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Sombra Obscura": {
+   "resistencia": {
+    "sombrio": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade sombrio +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Sorrateiro Caótico": {
+   "nota": "resistência à raça/propriedade (Bruto e Veneno) +15% cada",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Strouf": {
+   "nota": "dano físico contra a raça Demônio +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Tao Gunka": {
+   "hpPct": 100,
+   "def": -50,
+   "defm": -50,
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Tao Gunka Selada": {
+   "nota": "carta de MVP selada: efeito reduzido (metade) em relação à original; não estruturado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Tapuru": {
+   "porAtributoBase": {
+    "INT": {
+     "cada": 10,
+     "bonus": {
+      "atqm": 3
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "INT": {
+     "120": {
+      "atqm": 40
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Tatacho": {
+   "resistencia": {
+    "neutro": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade neutro +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Tirfing": {
+   "nota": "resistência a oponentes de tamanho médio +25%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ursinho": {
+   "nota": "resistência à raça Morto-Vivo +30%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ursinhos Coloridos": {
+   "nota": "dano mágico contra oponentes de tamanho grande +15%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Vadon": {
+   "nota": "dano físico contra oponentes de propriedade Fogo +20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Verit": {
+   "hpPct": 8,
+   "spPct": 8,
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Verit Sombrio": {
+   "nota": "versão sombria da Carta Verit; efeito não confirmado nesta base"
+  },
+  "Carta Verit do Pesadelo": {
+   "atqmPct": 5,
+   "refinoMinimo": {
+    "7": {
+     "atqmPct": 3
+    },
+    "9": {
+     "atqmPct": 2
+    }
+   },
+   "fonte": "wiki MuhRO, 28/12/2026"
+  },
+  "Carta Verme Ancião": {
+   "nota": "EXP de monstros da raça Demônio +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Vespa Vagalume": {
+   "resistencia": {
+    "vento": 20
+   },
+   "nota": "dano físico contra oponentes de propriedade vento +5%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Vesper Selada": {
+   "nota": "carta de MVP selada: efeito reduzido (metade) em relação à original; não estruturado",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Wakwak": {
+   "porAtributoBase": {
+    "FOR": {
+     "cada": 10,
+     "bonus": {
+      "atq": 5
+     }
+    }
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Zakudam": {
+   "nota": "dano mágico contra a raça Humanoide +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Zipper": {
+   "atq": 30,
+   "nota": "drena 1 de SP por ataque",
+   "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Zumbi Prisioneiro": {
+   "nota": "EXP de monstros da raça Morto-Vivo +10%; resistência a essa raça -20%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Árvore Anciã": {
+   "nota": "dano mágico contra a raça Morto-Vivo +10%",
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Ísis": {
+   "esquiva": 5,
+   "resistencia": {
+    "sombrio": 30
+   },
+   "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  }
+ },
+ "encantamentos": {
+  "AGI +1": {
+   "attr": {
+    "AGI": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "AGI +2": {
+   "attr": {
+    "AGI": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "ATQ +2%": {
+   "atqPct": 2,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "ATQ +3%": {
+   "atqPct": 3,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "ATQM +1%": {
+   "atqmPct": 1,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "ATQM +2%": {
+   "atqmPct": 2,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "ATQM +3%": {
+   "atqmPct": 3,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Absorção de HP 1": {
+   "nota": "chance de absorver HP ao atacar",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Absorção de HP 3": {
+   "nota": "chance de absorver HP ao atacar",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Absorção de SP 1": {
+   "nota": "chance de absorver SP ao atacar",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Absorção de SP 2": {
+   "nota": "chance de absorver SP ao atacar",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Anti-Atraso 1": {
+   "aspdPct": 4,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Anti-Atraso 2": {
+   "aspdPct": 6,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Anti-Atraso 3": {
+   "aspdPct": 8,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Anti-Atraso 4": {
+   "aspdPct": 10,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura Maldita": {
+   "nota": "encanta a armadura com a propriedade Maldito",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura Sagrada": {
+   "nota": "encanta a armadura com a propriedade Sagrado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura Sombria": {
+   "nota": "encanta a armadura com a propriedade Sombrio",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura de Terra": {
+   "nota": "encanta a armadura com a propriedade Terra",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura de Veneno": {
+   "nota": "encanta a armadura com a propriedade Veneno",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura de Vento": {
+   "nota": "encanta a armadura com a propriedade Vento",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Armadura de Água": {
+   "nota": "encanta a armadura com a propriedade Água",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "B-AGI": {
+   "attr": {
+    "AGI": 3
+   },
+   "aspdPct": 2,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-DEF": {
+   "def": 150,
+   "refinoMinimo": {
+    "7": {
+     "def": 75
+    },
+    "11": {
+     "def": 75
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-DEFM": {
+   "defm": 15,
+   "refinoMinimo": {
+    "7": {
+     "defm": 7
+    },
+    "11": {
+     "defm": 7
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-DES": {
+   "attr": {
+    "DES": 3
+   },
+   "nota": "dano físico a distância +2%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-FOR": {
+   "attr": {
+    "FOR": 3
+   },
+   "danoFisicoPct": 2,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-INT": {
+   "attr": {
+    "INT": 3
+   },
+   "danoMagicoPct": 2,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-SOR": {
+   "attr": {
+    "SOR": 3
+   },
+   "nota": "dano crítico +1%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "B-VIT": {
+   "attr": {
+    "VIT": 3
+   },
+   "hpPct": 1,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "C.Mais +1": {
+   "nota": "bônus direto de C.Mais (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "C.Mais +2": {
+   "nota": "bônus direto de C.Mais (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "CRI +5": {
+   "critico": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "CRI +7": {
+   "critico": 7,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Calmaria": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "DES +1": {
+   "attr": {
+    "DES": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "DES +2": {
+   "attr": {
+    "DES": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Delírio": {
+   "nota": "chance de FOR +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Desânimo": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Epifania": {
+   "nota": "chance de INT +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 1": {
+   "atq": 6,
+   "precisao": 2,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 2": {
+   "atq": 9,
+   "precisao": 3,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 3": {
+   "atq": 12,
+   "precisao": 4,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 4": {
+   "atq": 15,
+   "precisao": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 5": {
+   "atq": 18,
+   "precisao": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 6": {
+   "atq": 21,
+   "precisao": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 7": {
+   "atq": 24,
+   "precisao": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Espírito do Lutador 8": {
+   "atq": 27,
+   "precisao": 5,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Esquiva +12": {
+   "esquiva": 12,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Esquiva +6": {
+   "esquiva": 6,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Euforia": {
+   "nota": "chance de SOR +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "F-Astúcia": {
+   "nota": "efeito temporário (proc): DES +50 e dano a distância +15%; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "F-Eternidade": {
+   "nota": "efeito temporário (proc): VIT +50 e regeneração; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "F-Fortuna": {
+   "nota": "efeito temporário (proc): SOR +50 e dano mágico +15%; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "F-Lampejo": {
+   "nota": "efeito temporário (proc): AGI +50 e dano crítico +15%; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "F-Sortilégio": {
+   "nota": "efeito temporário (proc): INT +50 e dano mágico +25%; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "F-Superpoder": {
+   "nota": "efeito temporário (proc): FOR +50 e dano corpo a corpo +10%; não somado como permanente",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "FOR +1": {
+   "attr": {
+    "FOR": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "FOR +2": {
+   "attr": {
+    "FOR": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Fator de Cura 1": {
+   "nota": "efetividade de cura (nível 1)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Fator de Cura 2": {
+   "nota": "efetividade de cura +2% (aprox. pelo nível)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Fator de Cura 3": {
+   "nota": "efetividade de cura +3% (aprox. pelo nível)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Fator de Cura 4": {
+   "nota": "efetividade de cura +4% (aprox. pelo nível)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "H-Almas": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Arcanista": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Atirador": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Bomba": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Canhão": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Canção": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Carrinho": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Combo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Corporal": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Desejo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Domini": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Dragão": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Duelista": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Elemental": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Escudo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Espingarda": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Espírito": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Estelar": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Exorcismo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Fauna": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Feitiço": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Flecha": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Granada": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Hoplita": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Lança": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Loki": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Lunar": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Lutador": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Lâminas": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Machado": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Mahou": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Maré": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Musical": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Místico": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Necro": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Neutral": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Ninpou": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Ofensiva": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Planta": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Psíquico": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Química": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Revólver": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Robô": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Rúnico": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Sagrado": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Santo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Selva": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Solar": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Taijutsu": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Temporal": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "H-Triplo": {
+   "nota": "bônus de dano de habilidades específicas da classe; não estruturado",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "HP máx. +1%": {
+   "hpPct": 1,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "HP máx. +2%": {
+   "hpPct": 2,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "HP máx. +3%": {
+   "hpPct": 3,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "HP máx. +4%": {
+   "hpPct": 4,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Histeria": {
+   "nota": "chance de VIT +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "INT +1": {
+   "attr": {
+    "INT": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "INT +2": {
+   "attr": {
+    "INT": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Instinto": {
+   "nota": "chance de DES +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "L-Astúcia": {
+   "nota": "chance de DES +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "L-Eternidade": {
+   "nota": "chance de VIT +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "L-Fortuna": {
+   "nota": "chance de SOR +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "L-Lampejo": {
+   "nota": "chance de AGI +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "L-Sortilégio": {
+   "nota": "chance de INT +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "L-Superpoder": {
+   "nota": "chance de FOR +50 por 10 segundos ao atacar/ser atacado (proc, não permanente)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Lucidez": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "M-ATQ": {
+   "atq": 75,
+   "atqPct": 5,
+   "nota": "dano físico corpo a corpo +5%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-ATQM": {
+   "atqm": 75,
+   "atqmPct": 5,
+   "refinoMinimo": {
+    "9": {
+     "atqmPct": 2
+    },
+    "11": {
+     "atqmPct": 3
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Atraso": {
+   "atq": 20,
+   "aspdPct": 10,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-CRIT": {
+   "critico": 10,
+   "nota": "dano crítico +12%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Cura": {
+   "nota": "efetividade de cura +17%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Encanto": {
+   "atqm": 20,
+   "conjVariavelPct": -10,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Fatal": {
+   "critico": 10,
+   "nota": "dano crítico +10%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-HPMax": {
+   "hpPct": 10,
+   "hp": 1500,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-HPR": {
+   "nota": "regeneração natural de HP +30%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Magia": {
+   "conjVariavelPct": -15,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Mira": {
+   "precisao": 10,
+   "nota": "dano físico a distância +10%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Rapidez": {
+   "aspd": 1,
+   "aspdPct": 10,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-SPMax": {
+   "spPct": 10,
+   "sp": 300,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-SPR": {
+   "nota": "regeneração natural de SP +30%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "M-Tiro": {
+   "nota": "dano físico a distância +10%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "Melancolia": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Amorfo": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Anjo": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Bruto": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Demônio": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Dragão": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Humanoide": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Inseto": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Morto": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Peixe": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre Planta": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Mestre dos Mestres": {
+   "nota": "dano contra raça específica; não estruturado",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "N-AGI": {
+   "attr": {
+    "AGI": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-DEF": {
+   "def": 25,
+   "refinoMinimo": {
+    "7": {
+     "def": 10
+    },
+    "9": {
+     "def": 10
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-DEFM": {
+   "defm": 2,
+   "refinoMinimo": {
+    "7": {
+     "defm": 3
+    },
+    "9": {
+     "defm": 3
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-DES": {
+   "attr": {
+    "DES": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-FOR": {
+   "attr": {
+    "FOR": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-INT": {
+   "attr": {
+    "INT": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-SOR": {
+   "attr": {
+    "SOR": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "N-VIT": {
+   "attr": {
+    "VIT": 3
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Alma": {
+   "nota": "conversão de dano em SP (2%)",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Artilheiro": {
+   "atq": 20,
+   "nota": "dano físico a distância +10% e contra todos os tamanhos +5%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Bárbaro": {
+   "atq": 20,
+   "nota": "dano físico corpo a corpo +10% e contra todos os tamanhos +5%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Crítico": {
+   "critico": 5,
+   "nota": "dano crítico +10% e dano contra todos os tamanhos +5%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Curandeiro": {
+   "atqm": 20,
+   "conjVariavelPct": -10,
+   "nota": "efetividade de cura +15%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Dano": {
+   "danoFisicoPct": 10,
+   "danoMagicoPct": 10,
+   "nota": "dano físico é corpo a corpo e a distância",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Espelho": {
+   "nota": "resistência a dano refletido +7%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Fixa": {
+   "conjFixaSeg": -0.8,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Geral": {
+   "danoFisicoPct": 5,
+   "danoMagicoPct": 5,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Híbrido": {
+   "atqPct": 10,
+   "danoMagicoPct": 10,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Mana": {
+   "nota": "regenera SP ao usar magias",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Mental": {
+   "nota": "regenera HP ao usar magias",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Mágico": {
+   "atqm": 20,
+   "conjVariavelPct": -10,
+   "danoMagicoPct": 5,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Pós": {
+   "posConjPct": -16,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Refletor": {
+   "nota": "resistência a dano refletido +9%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Robusto": {
+   "hpPct": 10,
+   "spPct": 10,
+   "hp": 2000,
+   "sp": 300,
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Total": {
+   "nota": "resistências a propriedade/tamanho/raça +7%",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P-Vida": {
+   "nota": "conversão de dano em HP (3%)",
+   "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 28/12/2026"
+  },
+  "P.ATQ +1": {
+   "nota": "bônus direto de P.ATQ (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "P.ATQ +2": {
+   "nota": "bônus direto de P.ATQ (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 1": {
+   "nota": "dano físico a distância +2%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 2": {
+   "nota": "dano físico a distância +4%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 3": {
+   "nota": "dano físico a distância +6%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 4": {
+   "nota": "dano físico a distância +8%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 5": {
+   "nota": "dano físico a distância +10%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Mira Apurada 6": {
+   "nota": "dano físico a distância +12%",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra de Encantamento 1": {
+   "atqm": 6,
+   "conjVariavelPct": -4,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra de Encantamento 4": {
+   "atqm": 15,
+   "conjVariavelPct": -10,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra de Encantamento 5": {
+   "atqm": 18,
+   "conjVariavelPct": -10,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra de Encantamento 6": {
+   "atqm": 21,
+   "conjVariavelPct": -10,
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Redução Humanoide 1": {
+   "nota": "resistência à raça Humanoide",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Redução Neutra 1": {
+   "nota": "resistência à propriedade Neutro",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "S-AA4": {
+   "aspdPct": 10,
+   "nota": "equivale a Anti-Atraso 4",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-ATQ": {
+   "atqPct": 5,
+   "refinoMinimo": {
+    "7": {
+     "atq": 25
+    },
+    "9": {
+     "atq": 25
+    }
+   },
+   "nota": "bROWiki descreve como ATQ da arma +5%",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-ATQM": {
+   "atqmPct": 5,
+   "refinoMinimo": {
+    "7": {
+     "atqm": 25
+    },
+    "9": {
+     "atqm": 25
+    }
+   },
+   "nota": "bROWiki descreve como dano mágico +5%",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-CRIT": {
+   "critico": 10,
+   "nota": "dano crítico +10%; valores totais no +9, divisão por refino não confirmada",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-Cura": {
+   "nota": "efetividade de cura +15% no +9 (5% + 5% no +7 + 5% no +9)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-F4": {
+   "critico": 4,
+   "nota": "dano crítico +10% (equivale a Fatal 4)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-HPMax": {
+   "hpPct": 5,
+   "refinoMinimo": {
+    "7": {
+     "hp": 500
+    },
+    "9": {
+     "hp": 750
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-HPR": {
+   "nota": "regeneração natural de HP +20%",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-MA5": {
+   "nota": "dano físico a distância +10% (equivale a Mira Apurada 5)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-Magia": {
+   "conjVariavelPct": -5,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -3
+    },
+    "9": {
+     "conjVariavelPct": -3
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-PE5": {
+   "atqm": 18,
+   "conjVariavelPct": -10,
+   "nota": "equivale a Pedra de Encantamento 5",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-Rapidez": {
+   "aspd": 1,
+   "aspdPct": 6,
+   "nota": "valores totais no +9; divisão por refino não confirmada",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-SPMax": {
+   "spPct": 5,
+   "refinoMinimo": {
+    "7": {
+     "sp": 100
+    },
+    "9": {
+     "sp": 150
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-SPR": {
+   "nota": "regeneração natural de SP +20%",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S-Tiro": {
+   "nota": "dano físico a distância +3%, +2% no +7 e +2% no +9 (total +7%)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "S.ATQM +1": {
+   "nota": "bônus direto de S.ATQM (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "S.ATQM +2": {
+   "nota": "bônus direto de S.ATQM (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +1": {
+   "attr": {
+    "SOR": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +2": {
+   "attr": {
+    "SOR": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +3": {
+   "attr": {
+    "SOR": 3
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +4": {
+   "attr": {
+    "SOR": 4
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +5": {
+   "attr": {
+    "SOR": 5
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR +6": {
+   "attr": {
+    "SOR": 6
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Síncope": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "T.CRÍT +1": {
+   "nota": "bônus direto de T.CRÍT (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "T.CRÍT +2": {
+   "nota": "bônus direto de T.CRÍT (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Talento +1": {
+   "nota": "bônus direto de Talento (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Talento +2": {
+   "nota": "bônus direto de Talento (talento); exibido na nota, não somado aos atributos",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "U-Alma": {
+   "nota": "conversão de dano em SP (1%)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Fixa": {
+   "conjFixaSeg": -0.3,
+   "refinoMinimo": {
+    "7": {
+     "conjFixaSeg": -0.2
+    },
+    "9": {
+     "conjFixaSeg": -0.2
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Mana": {
+   "nota": "regenera SP ao usar magias",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Mental": {
+   "nota": "regenera HP ao usar magias",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Pós": {
+   "posConjPct": -5,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -5
+    },
+    "9": {
+     "posConjPct": -5
+    }
+   },
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Total": {
+   "nota": "resistência a propriedade +5%, a tamanho +5% no +7 e a raça +5% no +9",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "U-Vida": {
+   "nota": "conversão de dano em HP (2%)",
+   "fonte": "bROWiki (Equipamentos Ilusión) e Divine Pride, consultados em 28/12/2026"
+  },
+  "VIT +1": {
+   "attr": {
+    "VIT": 1
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "VIT +2": {
+   "attr": {
+    "VIT": 2
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "VIT +3": {
+   "attr": {
+    "VIT": 3
+   },
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Ânimo": {
+   "nota": "chance de AGI +200 por alguns segundos (proc, não permanente)",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Êxtase": {
+   "nota": "efeito temporário (proc) de atributo; não somado como permanente",
+   "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  }
+ }
+}

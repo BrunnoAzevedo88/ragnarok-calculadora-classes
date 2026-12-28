@@ -25,6 +25,7 @@ ragnarok-calculadora-classes/
 │   ├── itens-equipamentos.json ← base de equipamentos por slot, com sprite (img) de cada item
 │   ├── cartas.json             ← base de cartas por slot onde encaixam
 │   ├── encantamentos.json      ← base de encantamentos/módulos por grupo e slot
+│   ├── bonus.json              ← bônus estruturados de equipamentos/cartas/encantamentos (por nome exato)
 │   └── regras.json             ← regras numéricas: atributos, talentos, tetos, pontos iniciais
 ├── _backup/
 │   └── index-monolito-v1.html  ← cópia do arquivo antigo (antes da refatoração), só segurança
@@ -62,6 +63,7 @@ Para mudar cores, texturas, tamanhos ou o estilo das janelas/botões, mexa só e
 | Adicionar equipamento à busca (com sprite) | `data/itens-equipamentos.json` |
 | Adicionar carta à busca | `data/cartas.json` |
 | Adicionar encantamento/módulo à busca | `data/encantamentos.json` |
+| Corrigir/adicionar bônus de um item, carta ou encantamento | `data/bonus.json` |
 | Ajustar teto, pontos iniciais ou regra de talento | `data/regras.json` |
 | Mudar uma fórmula (ATQ, conjuração, custo…) | `js/calculadora.js` |
 | Mudar a tela, o seletor ou o comportamento | `js/app.js` |
@@ -171,3 +173,103 @@ fonte nova → arquivo antigo da bROWiki (campo `sprite`) → placeholder com a
 inicial da classe. Cobertura conferida em 28/12/2026: **65/65 etapas**
 respondendo PNG. O CSS fixa a altura do sprite (o PNG da fonte é pequeno,
 ~40x95) para ele aparecer grande no centro, sem distorcer.
+
+## Bônus de equipamentos nos cálculos (28/12/2026)
+
+Autorizado pelo Brunno em 28/12/2026, com o **Divine Pride**
+(https://www.divine-pride.net/, páginas públicas dos itens) como database de
+referência junto da **bROWiki** (e iRO Wiki/MuhRO/ChronoRO para Invernal,
+Botas Temporais, Éden e Grácil). Os bônus vivem num arquivo **novo e
+separado**, `data/bonus.json`, indexado pelo **nome exato** usado nas outras
+bases — assim a frente de sprites pode editar `img`/`id` em
+`itens-equipamentos.json`/`cartas.json` sem conflitar com os bônus.
+
+### Estrutura do `bonus.json`
+
+```json
+{
+  "_meta": { "fontes": [...], "convencoes": [...], "cobertura": {...}, "limitacoes": [...] },
+  "equipamentos":  { "<nome exato>": { ...bônus... } },
+  "cartas":        { "<nome exato>": { ...bônus... } },
+  "encantamentos": { "<nome exato>": { ...bônus... } }
+}
+```
+
+Bônus (só chaves com valor confirmado; percentuais são números, ex.: `5` =
++5%; `conjVariavelPct`/`posConjPct` **negativos = redução**):
+`attr` (FOR/AGI/VIT/INT/DES/SOR), `talentos` (POD/STA/SAB/FEI/CON/CRV),
+`atq`, `atqPct`, `atqm`, `atqmPct`, `def`, `defm`, `hp`, `hpPct`, `sp`,
+`spPct`, `precisao`, `esquiva`, `critico`, `aspd`, `aspdPct`,
+`conjVariavelPct`, `conjFixaSeg`, `posConjPct`, `danoFisicoPct`,
+`danoMagicoPct`, `resistencia` (por propriedade), `porRefino` (+
+`porRefinoCada`, ex.: "+10 a cada 2 refinos"), `refinoMinimo`
+(`{"7": {...}}` = extra a partir do +7), `conjunto`
+(`{nome, pecas:[nomes exatos], bonus}`, objeto ou lista) e `nota` (o que não
+foi estruturado). Extensões documentadas no `_meta`: `porNivel`/`nivelMinimo`
+(Éden) e `porAtributoBase`/`atributoBaseMinimo` (cartas de capa, Botas
+Temporais). Campo `fonte` opcional por item.
+
+### Como entra no cálculo
+
+- `js/dados.js` carrega `data/bonus.json`; se falhar, a calculadora abre sem
+  bônus e avisa na tela (não derruba o resto).
+- `js/calculadora.js` ganhou `somarBonus(equip, bonusDb, {nivel, attrBase})`:
+  soma item + carta + encantamento de cada slot (encantamento usa o refino
+  do slot) + conjuntos completos, sem duplicar conjunto definido em mais de
+  uma peça. Item equipado sem entrada no `bonus.json` soma **0** e volta em
+  `naoCadastrados`.
+- `derivados(stageId, s, bonus?)`: sem o 3º argumento, comportamento antigo
+  (só status). Com bônus, atributos/talentos efetivos = base + bônus (a base
+  continua valendo para pontos e tetos) e ATQ/ATQM/HP/SP incorporam fixos e
+  %, precisão/esquiva/crítico somam os fixos, ASPD soma `aspd`/`aspdPct` com
+  teto 193 e a conjuração variável combina status e equipamento. Linhas
+  extras mostram DEF/DEFM de equipamentos, conjuração fixa, pós-conjuração,
+  dano físico/mágico % e resistências quando existem.
+- Interface: a tela de Atributos mostra base + bônus em verde (ex.: "INT 120
+  +15"), os resultados passam a ser "status + equipamentos" quando há algo
+  equipado, conjuntos ativos são listados, e o que não tem bônus cadastrado
+  (ou só tem `nota`) aparece em aviso discreto — também no slot e no editor
+  da janela de Equipamentos ("bônus não cadastrado").
+- **Nada mudou no salvamento**: mesma chave de `localStorage` e mesmo formato
+  por slot (`{nome, refino, carta, encantamento, img}`); builds antigas
+  carregam igual e já ganham os bônus.
+
+### Cobertura (28/12/2026)
+
+| Base | Com bônus estruturado | Só nota (soma 0) | Total |
+|---|---|---|---|
+| Equipamentos | 83 | 74 | 555 |
+| Cartas | 52 | 95 | 270 |
+| Encantamentos (nomes únicos) | 96 | 140 | 367 (437 entradas com repetições entre grupos) |
+
+Completos ou quase: conjuntos Ilusión A/B e Automatron A/B (colete, motor,
+perna, soquete, turbina), Módulos Ilusión, Automódulos, Éden e Éden II,
+Grácil (capa/bota/anel + trajes Prótons e Meteórico), Lobo Cinzento
+(armaduras/anel), Invernal (6 peças), Botas Temporais e Desconhecidas,
+armas OS confirmadas e as cartas das builds do Brunno (Agav, Antigo Livro
+Danificado, Verit do Pesadelo, Grimório Errante, Elvira, Mavka, Khalitzburg
+Mutante) + clássicas de raça/elemento/tamanho/atributo.
+
+### Limitações honestas
+
+- **Nunca inventamos número**: sem valor confirmado na fonte, o item fica sem
+  entrada (soma 0, com aviso) ou só com `nota`. A maioria das 250 armas e dos
+  trajes Grácil de classe ainda está assim.
+- Bônus aleatórios (moduladores de armas OS etc.) não são estruturados:
+  variam de item para item.
+- Proc temporário (+200 de atributo, módulos L-*/F-*), dano de habilidade
+  específica (automódulos H-*, armas Fides), dano/resistência por
+  raça/elemento/tamanho, cura e conversão ficam em `nota`, sem somar.
+- Conjuntos por soma de refinos (Grácil) e bônus por grau (grade) não são
+  estruturados.
+- DEF/DEFM exibidas são só as dos equipamentos (a defesa suave de VIT/INT
+  não é estimada). HP/SP continuam estimativas da fórmula existente.
+- Alguns encantamentos clássicos sem valor confirmado nesta coleta ficaram
+  de fora (Pedra de Encantamento 2/3, Pedra de Crítico, Fatal 1–3, Super
+  Força e similares, Joias/Insígnias Temporais, Essências de Morroc, Runas
+  Ilusionais) — é só adicionar a entrada no `bonus.json` quando confirmar.
+
+
+## Sprites de itens e cartas (28/12/2026)
+
+Com o Divine Pride (https://www.divine-pride.net/) como database de referência indicada pelo Brunno, junto da bROWiki, os IDs/sprites faltantes foram confirmados item a item (nenhum ID inventado; URLs testadas 528/528): **equipamentos 468/555** com sprite (87 sem ID confirmado mantêm placeholder — genéricos sem ID único, como Diadema Temporal só por classe, e itens sem correspondente localizável) e **cartas 267/270** com sprite, exibido na busca/seleção da carta. O mapa completo com fonte por item ficou em `rascunhos/mapa-sprites.json` (não publicado).
