@@ -460,7 +460,10 @@ input[type=number]{width:68px;height:42px}
 .bonus-editor-aviso{color:#9a7b2d}
 .bonus-editor-aviso:empty{display:none}
 
-/* ===== Arma de duas mãos trava o escudo (28/12/2026) ===== */
-.equip-linha.bloqueada{opacity:.65;cursor:not-allowed;background:repeating-linear-gradient(45deg,#f3ead2,#f3ead2 10px,#ece0c4 10px,#ece0c4 20px)}
+/* ===== Arma de duas mãos ocupa arma + escudo (28/12/2026) =====
+   Igual ao jogo: o slot Escudo repete o mesmo equipamento (sprite, nome e
+   refino), com listras discretas e cadeado no subtítulo para sinalizar que
+   não é editável e não conta em dobro. */
+.equip-linha.bloqueada{opacity:.8;cursor:not-allowed;background:repeating-linear-gradient(45deg,#f3ead2,#f3ead2 10px,#ece0c4 10px,#ece0c4 20px)}
 .equip-linha.bloqueada:hover{border-color:var(--linha)}
-.equip-linha.bloqueada .equip-nome{color:var(--tinta2)}
+.equip-linha.bloqueada .equip-sub{font-style:italic}

@@ -412,9 +412,12 @@ igual ao jogo — trava o escudo.
   por inferência forte: Bastão Inicial (2), Cajado/Espada/Lança Inicial (1),
   Sabre Iluminado (1), Injetor Acoplável (1).
 - Interface (`js/equipamentos.js`): equipar arma de duas mãos **limpa o
-  escudo equipado** e mostra o slot bloqueado ("Escudo — ocupado pela arma
-  de duas mãos", 🔒, desabilitado); trocar para uma mão ou tirar a arma
-  destrava. Build antiga salva com escudo + arma de duas mãos: o escudo
+  escudo equipado** e, igual ao jogo, o slot Escudo **repete o mesmo
+  equipamento** (sprite, nome e refino), com subtítulo discreto
+  "🔒 duas mãos · ocupa arma + escudo" e clique desabilitado — é só
+  exibição, o bônus da arma **não conta em dobro**. Trocar para uma mão ou
+  tirar a arma destrava (o escudo limpo não ressuscita). Build antiga salva
+  com escudo + arma de duas mãos: mostra a arma repetida e o escudo
   **não conta bônus/conjunto** (`equipEfetivo`, usado em `js/app.js`) e a
   tela de Atributos avisa, sem apagar a build. A busca e a linha da arma
   mostram "uma mão"/"duas mãos".
