@@ -432,3 +432,19 @@ input[type=number]{width:68px;height:42px}
   .equip-esq{grid-area:esq}.equip-dir{grid-area:dir}
   .equip-centro img{max-height:110px}
 }
+
+/* ===== Sprite da classe visível (28/12/2026) =====
+   A fonte nova entrega PNG pequeno (~40x95); sem altura definida ele ficava
+   miúdo no centro. Altura fixa com largura automática amplia no estilo
+   pixelado do jogo, sem distorcer nem estourar a janela. */
+.sprite-classe{width:auto;object-fit:contain;image-rendering:pixelated}
+.char-sprite .sprite-classe{height:104px;max-width:100%}
+.equip-centro .sprite-classe{height:172px;max-width:100%;max-height:none;
+ filter:drop-shadow(0 6px 4px rgba(80,65,30,.35))}
+@media(max-width:700px){
+  .char-sprite .sprite-classe{height:80px}
+  .equip-centro .sprite-classe{height:118px}
+}
+@media(max-width:420px){
+  .equip-centro .sprite-classe{height:104px}
+}
