@@ -5,7 +5,7 @@
    "bROWiki (Classes, Atributos, Talentos e páginas das classes/skills), consultada em 23/12/2026",
    "iRO Wiki (árvores e pré-requisitos de skills)",
    "Notícias do Ragnarok LATAM de maio/julho de 2026 (disponibilidade das Classes 4 e expandidas)",
-   "Sprites: arquivos públicos da bROWiki (padrão '<Classe no plural>sprite.png' via Especial:FilePath). Ragnarok Online © Gravity."
+   "Sprites das classes: serviço público assets.latam-tools.com.br (ragassets) por jobId de cada etapa, conferido 65/65 em 28/12/2026; arquivo antigo da bROWiki (campo sprite) fica como reserva. Ragnarok Online © Gravity."
   ],
   "observacoes": [
    "Classes 4 regulares no LATAM desde 28/05/2026; Classes 4 Expandidas desde 23/07/2026.",
@@ -214,6 +214,7 @@
    "nome": "Espadachim",
    "tier": 1,
    "sprite": "Espadachimssprite.png",
+   "jobId": 1,
    "aspd": 156,
    "hp": 1.15,
    "sp": 0.8
@@ -222,6 +223,7 @@
    "nome": "Lorde",
    "tier": 2,
    "sprite": "Lordessprite.png",
+   "jobId": 4008,
    "aspd": 157,
    "hp": 1.2,
    "sp": 0.85
@@ -230,6 +232,7 @@
    "nome": "Cavaleiro Rúnico",
    "tier": 3,
    "sprite": "Cavaleiros_Rúnicossprite.png",
+   "jobId": 4054,
    "aspd": 158,
    "hp": 1.25,
    "sp": 0.9
@@ -238,6 +241,7 @@
    "nome": "Cavaleiro Draconiano",
    "tier": 4,
    "sprite": "Cavaleiros_Draconianossprite.png",
+   "jobId": 4252,
    "aspd": 159,
    "hp": 1.3,
    "sp": 0.95
@@ -246,6 +250,7 @@
    "nome": "Paladino",
    "tier": 2,
    "sprite": "Paladinossprite.png",
+   "jobId": 4015,
    "aspd": 155,
    "hp": 1.25,
    "sp": 0.95
@@ -254,6 +259,7 @@
    "nome": "Guardião Real",
    "tier": 3,
    "sprite": "Guardiões_Reaissprite.png",
+   "jobId": 4066,
    "aspd": 156,
    "hp": 1.3,
    "sp": 1
@@ -262,6 +268,7 @@
    "nome": "Guardião Imperial",
    "tier": 4,
    "sprite": "Guardiões_Imperiaissprite.png",
+   "jobId": 4258,
    "aspd": 157,
    "hp": 1.35,
    "sp": 1.05
@@ -270,6 +277,7 @@
    "nome": "Mago",
    "tier": 1,
    "sprite": "Magossprite.png",
+   "jobId": 2,
    "aspd": 146,
    "hp": 0.7,
    "sp": 1.2
@@ -278,6 +286,7 @@
    "nome": "Arquimago",
    "tier": 2,
    "sprite": "Arquimagossprite.png",
+   "jobId": 4010,
    "aspd": 147,
    "hp": 0.72,
    "sp": 1.25
@@ -286,6 +295,7 @@
    "nome": "Arcano",
    "tier": 3,
    "sprite": "Arcanossprite.png",
+   "jobId": 4055,
    "aspd": 148,
    "hp": 0.75,
    "sp": 1.3
@@ -294,6 +304,7 @@
    "nome": "Magus",
    "tier": 4,
    "sprite": "Magussprite.png",
+   "jobId": 4255,
    "aspd": 149,
    "hp": 0.8,
    "sp": 1.35
@@ -302,6 +313,7 @@
    "nome": "Professor",
    "tier": 2,
    "sprite": "Professoressprite.png",
+   "jobId": 4017,
    "aspd": 148,
    "hp": 0.8,
    "sp": 1.2
@@ -310,6 +322,7 @@
    "nome": "Feiticeiro",
    "tier": 3,
    "sprite": "Feiticeirossprite.png",
+   "jobId": 4067,
    "aspd": 149,
    "hp": 0.85,
    "sp": 1.25
@@ -318,6 +331,7 @@
    "nome": "Elementalista",
    "tier": 4,
    "sprite": "Elementalistassprite.png",
+   "jobId": 4261,
    "aspd": 150,
    "hp": 0.9,
    "sp": 1.3
@@ -326,6 +340,7 @@
    "nome": "Mercador",
    "tier": 1,
    "sprite": "Mercadoressprite.png",
+   "jobId": 5,
    "aspd": 152,
    "hp": 0.95,
    "sp": 0.85
@@ -334,6 +349,7 @@
    "nome": "Criador",
    "tier": 2,
    "sprite": "Criadoressprite.png",
+   "jobId": 4019,
    "aspd": 153,
    "hp": 1,
    "sp": 0.9
@@ -342,6 +358,7 @@
    "nome": "Bioquímico",
    "tier": 3,
    "sprite": "Bioquímicossprite.png",
+   "jobId": 4071,
    "aspd": 154,
    "hp": 1.05,
    "sp": 0.95
@@ -350,6 +367,7 @@
    "nome": "Cientista",
    "tier": 4,
    "sprite": "Cientistassprite.png",
+   "jobId": 4259,
    "aspd": 155,
    "hp": 1.1,
    "sp": 1
@@ -358,6 +376,7 @@
    "nome": "Mestre-Ferreiro",
    "tier": 2,
    "sprite": "Mestres-Ferreirossprite.png",
+   "jobId": 4011,
    "aspd": 154,
    "hp": 1.05,
    "sp": 0.8
@@ -366,6 +385,7 @@
    "nome": "Mecânico",
    "tier": 3,
    "sprite": "Mecânicossprite.png",
+   "jobId": 4058,
    "aspd": 155,
    "hp": 1.1,
    "sp": 0.85
@@ -374,6 +394,7 @@
    "nome": "Engenheiro",
    "tier": 4,
    "sprite": "Engenheirossprite.png",
+   "jobId": 4253,
    "aspd": 156,
    "hp": 1.15,
    "sp": 0.9
@@ -382,6 +403,7 @@
    "nome": "Noviço",
    "tier": 1,
    "sprite": "Noviçossprite.png",
+   "jobId": 4,
    "aspd": 148,
    "hp": 0.85,
    "sp": 1.1
@@ -390,6 +412,7 @@
    "nome": "Sumo Sacerdote",
    "tier": 2,
    "sprite": "Sumos_Sacerdotessprite.png",
+   "jobId": 4009,
    "aspd": 149,
    "hp": 0.9,
    "sp": 1.2
@@ -398,6 +421,7 @@
    "nome": "Arcebispo",
    "tier": 3,
    "sprite": "Arcebispossprite.png",
+   "jobId": 4057,
    "aspd": 150,
    "hp": 0.95,
    "sp": 1.25
@@ -406,6 +430,7 @@
    "nome": "Cardeal",
    "tier": 4,
    "sprite": "Cardeaissprite.png",
+   "jobId": 4256,
    "aspd": 151,
    "hp": 1,
    "sp": 1.3
@@ -414,6 +439,7 @@
    "nome": "Mestre",
    "tier": 2,
    "sprite": "Mestressprite.png",
+   "jobId": 4016,
    "aspd": 156,
    "hp": 1,
    "sp": 0.95
@@ -422,6 +448,7 @@
    "nome": "Shura",
    "tier": 3,
    "sprite": "Shurassprite.png",
+   "jobId": 4070,
    "aspd": 157,
    "hp": 1.05,
    "sp": 1
@@ -430,6 +457,7 @@
    "nome": "Inquisidor",
    "tier": 4,
    "sprite": "Inquisidoressprite.png",
+   "jobId": 4262,
    "aspd": 158,
    "hp": 1.1,
    "sp": 1.05
@@ -438,6 +466,7 @@
    "nome": "Gatuno",
    "tier": 1,
    "sprite": "Gatunossprite.png",
+   "jobId": 6,
    "aspd": 156,
    "hp": 0.85,
    "sp": 0.8
@@ -446,6 +475,7 @@
    "nome": "Algoz",
    "tier": 2,
    "sprite": "Algozessprite.png",
+   "jobId": 4013,
    "aspd": 158,
    "hp": 0.9,
    "sp": 0.85
@@ -454,6 +484,7 @@
    "nome": "Sicário",
    "tier": 3,
    "sprite": "Sicáriossprite.png",
+   "jobId": 4059,
    "aspd": 159,
    "hp": 0.95,
    "sp": 0.9
@@ -462,6 +493,7 @@
    "nome": "Executor",
    "tier": 4,
    "sprite": "Executoressprite.png",
+   "jobId": 4254,
    "aspd": 160,
    "hp": 1,
    "sp": 0.95
@@ -470,6 +502,7 @@
    "nome": "Desordeiro",
    "tier": 2,
    "sprite": "Desordeirossprite.png",
+   "jobId": 4018,
    "aspd": 157,
    "hp": 0.9,
    "sp": 0.9
@@ -478,6 +511,7 @@
    "nome": "Renegado",
    "tier": 3,
    "sprite": "Renegadossprite.png",
+   "jobId": 4072,
    "aspd": 158,
    "hp": 0.95,
    "sp": 0.95
@@ -486,6 +520,7 @@
    "nome": "Mandraque",
    "tier": 4,
    "sprite": "Mandraquessprite.png",
+   "jobId": 4260,
    "aspd": 159,
    "hp": 1,
    "sp": 1
@@ -494,6 +529,7 @@
    "nome": "Arqueiro",
    "tier": 1,
    "sprite": "Arqueirossprite.png",
+   "jobId": 3,
    "aspd": 154,
    "hp": 0.85,
    "sp": 0.85
@@ -502,6 +538,7 @@
    "nome": "Atirador de Elite",
    "tier": 2,
    "sprite": "Atiradores_de_Elitesprite.png",
+   "jobId": 4012,
    "aspd": 156,
    "hp": 0.9,
    "sp": 0.9
@@ -510,6 +547,7 @@
    "nome": "Sentinela",
    "tier": 3,
    "sprite": "Sentinelassprite.png",
+   "jobId": 4056,
    "aspd": 157,
    "hp": 0.95,
    "sp": 0.95
@@ -518,6 +556,7 @@
    "nome": "Falcão dos Ventos",
    "tier": 4,
    "sprite": "Falcões_dos_Ventossprite.png",
+   "jobId": 4257,
    "aspd": 158,
    "hp": 1,
    "sp": 1
@@ -526,6 +565,7 @@
    "nome": "Menestrel",
    "tier": 2,
    "sprite": "Menestréissprite.png",
+   "jobId": 4020,
    "aspd": 154,
    "hp": 0.88,
    "sp": 1
@@ -534,6 +574,7 @@
    "nome": "Trovador",
    "tier": 3,
    "sprite": "Trovadoressprite.png",
+   "jobId": 4068,
    "aspd": 155,
    "hp": 0.93,
    "sp": 1.05
@@ -542,6 +583,7 @@
    "nome": "Maestro",
    "tier": 4,
    "sprite": "Maestrossprite.png",
+   "jobId": 4263,
    "aspd": 156,
    "hp": 0.98,
    "sp": 1.1
@@ -550,6 +592,8 @@
    "nome": "Cigana",
    "tier": 2,
    "sprite": "Ciganassprite.png",
+   "jobId": 4021,
+   "spriteGenero": "female",
    "aspd": 154,
    "hp": 0.88,
    "sp": 1
@@ -558,6 +602,8 @@
    "nome": "Musa",
    "tier": 3,
    "sprite": "Musassprite.png",
+   "jobId": 4069,
+   "spriteGenero": "female",
    "aspd": 155,
    "hp": 0.93,
    "sp": 1.05
@@ -566,6 +612,8 @@
    "nome": "Diva",
    "tier": 4,
    "sprite": "Divassprite.png",
+   "jobId": 4264,
+   "spriteGenero": "female",
    "aspd": 156,
    "hp": 0.98,
    "sp": 1.1
@@ -574,6 +622,7 @@
    "nome": "Taekwon",
    "tier": 1,
    "sprite": "Taekwonssprite.png",
+   "jobId": 4046,
    "aspd": 156,
    "hp": 0.95,
    "sp": 0.85
@@ -582,6 +631,7 @@
    "nome": "Mestre Taekwon",
    "tier": 2,
    "sprite": "Mestres_Taekwonssprite.png",
+   "jobId": 4047,
    "aspd": 157,
    "hp": 1,
    "sp": 0.9
@@ -590,6 +640,7 @@
    "nome": "Mestre Estelar",
    "tier": 3,
    "sprite": "Mestres_Estelaressprite.png",
+   "jobId": 4239,
    "aspd": 158,
    "hp": 1.05,
    "sp": 0.95
@@ -598,6 +649,7 @@
    "nome": "Mestre Celestial",
    "tier": 4,
    "sprite": "Mestres_Celestiaissprite.png",
+   "jobId": 4302,
    "aspd": 159,
    "hp": 1.1,
    "sp": 1
@@ -606,6 +658,7 @@
    "nome": "Espiritualista",
    "tier": 2,
    "sprite": "Espiritualistassprite.png",
+   "jobId": 4049,
    "aspd": 150,
    "hp": 0.85,
    "sp": 1.15
@@ -614,6 +667,7 @@
    "nome": "Ceifador de Almas",
    "tier": 3,
    "sprite": "Ceifadores_de_Almassprite.png",
+   "jobId": 4240,
    "aspd": 151,
    "hp": 0.9,
    "sp": 1.2
@@ -622,6 +676,7 @@
    "nome": "Asceta das Almas",
    "tier": 4,
    "sprite": "Ascetas_das_Almassprite.png",
+   "jobId": 4303,
    "aspd": 152,
    "hp": 0.95,
    "sp": 1.25
@@ -630,6 +685,7 @@
    "nome": "Ninja",
    "tier": 1,
    "sprite": "Ninjassprite.png",
+   "jobId": 25,
    "aspd": 156,
    "hp": 0.85,
    "sp": 0.95
@@ -638,6 +694,7 @@
    "nome": "Kagerou",
    "tier": 3,
    "sprite": "Kagerousprite.png",
+   "jobId": 4211,
    "aspd": 158,
    "hp": 0.92,
    "sp": 1.05
@@ -646,6 +703,8 @@
    "nome": "Shiranui",
    "tier": 4,
    "sprite": "Shiranuisprite.png",
+   "jobId": 4305,
+   "spriteGenero": "female",
    "aspd": 159,
    "hp": 0.97,
    "sp": 1.1
@@ -654,6 +713,8 @@
    "nome": "Oboro",
    "tier": 3,
    "sprite": "Oborosprite.png",
+   "jobId": 4212,
+   "spriteGenero": "female",
    "aspd": 158,
    "hp": 0.92,
    "sp": 1.05
@@ -662,6 +723,7 @@
    "nome": "Shinkiro",
    "tier": 4,
    "sprite": "Shinkirosprite.png",
+   "jobId": 4304,
    "aspd": 159,
    "hp": 0.97,
    "sp": 1.1
@@ -670,6 +732,7 @@
    "nome": "Justiceiro",
    "tier": 1,
    "sprite": "Justiceirossprite.png",
+   "jobId": 24,
    "aspd": 154,
    "hp": 0.88,
    "sp": 0.85
@@ -678,6 +741,7 @@
    "nome": "Insurgente",
    "tier": 3,
    "sprite": "Insurgentessprite.png",
+   "jobId": 4215,
    "aspd": 156,
    "hp": 0.95,
    "sp": 0.95
@@ -686,6 +750,7 @@
    "nome": "Guerrilheiro",
    "tier": 4,
    "sprite": "Guerrilheirossprite.png",
+   "jobId": 4306,
    "aspd": 157,
    "hp": 1,
    "sp": 1
@@ -694,6 +759,7 @@
    "nome": "Superaprendiz",
    "tier": 1,
    "sprite": "Superaprendizessprite.png",
+   "jobId": 23,
    "aspd": 150,
    "hp": 0.8,
    "sp": 0.9
@@ -702,6 +768,7 @@
    "nome": "Superaprendiz EX",
    "tier": 3,
    "sprite": "Superaprendizes_EXsprite.png",
+   "jobId": 23,
    "aspd": 152,
    "hp": 0.9,
    "sp": 1
@@ -710,6 +777,7 @@
    "nome": "Hiperaprendiz",
    "tier": 4,
    "sprite": "Hiperaprendizessprite.png",
+   "jobId": 4307,
    "aspd": 154,
    "hp": 1,
    "sp": 1.1
@@ -718,6 +786,7 @@
    "nome": "Invocador (Doram)",
    "tier": 3,
    "sprite": "Invocadoressprite.png",
+   "jobId": 4218,
    "aspd": 152,
    "hp": 0.9,
    "sp": 1.1
@@ -726,6 +795,7 @@
    "nome": "Animista",
    "tier": 4,
    "sprite": "Animistassprite.png",
+   "jobId": 4308,
    "aspd": 154,
    "hp": 1,
    "sp": 1.2

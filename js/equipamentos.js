@@ -12,6 +12,7 @@
 // plano futuro, não exibida nesta versão — só a parte Equip.
 // Registro visual: bônus de item não são calculados nesta versão.
 import { clamp, esc } from "./calculadora.js";
+import { htmlSpriteClasse } from "./sprites.js";
 
 export const POSICOES = {
   esquerda: ["topo", "baixo", "arma", "capa", "acessorio1"],
@@ -65,7 +66,6 @@ function linhaSlot(db, id, ico, e) {
 }
 
 export function htmlEquipamentos(db, meta, s) {
-  const spriteUrl = db.REGRAS.spriteBaseUrl + encodeURIComponent(meta.sprite);
   const porId = {};
   db.SLOTS.forEach(([id, nome, ico]) => { porId[id] = ico; });
   const coluna = (ids) => ids.map((id) => linhaSlot(db, id, porId[id] || "•", s.equip[id] || {})).join("");
@@ -73,7 +73,7 @@ export function htmlEquipamentos(db, meta, s) {
  <div class="equip-palco">
   <div class="equip-col equip-esq">${coluna(POSICOES.esquerda)}</div>
   <div class="spritebox equip-centro">
-   <img src="${spriteUrl}" alt="Sprite de ${esc(meta.nome)}" onerror="this.outerHTML='<div class=\\'ph\\'>${esc(meta.nome[0])}</div>'">
+   ${htmlSpriteClasse(db, meta)}
    <div class="cn">${esc(meta.nome)}</div><div class="ct">nível ${s.nivel}</div>
   </div>
   <div class="equip-col equip-dir">${coluna(POSICOES.direita)}</div>
