@@ -6,7 +6,7 @@
 // Dados: data/*.json (js/dados.js) · Fórmulas: js/calculadora.js · Equipamentos: js/equipamentos.js
 import { carregarBaseDeDados, mostrarErroDeCarregamento } from "./dados.js";
 import { criarCalculadora, clamp, esc } from "./calculadora.js";
-import { htmlEquipamentos, ligarEquipamentos } from "./equipamentos.js";
+import { htmlEquipamentos, ligarEquipamentos, equipEfetivo, escudoBloqueado } from "./equipamentos.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
 const app = document.getElementById("app");
@@ -102,8 +102,11 @@ function render() {
     resta = disp - gasto, over = resta < 0;
   // Bônus dos equipamentos (data/bonus.json): base continua valendo para
   // pontos/tetos; o bônus só soma na exibição e nos resultados.
-  const bonus = calc.somarBonus(s.equip, db.BONUS, { nivel: s.nivel, attrBase: s.attr });
-  const temEquip = Object.values(s.equip || {}).some((e) => e && (e.nome || e.carta || e.encantamento));
+  // Arma de duas mãos ocupa arma + escudo: escudo de build antiga com
+  // conflito não conta bônus (equipEfetivo), sem apagar a build.
+  const equipConta = equipEfetivo(db, s.equip);
+  const bonus = calc.somarBonus(equipConta, db.BONUS, { nivel: s.nivel, attrBase: s.attr });
+  const temEquip = Object.values(equipConta).some((e) => e && (e.nome || e.carta || e.encantamento));
   const sinal = (v) => (v > 0 ? ` <span class="bonus-eq">+${v}</span>` : v < 0 ? ` <span class="bonus-eq neg">${v}</span>` : "");
   let h = "";
   if (telaAtual === "atributos") {
@@ -139,6 +142,9 @@ function render() {
   h += `<div class="janela"><div class="titulo"><span>${tituloResultados}</span></div><div class="corpo">`;
   if (db.BONUS_ERRO) {
     h += `<div class="alert show">⚠️ Não consegui carregar data/bonus.json (${esc(db.BONUS_ERRO)}): os resultados estão sem bônus de equipamento.</div>`;
+  }
+  if (escudoBloqueado(db, s) && s.equip.escudo && s.equip.escudo.nome) {
+    h += `<div class="meta">🔒 Escudo não conta: a arma de duas mãos ocupa os slots de arma e escudo.</div>`;
   }
   if (bonus.conjuntos.length) {
     h += `<div class="meta">🧩 Conjuntos ativos: ${bonus.conjuntos.map(esc).join(" · ")}</div>`;

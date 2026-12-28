@@ -120,7 +120,7 @@ equipamento), a pessoa **seleciona** a partir da base de dados. Na janela de
 Equipamentos, cada slot tem busca com autocomplete:
 
 - **Equipamento**: digitar parte do nome filtra `data/itens-equipamentos.json`
-  (954 itens por slot, coletados da bROWiki/Divine Pride com critério só-LATAM; base inicial em 23/12/2026 e expansão em 28/12/2026);
+  (959 itens por slot, coletados da bROWiki/Divine Pride com critério só-LATAM; base inicial em 23/12/2026 e expansão em 28/12/2026);
   clicar seleciona. A **sprite do item** (campo `img`, padrão Divine Pride por
   ID do item) aparece na lista de busca e no slot equipado; item sem ID
   confirmado mostra placeholder.
@@ -238,7 +238,7 @@ Temporais). Campo `fonte` opcional por item.
 
 | Base | Com bônus estruturado | Só nota (soma 0) | Total |
 |---|---|---|---|
-| Equipamentos | 155 | 87 | 954 |
+| Equipamentos | 171 | 109 | 959 |
 | Cartas | 52 | 95 | 270 |
 | Encantamentos (nomes únicos) | 96 | 140 | 367 (437 entradas com repetições entre grupos) |
 
@@ -347,3 +347,76 @@ Entraram **57 itens novos** (base de 897 → **954**, sprites 879/954):
 - **Manoplas Sombrias de Apoio ficaram fora**: são equipamento sombrio
   (aba Especial), e a calculadora ainda não tem slots sombrios/Especial —
   entram quando essa aba for feita.
+
+## Cachecóis, Máscara Dínamo e meio/baixo (28/12/2026)
+
+Pedido do Brunno: faltavam os **cachecóis, a Máscara Dínamo e os de apoio**
+dessa categoria. Fontes: Divine Pride (servidor LATAM), bROWiki (Evento de
+Evolução/Booster), oficial LATAM e print do Brunno do Divine Pride.
+
+Entraram **5 itens novos** (base de 954 → **959**, sprites 917/959) e
+**33 itens de meio/baixo ganharam ID/sprite** que faltava:
+
+- **Cachecol de Apoio A/B/C** (420153/420154/420155, **baixo**, nível 130) do
+  Booster: A conjuração variável -3% + dano físico +5%; B variável -3% +
+  dano mágico +5%; C CRIT +3 (dano crítico +5% em nota). A caixa
+  "Cachecol de Apoio Selecionável" (101457) é consumível, não equipável —
+  fora dos slots.
+- **Máscara Dínamo A/B/C** (410018/410019/410020, **meio**, [1], nível 130):
+  A pós-conjuração -8%, B variável -8%, C ASPD +8%. A e B já estavam na
+  base sem ID/sprite; C é nova. Caixa "Máscaras Dínamo Selecionáveis"
+  (101456) também é consumível, fora dos slots. Busca por "apoio",
+  "booster" ou "dinamo" encontra os seis (campo `alias`).
+- **Cachecol Físico de Schmidt** (420748, baixo, novo) e **Cachecol Mágico
+  de Schmidt** (420749, baixo — corrigido de "Schmid" e movido de meio
+  para baixo), com conjuntos com os Brasões de Schmidt estruturados onde
+  confirmado. **Cachecol Camuflado** (420110) ganhou ID/sprite e bônus por
+  nível.
+- Sprites: cada variante tem **ícone próprio por ID** (cores diferentes,
+  hashes distintos conferidos em 28/12/2026); o visual/modelo no
+  personagem é o mesmo dentro da família de cachecol/máscara — por isso
+  cada uma usa a `img` do seu ID, sem compartilhar arquivo.
+- Meio/baixo completados (ID/sprite testados): Cesta de Mascotes, Chip de
+  Batalha, Diadema Profano/Radiante, Fones COR, Óculos e variantes, Selo
+  de Loki, Tapa-Olho Cósmico, Balão de Poring (renomeado da família),
+  Brotos Temporais, CD Antiquado, Familiar de Combate, Lenço Infame,
+  Presas Vampíricas, Rabo de Gato, Vacina da Cura etc. **Olho da Cecil**
+  (19111) é **topo**, movido de meio. Meio ficou 24/25 com sprite e baixo
+  28/30.
+- Sem confirmação (continuam placeholder, sem ID inventado): Pedra
+  Flutuante Mágica (meio), Drainiliar de Combate e Nadadeiras Verdes
+  (baixo; esta provavelmente é meio). Cachecol da República e Rainbow
+  Scarf não entraram: presença/nome no LATAM não confirmados. Pena de
+  Águia = 420030 é identificação provável, a validar no cliente.
+- Levantamentos brutos em `rascunhos/cachecois-latam.json`,
+  `rascunhos/dinamo-apoio-latam.json` e
+  `rascunhos/meio-baixo-sem-sprite.json` (não publicados).
+
+### Armas de uma e duas mãos — escudo travado (28/12/2026)
+
+Decisão do Brunno: **arma de duas mãos usa os slots de arma e escudo**,
+igual ao jogo — trava o escudo.
+
+- Campo `maos` (1 ou 2) em **470 das 472 armas** de
+  `data/itens-equipamentos.json`: **271 de uma mão, 199 de duas mãos**.
+  Confirmado no Divine Pride/bROWiki: o prefixo do ID codifica o subtipo
+  (500/510/520/530/540/550/560/570/580/590 = uma mão;
+  600/610/620/630/640/650/700/800/810/820/830/840 = duas mãos), tipos
+  sempre de duas mãos (arco, katar, huuma e armas de fogo, **incluindo
+  pistola/revólver**) e sempre de uma mão (adaga, livro, soqueira,
+  **instrumento e chicote**, maça), com as exceções de ID antigo conferidas
+  item a item (ex.: Claymore/Grande Espada = 2; Bardiche Ilusional = 1;
+  Blasti-OS = machado de duas mãos; Kuroiro-OS = adaga).
+- Incertos sem `maos` (não presumidos): **Lâmina Azulada** e **Tufão**
+  (sem ID/fonte localizada) — não travam o escudo até confirmar. Prováveis
+  por inferência forte: Bastão Inicial (2), Cajado/Espada/Lança Inicial (1),
+  Sabre Iluminado (1), Injetor Acoplável (1).
+- Interface (`js/equipamentos.js`): equipar arma de duas mãos **limpa o
+  escudo equipado** e mostra o slot bloqueado ("Escudo — ocupado pela arma
+  de duas mãos", 🔒, desabilitado); trocar para uma mão ou tirar a arma
+  destrava. Build antiga salva com escudo + arma de duas mãos: o escudo
+  **não conta bônus/conjunto** (`equipEfetivo`, usado em `js/app.js`) e a
+  tela de Atributos avisa, sem apagar a build. A busca e a linha da arma
+  mostram "uma mão"/"duas mãos".
+- **Dual wield** (Sicário, Renegada etc. com duas armas) fica para depois;
+  nada foi implementado para a mão esquerda além do escudo.
