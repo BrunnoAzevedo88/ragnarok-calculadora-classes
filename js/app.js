@@ -100,6 +100,11 @@ function render() {
   const disp = calc.pontosDisponiveis(s.nivel, calc.ehTrans(atual));
   const gasto = STATS.reduce((t, k) => t + calc.custoAtributo(s.attr[k]), 0),
     resta = disp - gasto, over = resta < 0;
+  // Bônus dos equipamentos (data/bonus.json): base continua valendo para
+  // pontos/tetos; o bônus só soma na exibição e nos resultados.
+  const bonus = calc.somarBonus(s.equip, db.BONUS, { nivel: s.nivel, attrBase: s.attr });
+  const temEquip = Object.values(s.equip || {}).some((e) => e && (e.nome || e.carta || e.encantamento));
+  const sinal = (v) => (v > 0 ? ` <span class="bonus-eq">+${v}</span>` : v < 0 ? ` <span class="bonus-eq neg">${v}</span>` : "");
   let h = "";
   if (telaAtual === "atributos") {
   h += `<div class="janela"><div class="titulo"><span>📊 Atributos — ${meta.nome}</span></div><div class="corpo">
@@ -111,7 +116,7 @@ function render() {
  ${over ? `<div class="alert show">⚠️ Você passou ${-resta} pontos do disponível para o nível ${s.nivel}.</div>` : ""}`;
   h += `<div class="attrgrid">`;
   STATS.forEach((k) => {
-    h += `<div class="row"><div class="grow"><div class="name">${k}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} · teto ${cap}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
+    h += `<div class="row"><div class="grow"><div class="name">${k} ${s.attr[k]}${sinal(bonus.attr[k])}</div><div class="hint">custo ${calc.custoAtributo(s.attr[k])} · teto ${cap}${bonus.attr[k] ? " · verde = bônus de equipamento" : ""}</div></div>${botoesAttr("attr", k, s.attr[k], cap)}</div>`;
   });
   h += `</div>`;
   if (meta.tier >= 4) {
@@ -123,14 +128,31 @@ function render() {
   ${tr < 0 ? `<div class="alert show">⚠️ Talentos acima do disponível no nível ${s.nivel} (7 ao virar classe 4, +3/nível após 200, +4 a cada 5 níveis).</div>` : ""}`;
     h += `<div class="attrgrid">`;
     TRAITS.forEach(([k, nome]) => {
-      h += `<div class="row"><div class="grow"><div class="name">${k} — ${nome}</div><div class="hint">1 pt/ponto · teto 100</div></div>${botoesAttr("trait", k, s.traits[k] || 0, 100)}</div>`;
+      h += `<div class="row"><div class="grow"><div class="name">${k} — ${nome} ${s.traits[k] || 0}${sinal(bonus.talentos[k])}</div><div class="hint">1 pt/ponto · teto 100${bonus.talentos[k] ? " · verde = bônus de equipamento" : ""}</div></div>${botoesAttr("trait", k, s.traits[k] || 0, 100)}</div>`;
     });
     h += `</div></div>`;
   }
   h += `<div class="actions"><button data-act="resetAttr">Resetar atributos${meta.tier >= 4 ? "/talentos" : ""}</button></div></div></div>`;
-  h += `<div class="janela"><div class="titulo"><span>Resultados estimados (só status, sem equipamentos)</span></div><div class="corpo"><div class="grid">` +
-    calc.derivados(atual, s).map(([k, v]) => `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("") +
-    `</div></div></div>`;
+  const tituloResultados = temEquip
+    ? "Resultados estimados (status + equipamentos)"
+    : "Resultados estimados (só status — nenhum equipamento)";
+  h += `<div class="janela"><div class="titulo"><span>${tituloResultados}</span></div><div class="corpo">`;
+  if (db.BONUS_ERRO) {
+    h += `<div class="alert show">⚠️ Não consegui carregar data/bonus.json (${esc(db.BONUS_ERRO)}): os resultados estão sem bônus de equipamento.</div>`;
+  }
+  if (bonus.conjuntos.length) {
+    h += `<div class="meta">🧩 Conjuntos ativos: ${bonus.conjuntos.map(esc).join(" · ")}</div>`;
+  }
+  h += `<div class="grid">` +
+    calc.derivados(atual, s, temEquip ? bonus : undefined).map(([k, v]) => `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("") +
+    `</div>`;
+  if (bonus.naoCadastrados.length) {
+    h += `<div class="hint bonus-aviso">Sem bônus cadastrado na base (somando 0): ${bonus.naoCadastrados.map((n) => esc(n.nome)).join(" · ")}</div>`;
+  }
+  if (bonus.notas.length) {
+    h += `<div class="hint bonus-aviso">Não somado nos resultados: ${[...new Set(bonus.notas)].map(esc).join(" · ")}</div>`;
+  }
+  h += `</div></div>`;
   }
   /* Tela Equipamentos (js/equipamentos.js) */
   if (telaAtual === "equipamentos") {

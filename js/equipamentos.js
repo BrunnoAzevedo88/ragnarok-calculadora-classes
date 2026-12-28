@@ -10,7 +10,9 @@
 // Texto livre continua valendo como reserva.
 // Aba Título: desconsiderada pelo Brunno. Aba Especial (itens visuais):
 // plano futuro, não exibida nesta versão — só a parte Equip.
-// Registro visual: bônus de item não são calculados nesta versão.
+// Bônus: somados na tela de Atributos a partir de data/bonus.json
+// (js/calculadora.js: somarBonus). Aqui, item/carta/encantamento sem bônus
+// cadastrado ganha um aviso discreto no slot e no editor.
 import { clamp, esc } from "./calculadora.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
@@ -54,15 +56,27 @@ function itemSelecionado(db, id, e) {
   return db.itensDoSlot(id).find((i) => i.nome === e.nome) || (e.img ? { nome: e.nome, img: e.img } : null);
 }
 
+// Nomes equipados neste slot sem bônus cadastrado em data/bonus.json.
+function semBonus(db, e) {
+  if (!e || !db.BONUS) return [];
+  const faltam = [];
+  if (e.nome && !db.bonusEquipamento(e.nome)) faltam.push(e.nome);
+  if (e.carta && !db.bonusCarta(e.carta)) faltam.push(e.carta);
+  if (e.encantamento && !db.bonusEncantamento(e.encantamento)) faltam.push(e.encantamento);
+  return faltam;
+}
+
 function linhaSlot(db, id, ico, e) {
   const rotulo = ROTULOS[id] || id;
   const tem = !!(e && e.nome);
   const refino = e && e.refino !== "" && e.refino != null && +e.refino > 0 ? `+${+e.refino} ` : "";
   const sub = [e && e.carta, e && e.encantamento].filter(Boolean).join(" · ");
+  const faltam = semBonus(db, e);
   return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}" aria-label="Editar ${rotulo}">
   ${tem ? imgItem(itemSelecionado(db, id, e), "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
   <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + e.nome) : `${rotulo} — vazio`}</span>
-  ${sub ? `<span class="equip-sub">${esc(sub)}</span>` : ""}</span></button>`;
+  ${sub ? `<span class="equip-sub">${esc(sub)}</span>` : ""}
+  ${faltam.length ? `<span class="equip-sub bonus-falta" title="Sem bônus cadastrado na base (soma 0): ${esc(faltam.join(" · "))}">bônus não cadastrado</span>` : ""}</span></button>`;
 }
 
 export function htmlEquipamentos(db, meta, s) {
@@ -80,7 +94,7 @@ export function htmlEquipamentos(db, meta, s) {
  </div>
  <div class="equip-editor" hidden></div>
  <div class="equip-rodape"><span class="equip-exibir">☑ Exibir Equip.</span>
-  <span class="hint">Clique num slot para buscar na base (bROWiki) ou escrever livremente.</span>
+  <span class="hint">Clique num slot para buscar na base (bROWiki/Divine Pride) ou escrever livremente.</span>
   <button type="button" data-act="resetEquip" class="warn equip-limpar">Limpar equipamentos</button></div>
  </div></div>`;
 }
@@ -95,6 +109,15 @@ function campoBusca(id, campo, valor, placeholder, itemSel) {
 export function ligarEquipamentos(raiz, s, salvar, db) {
   const editor = raiz.querySelector(".equip-editor");
   if (!editor) return;
+
+  const atualizarAvisoBonus = (id) => {
+    const aviso = editor.querySelector(".bonus-editor-aviso");
+    if (!aviso) return;
+    const faltam = semBonus(db, s.equip[id] || {});
+    aviso.textContent = faltam.length
+      ? `⚠️ Bônus não cadastrado na base (soma 0): ${faltam.join(" · ")}`
+      : "";
+  };
 
   const atualizarLinha = (id) => {
     const linha = raiz.querySelector(`[data-slot-row="${id}"]`);
@@ -121,6 +144,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         if (campo === "nome") s.equip[id].img = item && item.img ? item.img : "";
         salvar();
         atualizarLinha(id);
+        atualizarAvisoBonus(id);
       };
       i.onchange = () => gravar(i.value, null);
       if (!i.dataset.busca || !db) return;
@@ -135,7 +159,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
           caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente</div>`;
         } else {
           caixa.innerHTML = resultados.map((item, idx) =>
-            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
+            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
           ).join("");
           caixa.querySelectorAll(".sug").forEach((b) => {
             // mousedown (antes do blur) para o clique não se perder
@@ -171,7 +195,9 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     <div class="mini"><input type="number" min="0" max="20" placeholder="+refino" value="${e.refino ?? ""}" data-equip="${id}" data-campo="refino" aria-label="Refino">
     ${campoBusca(id, "carta", e.carta, "🃏 Carta")}</div>
     ${campoBusca(id, "encantamento", e.encantamento, "✨ Encantamento/módulo")}
-    <div class="hint">Digite parte do nome e clique para selecionar da base. Se não estiver na base, pode escrever livremente.</div>`;
+    <div class="hint bonus-editor-aviso"></div>
+    <div class="hint">Digite parte do nome e clique para selecionar da base. Se não estiver na base, pode escrever livremente. Os bônus somam na tela de Atributos.</div>`;
+    atualizarAvisoBonus(id);
     editor.hidden = false;
     editor.querySelector(".equip-fechar").onclick = fecharEditor;
     ligarCampos();

@@ -12,6 +12,7 @@ const ARQUIVOS = {
   cartas: "data/cartas.json",
   encantamentos: "data/encantamentos.json",
   regras: "data/regras.json",
+  bonus: "data/bonus.json",
 };
 
 async function baixarJSON(caminho) {
@@ -36,6 +37,23 @@ export async function carregarBaseDeDados() {
     baixarJSON(ARQUIVOS.regras),
   ]);
 
+  // Bônus de equipamentos (data/bonus.json): se falhar, a calculadora abre
+  // sem bônus (tudo zero) em vez de derrubar o resto; o erro fica registrado
+  // em BONUS_ERRO para a interface avisar.
+  let bonus = { equipamentos: {}, cartas: {}, encantamentos: {} };
+  let bonusErro = "";
+  try {
+    const b = await baixarJSON(ARQUIVOS.bonus);
+    bonus = {
+      equipamentos: b.equipamentos || {},
+      cartas: b.cartas || {},
+      encantamentos: b.encantamentos || {},
+      _meta: b._meta || {},
+    };
+  } catch (erro) {
+    bonusErro = String(erro && erro.message ? erro.message : erro);
+  }
+
   const encantos = [];
   (encantamentos.grupos || []).forEach((g) =>
     (g.itens || []).forEach((i) => encantos.push({ ...i, grupo: g.grupo })));
@@ -52,6 +70,12 @@ export async function carregarBaseDeDados() {
     ITENS: itens,
     CARTAS: cartas,
     ENCANTAMENTOS: encantamentos,
+    BONUS: bonus,
+    BONUS_ERRO: bonusErro,
+    // Bônus cadastrado pelo nome exato (undefined = não cadastrado = soma 0).
+    bonusEquipamento: (nome) => bonus.equipamentos[nome],
+    bonusCarta: (nome) => bonus.cartas[nome],
+    bonusEncantamento: (nome) => bonus.encantamentos[nome],
     itensDoSlot: (id) => (itens.slots && itens.slots[slotBase(id)]) || [],
     cartasDoSlot: (id) => (cartas.slots && cartas.slots[slotBase(id)]) || [],
     encantamentosDoSlot: (id) => {
