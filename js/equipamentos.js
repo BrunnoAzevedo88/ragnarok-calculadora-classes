@@ -235,27 +235,73 @@ export function linhasBonus(entrada) {
   return linhas;
 }
 
-// HTML do tooltip flutuante de um item/carta/encantamento da base.
-// tipo: "equipamento" | "carta" | "encantamento"; subtitulo: slot/tipo/grupo.
+// Nome exibido com os slots de carta, igual ao database (Divine Pride):
+// "Báculo Adulter Fides [2]". O nome interno (chave da build salva e do
+// bonus.json) NÃO muda — [slots] é só exibição (pedido do Brunno em
+// 30/12/2026: slots exatamente como no Divine Pride, 0/1/2/3).
+export function nomeComSlots(item) {
+  if (!item || !item.nome) return "";
+  return item.slots != null && !/\[\d\]\s*$/.test(item.nome)
+    ? `${item.nome} [${item.slots}]` : item.nome;
+}
+
+// HTML do tooltip flutuante, no padrão do balão do Divine Pride (print do
+// Brunno em 30/12/2026): título com [slots], ilustração grande à esquerda
+// e descrição à direita, separadora tracejada, efeitos em azul linha a
+// linha na ordem da descrição do cliente e bloco final com Tipo, ATQ/ATQM,
+// Nota, Peso, Nível da arma/equipamento, Nível necessário e Classes.
+// Campo sem confirmação na base simplesmente não aparece — nada inventado.
 // Só efeito útil: os campos internos "fonte" e "notaInterna" do bonus.json
-// (proveniência/bastidor) nunca são exibidos (decisão do Brunno em
-// 30/12/2026, passo 1 da limpeza do checklist de bônus).
+// (proveniência/bastidor) nunca são exibidos.
 export function htmlTooltip(db, tipo, item, subtitulo) {
   if (!item || !item.nome) return "";
   const entrada = !db ? null
     : tipo === "carta" ? db.bonusCarta(item.nome)
     : tipo === "encantamento" ? db.bonusEncantamento(item.nome)
     : db.bonusEquipamento(item.nome);
-  const linhas = linhasBonus(entrada);
-  const corpo = !entrada
-    ? `<div class="tt-sem">Bônus não cadastrado na base (soma 0).</div>`
-    : linhas.length
-      ? `<ul class="tt-linhas">${linhas.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>`
+  // Efeitos na ordem da descrição (campo "efeitos" da base; "@" = título
+  // de marco, ex. "@Refino +7 ou mais:"). Sem descrição coletada, cai
+  // para as linhas geradas do bônus estruturado, também em azul.
+  const efeitos = Array.isArray(item.efeitos) && item.efeitos.length
+    ? item.efeitos
+    : linhasBonus(entrada);
+  const htmlEfeitos = efeitos.length
+    ? `<div class="tt-efeitos">${efeitos.map((l) => l === "---"
+        ? `<hr class="tt-sep">`
+        : String(l).startsWith("@")
+          ? `<div class="tt-marco">${esc(String(l).slice(1))}</div>`
+          : `<div class="tt-efeito">${esc(l)}</div>`).join("")}</div>`
+    : !entrada
+      ? `<div class="tt-sem">Bônus não cadastrado na base (soma 0).</div>`
       : `<div class="tt-sem">Sem bônus numérico estruturado na base.</div>`;
-  return `<div class="tt-topo">${imgItem(item, "item-ico tt-ico")}
-   <span class="tt-nomes"><span class="tt-nome">${esc(item.nome)}</span>
-   ${subtitulo ? `<span class="tt-sub">${esc(subtitulo)}</span>` : ""}</span></div>
-  ${corpo}`;
+  const rodape = [];
+  const tipoDet = item.tipoDetalhado || (tipo === "carta" ? "Carta" : "");
+  if (tipoDet) rodape.push(`<b>Tipo:</b> ${esc(tipoDet)}`);
+  const atqAtqm = [
+    item.atqBase != null ? `<b>ATQ:</b> ${esc(item.atqBase)}` : "",
+    item.atqmBase != null ? `ATQM: ${esc(item.atqmBase)}` : "",
+  ].filter(Boolean).join(" ");
+  if (atqAtqm) rodape.push(atqAtqm);
+  const defDefm = [
+    item.defBase != null ? `<b>DEF:</b> ${esc(item.defBase)}` : "",
+    item.defmBase != null ? `DEFM: ${esc(item.defmBase)}` : "",
+  ].filter(Boolean).join(" ");
+  if (defDefm) rodape.push(defDefm);
+  if (item.notaItem) rodape.push(`<b>Nota:</b> ${esc(item.notaItem)}`);
+  if (item.peso != null) rodape.push(`<b>Peso:</b> ${esc(item.peso)}`);
+  if (item.nivelArma != null) rodape.push(`<b>Nível da arma:</b> ${esc(item.nivelArma)}`);
+  if (item.nivelEquip != null) rodape.push(`<b>Nível do equip.:</b> ${esc(item.nivelEquip)}`);
+  if (item.nivelNecessario != null) rodape.push(`<b>Nível necessário:</b> ${esc(item.nivelNecessario)}`);
+  if (item.classes) rodape.push(`<b>Classes:</b> ${esc(item.classes)}`);
+  const ilustracao = item.ilustracao || item.img;
+  return `<div class="tt-titulo">${esc(nomeComSlots(item))}</div>
+  <div class="tt-cabeca">
+   ${ilustracao ? `<span class="tt-arte"><img src="${esc(ilustracao)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></span>` : ""}
+   <span class="tt-desc">${item.descricao ? esc(item.descricao) : (subtitulo ? esc(subtitulo) : "")}</span>
+  </div>
+  <hr class="tt-sep">
+  ${htmlEfeitos}
+  ${rodape.length ? `<hr class="tt-sep"><div class="tt-rodape">${rodape.map((l) => `<div>${l}</div>`).join("")}</div>` : ""}`;
 }
 
 // Nomes equipados neste slot sem bônus cadastrado em data/bonus.json.
@@ -301,7 +347,7 @@ function linhaSlot(db, id, ico, e, bloqueado = false, arma = null) {
     // (equipEfetivo remove o escudo do cálculo).
     const refinoArma = arma && arma.refino !== "" && arma.refino != null && +arma.refino > 0 ? `+${+arma.refino} ` : "";
     const itemArma = arma && arma.nome ? itemSelecionado(db, "arma", arma) : null;
-    const nomeArma = arma && arma.nome ? refinoArma + arma.nome : "Arma de duas mãos";
+    const nomeArma = arma && arma.nome ? refinoArma + nomeComSlots(itemArma || arma) : "Arma de duas mãos";
     return `<button type="button" class="equip-linha bloqueada repetida" data-slot-row="${id}" disabled aria-disabled="true" aria-label="Escudo ocupado por ${esc(nomeArma)}, arma de duas mãos" title="Arma de duas mãos ocupa os slots de arma e escudo">
   ${imgItem(itemArma, "item-ico")}
   <span class="equip-txt"><span class="equip-nome">${esc(nomeArma)}</span>
@@ -310,7 +356,7 @@ function linhaSlot(db, id, ico, e, bloqueado = false, arma = null) {
   }
   return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}"${tem ? ` data-tooltip-slot="${id}"` : ""} aria-label="Escolher ${rotulo}">
   ${tem ? imgItem(item, "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
-  <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + e.nome) : `${rotulo} — vazio`}</span>
+  <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + nomeComSlots(item || e)) : `${rotulo} — vazio`}</span>
   ${maos ? `<span class="equip-sub">${esc(maos)}</span>` : ""}
   ${tem ? chipsSlot(db, id, e) : ""}
   ${faltam.length ? `<span class="equip-sub bonus-falta" title="Sem bônus cadastrado na base (soma 0): ${esc(faltam.join(" · "))}">bônus não cadastrado</span>` : ""}</span></button>`;
@@ -615,7 +661,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         return `<div class="sel-item${ehAtual ? " atual" : ""}" data-idx="${idx}">
          <button type="button" class="sel-escolher" role="option" aria-selected="${ehAtual}">
           ${imgItem(item, "item-ico")}
-          <span class="sel-txt"><span class="sug-nome">${esc(item.nome)}</span>
+          <span class="sel-txt"><span class="sug-nome">${esc(nomeComSlots(item))}</span>
           ${sub ? `<span class="sug-tipo">${esc(sub)}</span>` : ""}</span>
           ${ehAtual ? `<span class="sel-atual">equipado</span>` : ""}
          </button>
@@ -632,8 +678,8 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         info.onclick = (ev) => {
           ev.stopPropagation();
           if (!tooltip.hidden && tooltipFixado
-              && tooltip.querySelector(".tt-nome")
-              && tooltip.querySelector(".tt-nome").textContent === item.nome) {
+              && tooltip.querySelector(".tt-titulo")
+              && tooltip.querySelector(".tt-titulo").textContent === item.nome) {
             esconderTooltip();
           } else {
             mostrarTooltip(tipoTooltip(selecao.campo), item,
@@ -778,7 +824,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
           caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente ou abrir a lista no ☰</div>`;
         } else {
           caixa.innerHTML = resultados.map((item, idx) =>
-            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}${item.maos ? " · " + rotuloMaos(item.maos) : ""}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
+            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(nomeComSlots(item))}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}${item.maos ? " · " + rotuloMaos(item.maos) : ""}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
           ).join("");
           caixa.querySelectorAll(".sug").forEach((b) => {
             const item = resultados[+b.dataset.idx];

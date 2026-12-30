@@ -51,7 +51,8 @@
    "Valores são das fontes acima em 28/12/2026; balanceamentos do LATAM podem divergir.",
    "30/12/2026: Turbina/Soquete Automatron B normais e Turbina/Soquete Ilusión A/B (HP/SP%) não reconferidos por limite 429 do Divine Pride; Espinho/Dea Ilusional sem bônus pelo mesmo motivo; percentual do H-Desejo não confirmado.",
    "30/12/2026 (fechamento por descrição): restam sem entrada 14 nomes sem descrição localizada/429 — armas Motosserra, Punho de Cinzas, Punho de Cinzas-AD, Sabre Iluminado, Shuriken Huuma Inicial, Soqueira Inicial, Tiro Rapina, Tufão; Drainiliar de Combate e Anel do Sentinela (sem valores); encantamentos Músculo 1/2 e Intelecto 1/2 (sem descrição de bônus)."
-  ]
+  ],
+  "correcaoDescricao": "30/12/2026: porRefino conferido contra a descrição do cliente LATAM e corrigido onde ausente/pela metade; família Fides com marcos +7/+9/+11/+12 exatos da descrição."
  },
  "equipamentos": {
   "(Apoio) Colete Automatron A": {
@@ -554,8 +555,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ofensiva Fatal] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ofensiva Fatal] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Ofensiva Fatal] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Adaga Ancestral": {
    "atq": 165,
@@ -718,8 +733,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ofensiva Fatal] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ofensiva Fatal] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Ofensiva Fatal] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Anel Corredor Ilusional": {
    "conjVariavelPct": -10,
@@ -1062,8 +1091,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Disparo Certeiro] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Disparo Certeiro] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Disparo Certeiro] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Arco Ancestral": {
    "atq": 180,
@@ -1278,8 +1321,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Disparo Certeiro] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Disparo Certeiro] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Disparo Certeiro] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Armadura das Valquírias": {
    "attr": {
@@ -1671,8 +1728,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lança das Mil Pontas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lança das Mil Pontas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Lança das Mil Pontas] -1,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Lança das Mil Pontas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Arpão Vivatus Fides": {
    "atq": 270,
@@ -1680,8 +1751,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lança das Mil Pontas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lança das Mil Pontas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Lança das Mil Pontas] -1,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Lança das Mil Pontas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Asa de Arcanjo Caído": {
    "attr": {
@@ -1725,8 +1810,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Temporal de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Temporal de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Temporal de Flechas] -2,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Temporal de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Açoite Vivatus Fides": {
    "atq": 170,
@@ -1734,8 +1833,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Temporal de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Temporal de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Temporal de Flechas] -2,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Temporal de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Balista Adulter Fides": {
    "atq": 250,
@@ -1743,8 +1856,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Tempestade de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Tempestade de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Tempestade de Flechas] -1,2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Tempestade de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Balista Ancestral": {
    "atq": 180,
@@ -1828,8 +1955,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Tempestade de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Tempestade de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Tempestade de Flechas] -1,2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Tempestade de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Balão de Poring": {
    "def": 0,
@@ -1852,8 +1993,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Vento Cortante] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Vento Cortante] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Vento Cortante] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Bastarda Ancestral": {
    "atq": 180,
@@ -1938,8 +2093,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Vento Cortante] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Vento Cortante] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Vento Cortante] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Bastão Adulter Fides": {
    "atq": 200,
@@ -1948,8 +2117,22 @@
     "atqm": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Cometa] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Cometa] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Cometa] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Bastão Ancestral": {
    "atq": 70,
@@ -2110,8 +2293,22 @@
     "atqm": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Cometa] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Cometa] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Cometa] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Bata de Etran": {
    "def": 0,
@@ -2182,8 +2379,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Disparo Triplo] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Disparo Triplo] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Disparo Triplo] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Besta Caçadora": {
    "atqPct": 3,
@@ -2206,8 +2417,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Disparo Triplo] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Disparo Triplo] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Disparo Triplo] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Blasti-OS": {
    "atq": 400,
@@ -3260,8 +3485,22 @@
     "atqm": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Impacto Espiritual] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Impacto Espiritual] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Impacto Espiritual] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Fantasma +15%"
+    }
+   }
   },
   "Báculo Ancestral": {
    "atq": 100,
@@ -3412,14 +3651,47 @@
     "atqm": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Impacto Espiritual] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Impacto Espiritual] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Impacto Espiritual] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Fantasma +15%"
+    }
+   }
   },
   "Bíblia Adulter Fides": {
    "atq": 210,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Gemini Lumen] +15%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12,
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Gemini Lumen] +25% adicional"
+    },
+    "9": {
+     "nota": "Velocidade de ataque +10%"
+    },
+    "11": {
+     "nota": "Dano de [Gemini Lumen] +40% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Bíblia da Promessa (Vol. 1)": {
    "def": 10,
@@ -3438,8 +3710,27 @@
   "Bíblia Vivatus Fides": {
    "atq": 210,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Gemini Lumen] +15%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12,
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Gemini Lumen] +25% adicional"
+    },
+    "9": {
+     "nota": "Velocidade de ataque +10%"
+    },
+    "11": {
+     "nota": "Dano de [Gemini Lumen] +40% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Cachecol Camuflado": {
    "porNivel": {
@@ -3518,8 +3809,26 @@
   "Cajado Adulter Fides": {
    "atq": 160,
    "atqm": 205,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Eswhoo] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Eswhoo] +20% adicional"
+    },
+    "9": {
+     "nota": "Conjuração variável -10%"
+    },
+    "11": {
+     "nota": "Dano de [Eswhoo] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Água, Vento, Terra, Fogo, Fantasma, Sombrio e Sagrado +15%"
+    }
+   }
   },
   "Cajado Ancestral": {
    "atq": 40,
@@ -3588,7 +3897,11 @@
   "Cajado de Cinzas-AD": {
    "atqm": 180,
    "nota": "indestrutível; chance em dano mágico de recuperar HP/SP; bônus por refino e por grau",
-   "fonte": "guia LATAM myROverse Armas -AD (família); Divine Pride/RateMyRagnarok/Shining Moon por item, 30/12/2026"
+   "fonte": "guia LATAM myROverse Armas -AD (família); Divine Pride/RateMyRagnarok/Shining Moon por item, 30/12/2026",
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2
   },
   "Cajado do Maestro Ilusional": {
    "atq": 60,
@@ -3695,8 +4008,26 @@
   "Cajado Vivatus Fides": {
    "atq": 160,
    "atqm": 205,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Eswhoo] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Eswhoo] +20% adicional"
+    },
+    "9": {
+     "nota": "Conjuração variável -10%"
+    },
+    "11": {
+     "nota": "Dano de [Eswhoo] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Água, Vento, Terra, Fogo, Fantasma, Sombrio e Sagrado +15%"
+    }
+   }
   },
   "Capa do Lobo Cinzento": {
    "porRefino": {
@@ -3945,8 +4276,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chilique de Picky] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chilique de Picky] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chilique de Picky] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Cauda de Gato Ancestral": {
    "atq": 300,
@@ -4095,8 +4440,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chilique de Picky] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chilique de Picky] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chilique de Picky] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "CD Antiquado": {
    "danoMagicoPct": 5,
@@ -4183,7 +4542,11 @@
   "Cetro Primordial": {
    "atq": 100,
    "atqm": 235,
-   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)",
+   "porRefino": {
+    "atqm": 15
+   },
+   "porRefinoCada": 2
   },
   "Cetro Primordial-LT": {
    "atq": 100,
@@ -4224,8 +4587,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lâminas de Loki] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lâminas de Loki] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Lâminas de Loki] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Chakram Mercenário": {
    "critico": 5,
@@ -4248,8 +4625,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lâminas de Loki] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lâminas de Loki] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Lâminas de Loki] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Chapéu Carnavalesco": {
    "def": 0,
@@ -4314,8 +4705,8 @@
   "Chapéu de Oficial-LT": {
    "def": 35,
    "porRefino": {
-    "atq": 5,
-    "atqm": 5
+    "atq": 10,
+    "atqm": 10
    },
    "porRefinoCada": 2,
    "refinoMinimo": {
@@ -4425,8 +4816,26 @@
   "Chicote Adulter Fides": {
    "atq": 100,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ruído Estridente] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ruído Estridente] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Ruído Estridente] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Ruído Estridente] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Chicote Bailarino": {
    "atq": 180,
@@ -4522,8 +4931,26 @@
   "Chicote Vivatus Fides": {
    "atq": 100,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ruído Estridente] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ruído Estridente] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Ruído Estridente] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Ruído Estridente] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Chifre de Bisão": {
    "attr": {
@@ -4595,8 +5022,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Metralhadora] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Metralhadora] +20% adicional"
+    },
+    "9": {
+     "nota": "Velocidade de ataque +10%"
+    },
+    "11": {
+     "nota": "Dano de [Metralhadora] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Clava Ancestral": {
    "atq": 170,
@@ -4703,8 +5144,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Metralhadora] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Metralhadora] +20% adicional"
+    },
+    "9": {
+     "nota": "Velocidade de ataque +10%"
+    },
+    "11": {
+     "nota": "Dano de [Metralhadora] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Claymore Inicial": {
    "atq": 170,
@@ -5153,13 +5608,49 @@
   },
   "Compêndio Adulter Fides": {
    "atq": 240,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chuva Estelar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chuva Estelar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chuva Estelar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Compêndio Vivatus Fides": {
    "atq": 240,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chuva Estelar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chuva Estelar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chuva Estelar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Concertina Ancestral": {
    "atq": 160,
@@ -5576,7 +6067,7 @@
   "Diadema Temporal Real": {
    "def": 10,
    "porRefino": {
-    "atq": 7.5
+    "atq": 15
    },
    "porRefinoCada": 2,
    "refinoMinimo": {
@@ -6148,8 +6639,22 @@
     "atqm": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Luz da Criação] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Luz da Criação] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Luz da Criação] -0,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Luz da Criação] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Sagrado e Neutro +15%"
+    }
+   }
   },
   "Espada Alquímica": {
    "atqPct": 3,
@@ -6158,7 +6663,11 @@
   },
   "Espada Ancestral": {
    "atq": 180,
-   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM",
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2
   },
   "Espada Aprendiz": {
    "atqPct": 3,
@@ -6263,7 +6772,11 @@
   },
   "Espada de Cinzas-AD": {
    "atq": 190,
-   "fonte": "bROWiki Reforma; Divine Pride: Espada de Cinzas-AD 500024 com flag LATAM"
+   "fonte": "bROWiki Reforma; Divine Pride: Espada de Cinzas-AD 500024 com flag LATAM",
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2
   },
   "Espada Guardiã": {
    "atqmPct": 5,
@@ -6289,11 +6802,19 @@
   },
   "Espada Primordial": {
    "atq": 240,
-   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)",
+   "porRefino": {
+    "atq": 15
+   },
+   "porRefinoCada": 2
   },
   "Espada Primordial-LT": {
    "atq": 240,
-   "fonte": "bROWiki Reforma (Equipe Lighth); anúncios de comércio no grupo Ragnarok LATAM (Katar Primordial-LT 26/09/2026, Cetro Primordial-LT 13/10/2026); ressalva: sem flag LATAM no Divine Pride"
+   "fonte": "bROWiki Reforma (Equipe Lighth); anúncios de comércio no grupo Ragnarok LATAM (Katar Primordial-LT 26/09/2026, Cetro Primordial-LT 13/10/2026); ressalva: sem flag LATAM no Divine Pride",
+   "porRefino": {
+    "atq": 15
+   },
+   "porRefinoCada": 2
   },
   "Espada Rúnica": {
    "critico": 15,
@@ -6322,8 +6843,22 @@
     "atqm": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Luz da Criação] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Luz da Criação] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Luz da Criação] -0,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Luz da Criação] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Sagrado e Neutro +15%"
+    }
+   }
   },
   "Espadim de Apoio": {
    "atq": 210,
@@ -6355,8 +6890,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau; dano em área",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Rajada Estilhaçante] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Rajada Estilhaçante] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Rajada Estilhaçante] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Rajada Estilhaçante] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Espingarda Vivatus Fides": {
    "atq": 320,
@@ -6364,8 +6913,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%); dano em área",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Rajada Estilhaçante] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Rajada Estilhaçante] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Rajada Estilhaçante] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Rajada Estilhaçante] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Espinho Ilusional": {
    "atq": 60,
@@ -6499,7 +7062,11 @@
   },
   "Faca Ancestral": {
    "atq": 200,
-   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM",
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2
   },
   "Faca Invernal": {
    "atq": 210,
@@ -6790,8 +7357,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Explosão Espiritual] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Explosão Espiritual] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Explosão Espiritual] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Explosão Espiritual] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Garra Ancestral": {
    "atq": 180,
@@ -6852,8 +7433,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Explosão Espiritual] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Explosão Espiritual] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Explosão Espiritual] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Explosão Espiritual] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Gatling Ancestral": {
    "atq": 205,
@@ -6933,7 +7528,11 @@
   },
   "Gelerdria Ilusional": {
    "atq": 170,
-   "fonte": "bROWiki Ilusão das Gêmeas (fabricação)"
+   "fonte": "bROWiki Ilusão das Gêmeas (fabricação)",
+   "porRefino": {
+    "atq": 20
+   },
+   "porRefinoCada": 3
   },
   "Granadeira Adulter Fides": {
    "atq": 350,
@@ -6941,8 +7540,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lançar Míssil] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lançar Míssil] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Lançar Míssil] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Lançar Míssil] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Granadeira Vivatus Fides": {
    "atq": 350,
@@ -6950,8 +7563,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lançar Míssil] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lançar Míssil] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Lançar Míssil] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Lançar Míssil] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Grande Espada de Cinzas": {
    "atq": 280,
@@ -7068,8 +7695,26 @@
   "Grimório Adulter Fides": {
    "atq": 170,
    "atqm": 200,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Onda Psíquica] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Onda Psíquica] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Onda Psíquica] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Onda Psíquica] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Grimório de Apoio Lunar": {
    "atq": 230,
@@ -7149,8 +7794,26 @@
   "Grimório Vivatus Fides": {
    "atq": 170,
    "atqm": 200,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Onda Psíquica] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Onda Psíquica] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Onda Psíquica] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Onda Psíquica] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Grácil Anel Físico": {
    "aspdPct": 7,
@@ -8298,8 +8961,26 @@
   "Harpa Adulter Fides": {
    "atq": 100,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ruído Estridente] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ruído Estridente] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Ruído Estridente] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Ruído Estridente] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Harpa Ressoante": {
    "atqmPct": 5,
@@ -8309,8 +8990,26 @@
   "Harpa Vivatus Fides": {
    "atq": 100,
    "atqm": 210,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Ruído Estridente] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Ruído Estridente] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Ruído Estridente] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Ruído Estridente] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "HR-S55-OS": {
    "atq": 250,
@@ -8328,8 +9027,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Turbilhão de Pétalas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Turbilhão de Pétalas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Turbilhão de Pétalas] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Turbilhão de Pétalas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Huuma de Apoio Ninpou": {
    "atq": 150,
@@ -8415,8 +9128,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Turbilhão de Pétalas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Turbilhão de Pétalas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Turbilhão de Pétalas] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Turbilhão de Pétalas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Hálito de Verme com Rosto": {
    "def": 2,
@@ -8621,8 +9348,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Retaliação] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Retaliação] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Retaliação] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Katar Ancestral": {
    "atq": 185,
@@ -8809,8 +9550,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Retaliação] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Retaliação] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Retaliação] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Kuroiro-OS": {
    "atqm": 150,
@@ -8828,8 +9583,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lança do Destino] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lança do Destino] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Lança do Destino] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Lança Ancestral": {
    "atq": 180,
@@ -9029,8 +9798,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Lança do Destino] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Lança do Destino] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Lança do Destino] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Lança-Granadas Ancestral": {
    "atq": 320,
@@ -9131,8 +9914,26 @@
   "Livro Adulter Fides": {
    "atq": 170,
    "atqm": 200,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Implosão Tóxica] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Implosão Tóxica] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Implosão Tóxica] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Implosão Tóxica] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Veneno +15%"
+    }
+   }
   },
   "Livro de Apoio Mágico": {
    "atq": 150,
@@ -9214,8 +10015,26 @@
   "Livro Vivatus Fides": {
    "atq": 170,
    "atqm": 200,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Implosão Tóxica] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Implosão Tóxica] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Implosão Tóxica] -1 segundo"
+    },
+    "11": {
+     "nota": "Dano de [Implosão Tóxica] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Veneno +15%"
+    }
+   }
   },
   "Luva Corredora Ilusional": {
    "posConjPct": -3,
@@ -9323,8 +10142,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Arremesso de Machado] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Arremesso de Machado] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Arremesso de Machado] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Lábris Ferreiro": {
    "critico": 10,
@@ -9354,8 +10187,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Arremesso de Machado] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Arremesso de Machado] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Arremesso de Machado] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Lâmina Ancestral": {
    "atq": 190,
@@ -10091,8 +10938,26 @@
   },
   "Manual Adulter Fides": {
    "atq": 230,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chute Lunar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chute Lunar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chute Lunar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Manual Mestre": {
    "atqPct": 3,
@@ -10101,8 +10966,26 @@
   },
   "Manual Vivatus Fides": {
    "atq": 230,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Chute Lunar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atq": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Chute Lunar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Chute Lunar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Mapa da Capital": {
    "nota": "velocidade de movimento +10% dentro de cidades",
@@ -10150,8 +11033,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Tornado de Carrinho] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Tornado de Carrinho] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Tornado de Carrinho] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Maça Alquímica": {
    "atqPct": 3,
@@ -10278,7 +11175,11 @@
   },
   "Maça Primordial": {
    "atq": 320,
-   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)"
+   "fonte": "bROWiki Combinação/Reforma; sistema Ancestral→Primordial ativo no LATAM (Divine Pride: Primordial Enhanced Cube 100753 com flag LATAM)",
+   "porRefino": {
+    "atq": 15
+   },
+   "porRefinoCada": 2
   },
   "Maça Primordial-LT": {
    "atq": 320,
@@ -10308,8 +11209,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Tornado de Carrinho] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Tornado de Carrinho] +20% adicional"
+    },
+    "9": {
+     "nota": "Pós-conjuração -10%"
+    },
+    "11": {
+     "nota": "Dano de [Tornado de Carrinho] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico corpo a corpo +15%"
+    }
+   }
   },
   "Medalha Azul": {
    "def": 10,
@@ -10382,8 +11297,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Expurgar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Expurgar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Expurgar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Metralhadora Insurgente": {
    "atq": 200,
@@ -10407,8 +11336,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Expurgar] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Expurgar] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano físico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Expurgar] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Meuchler-OS": {
    "atq": 190,
@@ -11390,7 +12333,11 @@
   "Pêndulo Ancestral": {
    "atq": 60,
    "atqm": 170,
-   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM",
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2
   },
   "Pêndulo Primordial": {
    "atq": 70,
@@ -11456,14 +12403,50 @@
   "Rabo-de-Gato Adulter Fides": {
    "atq": 200,
    "atqm": 350,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Meteoros de Nepeta] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Meteoros de Nepeta] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Meteoros de Nepeta] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Meteoros de Nepeta] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Rabo-de-Gato Vivatus Fides": {
    "atq": 200,
    "atqm": 350,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Meteoros de Nepeta] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Meteoros de Nepeta] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Meteoros de Nepeta] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Meteoros de Nepeta] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Neutro +15%"
+    }
+   }
   },
   "Raminho de Fauna": {
    "atq": 300,
@@ -11484,8 +12467,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Canhão de Prótons] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Canhão de Prótons] +20% adicional"
+    },
+    "9": {
+     "nota": "Conjuração variável -10%"
+    },
+    "11": {
+     "nota": "Dano de [Canhão de Prótons] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Rapieira Vivatus Fides": {
    "atq": 210,
@@ -11493,8 +12490,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Canhão de Prótons] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Canhão de Prótons] +20% adicional"
+    },
+    "9": {
+     "nota": "Conjuração variável -10%"
+    },
+    "11": {
+     "nota": "Dano de [Canhão de Prótons] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Rapieira-OS": {
    "atq": 160,
@@ -11532,12 +12543,30 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Descarregar Tambor] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Descarregar Tambor] +20% adicional"
+    },
+    "9": {
+     "nota": "Resistência a todas as raças de monstros +15%"
+    },
+    "11": {
+     "nota": "Dano de [Descarregar Tambor] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Revólver Ancestral": {
    "atq": 160,
-   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM"
+   "fonte": "bROWiki Combinação (Cubos Reforçados); Divine Pride: Espada Ancestral 21038 com flag LATAM e Revólver Ancestral 32302 no changelog LATAM",
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2
   },
   "Revólver de Apoio": {
    "atq": 220,
@@ -11655,8 +12684,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Descarregar Tambor] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Descarregar Tambor] +20% adicional"
+    },
+    "9": {
+     "nota": "Resistência a todas as raças de monstros +15%"
+    },
+    "11": {
+     "nota": "Dano de [Descarregar Tambor] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Rifle Adulter Fides": {
    "atq": 280,
@@ -11664,8 +12707,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Execução] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Execução] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Execução] -8 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Execução] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Rifle Ancestral": {
    "atq": 150,
@@ -11734,8 +12791,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Execução] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Execução] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Execução] -8 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Execução] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Ritualística Ilusional": {
    "atq": 107,
@@ -12079,8 +13150,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Impacto Cruzado] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Impacto Cruzado] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Impacto Cruzado] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Impacto Cruzado] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Shuriken Huuma Ancestral": {
    "atq": 230,
@@ -12158,8 +13243,22 @@
     "atq": 18
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Impacto Cruzado] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Impacto Cruzado] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Impacto Cruzado] -2 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Impacto Cruzado] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Sobrepeliz das Asas da Luz": {
    "attr": {
@@ -12693,8 +13792,26 @@
   "Varinha Adulter Fides": {
    "atq": 160,
    "atqm": 220,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Necroexplosão] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Necroexplosão] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Necroexplosão] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Sombrio +15%"
+    }
+   }
   },
   "Varinha Ceifeira": {
    "atqmPct": 5,
@@ -12741,8 +13858,26 @@
   "Varinha Vivatus Fides": {
    "atq": 160,
    "atqm": 220,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Necroexplosão] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "porRefino": {
+    "atqm": 12
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Necroexplosão] +20% adicional"
+    },
+    "9": {
+     "nota": "Dano mágico contra todos os tamanhos +15%"
+    },
+    "11": {
+     "nota": "Dano de [Necroexplosão] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano mágico de propriedade Sombrio +15%"
+    }
+   }
   },
   "Vembrassa": {
    "def": 20,
@@ -12952,8 +14087,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Temporal de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Temporal de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Temporal de Flechas] -2,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Temporal de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Violino de Apoio Musical": {
    "atq": 150,
@@ -13049,8 +14198,22 @@
     "atq": 12
    },
    "porRefinoCada": 3,
-   "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
-   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+   "nota": "Dano de [Temporal de Flechas] +10%",
+   "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026",
+   "refinoMinimo": {
+    "7": {
+     "nota": "Dano de [Temporal de Flechas] +20% adicional"
+    },
+    "9": {
+     "nota": "Recarga de [Temporal de Flechas] -2,5 segundos"
+    },
+    "11": {
+     "nota": "Dano de [Temporal de Flechas] +25% adicional"
+    },
+    "12": {
+     "nota": "Dano físico à distância +15%"
+    }
+   }
   },
   "Virtual-OS": {
    "atq": 200,

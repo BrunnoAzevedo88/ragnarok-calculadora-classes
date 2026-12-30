@@ -551,23 +551,27 @@ body.selecao-aberta{overflow:hidden}
  border:1.5px solid var(--linha2);border-radius:6px}
 .campo-lista:hover{filter:brightness(1.05)}
 .equip-editor .buscawrap input{padding-right:64px}
-/* Tooltip flutuante: fixo, sem capturar mouse (não trava rolagem/clique) */
-.equip-tooltip{position:fixed;z-index:120;width:min(330px,calc(100vw - 20px));
+/* Tooltip flutuante no padrão do balão do Divine Pride (print do Brunno
+   em 30/12/2026): fundo branco, título com [slots], ilustração grande à
+   esquerda e descrição à direita, separadoras tracejadas, efeitos em
+   azul e bloco final Tipo/ATQ/Peso/Nível/Classes. Fixo, sem capturar
+   mouse (não trava rolagem/clique). */
+.equip-tooltip{position:fixed;z-index:120;width:min(360px,calc(100vw - 20px));
  max-height:calc(100dvh - 20px);overflow:hidden;pointer-events:none;
- background:linear-gradient(180deg,#fffdf4,var(--bege) 60%,var(--bege2));
- border:2px solid var(--linha2);border-radius:8px;padding:10px 12px;
- box-shadow:0 0 0 2px #fdfaf0 inset,0 8px 22px rgba(40,35,10,.45);
- color:var(--tinta);font-size:.86rem;line-height:1.4}
+ background:#fff;border:1.5px solid #8a8a8a;border-radius:6px;padding:10px 12px;
+ box-shadow:0 8px 22px rgba(0,0,0,.45);
+ color:#111;font-size:.86rem;line-height:1.45}
 .equip-tooltip[hidden]{display:none}
-.tt-topo{display:flex;align-items:center;gap:9px;border-bottom:1px dotted var(--linha);
- padding-bottom:7px;margin-bottom:7px}
-.tt-ico{width:40px;height:40px;flex-basis:40px}
-.tt-ico img{width:40px;height:40px}
-.tt-nomes{flex:1;min-width:0;display:flex;flex-direction:column}
-.tt-nome{font-weight:800;color:var(--azul3);font-size:.95rem}
-.tt-sub{font-size:.74rem;color:var(--tinta2)}
-.tt-linhas{margin:0;padding-left:17px}
-.tt-linhas li{margin:2px 0}
+.tt-titulo{font-weight:800;font-size:.98rem;margin-bottom:7px}
+.tt-cabeca{display:flex;gap:10px;align-items:flex-start}
+.tt-arte{flex:0 0 96px;width:96px;height:96px;display:flex;align-items:center;justify-content:center}
+.tt-arte img{max-width:96px;max-height:96px;image-rendering:pixelated}
+.tt-desc{flex:1;min-width:0;padding-top:2px}
+.tt-sep{border:0;border-top:1.5px dashed #999;margin:8px 0}
+.tt-efeito{color:#0000cc;margin:2px 0}
+.tt-marco{font-weight:700;margin:5px 0 1px}
+.tt-rodape{font-size:.84rem}
+.tt-rodape b{font-weight:700}
 .tt-sem{color:#9a7b2d;font-style:italic}
 @media(max-width:700px){
   .selecao-overlay{padding:7px;align-items:stretch}
