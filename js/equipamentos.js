@@ -218,7 +218,9 @@ export function linhasBonus(entrada) {
     lista.forEach((c) => {
       const base = juntar(linhasParcial(c.bonus));
       const pecas = (c.pecas || []).join(" + ");
-      linhas.push(`Conjunto ${c.nome || pecas}${base ? `: ${base}` : ""}`);
+      const notaConjunto = c.bonus && c.bonus.nota ? c.bonus.nota : "";
+      const detalhe = [base, notaConjunto].filter(Boolean).join(" · ");
+      linhas.push(`Conjunto ${c.nome || pecas}${detalhe ? `: ${detalhe}` : ""}`);
     });
   }
   if (entrada.nota) {
