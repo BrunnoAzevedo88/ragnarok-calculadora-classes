@@ -328,13 +328,15 @@ function chipsSlot(db, id, e) {
   const refino = e && e.refino !== "" && e.refino != null ? +e.refino : 0;
   const cartaItem = e && e.carta
     ? db.cartasDoSlot(id).find((c) => c.nome === e.carta) : null;
-  const chip = (rotulo, valor, item, campo) => valor
+  // Chip vazio leva rótulo longo (desktop) e curto (celular: E2/E3/E4),
+  // para o nome do chip preenchido caber legível na coluna estreita.
+  const chip = (rotulo, curto, valor, item, campo) => valor
     ? `<span class="equip-chip cheio" data-tooltip-chip="${campo}" data-tooltip-nome="${esc(valor)}" title="${esc(rotulo)}: ${esc(valor)}">${item && item.img ? imgItem(item, "chip-ico") : ""}<span class="chip-txt">${esc(valor)}</span></span>`
-    : `<span class="equip-chip vazio" title="${esc(rotulo)} — vazio">${esc(rotulo)}</span>`;
+    : `<span class="equip-chip vazio" title="${esc(rotulo)} — vazio"><span class="chip-longo">${esc(rotulo)}</span><span class="chip-curto">${esc(curto)}</span></span>`;
   const encs = listaEncantamentos(e);
   return `<span class="equip-chips"><span class="equip-chip refino" title="Refino">+${refino}</span>`
-    + chip("Carta", e && e.carta, cartaItem, "carta")
-    + encs.map((nome, i) => chip(`Encant. ${i + 2}`, nome, null, `encantamento${i + 2}`)).join("")
+    + chip("Carta", "Carta", e && e.carta, cartaItem, "carta")
+    + encs.map((nome, i) => chip(`Encant. ${i + 2}`, `E${i + 2}`, nome, null, `encantamento${i + 2}`)).join("")
     + `</span>`;
 }
 
@@ -392,13 +394,13 @@ export function htmlEquipamentos(db, meta, s) {
     <div class="selecao-contagem hint"></div>
     <div class="selecao-lista" role="listbox" aria-label="Itens da base"></div>
     <div class="selecao-rodape"></div>
-    <div class="hint">Passe o mouse (ou toque no ⓘ) para ver os efeitos e bônus de cada item. Clique no item para equipar.</div>
+    <div class="hint">Toque no ⓘ (ou passe o mouse) para ver os bônus. Toque no item para equipar.</div>
    </div>
   </div>
  </div>
  <div class="equip-tooltip" role="tooltip" hidden></div>
  <div class="equip-rodape"><span class="equip-exibir">☑ Exibir Equip.</span>
-  <span class="hint">Clique num slot para escolher na base (bROWiki/Divine Pride). Passe o mouse num equipamento para ver os bônus.</span>
+  <span class="hint">Toque num slot para escolher; passe o mouse para ver os bônus.</span>
   <button type="button" data-act="resetEquip" class="warn equip-limpar">Limpar equipamentos</button></div>
  </div></div>`;
 }
@@ -844,8 +846,8 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         `✨ ${sistema ? sistema.rotulo : "Encant."} ${i + 2}`)).join("")}</div>
     <div class="hint bonus-editor-aviso"></div>
     <div class="hint">${sistema
-      ? `Sistema ${esc(sistema.grupo)}: ${esc(sistema.rotulo.toLowerCase())}s entram nos slots Encant. 2, 3 e 4. `
-      : ""}Clique num campo para escolher na janela de seleção filtrada do slot (carta só da peça certa), com busca e bônus no tooltip ao passar o mouse; se não estiver na base, dá para usar texto livre lá dentro. Carta é o slot 1; os bônus de carta e dos três encantamentos somam na tela de Atributos.</div>`;
+      ? `Sistema ${esc(sistema.grupo)}: ${esc(sistema.rotulo.toLowerCase())}s nos slots Encant. 2, 3 e 4. `
+      : ""}Toque num campo para escolher na janela de seleção. Carta é o slot 1; carta e encantamentos somam em Atributos.</div>`;
     atualizarAvisoBonus(id);
     editor.hidden = false;
     editor.querySelector(".equip-fechar").onclick = fecharEditor;
