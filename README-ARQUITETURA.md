@@ -694,3 +694,18 @@ capa 38, calçado 28, acessório 36 (Acessório 1 e 2 compartilham).
 Selecionar carta da armadura mostra só cartas de armadura;
 acessório, só de acessório — e assim em cada slot. Nenhuma carta
 foi encontrada em slot errado na auditoria.
+
+## Ajuste responsivo mobile (30/12/2026)
+
+Print do Brunno no celular: editor do slot com os 3 encantamentos
+espremidos (a grade de 3 colunas da camada "contidos" sobrescrevia o
+empilhamento mobile), botões ✕/☰ sobrepostos vazando da janela,
+chips truncando sem leitura e textos de ajuda/rodapé grandes.
+Correção em bloco final do `css/estilo.css` (≤700px e ≤420px, desktop
+intacto): encantamentos um por linha no editor, ✕ e ☰ lado a lado
+dentro da janela, linhas de slot mais altas com chips em até 2 linhas
+(vazio vira rótulo curto E2/E3/E4 e o preenchido ganha espaço para o
+nome), cabeçalho/menu/atributos/habilidades proporcionais, modal de
+seleção e tooltip cabendo na tela, sem rolagem horizontal
+(`minmax(0,1fr)`, `min-width:0`, `overflow-x:clip`). Textos de ajuda
+do editor/modal/rodapé encurtados.
