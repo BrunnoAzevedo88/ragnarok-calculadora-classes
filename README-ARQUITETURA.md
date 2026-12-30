@@ -671,3 +671,7 @@ reticências e continua inteiro no title/tooltip — e sprite central
 contida na coluna do meio, sem sobrepor as linhas. Janela contida,
 sem rolagem horizontal, no desktop e no celular (≤420px: centro em
 cima, colunas lado a lado com a mesma altura de linha).
+
+## Fundo azul e branco (30/12/2026)
+
+A pedido do Brunno, o fundo da página saiu do azul/verde (céu e colinas) para azul e branco: gradiente de azul no topo, faixa branca no meio e azul mais fechado embaixo, mantendo as janelas bege estilo jogo. O rodapé ganhou fundo azul translúcido para o texto branco continuar legível sobre qualquer trecho do gradiente.
