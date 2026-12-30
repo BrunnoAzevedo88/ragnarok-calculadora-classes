@@ -230,6 +230,9 @@ export function linhasBonus(entrada) {
 
 // HTML do tooltip flutuante de um item/carta/encantamento da base.
 // tipo: "equipamento" | "carta" | "encantamento"; subtitulo: slot/tipo/grupo.
+// Só efeito útil: os campos internos "fonte" e "notaInterna" do bonus.json
+// (proveniência/bastidor) nunca são exibidos (decisão do Brunno em
+// 30/12/2026, passo 1 da limpeza do checklist de bônus).
 export function htmlTooltip(db, tipo, item, subtitulo) {
   if (!item || !item.nome) return "";
   const entrada = !db ? null
@@ -245,8 +248,7 @@ export function htmlTooltip(db, tipo, item, subtitulo) {
   return `<div class="tt-topo">${imgItem(item, "item-ico tt-ico")}
    <span class="tt-nomes"><span class="tt-nome">${esc(item.nome)}</span>
    ${subtitulo ? `<span class="tt-sub">${esc(subtitulo)}</span>` : ""}</span></div>
-  ${corpo}
-  ${entrada && entrada.fonte ? `<div class="tt-fonte">${esc(entrada.fonte)}</div>` : ""}`;
+  ${corpo}`;
 }
 
 // Nomes equipados neste slot sem bônus cadastrado em data/bonus.json.
