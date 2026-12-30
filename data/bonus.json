@@ -560,7 +560,7 @@
   "Adaga Ancestral": {
    "atq": 165,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +9: dano de [Fatal Menace] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +9: dano de [Ofensiva Fatal] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -601,7 +601,7 @@
      "danoFisicoPct": 15
     }
    },
-   "nota": "+7: pós-conjuração -1% por nível de Back Stab e dano mágico neutro +1% por nível de Intimidate; +9: Fatal Menace +25%; +11: dano físico é corpo a corpo e dano físico/mágico contra todos os tamanhos +15%; +13: Fatal Menace +15% adicional e Psychic Wave +15%",
+   "nota": "+7: pós-conjuração -1% por nível de Apunhalar e dano mágico neutro +1% por nível de Espreitar; +9: Ofensiva Fatal +25%; +11: dano físico é corpo a corpo e dano físico/mágico contra todos os tamanhos +15%; +13: Ofensiva Fatal +15% adicional e Onda Psíquica +15%",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Adaga de Cinzas": {
@@ -660,7 +660,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Fatal Menace] +25%; +9: custo de SP de [Fatal Menace] -15%; +11: dano físico corpo a corpo +10%",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Ofensiva Fatal] +25%; +9: custo de SP de [Ofensiva Fatal] -15%; +11: dano físico corpo a corpo +10%",
    "porRefino": {
     "atq": 15
    },
@@ -685,7 +685,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Fatal Menace] +25%; +9: dano de [Fatal Menace] +20% adicional; +11: dano físico corpo a corpo +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Ofensiva Fatal] +25%; +9: dano de [Ofensiva Fatal] +20% adicional; +11: dano físico corpo a corpo +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -1028,7 +1028,7 @@
     "FOR": 7
    },
    "danoFisicoPct": 10,
-   "nota": "dano de Rampage Blast +1% a cada 3 níveis de base; Knuckle Arrow nível 10: dano contra todos os inimigos +10%; Lightning Walk nível 5: chance de ataque guiado +20%; Rising Dragon nível 5: pós-conjuração -30%; Gentle Touch - Convert nível 5: conjuração variável -15% e recupera HP 100 e SP 10 ao derrotar monstros com ataques físicos",
+   "nota": "dano de Tempestade Espiritual +1% a cada 3 níveis de base; Punho Foguete nível 10: dano contra todos os inimigos +10%; Passo Relâmpago nível 5: chance de ataque guiado +20%; Dragão Ascendente nível 5: pós-conjuração -30%; Toque Suave - Conversão nível 5: conjuração variável -15% e recupera HP 100 e SP 10 ao derrotar monstros com ataques físicos",
    "fonte": "RateMyRagnarok (Anulus Ira, item 490110), consultado em 30/12/2026"
   },
   "Apocalipse Ilusional": {
@@ -1068,7 +1068,7 @@
   "Arco Ancestral": {
    "atq": 180,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: dano de [Severe Rainstorm] +10%; +11: recarga de [Severe Rainstorm] -2s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: dano de [Temporal de Flechas] +10%; +11: recarga de [Temporal de Flechas] -2s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
    "porRefino": {
     "atq": 10
    },
@@ -1100,7 +1100,7 @@
      "atqPct": 10
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Vulture's Eye; +9: Focused Arrow Strike/Aimed Bolt +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Olhos de Águia; +9: Disparo Preciso/Disparo Certeiro +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Arco de Apoio de Elite": {
@@ -1121,7 +1121,7 @@
      "spPct": 10
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Owl's Eye; +9: Arrow Storm +25%; +11: recarga de Arrow Storm -0,7s e dano físico contra todos os tamanhos +15%; +13: Arrow Storm +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Olhos de Coruja; +9: Tempestade de Flechas +25%; +11: recarga de Tempestade de Flechas -0,7s e dano físico contra todos os tamanhos +15%; +13: Tempestade de Flechas +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Arco de Apoio Triplo": {
@@ -1145,7 +1145,7 @@
      "danoFisicoPct": 15
     }
    },
-   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Vulture's Eye; +9: Triangle Shot/Feint Bomb +25%; +11: dano físico é a distância e contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Olhos de Águia; +9: Disparo Triplo/Cópia Explosiva +25%; +11: dano físico é a distância e contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Arco de Caça Ilusional": {
@@ -1229,7 +1229,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: recarga de [Severe Rainstorm] -2s; +9: dano de [Severe Rainstorm] +15%; +11: dano físico à distância +15% e dano de [Severe Rainstorm] +10% adicional",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: recarga de [Temporal de Flechas] -2s; +9: dano de [Temporal de Flechas] +15%; +11: dano físico à distância +15% e dano de [Temporal de Flechas] +10% adicional",
    "porRefino": {
     "atq": 15
    },
@@ -1246,7 +1246,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Severe Rainstorm] +25% e recarga -2s; +9: dano de [Severe Rainstorm] +30% adicional; +11: resistência a todos os tamanhos +20% e dano físico contra todos os tamanhos +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Temporal de Flechas] +25% e recarga -2s; +9: dano de [Temporal de Flechas] +30% adicional; +11: resistência a todos os tamanhos +20% e dano físico contra todos os tamanhos +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -1306,7 +1306,7 @@
    "defm": 10,
    "atq": 20,
    "esquiva": 17,
-   "nota": "Conjunto com Manteau de Peuz, Grevas de Peuz e Selo de Peuz: dano contra todos os tamanhos +10%, dano de Cortador de Vento (Wind Cutter) e Onda Sônica (Sonic Wave) +100%, chance de ativar Sopro do Dragão (Storm Blast) ao atacar fisicamente e AGI +2 por 10s ao usar Concentração (Spear Dynamo).",
+   "nota": "Conjunto com Manteau de Peuz, Grevas de Peuz e Selo de Peuz: dano contra todos os tamanhos +10%, dano de Cortador de Vento e Onda Sônica +100%, chance de ativar Sopro do Dragão ao atacar fisicamente e AGI +2 por 10s ao usar Concentração.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 110
   },
@@ -1348,7 +1348,7 @@
      "danoMagicoPct": 10
     }
    },
-   "nota": "SAB/FEI (SPL) +1 a cada 25 de INT base. Bônus de grau: D ATQM +3%; C SPL +3 e ATQM +3%; B dano mágico de todas as propriedades +10%; A pós-conjuração -10%.",
+   "nota": "SAB/FEI +1 a cada 25 de INT base. Bônus de grau: D ATQM +3%; C SAB +3 e ATQM +3%; B dano mágico de todas as propriedades +10%; A pós-conjuração -10%.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Armadura de Runas Vicejantes": {
@@ -1384,7 +1384,7 @@
      }
     }
    },
-   "nota": "Tolerância a humanoides e a Neutro +5%. Conjunto: custo de SP das habilidades +10%, dano de Lança das Cem Lâminas (Hundred Spears) +50% e permite usar Bloqueio (Guard) nv. 1.",
+   "nota": "Tolerância a humanoides e a Neutro +5%. Conjunto: custo de SP das habilidades +10%, dano de Lança das Cem Lâminas +50% e permite usar Bloqueio nv. 1.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 110
   },
@@ -1398,7 +1398,7 @@
     "atqPct": 2
    },
    "porRefinoCada": 2,
-   "nota": "dano físico contra monstros Dragão +7% a cada 3 refinos; FOR base 120+: aumenta a chance e o bônus de Dragon's Force (ATQ +15% adicionais); conjunto com capuz e botas de escamas de dragão: bônus com soma de refinos 33+",
+   "nota": "dano físico contra monstros Dragão +7% a cada 3 refinos; FOR base 120+: aumenta a chance e o bônus de Força do Dragão (ATQ +15% adicionais); conjunto com capuz e botas de escamas de dragão: bônus com soma de refinos 33+",
    "fonte": "wiki de referência (Red Dragon Plate, item 15391), consultada em 30/12/2026",
    "notaInterna": "DEF base não confirmada para esta variante (a Azul, 15395, tem DEF 110); omitida"
   },
@@ -1749,7 +1749,7 @@
   "Balista Ancestral": {
    "atq": 180,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Arrow Storm] +12%; refino +11: dano físico à distância +5%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
+   "nota": "a cada 3 refinos: dano de [Tempestade de Flechas] +12%; refino +11: dano físico à distância +5%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
    "porRefino": {
     "atq": 10
    },
@@ -1786,7 +1786,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Divine Pride (item 700018) e Varmunt DB, 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Arrow Storm] +12%; refino +7: dano com arco +15%; +9: dano físico à distância +12% e dano crítico +10%; +11: dano de [Focused Arrow Strike] +20%",
+   "nota": "a cada 3 refinos: dano de [Tempestade de Flechas] +12%; refino +7: dano com arco +15%; +9: dano físico à distância +12% e dano crítico +10%; +11: dano de [Disparo Preciso] +20%",
    "porRefino": {
     "atq": 15
    },
@@ -1811,7 +1811,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Arrow Storm] +20% e recarga -1s; +9: dano de [Arrow Storm] +30% adicional; +11: dano crítico +15%, dano de [Focused Arrow Strike] +35% e dano de [Arrow Storm] +20% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Tempestade de Flechas] +20% e recarga -1s; +9: dano de [Tempestade de Flechas] +30% adicional; +11: dano crítico +15%, dano de [Disparo Preciso] +35% e dano de [Tempestade de Flechas] +20% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -1833,7 +1833,7 @@
   },
   "Balão de Poring": {
    "def": 0,
-   "nota": "Taxa de DROP +5% e EXP +5%. Chance alta de obter Jellopy ao derrotar monstros.",
+   "nota": "Taxa de queda de itens +5% e EXP +5%. Chance alta de obter Jellopy ao derrotar monstros.",
    "fonte": "https://www.divine-pride.net/database/item/19143/1"
   },
   "Bardiche Ilusional": {
@@ -1955,7 +1955,7 @@
    "atq": 70,
    "atqm": 160,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Heaven's Drive] +20%; refino +11: habilita [Psychic Wave] nv. 3; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano de [Fúria da Terra] +20%; refino +11: habilita [Onda Psíquica] nv. 3; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -1988,7 +1988,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: conjuração variável -1% por nível de Happy Break; +9: Espa/Eswhoo +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: conjuração variável -1% por nível de Quebra Feliz; +9: Espa/Eswhoo +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Bastão de Apoio Necromante": {
@@ -2010,7 +2010,7 @@
      "danoMagicoPct": 10
     }
    },
-   "nota": "+7: conjuração variável -1% por nível de Happy Break; +9: Curse Explosion +25%; +11: recarga de Evil Spirit's Curse -2s e dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e Curse Explosion +15% adicional",
+   "nota": "+7: conjuração variável -1% por nível de Quebra Feliz; +9: Explosão de Maldição +25%; +11: recarga de Maldição do Espírito Maligno -2s e dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e Explosão de Maldição +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Bastão Espiritual": {
@@ -2063,7 +2063,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Heaven's Drive] +30%; refino +7: habilita [Psychic Wave] nv. 5 e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Psychic Wave] +10%; +11: dano mágico de Neutro e Terra +10%",
+   "nota": "a cada 3 refinos: dano de [Fúria da Terra] +30%; refino +7: habilita [Onda Psíquica] nv. 5 e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Onda Psíquica] +10%; +11: dano mágico de Neutro e Terra +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -2089,7 +2089,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Heaven's Drive] +30%; refino +7: habilita [Psychic Wave] nv. 5 e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Psychic Wave] +20%; +11: dano mágico de Neutro e Terra +20%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Neutro e Terra +15% adicional; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Fúria da Terra] +30%; refino +7: habilita [Onda Psíquica] nv. 5 e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Onda Psíquica] +20%; +11: dano mágico de Neutro e Terra +20%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Neutro e Terra +15% adicional; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -2323,7 +2323,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico/mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico/mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470224)"
   },
   "Bota Ambivalente Arcana": {
@@ -2343,7 +2343,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano mágico de propriedades Fantasma, Sombrio e Água +10%; bônus por grau: D Res/MRes +50; C dano mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano mágico de propriedades Fantasma, Sombrio e Água +10%; bônus por grau: D TEN/TENM +50; C dano mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470237)"
   },
   "Bota Ambivalente Cientista": {
@@ -2363,7 +2363,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470210)"
   },
   "Bota Ambivalente Divina": {
@@ -2387,7 +2387,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo +10%; bônus por grau: D Res/MRes +50; C dano físico/mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo +10%; bônus por grau: D TEN/TENM +50; C dano físico/mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470207)"
   },
   "Bota Ambivalente Elemental": {
@@ -2410,7 +2410,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "bônus por grau: D Res/MRes +50; C dano mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "bônus por grau: D TEN/TENM +50; C dano mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470213)"
   },
   "Bota Ambivalente Executora": {
@@ -2430,7 +2430,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo +10%; bônus por grau: D Res/MRes +50; C dano físico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo +10%; bônus por grau: D TEN/TENM +50; C dano físico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470222)"
   },
   "Bota Ambivalente Falcoeira": {
@@ -2450,7 +2450,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470214)"
   },
   "Bota Ambivalente Harmônica": {
@@ -2474,7 +2474,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico/mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico/mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470225)"
   },
   "Bota Ambivalente Imperial": {
@@ -2495,7 +2495,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo +10% e dano mágico de propriedade Sagrado +10%; bônus por grau: D Res/MRes +50; C dano físico/mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo +10% e dano mágico de propriedade Sagrado +10%; bônus por grau: D TEN/TENM +50; C dano físico/mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470236)"
   },
   "Bota Ambivalente Inquisidora": {
@@ -2515,7 +2515,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470208)"
   },
   "Bota Ambivalente Mecânica": {
@@ -2535,7 +2535,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico corpo a corpo e de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470221)"
   },
   "Bota Ambivalente Oriental": {
@@ -2559,7 +2559,7 @@
      "conjFixaSeg": -0.5
     }
    },
-   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D Res/MRes +50; C dano físico/mágico contra todos os tamanhos +10%; B P.Atk/S.Matk +7; A conjuração fixa -0,5s",
+   "nota": "refino +9: dano físico de longa distância +10%; bônus por grau: D TEN/TENM +50; C dano físico/mágico contra todos os tamanhos +10%; B P.ATQ/S.ATQM +7; A conjuração fixa -0,5s",
    "fonte": "Divine Pride (descrição do item Boots of Good and Evil da classe), consultado em 30/12/2026 (item 470223)"
   },
   "Bota Desconhecida AGI": {
@@ -3196,7 +3196,7 @@
   "Brilho Ilusional": {
    "atq": 160,
    "precisao": 10,
-   "nota": "dano físico à distância +3% a cada 2 refinos; refino +7: Desperado +40%; +9: recarga de Heat Barrel -2s; +11: Fire Dance +30%; conjunto com Faixa Ilusional: ATQ +30 (ambos +7: ATQ +5%; soma de refinos 18: resistência a tamanhos pequeno/médio +20%; soma 22: chance de ATQ +100 e dano à distância +15%)",
+   "nota": "dano físico à distância +3% a cada 2 refinos; refino +7: Desperado +40%; +9: recarga de Ignição -2s; +11: Dança de Fogo +30%; conjunto com Faixa Ilusional: ATQ +30 (ambos +7: ATQ +5%; soma de refinos 18: resistência a tamanhos pequeno/médio +20%; soma 22: chance de ATQ +100 e dano à distância +15%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Brinco Invernal": {
@@ -3212,7 +3212,7 @@
   "Brionac Ilusional": {
    "atq": 210,
    "atqPct": 10,
-   "nota": "Overbrand +5% a cada 2 refinos, +20% adicional no refino +7; +9: dano físico contra tamanhos médio/grande +15%; +11: dano físico contra Peixe/Demônio +30%; conjunto Oceânica Ilusional: ATQ +5% (ambos +7: pós-conjuração -5%; soma de refinos 18: Overbrand +20%; soma 22: chance de ATQ +50 e dano contra Peixe/Demônio +50%)",
+   "nota": "Investida Avassaladora +5% a cada 2 refinos, +20% adicional no refino +7; +9: dano físico contra tamanhos médio/grande +15%; +11: dano físico contra Peixe/Demônio +30%; conjunto Oceânica Ilusional: ATQ +5% (ambos +7: pós-conjuração -5%; soma de refinos 18: Investida Avassaladora +20%; soma 22: chance de ATQ +50 e dano contra Peixe/Demônio +50%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Broche das Asas da Luz": {
@@ -3267,7 +3267,7 @@
    "atq": 100,
    "atqm": 200,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Jack Frost] +12%; refino +9: dano mágico de Água +7%; +11: recarga de [Jack Frost] -1s e dano mágico contra oponentes de Fogo +7%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano de [Esquife de Gelo] +12%; refino +9: dano mágico de Água +7%; +11: recarga de [Esquife de Gelo] -1s e dano mágico contra oponentes de Fogo +7%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -3304,7 +3304,7 @@
      "posConjPct": -10
     }
    },
-   "nota": "+7: dano mágico de vento/água +1% por nível de Mystical Amplification; +9: Chain Lightning/Jack Frost +25%; +11: dano mágico contra todos os tamanhos +15% e vento/água +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de vento/água +1% por nível de Amplificação Mística; +9: Corrente Elétrica/Esquife de Gelo +25%; +11: dano mágico contra todos os tamanhos +15% e vento/água +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Báculo de Apoio Místico": {
@@ -3326,7 +3326,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: dano mágico de fogo/terra +1% por nível de Mystical Amplification; +9: Crimson Rock/Earth Strain +25%; +11: dano mágico contra todos os tamanhos +15% e fogo/terra +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de fogo/terra +1% por nível de Amplificação Mística; +9: Meteoro Escarlate/Abalo Sísmico +25%; +11: dano mágico contra todos os tamanhos +15% e fogo/terra +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Báculo Invernal": {
@@ -3352,7 +3352,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Jack Frost] +12%; refino +7: dano mágico de Vento e Água +15%; +9: recarga de [Jack Frost] -1s; +11: dano de [Electric Current] +15% e dano mágico contra todos os tamanhos +15%",
+   "nota": "a cada 3 refinos: dano de [Esquife de Gelo] +12%; refino +7: dano mágico de Vento e Água +15%; +9: recarga de [Esquife de Gelo] -1s; +11: dano de [Corrente Elétrica] +15% e dano mágico contra todos os tamanhos +15%",
    "porRefino": {
     "atqm": 15
    },
@@ -3378,7 +3378,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Jack Frost] +12%; refino +7: dano mágico de Água, Vento e Fantasma +20%; +9: dano de [Soul Expansion] +30% e recarga de [Jack Frost] -1s; +11: dano de [Chain Lightning] +30% e dano mágico contra todos os tamanhos +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Água, Vento e Fantasma +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Esquife de Gelo] +12%; refino +7: dano mágico de Água, Vento e Fantasma +20%; +9: dano de [Expansão de Alma] +30% e recarga de [Esquife de Gelo] -1s; +11: dano de [Corrente Elétrica] +30% e dano mágico contra todos os tamanhos +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Água, Vento e Fantasma +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -3571,7 +3571,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: dano mágico sagrado +1% por nível de Meditation; +9: Magnus Exorcismus/Adoramus +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico sagrado +1% por nível de Meditatio; +9: Magnus Exorcismus/Adoramus +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Cajado de Cinzas": {
@@ -3899,7 +3899,7 @@
      "conjFixaSeg": -0.2
     }
    },
-   "nota": "Refino +11 ou mais: dano mágico contra oponentes pequenos e médios +15%. Conjuntos: com Eletricauda-OS, recarga de Meteoro de Catnip -1s e dano de Meteoro de Catnip +4% a cada 2 refinos da arma; com Rutilus-OS, ATQM +30 e dano de Espa e Eswhoo +4% a cada 2 refinos da arma; com Ultio-OS, dano mágico de Sagrado +5% e conjuração variável -3% a cada 2 refinos da arma.",
+   "nota": "Refino +11 ou mais: dano mágico contra oponentes pequenos e médios +15%. Conjuntos: com Eletricauda-OS, recarga de Meteoros de Nepeta -1s e dano de Meteoros de Nepeta +4% a cada 2 refinos da arma; com Rutilus-OS, ATQM +30 e dano de Espa e Eswhoo +4% a cada 2 refinos da arma; com Ultio-OS, dano mágico de Sagrado +5% e conjuração variável -3% a cada 2 refinos da arma.",
    "fonte": "https://www.divine-pride.net/database/item/400044/1"
   },
   "Casaco de Wolfchev": {
@@ -3935,7 +3935,7 @@
      "aspdPct": 15
     }
    },
-   "nota": "Habilita teleporte para Lighthalzen nv. 1. A cada 3 refinos: ATQ e ATQM +15. A cada 4 refinos: dano físico e mágico contra todas as propriedades +4%. Grau D+: todos os talentos +5. Grau C+: HP e SP máx. +10%. Grau B+: TENA e MTENA +50. Grau A+: dano físico e mágico contra todos os tamanhos +10%. Conjunto com Carta Mecânico Howard ou Carta Geneticista Flamel: resistência a Neutro +20% e bônus a cada 10 de atributo base (talento, dano/VdA/HP e resistência a Neutro conforme o atributo).",
+   "nota": "Habilita teleporte para Lighthalzen nv. 1. A cada 3 refinos: ATQ e ATQM +15. A cada 4 refinos: dano físico e mágico contra todas as propriedades +4%. Grau D+: todos os talentos +5. Grau C+: HP e SP máx. +10%. Grau B+: TENA e MTENA +50. Grau A+: dano físico e mágico contra todos os tamanhos +10%. Conjunto com Carta Mecânico Howard ou Carta Geneticista Flamel: resistência a Neutro +20% e bônus a cada 10 de atributo base (talento, dano/velocidade de ataque/HP e resistência a Neutro conforme o atributo).",
    "fonte": "Varmunt DB item 481046 (LATAM)",
    "notaInterna": "Cadências 3/4 e graus/conjunto com carta em nota (schema tem uma cadência de porRefino)."
   },
@@ -3952,7 +3952,7 @@
    "atq": 300,
    "atqm": 300,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico e mágico +2%; refino +7: dano de [Lunatic Carrot Beat] e [Silvervine Stem Spear] +15%; +11: dano de [Picky Peck] e [Catnip Meteor] +20%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s SOR +20 e dano físico e mágico +15%",
+   "nota": "a cada 3 refinos: dano físico e mágico +2%; refino +7: dano de [Chilique de Picky] e [Lança Gateira] +15%; +11: dano de [Bicada de Picky] e [Meteoros de Nepeta] +20%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s SOR +20 e dano físico e mágico +15%",
    "porRefino": {
     "atq": 10,
     "atqm": 10
@@ -3986,7 +3986,7 @@
      "danoFisicoPct": 10
     }
    },
-   "nota": "+7: dano físico a distância +2% por nível de Picky Peck; +9/+11: dano físico é a distância, Picky Peck/Lunatic Carrot Beat +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +2% por nível de Bicada de Picky; +9/+11: dano físico é a distância, Bicada de Picky/Chilique de Picky +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Cauda de Gato de Apoio Florestal": {
@@ -4011,7 +4011,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "recarga de Catnip Meteor -1,5s; +7: ATQM +2% por nível de Silvervine Stem Spear; +9: Silvervine Stem Spear/Catnip Meteor +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "recarga de Meteoros de Nepeta -1,5s; +7: ATQM +2% por nível de Lança Gateira; +9: Lança Gateira/Meteoros de Nepeta +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Cauda de Gato Inicial": {
@@ -4046,7 +4046,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Divine Pride (item 550014, flag LATAM) e Varmunt DB, 30/12/2026",
-   "nota": "a cada 3 refinos: ATQ e ATQM +2%; refino +7: dano de [Lunatic Carrot Beat] e [Silvervine Stem Spear] +25%; +11: dano de [Picky Peck] e [Catnip Meteor] +25%",
+   "nota": "a cada 3 refinos: ATQ e ATQM +2%; refino +7: dano de [Chilique de Picky] e [Lança Gateira] +25%; +11: dano de [Bicada de Picky] e [Meteoros de Nepeta] +25%",
    "porRefino": {
     "atq": 15,
     "atqm": 15
@@ -4071,7 +4071,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico e mágico +2%; refino +7: dano de [Silvervine Stem Spear] e [Picky Peck] +40%; +9: recarga de [Catnip Meteor] -2s; +11: dano físico e mágico contra todos os tamanhos +15% e dano de [Catnip Meteor] e [Lunatic Carrot Beat] +50%; grau D: dano físico e mágico +3%; grau C: P.ATQ e S.ATQM +1, dano físico à distância +15% e dano mágico de todas as propriedades +15%; grau B: POD e FEI +3 e P.ATQ e S.ATQM +2; nível 210+: P.ATQ e S.ATQM +1; conjunto com Bota Primordial-LT: P.ATQ e S.ATQM +2 e dano físico e mágico +10%",
+   "nota": "a cada 3 refinos: dano físico e mágico +2%; refino +7: dano de [Lança Gateira] e [Bicada de Picky] +40%; +9: recarga de [Meteoros de Nepeta] -2s; +11: dano físico e mágico contra todos os tamanhos +15% e dano de [Meteoros de Nepeta] e [Chilique de Picky] +50%; grau D: dano físico e mágico +3%; grau C: P.ATQ e S.ATQM +1, dano físico à distância +15% e dano mágico de todas as propriedades +15%; grau B: POD e FEI +3 e P.ATQ e S.ATQM +2; nível 210+: P.ATQ e S.ATQM +1; conjunto com Bota Primordial-LT: P.ATQ e S.ATQM +2 e dano físico e mágico +10%",
    "porRefino": {
     "atq": 15,
     "atqm": 15
@@ -4100,7 +4100,7 @@
   },
   "CD Antiquado": {
    "danoMagicoPct": 5,
-   "nota": "chance de autocast Soul Strike nv. 10 em ataque corpo a corpo; conjunto com Fones COR; conjunto com Old Parasol: ATQM +50 e chance de Campo Gravitacional nv. 3",
+   "nota": "chance de autoconjuração Ataque Espiritual nv. 10 em ataque corpo a corpo; conjunto com Fones COR; conjunto com Guarda-Chuva Antigo: ATQM +50 e chance de Campo Gravitacional nv. 3",
    "fonte": "https://www.divine-pride.net/database/item/420003 (levantamento 28/12/2026)",
    "notaInterna": "CD in Mouth (Type K), baixo, nv.10; Divine Pride lista LATAM. Dano mágico de todas propriedades +5%; chance de autocast Soul Strike nv.10 em ataque corpo a corpo; conjunto c/ Fones COR e c/ Old Parasol (ATQM +50, chance Campo Gravitacional nv.3). Não confundir c/ CD In Mouth antigo 18666. Sprite HEAD 200."
   },
@@ -4118,7 +4118,7 @@
   "Cesta de Mascotes": {
    "danoFisicoPct": 5,
    "danoMagicoPct": 5,
-   "nota": "bônus conforme o mascote equipado (ex.: Orc Herói/Bafomé/Abelha-Rainha: dano físico à distância +10%; Kiel-D-01/Freeoni/Moonlight: dano corpo a corpo +10%; alguns mascotes: pós-conjuração -5% e conjuração variável -5%)",
+   "nota": "bônus conforme o mascote equipado (ex.: Orc Herói/Bafomé/Abelha-Rainha: dano físico à distância +10%; Kiel-D-01/Freeoni/Flor do Luar: dano corpo a corpo +10%; alguns mascotes: pós-conjuração -5% e conjuração variável -5%)",
    "fonte": "https://ragnaplace.com/en/ro/latam/item/410599/cesta-de-mascotes-1 (levantamento 28/12/2026)",
    "notaInterna": "Pet Basket [1], meio, nv.100 (RagnaPlace LATAM). Dano físico e mágico +5%. Bônus por mascote: Orc Herói/Bafomé/Abelha-Rainha=dano físico a distância +10%; Kiel-D-01/Freeoni/Moonlight=corpo a corpo +10%; Abelha... (lista completa na fonte); alguns pets dão pós -5% e variável -5%. Veio do Festival das Mascotes. Sprite HEAD 200."
   },
@@ -4126,7 +4126,7 @@
    "atq": 100,
    "atqm": 200,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Seismic Shake] +12%; refino +11: recarga de [Seismic Shake] -1s; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano de [Tremor de Terra] +12%; refino +11: recarga de [Tremor de Terra] -1s; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -4177,7 +4177,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: dano mágico de água/vento/terra/neutro +1% por nível de Magnetic Earth; +9: Psychic Wave/Diamond Dust/Earth Grave/Varetyr Spear +25%; +11: dano mágico contra todos os tamanhos +15% e esses elementos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de água/vento/terra/neutro +1% por nível de Proteger Terreno; +9: Onda Psíquica/Pó de Diamante/Castigo de Nerthus/Lança de Raízes Prateadas +25%; +11: dano mágico contra todos os tamanhos +15% e esses elementos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Cetro Primordial": {
@@ -4197,7 +4197,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Earth Strain] e [Gravitational Field] +12%; refino +7: dano mágico de Neutro, Fogo e Terra +20%; +9: dano de [Comet] +30% e recarga de [Earth Strain] -1s; +11: dano de [Crimson Rock] +30% e dano mágico contra todos os tamanhos +20%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Neutro, Fogo e Terra +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Abalo Sísmico] e [Campo Gravitacional] +12%; refino +7: dano mágico de Neutro, Fogo e Terra +20%; +9: dano de [Cometa] +30% e recarga de [Abalo Sísmico] -1s; +11: dano de [Meteoro Escarlate] +30% e dano mágico contra todos os tamanhos +20%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Neutro, Fogo e Terra +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -4410,7 +4410,7 @@
   },
   "Chapéu Transformacento-LT": {
    "def": 7,
-   "nota": "Nível base 210 ou mais: P.Atk e S.Matk +2. Por refino: dano mágico de todas as propriedades +1%. A cada 3 refinos: ATQM +2%. A cada 5 refinos: velocidade de ataque +1. Ao causar dano físico corpo a corpo, chance de se transformar em Smokie por 10 segundos; na forma: ATQM +100, precisão +50 e chance de conjurar magias automaticamente ao atacar.",
+   "nota": "Nível base 210 ou mais: P.ATQ e S.ATQM +2. Por refino: dano mágico de todas as propriedades +1%. A cada 3 refinos: ATQM +2%. A cada 5 refinos: velocidade de ataque +1. Ao causar dano físico corpo a corpo, chance de se transformar em Smokie por 10 segundos; na forma: ATQM +100, precisão +50 e chance de conjurar magias automaticamente ao atacar.",
    "fonte": "https://www.divine-pride.net/database/item/400152/1"
   },
   "Chave Maxi": {
@@ -4453,7 +4453,7 @@
      "danoMagicoPct": 15
     }
    },
-   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Dance Lessons; +9: recarga de Metallic Sound -2s e Reverberation/Metallic Sound +25%; +11: conjuração fixa de Reverberation -0,5s; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Vocação para Dança; +9: recarga de Som Metálico -2s e Reverberação/Som Metálico +25%; +11: conjuração fixa de Reverberação -0,5s; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Chicote de Apoio Temporal": {
@@ -4469,7 +4469,7 @@
      "atq": 3
     }
    },
-   "nota": "+7: dano físico a distância +2% por nível de Dance Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
+   "nota": "+7: dano físico a distância +2% por nível de Vocação para Dança; +9: recarga de Temporal de Flechas -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Temporal de Flechas +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Chicote de Cinzas": {
@@ -5165,7 +5165,7 @@
    "atq": 160,
    "atqm": 190,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano mágico de Neutro +4%; refino +9: dano de [Resonance] e [Crashing Noise] +10%; +11: conjuração fixa de [Reverberation] -0,5s; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano mágico de Neutro +4%; refino +9: dano de [Ressonância] e [Ruído Estridente] +10%; +11: conjuração fixa de [Reverberação] -0,5s; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -5188,7 +5188,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberation] e [Metallic Sound] +10%; +9: conjuração fixa de [Reverberation] -0,5s; +11: dano de [Reverberation] e [Metallic Sound] +15% adicional",
+   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberação] e [Som Metálico] +10%; +9: conjuração fixa de [Reverberação] -0,5s; +11: dano de [Reverberação] e [Som Metálico] +15% adicional",
    "porRefino": {
     "atqm": 15
    },
@@ -5211,7 +5211,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberation] e [Metallic Sound] +20%; +9: recarga de [Metallic Sound] -2s e conjuração fixa de [Reverberation] -0,5s; +11: dano de [Reverberation] e [Metallic Sound] +20% adicional e dano mágico contra oponentes de todas as propriedades +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberação] e [Som Metálico] +20%; +9: recarga de [Som Metálico] -2s e conjuração fixa de [Reverberação] -0,5s; +11: dano de [Reverberação] e [Som Metálico] +20% adicional e dano mágico contra oponentes de todas as propriedades +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -5260,7 +5260,7 @@
      "danoFisicoPct": 10
     }
    },
-   "nota": "Reflete 5% do dano físico corpo a corpo recebido (refino +7: +5% adicionais). MRES +3. Refino +11: chance de transformar-se em Naga por 7s ao atacar fisicamente (P.ATK +15 durante a transformação). Conjunto com o escudo runificado correspondente: dano físico corpo a corpo +10% adicional.",
+   "nota": "Reflete 5% do dano físico corpo a corpo recebido (refino +7: +5% adicionais). TENM +3. Refino +11: chance de transformar-se em Naga por 7s ao atacar fisicamente (P.ATQ +15 durante a transformação). Conjunto com o escudo runificado correspondente: dano físico corpo a corpo +10% adicional.",
    "notaInterna": "DEF divergente/suspeita na fonte (450); não estruturada. Confirmar no cliente LATAM.",
    "fonte": "https://wiki.muhro.eu/index.php?title=Varmundt%27s_Biosphere&oldid=10235&mobileaction=toggle_view_mobile"
   },
@@ -5284,7 +5284,7 @@
   "Cutelo Ancestral": {
    "atq": 270,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Axe Tornado] +10%; refino +9: dano de [Axe Boomerang] +40%; +11: dano físico contra todos os tamanhos +15%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano de [Tornado de Machado] +10%; refino +9: dano de [Bumerangue de Machado] +40%; +11: dano físico contra todos os tamanhos +15%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -5306,7 +5306,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Axe Tornado] +10%; refino +7: dano de [Axe Boomerang] +40% e recarga de [Axe Tornado] -1s; +9: dano físico contra todos os tamanhos +15%; +11: resistência a oponentes de todas as propriedades +20%",
+   "nota": "a cada 3 refinos: dano de [Tornado de Machado] +10%; refino +7: dano de [Bumerangue de Machado] +40% e recarga de [Tornado de Machado] -1s; +9: dano físico contra todos os tamanhos +15%; +11: resistência a oponentes de todas as propriedades +20%",
    "porRefino": {
     "atq": 15
    },
@@ -5323,7 +5323,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Axe Tornado] +10%; refino +7: dano de [Axe Boomerang] +40% e recarga de [Axe Tornado] -1s; +9: dano físico à distância e corpo a corpo +15% e dano físico contra todos os tamanhos +20%; +11: resistência a oponentes de todas as propriedades +20%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano de [Tornado de Machado] +10%; refino +7: dano de [Bumerangue de Machado] +40% e recarga de [Tornado de Machado] -1s; +9: dano físico à distância e corpo a corpo +15% e dano físico contra todos os tamanhos +20%; +11: resistência a oponentes de todas as propriedades +20%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -5444,7 +5444,7 @@
      "posConjPct": -5
     }
    },
-   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Meteoro de Catnip +20% e dano de Bicada de Picky +20%. A cada 4 refinos: dano mágico de Neutro +7% e dano físico à distância +5%.",
+   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Meteoros de Nepeta +20% e dano de Bicada de Picky +20%. A cada 4 refinos: dano mágico de Neutro +7% e dano físico à distância +5%.",
    "fonte": "https://www.divine-pride.net/database/item/19492/1"
   },
   "Diadema Temporal Estelar": {
@@ -5481,7 +5481,7 @@
     "atq": 15
    },
    "porRefinoCada": 2,
-   "nota": "A cada 3 refinos: HP máx. +2%, dano de Flecha de Knuckle +20% e dano de Punho de Tigre +10%. A cada 4 refinos: dano físico à distância +5%.",
+   "nota": "A cada 3 refinos: HP máx. +2%, dano de Punho Foguete +20% e dano de Punho de Tigre +10%. A cada 4 refinos: dano físico à distância +5%.",
    "refinoMinimo": {
     "11": {
      "atqPct": 5
@@ -5495,7 +5495,7 @@
     "atq": 15
    },
    "porRefinoCada": 2,
-   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Impulso de Knuckle +10% e dano de Canhão de Braço +10%. A cada 4 refinos: dano físico à distância +5%.",
+   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Impulso de Punho +10% e dano de Canhão de Braço +10%. A cada 4 refinos: dano físico à distância +5%.",
    "refinoMinimo": {
     "11": {
      "posConjPct": -5
@@ -5594,7 +5594,7 @@
     "atq": 15
    },
    "porRefinoCada": 2,
-   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Banishing Buster +20% e dano de Round Trip +20%. A cada 4 refinos: dano físico à distância +5%.",
+   "nota": "A cada 3 refinos: velocidade de ataque +2%, dano de Expurgar +20% e dano de Espiral Perfurante +20%. A cada 4 refinos: dano físico à distância +5%.",
    "refinoMinimo": {
     "11": {
      "posConjPct": -5
@@ -5669,7 +5669,7 @@
    "atq": 250,
    "atqm": 350,
    "atqmPct": 5,
-   "nota": "indestrutível; refino +7: dano de Lança de Raízes Prateadas +20%; refino +9: conjuração variável −10% e dano mágico de Terra/Fogo/Água/Vento/Fantasma/Neutro +15%; refino +11: dano de Meteoro de Catnip +30%",
+   "nota": "indestrutível; refino +7: dano de Lança de Raízes Prateadas +20%; refino +9: conjuração variável −10% e dano mágico de Terra/Fogo/Água/Vento/Fantasma/Neutro +15%; refino +11: dano de Meteoros de Nepeta +30%",
    "refinoMinimo": {
     "9": {
      "conjVariavelPct": -10
@@ -5681,7 +5681,7 @@
    "atq": 250,
    "atqm": 350,
    "atqmPct": 10,
-   "nota": "indestrutível; refino +7: dano de Lança de Raízes Prateadas +30%; refino +9: dano mágico de Terra/Fogo/Água/Vento/Fantasma/Neutro +20%; refino +11: dano de Meteoro de Catnip +45%",
+   "nota": "indestrutível; refino +7: dano de Lança de Raízes Prateadas +30%; refino +9: dano mágico de Terra/Fogo/Água/Vento/Fantasma/Neutro +20%; refino +11: dano de Meteoros de Nepeta +45%",
    "refinoMinimo": {
     "9": {
      "conjVariavelPct": -10
@@ -5704,7 +5704,7 @@
      "danoFisicoPct": 5
     }
    },
-   "nota": "dano físico contra todas as raças +5% a cada 3 refinos; dano corpo a corpo/à distância +7% a cada 4 refinos; refino +7: RES +50; +11: conjuração fixa -0,3s",
+   "nota": "dano físico contra todas as raças +5% a cada 3 refinos; dano corpo a corpo/à distância +7% a cada 4 refinos; refino +7: TEN +50; +11: conjuração fixa -0,3s",
    "fonte": "Divine Pride item 400374 + bROWiki Encantamento",
    "notaInterna": "Coroa de classe 4 (Divine Pride: Crown of Good and Evil, variante Cavaleiro Draconiano, id 400374); nome PT genérico na bROWiki Encantamento — variantes por classe não levantadas. Dano físico vs todas as raças +5% a cada 3 refinos; dano corpo a corpo/à distância +7% a cada 4; +7 Res +50; +9 pós-conjuração -5% e ASPD +5%; +11 ATQ +5% e conjuração fixa -0,3s. Nv. 215, topo."
   },
@@ -5726,7 +5726,7 @@
      "posConjPct": -15
     }
    },
-   "nota": "Conjuntos com armas de Cinzas: com a Grande Espada, recarga de Ignition Break -1s e dano de Ignition Break e Sonic Wave +5% a cada 2 refinos da arma; com a Lança, recarga de Earth Drive -2s e dano de Earth Drive e Shield Press +5% a cada 2 refinos da arma; com a lança longa, dano físico à distância +5% e dano de Vanishing Point e Hundred Spears +5% a cada 2 refinos da arma.",
+   "nota": "Conjuntos com armas de Cinzas: com a Grande Espada, recarga de Impacto Flamejante -1s e dano de Impacto Flamejante e Onda de Choque +5% a cada 2 refinos da arma; com a Lança, recarga de Lança do Destino -2s e dano de Lança do Destino e Escudo Compressor +5% a cada 2 refinos da arma; com a lança longa, dano físico à distância +5% e dano de Estocada Precisa e Lança das Cem Lâminas +5% a cada 2 refinos da arma.",
    "fonte": "https://www.divine-pride.net/database/item/401255/1"
   },
   "Elmo Certeiro de Cinzas": {
@@ -5765,7 +5765,7 @@
      "posConjPct": -15
     }
    },
-   "nota": "Conjuntos com armas de Cinzas: com o Machado, recarga de Tornado de Machado -1s e dano de Vulcan Arm e Tornado de Machado +5% a cada 2 refinos da arma; com a Maça, dano físico à distância +5% e dano de Explosão de Esporos e Canhão de Prótons +5% a cada 2 refinos da arma.",
+   "nota": "Conjuntos com armas de Cinzas: com o Machado, recarga de Tornado de Machado -1s e dano de Metralhadora e Tornado de Machado +5% a cada 2 refinos da arma; com a Maça, dano físico à distância +5% e dano de Explosão de Esporos e Canhão de Prótons +5% a cada 2 refinos da arma.",
    "fonte": "https://www.divine-pride.net/database/item/401254/1"
   },
   "Elmo da Fé Mecânica I": {
@@ -5783,7 +5783,7 @@
      "conjFixaSeg": -0.3
     }
    },
-   "nota": "Nível base 210 ou mais: POD +2 e P.Atk +1. Nível base 230 ou mais: POD +3 e P.Atk +2. A cada 3 refinos: dano de Bumerangue de Machado e Tornado de Machado +15%. A cada 4 refinos: dano físico corpo a corpo +7%. Refino +7 ou mais: dano físico contra oponentes de todos os tamanhos +5%. Conjuntos com machados Fides concedem dano corpo a corpo ou à distância +10% e bônus de habilidades por refino da arma.",
+   "nota": "Nível base 210 ou mais: POD +2 e P.ATQ +1. Nível base 230 ou mais: POD +3 e P.ATQ +2. A cada 3 refinos: dano de Bumerangue de Machado e Tornado de Machado +15%. A cada 4 refinos: dano físico corpo a corpo +7%. Refino +7 ou mais: dano físico contra oponentes de todos os tamanhos +5%. Conjuntos com machados Fides concedem dano corpo a corpo ou à distância +10% e bônus de habilidades por refino da arma.",
    "fonte": "https://www.divine-pride.net/database/item/400230/1"
   },
   "Elmo Divino de Cinzas": {
@@ -5801,7 +5801,7 @@
      "posConjPct": -15
     }
    },
-   "nota": "Refino +7 ou mais: custo de SP das habilidades -5%. Conjuntos com armas de Cinzas: com o Cajado, dano mágico +5% e dano de Judex e Adoramus +5% a cada 2 refinos da arma; com a Maça, dano físico corpo a corpo +5% e dano de Luz Dupla e Sky Blow +5% a cada 2 refinos da arma; com o Punho, dano físico à distância +5% e dano de Flecha de Knuckle e Lightning Ride +5% a cada 2 refinos da arma.",
+   "nota": "Refino +7 ou mais: custo de SP das habilidades -5%. Conjuntos com armas de Cinzas: com o Cajado, dano mágico +5% e dano de Judex e Adoramus +5% a cada 2 refinos da arma; com a Maça, dano físico corpo a corpo +5% e dano de Luz Dupla e Punho do Dragão +5% a cada 2 refinos da arma; com o Punho, dano físico à distância +5% e dano de Punho Foguete e Salto Relâmpago +5% a cada 2 refinos da arma.",
    "fonte": "https://www.divine-pride.net/database/item/401253/1"
   },
   "Elmo do Xogunato": {
@@ -5863,7 +5863,7 @@
   "Enciclopédia Ancestral": {
    "atq": 160,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: SP máx. +2%; refino +7: dano de [Prominence Kick] +15%; +11: dano de [Solar Burst] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e dano físico +15%",
+   "nota": "a cada 3 refinos: SP máx. +2%; refino +7: dano de [Chute Solar] +15%; +11: dano de [Explosão Solar] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e dano físico +15%",
    "porRefino": {
     "atq": 10
    },
@@ -5890,7 +5890,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Prominence Kick] +20%; +9: dano de [Solar Burst] +25%; +11: dano físico contra todos os tamanhos +15%",
+   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Chute Solar] +20%; +9: dano de [Explosão Solar] +25%; +11: dano físico contra todos os tamanhos +15%",
    "porRefino": {
     "atq": 15
    },
@@ -5911,7 +5911,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Blaze Kick] e [Solar Explosion] +20%; +9: dano de [Blaze Kick] e [Solar Explosion] +25% adicional; +11: dano físico corpo a corpo +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Chute Flamejante] e [Explosão Solar] +20%; +9: dano de [Chute Flamejante] e [Explosão Solar] +25% adicional; +11: dano físico corpo a corpo +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -5935,7 +5935,7 @@
   "Escopeta Ancestral": {
    "atq": 275,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "mantém [Spread Damage] ativa; a cada 2 refinos: dano físico à distância +3%; a cada 3 refinos: SP máx. +2%; refino +7: dano físico contra chefes +10%; +9: ao usar [Platinum Alter], ativa por 90s ATQ +50 e dano físico à distância +10%; +11: dano físico contra Demônio e Morto-Vivo +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%"
+   "nota": "mantém [Dano Espalhado] ativa; a cada 2 refinos: dano físico à distância +3%; a cada 3 refinos: SP máx. +2%; refino +7: dano físico contra chefes +10%; +9: ao usar [Proteção de Platina], ativa por 90s ATQ +50 e dano físico à distância +10%; +11: dano físico contra Demônio e Morto-Vivo +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%"
   },
   "Escopeta Primordial": {
    "atq": 295,
@@ -5953,7 +5953,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "mantém [Spread Damage] ativa; a cada 2 refinos: dano físico à distância +3%; a cada 3 refinos: SP máx. +2%; refino +7: dano físico contra chefes +15% e contra Demônio e Morto-Vivo +15%; +9: ao usar [Platinum Alter], ativa por 90s ATQ +50 e dano físico à distância +10%; +11: dano de [Vanishing Buster] e [Shattering Storm] +35%"
+   "nota": "mantém [Dano Espalhado] ativa; a cada 2 refinos: dano físico à distância +3%; a cada 3 refinos: SP máx. +2%; refino +7: dano físico contra chefes +15% e contra Demônio e Morto-Vivo +15%; +9: ao usar [Proteção de Platina], ativa por 90s ATQ +50 e dano físico à distância +10%; +11: dano de [Execução] e [Rajada Estilhaçante] +35%"
   },
   "Escopeta Primordial-LT": {
    "atq": 295,
@@ -5965,7 +5965,7 @@
      }
     }
    },
-   "nota": "mantém [Spread Damage] ativa; a cada 3 refinos: dano físico à distância +4%; refino +7: dano físico à distância +10% e dano de [Vanishing Buster] e [Shattering Storm] +30%; +9: recarga de [Shattering Storm] -1s e dano de [Vanishing Buster] e [Shattering Storm] +25% adicional; +11: dano físico contra chefes, todos os tamanhos e Demônio/Morto-Vivo +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "mantém [Dano Espalhado] ativa; a cada 3 refinos: dano físico à distância +4%; refino +7: dano físico à distância +10% e dano de [Execução] e [Rajada Estilhaçante] +30%; +9: recarga de [Rajada Estilhaçante] -1s e dano de [Execução] e [Rajada Estilhaçante] +25% adicional; +11: dano físico contra chefes, todos os tamanhos e Demônio/Morto-Vivo +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -6225,7 +6225,7 @@
      "critico": 15
     }
    },
-   "nota": "+7: atraso pós-ataque -1% por nível de Two Hand Quicken; +9: Ignition Break/Sonic Wave +25% e autocast de Sonic Wave; +11: dano físico contra todos os tamanhos +15%; +13: Ignition Break/Sonic Wave +15% adicional",
+   "nota": "+7: atraso pós-ataque -1% por nível de Rapidez com Duas Mãos; +9: Impacto Flamejante/Onda de Choque +25% e autoconjuração de Onda de Choque; +11: dano físico contra todos os tamanhos +15%; +13: Impacto Flamejante/Onda de Choque +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Espada de Apoio Divino": {
@@ -6247,7 +6247,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: dano mágico sagrado +1% por nível de Faith; +9: Gloria Domini/Genesis Ray +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico sagrado +1% por nível de Fé; +9: Gloria Domini/Raio de Gênesis +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Espada de Cinzas": {
@@ -6272,7 +6272,7 @@
   },
   "Espada Ilusional": {
    "atq": 180,
-   "nota": "propriedade Fantasma; drena 1 SP no ataque normal; 8% de chance (+2% por refino) de drenar 30% do SP do inimigo (refino +12: dreno +20%); conjunto com Capa Antiga Ilusional: ATQM +100 (ambos +7: +50 adicional; soma de refinos 18: autocast de lanças; soma 22: chance de dano de Nevasca/Meteoro Escarlate/Chuva de Júpiter/Terremoto +30%)",
+   "nota": "propriedade Fantasma; drena 1 SP no ataque normal; 8% de chance (+2% por refino) de drenar 30% do SP do inimigo (refino +12: dreno +20%); conjunto com Capa Antiga Ilusional: ATQM +100 (ambos +7: +50 adicional; soma de refinos 18: autoconjuração de lanças; soma 22: chance de dano de Nevasca/Meteoro Escarlate/Chuva de Júpiter/Terremoto +30%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Espada Inicial": {
@@ -6346,7 +6346,7 @@
      "atqPct": 10
     }
    },
-   "nota": "+7: velocidade de ataque +1% por nível de Sword Mastery; +9: dano físico corpo a corpo e a distância, Back Stab/Sightless Mind +15%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
+   "nota": "+7: velocidade de ataque +1% por nível de Perícia com Espada; +9: dano físico corpo a corpo e a distância, Apunhalar/Mente Cega +15%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Espingarda Adulter Fides": {
@@ -6522,7 +6522,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Back Stab] +25%; refino +7: habilita [Fatal Menace] nv. 10 e dano físico contra oponentes de todas as propriedades +15%; +9: dano de [Fatal Menace] +10%; +11: dano físico corpo a corpo +15%",
+   "nota": "a cada 3 refinos: dano de [Apunhalar] +25%; refino +7: habilita [Ofensiva Fatal] nv. 10 e dano físico contra oponentes de todas as propriedades +15%; +9: dano de [Ofensiva Fatal] +10%; +11: dano físico corpo a corpo +15%",
    "porRefino": {
     "atq": 15
    },
@@ -6547,7 +6547,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Back Stab] +25%; refino +7: habilita [Fatal Menace] nv. 10 e dano físico contra oponentes de todas as propriedades +15%; +9: dano de [Fatal Menace] +15%; +11: dano físico corpo a corpo +20%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano de [Apunhalar] +25%; refino +7: habilita [Ofensiva Fatal] nv. 10 e dano físico contra oponentes de todas as propriedades +15%; +9: dano de [Ofensiva Fatal] +15%; +11: dano físico corpo a corpo +20%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -6596,7 +6596,7 @@
    "atq": 40,
    "atqm": 150,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Diamond Dust] +8%; refino +9: dano mágico contra oponentes de propriedade Maldito +10%; +11: dano mágico de Água +7%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano de [Pó de Diamante] +8%; refino +9: dano mágico contra oponentes de propriedade Maldito +10%; +11: dano mágico de Água +7%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -6619,7 +6619,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Diamond Dust] +12%; refino +7: dano de [Varetyr Spear] +15% e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Spears of the Aesir] +20% adicional; +11: recarga de [Varetyr Spear] -2s",
+   "nota": "a cada 3 refinos: dano de [Pó de Diamante] +12%; refino +7: dano de [Lança de Raízes Prateadas] +15% e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Lanças dos Aesir] +20% adicional; +11: recarga de [Lança de Raízes Prateadas] -2s",
    "porRefino": {
     "atqm": 15
    },
@@ -6645,7 +6645,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Diamond Dust] +12%; refino +7: dano de [Varetyr Spear] +15% e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Varetyr Spear] +30% adicional; +11: recarga de [Varetyr Spear] -2s e dano mágico de Vento e Água +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Vento e Água +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Pó de Diamante] +12%; refino +7: dano de [Lança de Raízes Prateadas] +15% e dano mágico contra oponentes de todas as propriedades +15%; +9: dano de [Lança de Raízes Prateadas] +30% adicional; +11: recarga de [Lança de Raízes Prateadas] -2s e dano mágico de Vento e Água +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Vento e Água +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -6723,7 +6723,7 @@
   "Gakkung Ancestral": {
    "atq": 170,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: pós-conjuração -4%; refino +9: dano de [Aimed Bolt] +35%; +11: recarga de [Aimed Bolt] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
+   "nota": "a cada 3 refinos: pós-conjuração -4%; refino +9: dano de [Disparo Certeiro] +35%; +11: recarga de [Disparo Certeiro] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +20%",
    "porRefino": {
     "atq": 10
    },
@@ -6745,7 +6745,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: pós-conjuração -4%; refino +7: dano físico à distância +10% e dano físico contra todos os tamanhos +10%; +9: dano de [Aimed Bolt] +35%; +11: recarga de [Aimed Bolt] -1s",
+   "nota": "a cada 3 refinos: pós-conjuração -4%; refino +7: dano físico à distância +10% e dano físico contra todos os tamanhos +10%; +9: dano de [Disparo Certeiro] +35%; +11: recarga de [Disparo Certeiro] -1s",
    "porRefino": {
     "atq": 15
    },
@@ -6767,7 +6767,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Aimed Bolt] +20%; +9: dano de [Aimed Bolt] +30% adicional; +11: recarga de [Aimed Bolt] -1s; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Disparo Certeiro] +20%; +9: dano de [Disparo Certeiro] +30% adicional; +11: recarga de [Disparo Certeiro] -1s; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -6796,7 +6796,7 @@
   "Garra Ancestral": {
    "atq": 180,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: dano de [Rampage Blast] +10%; +11: recarga de [Rampage Blast] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: dano de [Tempestade Espiritual] +10%; +11: recarga de [Tempestade Espiritual] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -6823,7 +6823,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Rampage Blast] e [Spirit Storm] +10%; +9: recarga de [Seismic Impact] e [Rampage Blast] -1s; +11: custo de SP de [Rampage Blast] -15% e dano de [Rampage Blast] e [Spirit Storm] +15% adicional",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Tempestade Espiritual] e [Tempestade de Espíritos] +10%; +9: recarga de [Impacto Sísmico] e [Tempestade Espiritual] -1s; +11: custo de SP de [Tempestade Espiritual] -15% e dano de [Tempestade Espiritual] e [Tempestade de Espíritos] +15% adicional",
    "porRefino": {
     "atq": 15
    },
@@ -6840,7 +6840,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Rampage Blast] e [Lightning Ride] +20%; +9: custo de SP de [Rampage Blast] -15% e recarga de [Rampage Blast] e [Earth Shaker] -1s; +11: dano físico contra oponentes de todas as propriedades +15% e dano de [Rampage Blast] e [Lightning Ride] +25% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Tempestade Espiritual] e [Salto Relâmpago] +20%; +9: custo de SP de [Tempestade Espiritual] -15% e recarga de [Tempestade Espiritual] e [Impacto Sísmico] -1s; +11: dano físico contra oponentes de todas as propriedades +15% e dano de [Tempestade Espiritual] e [Salto Relâmpago] +25% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -6858,7 +6858,7 @@
   "Gatling Ancestral": {
    "atq": 205,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Purge] +15% e custo de SP de [Purge] +10%; +9: ao usar [Platinum Alter], ativa por 90s ATQ +50 e dano físico à distância +10% adicional; +11: dano de [Purge] +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Expurgar] +15% e custo de SP de [Expurgar] +10%; +9: ao usar [Proteção de Platina], ativa por 90s ATQ +50 e dano físico à distância +10% adicional; +11: dano de [Expurgar] +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
    "porRefino": {
     "atq": 10
    },
@@ -6885,7 +6885,7 @@
      "danoFisicoPct": 10
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Single Action; +9/+11: dano físico é a distância, Fire Rain/Round Trip +25% e recarga de Fire Rain -1s; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Ataque Concentrado; +9/+11: dano físico é a distância, Chuva de Fogo/Espiral Perfurante +25% e recarga de Chuva de Fogo -1s; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Gatling Primordial": {
@@ -6904,7 +6904,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Round Trip] +20% e custo de SP de [Round Trip] +10%; +9: dano de [Round Trip] +15% adicional e, ao usar [Platinum Alter], ativa por 90s ATQ +50 e dano físico à distância +15%; +11: dano físico contra todos os tamanhos +15%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Espiral Perfurante] +20% e custo de SP de [Espiral Perfurante] +10%; +9: dano de [Espiral Perfurante] +15% adicional e, ao usar [Proteção de Platina], ativa por 90s ATQ +50 e dano físico à distância +15%; +11: dano físico contra todos os tamanhos +15%",
    "porRefino": {
     "atq": 15
    },
@@ -6920,7 +6920,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Round Trip] +25%; +9: dano físico à distância +15% e dano de [Round Trip] +25% adicional; +11: resistência contra todos os tamanhos +20% e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Espiral Perfurante] +25%; +9: dano físico à distância +15% e dano de [Espiral Perfurante] +25% adicional; +11: resistência contra todos os tamanhos +20% e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -6993,7 +6993,7 @@
      "conjFixaSeg": -0.2
     }
    },
-   "nota": "Refino +11: dano físico corpo a corpo +5%. Bônus de grau: D ATQ +2%; C conjuração fixa -0,3s; B P.ATK +2 e ATQ +2%; A conjuração fixa -0,2s.",
+   "nota": "Refino +11: dano físico corpo a corpo +5%. Bônus de grau: D ATQ +2%; C conjuração fixa -0,3s; B P.ATQ +2 e ATQ +2%; A conjuração fixa -0,2s.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Greva de Runas Gélidas": {
@@ -7009,7 +7009,7 @@
      "conjFixaSeg": -0.2
     }
    },
-   "nota": "Refino +9: dano crítico +5%. Refino +11: dano físico de longa distância +5%. Bônus de grau: D ATQ +2%; C conjuração fixa -0,3s; B P.ATK +2 e ATQ +2%; A C.RATE +1.",
+   "nota": "Refino +9: dano crítico +5%. Refino +11: dano físico de longa distância +5%. Bônus de grau: D ATQ +2%; C conjuração fixa -0,3s; B P.ATQ +2 e ATQ +2%; A T.CRÍT +1.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Greva de Runas Mortais": {
@@ -7027,7 +7027,7 @@
      "danoMagicoPct": 5
     }
    },
-   "nota": "Bônus de grau: D ATQM +2%; C conjuração fixa -0,3s; B S.MATK +2 e ATQM +2%; A conjuração fixa -0,2s.",
+   "nota": "Bônus de grau: D ATQM +2%; C conjuração fixa -0,3s; B S.ATQM +2 e ATQM +2%; A conjuração fixa -0,2s.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Greva de Runas Vicejantes": {
@@ -7092,7 +7092,7 @@
      "atqPct": 10
     }
    },
-   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Full Moon Kick/New Moon Kick/Falling Star +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Chute Lunar/Chute Meia-Lua/Chuva Estelar +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Grimório de Apoio Solar": {
@@ -7116,7 +7116,7 @@
      "atqPct": 10
     }
    },
-   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Prominence Kick/Solar Burst +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Kihop; +9: dano físico é corpo a corpo, Chute Solar/Explosão Solar +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Grimório Feiticeiro": {
@@ -7325,7 +7325,7 @@
      "atqPct": 2
     }
    },
-   "nota": "dano de Garra de Tigre (Knuckle Arrow) +15% no conjunto; soma de refinos 27+: pós-conjuração -10%, ATQ +3% e dano da habilidade +15% adicionais",
+   "nota": "dano de Garra de Tigre (Punho Foguete) +15% no conjunto; soma de refinos 27+: pós-conjuração -10%, ATQ +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Crítico": {
@@ -7593,7 +7593,7 @@
      "atqmPct": 2
     }
    },
-   "nota": "dano de Meteoro de Catnip +15% no conjunto; soma de refinos 27+: conjuração variável -5%, ATQM +3% e dano da habilidade +15% adicionais",
+   "nota": "dano de Meteoros de Nepeta +15% no conjunto; soma de refinos 27+: conjuração variável -5%, ATQM +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Furacão": {
@@ -7701,7 +7701,7 @@
      "atqPct": 2
     }
    },
-   "nota": "dano de Chuva de Fogo (Fire Rain) +15% no conjunto; soma de refinos 27+: ASPD +1, ATQ +3% e dano da habilidade +15% adicionais",
+   "nota": "dano de Chuva de Fogo +15% no conjunto; soma de refinos 27+: ASPD +1, ATQ +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Loki": {
@@ -7755,7 +7755,7 @@
      "atqPct": 2
     }
    },
-   "nota": "dano de Luz Divina (Duple Light) +15% no conjunto; soma de refinos 27+: ASPD +1, ATQ +3% e dano da habilidade +15% adicionais",
+   "nota": "dano de Luz Divina (Luz Dupla) +15% no conjunto; soma de refinos 27+: ASPD +1, ATQ +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Lunar": {
@@ -7808,7 +7808,7 @@
      "atqPct": 2
     }
    },
-   "nota": "dano de Punho do Tigre (Tiger Cannon) +15% no conjunto; soma de refinos 27+: HP máx. +5%, ATQ +3% e dano da habilidade +15% adicionais",
+   "nota": "dano de Punho do Tigre (Punho do Tigre) +15% no conjunto; soma de refinos 27+: HP máx. +5%, ATQ +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Mecânico": {
@@ -7909,7 +7909,7 @@
      "atqmPct": 2
     }
    },
-   "nota": "chance de autocast Onda Psíquica nv. 1 ao causar dano físico corpo a corpo no conjunto; soma de refinos 27+: HP máx. +5%, ATQM +3% e dano de Onda Psíquica +10% adicionais",
+   "nota": "chance de autoconjuração Onda Psíquica nv. 1 ao causar dano físico corpo a corpo no conjunto; soma de refinos 27+: HP máx. +5%, ATQM +3% e dano de Onda Psíquica +10% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Ninpou": {
@@ -8142,7 +8142,7 @@
      "atqPct": 2
     }
    },
-   "nota": "dano físico a distância +5% e dano de Kunai Splash +15% no conjunto; soma de refinos 27+: dano a distância +5%, ATQ +3% e dano da habilidade +15% adicionais",
+   "nota": "dano físico a distância +5% e dano de Turbilhão de Kunais +15% no conjunto; soma de refinos 27+: dano a distância +5%, ATQ +3% e dano da habilidade +15% adicionais",
    "fonte": "Divine Pride (fórum EP 16.1/16.2/17.1, descrições Noblesse/Imperial/Grace) e bROWiki (Equipamentos de Honra), consultados em 30/12/2026"
   },
   "Grácil Traje Tornado": {
@@ -8182,7 +8182,7 @@
      "critico": 15
     }
    },
-   "nota": "refino +7: Storm Blast +20%; +9: 3% de chance de recuperar HP ao causar dano físico; +11: dano crítico +15%; conjunto com Cota Ilusional: ATQ +30 (ambos +7: CRIT +5; soma de refinos 18: Storm Blast +20%; soma 22: dano contra Água/Peixe +15%)",
+   "nota": "refino +7: Sopro do Dragão +20%; +9: 3% de chance de recuperar HP ao causar dano físico; +11: dano crítico +15%; conjunto com Cota Ilusional: ATQ +30 (ambos +7: CRIT +5; soma de refinos 18: Sopro do Dragão +20%; soma 22: dano contra Água/Peixe +15%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Guitarra Ilusional": {
@@ -8292,7 +8292,7 @@
      "critico": 15
     }
    },
-   "nota": "refino +7: Impacto Cruzado +20%; +11: dano físico contra Fogo/Inseto +10%; conjunto com Anel Ilusional: ATQ +5% (refino +9: dano crítico +20%; +11: CRIT +15 por 30s ao usar Venom Impression)",
+   "nota": "refino +7: Impacto Cruzado +20%; +11: dano físico contra Fogo/Inseto +10%; conjunto com Anel Ilusional: ATQ +5% (refino +9: dano crítico +20%; +11: CRIT +15 por 30s ao usar Garra Sombria)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Harpa Adulter Fides": {
@@ -8350,7 +8350,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "+7: conjuração variável -1% por nível de Ninja Mastery; +9: dano mágico fogo/água/vento +10% e Flaming Petals/Freezing Spear/Wind Blade +25%; +11: dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e habilidades +15% adicional",
+   "nota": "+7: conjuração variável -1% por nível de Maestria Ninja; +9: dano mágico fogo/água/vento +10% e Pétalas Flamejantes/Lança Congelante/Lâmina de Vento +25%; +11: dano mágico contra todos os tamanhos +15%; +13: dano mágico sombrio +25% e habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Huuma de Apoio Togatana": {
@@ -8371,7 +8371,7 @@
      "danoFisicoPct": 10
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Dagger Throwing Practice; +9: dano físico é a distância, recarga de Cross Slash -2s e Cross Slash/Swirling Petal +25%; +11: recarga de Swirling Petal -2s e dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Prática de Arremesso de Adaga; +9: dano físico é a distância, recarga de Impacto Cruzado -2s e Impacto Cruzado/Turbilhão de Pétalas +25%; +11: recarga de Turbilhão de Pétalas -2s e dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Huuma Ilusional": {
@@ -8545,14 +8545,14 @@
   "Jardinzinho": {
    "atq": 80,
    "critico": 15,
-   "nota": "dano crítico +20%; SOR pura 90+: ATQ +120, dano crítico +20%, velocidade de ataque +7%; SOR pura 120+: ATQ +160, dano crítico +30%, C.RATE +15; conjunto com Carta Orc Herói: pós-conjuração -15%",
+   "nota": "dano crítico +20%; SOR pura 90+: ATQ +120, dano crítico +20%, velocidade de ataque +7%; SOR pura 120+: ATQ +160, dano crítico +30%, T.CRÍT +15; conjunto com Carta Orc Herói: pós-conjuração -15%",
    "fonte": "Divine Pride item 410615 + bROWiki Liga dos Desbravadores",
    "notaInterna": "Divine Pride (Little Garden-LT, meio): ATQ +80, dano crítico +20%, CRI +15; SOR pura 90+: ATQ +120, dano crítico +20%, ASPD +7%; SOR 120+: ATQ +160, dano crítico +30%, C.RATE +15; conjunto com Carta Orc Herói: pós-conjuração -15% etc. Nv. 100."
   },
   "Jur Ancestral": {
    "atq": 185,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: velocidade de ataque +2%; refino +9: dano de [Blades of Loki] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: velocidade de ataque +2%; refino +9: dano de [Lâminas de Loki] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -8579,7 +8579,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Rolling Cutter] e [Cross Ripper Slasher] +25%; +11: dano físico à distância e corpo a corpo +10%",
+   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: velocidade de ataque +2%; refino +7: dano de [Lâminas Retalhadoras] e [Lâminas Retalhadoras] +25%; +11: dano físico à distância e corpo a corpo +10%",
    "porRefino": {
     "atq": 15
    },
@@ -8601,7 +8601,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: pós-conjuração -2%; refino +7: dano de [Rolling Cutter] e [Cross Ripper Slasher] +25%; +9: dano de [Rolling Cutter] e [Cross Ripper Slasher] +20% adicional; +11: dano de [Counter Slash] +30% e dano físico à distância e corpo a corpo +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: pós-conjuração -2%; refino +7: dano de [Lâminas Retalhadoras] e [Lâminas Retalhadoras] +25%; +9: dano de [Lâminas Retalhadoras] e [Lâminas Retalhadoras] +20% adicional; +11: dano de [Retaliação] +30% e dano físico à distância e corpo a corpo +15%; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -8659,7 +8659,7 @@
      "posConjPct": -10
     }
    },
-   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Katar Mastery; +9: dano físico é corpo a corpo, Meteor Assault/Counter Slash +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: pós-conjuração -1% a cada 2 níveis de Perícia com Katar; +9: dano físico é corpo a corpo, Impacto Meteoro/Retaliação +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Katar de Apoio Crítico": {
@@ -8754,7 +8754,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: dano de [Cross Impact] +10%; refino +7: dano crítico +15%; +9: dano físico contra Humano, Humanóide, Bruto e Doram +25%; +11: recarga de [Dark Claw] -10s",
+   "nota": "dobra a chance de acerto crítico; a cada 3 refinos: dano de [Impacto Cruzado] +10%; refino +7: dano crítico +15%; +9: dano físico contra Humano, Humanóide, Bruto e Doram +25%; +11: recarga de [Garra Sombria] -10s",
    "porRefino": {
     "atq": 15
    },
@@ -8779,7 +8779,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano crítico +5%; refino +7: dano de [Cross Impact] +20%; +9: dano de [Cross Impact] +25% adicional e dano físico contra Humanóide, Dragão e Bruto +25%; +11: recarga de [Dark Claw] -10s; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano crítico +5%; refino +7: dano de [Impacto Cruzado] +20%; +9: dano de [Impacto Cruzado] +25% adicional e dano físico contra Humanóide, Dragão e Bruto +25%; +11: recarga de [Garra Sombria] -10s; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -8834,7 +8834,7 @@
   "Lança Ancestral": {
    "atq": 180,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Piercing Shot] e [Touch of Oblivion] +15%; +11: dano de [Piercing Shot] e [Touch of Oblivion] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Disparo Perfurante] e [Toque do Oblívio] +15%; +11: dano de [Disparo Perfurante] e [Toque do Oblívio] +20%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -8872,7 +8872,7 @@
      "danoFisicoPct": 15
     }
    },
-   "nota": "+7: pós-conjuração -3% por nível de Dragon Training; +9: Dragon Breath/Dragon Breath - Water/Hundred Spears +25%; +11: dano físico é a distância, recarga de Hundred Spears -2s; +13: habilidades +15% adicional",
+   "nota": "+7: pós-conjuração -3% por nível de Adestrar Dragão; +9: Sopro do Dragão/Bafo do Dragão/Lança das Cem Lâminas +25%; +11: dano físico é a distância, recarga de Lança das Cem Lâminas -2s; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Lança de Apoio Hoplita": {
@@ -8896,7 +8896,7 @@
      "danoFisicoPct": 15
     }
    },
-   "nota": "+7: atraso pós-ataque -1% por nível de Spear Quicken; +9: Vanishing Point/Cannon Spear +25%; +11: dano físico é a distância; +13: habilidades +15% adicional",
+   "nota": "+7: atraso pós-ataque -1% por nível de Rapidez com Lança; +9: Estocada Precisa/Lança Canhão +25%; +11: dano físico é a distância; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Lança de Cinzas": {
@@ -8967,7 +8967,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Divine Pride (item 530006, flag LATAM) e Varmunt DB, 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Cannon Spear] e [Vanishing Point] +15%; +9: dano de [Cannon Spear] e [Vanishing Point] +20% adicional; +11: acerto perfeito +7",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Lança Canhão] e [Estocada Precisa] +15%; +9: dano de [Lança Canhão] e [Estocada Precisa] +20% adicional; +11: acerto perfeito +7",
    "porRefino": {
     "atq": 15
    },
@@ -8992,7 +8992,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Vanishing Point] e [Cannon Spear] +15%; +9: dano de [Vanishing Point] e [Cannon Spear] +35% adicional; +11: acerto perfeito +15 e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico contra oponentes de todas as propriedades +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Estocada Precisa] e [Lança Canhão] +15%; +9: dano de [Estocada Precisa] e [Lança Canhão] +35% adicional; +11: acerto perfeito +15 e dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico contra oponentes de todas as propriedades +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -9035,7 +9035,7 @@
   "Lança-Granadas Ancestral": {
    "atq": 320,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 2 refinos: dano físico à distância +3%; refino +7: dano de [Missile Launch] +15%; +9: recarga de [Missile Launch] -1s; +11: dano de [Missile Launch] +15% adicional; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
+   "nota": "a cada 2 refinos: dano físico à distância +3%; refino +7: dano de [Lançar Míssil] +15%; +9: recarga de [Lançar Míssil] -1s; +11: dano de [Lançar Míssil] +15% adicional; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
    "porRefino": {
     "atq": 15
    },
@@ -9062,7 +9062,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 2 refinos: dano físico à distância +3%; refino +7: dano de [Dragon Tail] +15% e recarga de [Dragon Tail] -1s; +9: dano de [Dragon Tail] +20% adicional; +11: dano físico contra oponentes de todas as propriedades +15%",
+   "nota": "a cada 2 refinos: dano físico à distância +3%; refino +7: dano de [Cauda do Dragão] +15% e recarga de [Cauda do Dragão] -1s; +9: dano de [Cauda do Dragão] +20% adicional; +11: dano físico contra oponentes de todas as propriedades +15%",
    "porRefino": {
     "atq": 20
    },
@@ -9078,7 +9078,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Dragon Tail] +20% e recarga de [Dragon Tail] -1s; +9: dano físico à distância +15% e dano de [Dragon Tail] +35% adicional; +11: dano físico contra todos os tamanhos e oponentes de todas as propriedades +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Cauda do Dragão] +20% e recarga de [Cauda do Dragão] -1s; +9: dano físico à distância +15% e dano de [Cauda do Dragão] +35% adicional; +11: dano físico contra todos os tamanhos e oponentes de todas as propriedades +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -9125,7 +9125,7 @@
      "aspdPct": 15
     }
    },
-   "nota": "ataque em área; dano físico à distância +5% a cada 2 refinos (+5% no refino +9); +11: autocast de Spread Attack; conjunto com Faixa Ilusional: ATQ +10% (ambos +7: ASPD +2; soma de refinos 18: dano à distância +10%; soma 22: Spread Attack +30%)",
+   "nota": "ataque em área; dano físico à distância +5% a cada 2 refinos (+5% no refino +9); +11: autoconjuração de Disparo Espalhado; conjunto com Faixa Ilusional: ATQ +10% (ambos +7: ASPD +2; soma de refinos 18: dano à distância +10%; soma 22: Disparo Espalhado +30%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Livro Adulter Fides": {
@@ -9156,7 +9156,7 @@
      "aspd": 1
     }
    },
-   "nota": "+7: dano mágico de água/vento/terra/fogo +1% por nível de Hindsight; +9: Fire/Cold/Lightning Bolt, Earth Spike/Heaven's Drive +25%; +11: esses elementos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de água/vento/terra/fogo +1% por nível de Desejo Arcano; +9: Lanças de Fogo/Lanças de Gelo/Relâmpago, Coluna de Pedra/Fúria da Terra +25%; +11: esses elementos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Livro Feiticeiro": {
@@ -9360,7 +9360,7 @@
   "Lâmina Ancestral": {
    "atq": 190,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Cart Tornado] +10%; refino +9: dano de [Cart Tornado] +20% adicional; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano de [Tornado de Carrinho] +10%; refino +9: dano de [Tornado de Carrinho] +20% adicional; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -9409,7 +9409,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Hell Plant] +5% e de [Cart Tornado] +10%; refino +7: dano de [Hell Plant] +10% e de [Cart Tornado] +20%",
+   "nota": "a cada 3 refinos: dano de [Planta Infernal] +5% e de [Tornado de Carrinho] +10%; refino +7: dano de [Planta Infernal] +10% e de [Tornado de Carrinho] +20%",
    "porRefino": {
     "atq": 15
    },
@@ -9435,7 +9435,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Hell Plant] +30% e de [Cart Tornado] +25%; +9: dano de [Cart Tornado] +20% adicional; +11: dano de [Cart Tornado] +20% adicional; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico corpo a corpo +4%; refino +7: dano de [Planta Infernal] +30% e de [Tornado de Carrinho] +25%; +9: dano de [Tornado de Carrinho] +20% adicional; +11: dano de [Tornado de Carrinho] +20% adicional; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -9468,7 +9468,7 @@
      "posConjPct": -10
     }
    },
-   "nota": "+7: dano físico corpo a corpo +1% por nível de Weaponry Research; +9: recarga de Axe Tornado -1s e Axe Tornado/Power Swing +25%; +11: dano físico contra todos os tamanhos +20%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico corpo a corpo +1% por nível de Pesquisa de Armas; +9: recarga de Tornado de Machado -1s e Tornado de Machado/Golpe Poderoso +25%; +11: dano físico contra todos os tamanhos +20%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Machado de Cinzas": {
@@ -9550,7 +9550,7 @@
      "aspd": 2
     }
    },
-   "nota": "Dano físico de longa distância +2% por refino. Conjunto: dano de longa distância +30%, dano de Tempestade de Flechas (Arrow Storm) +50% e chance de conjurar Rajada de Flechas (Double Strafe) nv. 3 (ou o nível aprendido) em ataques de longa distância.",
+   "nota": "Dano físico de longa distância +2% por refino. Conjunto: dano de longa distância +30%, dano de Tempestade de Flechas (Tempestade de Flechas) +50% e chance de conjurar Rajada de Flechas (Double Strafe) nv. 3 (ou o nível aprendido) em ataques de longa distância.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 45
   },
@@ -9574,7 +9574,7 @@
      "aspd": -7
     }
    },
-   "nota": "Conjunto: esquiva perfeita +20, dano de Bomba Relógio (Cluster Bomb) +20% e dano de ataque de longa distância -30%.",
+   "nota": "Conjunto: esquiva perfeita +20, dano de Bomba Relógio (Bomba Relógio) +20% e dano de ataque de longa distância -30%.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 45
   },
@@ -9618,7 +9618,7 @@
      }
     }
    },
-   "nota": "Propriedade Água. Conjuração variável de Storm Gust -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Água +40%, com penalidades ao elemento oposto.",
+   "nota": "Propriedade Água. Conjuração variável de Nevasca -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Água +40%, com penalidades ao elemento oposto.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 40
   },
@@ -9635,7 +9635,7 @@
      "posConjPct": -15
     }
    },
-   "nota": "a cada 3 refinos: dano físico contra todos os tamanhos +3%; a cada 5 refinos: dano físico corpo a corpo +5% e de longa distância +5%; refino +9 ou mais: acerto perfeito +10; conjuntos com Diadema do Tempo (Circlet of Time) de cada classe: efeitos por classe e soma de refinos 22+ (habilidades, recargas e conversões de dano)",
+   "nota": "a cada 3 refinos: dano físico contra todos os tamanhos +3%; a cada 5 refinos: dano físico corpo a corpo +5% e de longa distância +5%; refino +9 ou mais: acerto perfeito +10; conjuntos com Diadema do Tempo de cada classe: efeitos por classe e soma de refinos 22+ (habilidades, recargas e conversões de dano)",
    "fonte": "RagnaPlace LATAM (White Knight's Physical Mantle, item 480812), consultado em 30/12/2026"
   },
   "Manto Branco Mágico": {
@@ -9702,7 +9702,7 @@
      "conjVariavelPct": -5
     }
    },
-   "nota": "Refino +9: dano crítico +10%. Bônus de grau: D ATQ +3%; C P.ATK +2 e ATQ +3%; B dano físico corpo a corpo +5%; A pós-conjuração -10%. Conjunto: dano físico corpo a corpo +5%.",
+   "nota": "Refino +9: dano crítico +10%. Bônus de grau: D ATQ +3%; C P.ATQ +2 e ATQ +3%; B dano físico corpo a corpo +5%; A pós-conjuração -10%. Conjunto: dano físico corpo a corpo +5%.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Manto de Runas Gélidas": {
@@ -9723,7 +9723,7 @@
      "conjVariavelPct": -10
     }
    },
-   "nota": "Refino +9: dano crítico +10%. Refino +11: dano físico de longa distância +5%. Bônus de grau: D ATQ +3%; C P.ATK +2 e ATQ +3%; B dano físico de longa distância +5%; A pós-conjuração -10%. Conjunto: dano físico de longa distância +5%.",
+   "nota": "Refino +9: dano crítico +10%. Refino +11: dano físico de longa distância +5%. Bônus de grau: D ATQ +3%; C P.ATQ +2 e ATQ +3%; B dano físico de longa distância +5%; A pós-conjuração -10%. Conjunto: dano físico de longa distância +5%.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Manto de Runas Mortais": {
@@ -9750,7 +9750,7 @@
      "conjVariavelPct": -5
     }
    },
-   "nota": "Bônus de grau: D ATQM +3%; C S.MATK +2 e ATQM +3%; B dano mágico de todas as propriedades +5%; A pós-conjuração -10%. Conjunto: dano mágico de todas as propriedades +5%.",
+   "nota": "Bônus de grau: D ATQM +3%; C S.ATQM +2 e ATQM +3%; B dano mágico de todas as propriedades +5%; A pós-conjuração -10%. Conjunto: dano mágico de todas as propriedades +5%.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Manto de Runas Vicejantes": {
@@ -9780,7 +9780,7 @@
      }
     }
    },
-   "nota": "Bônus de grau: D HP máx. +3%; C HP máx. +3%, RES +2 e MRES +2; B pós-conjuração -5%; A pós-conjuração -10%.",
+   "nota": "Bônus de grau: D HP máx. +3%; C HP máx. +3%, TEN +2 e TENM +2; B pós-conjuração -5%; A pós-conjuração -10%.",
    "fonte": "https://wiki.muhro.eu/Varmundt%27s_Biosphere"
   },
   "Manto de Schmidt": {
@@ -9802,7 +9802,7 @@
      }
     }
    },
-   "nota": "Propriedade Vento. Conjuração variável de Lord of Vermilion -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Vento +40%, com penalidades ao elemento oposto.",
+   "nota": "Propriedade Vento. Conjuração variável de Ira de Thor -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Vento +40%, com penalidades ao elemento oposto.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 40
   },
@@ -9820,7 +9820,7 @@
      }
     }
    },
-   "nota": "Propriedade Terra. Conjuração variável de Heaven's Drive -1s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Terra +40%, com penalidades ao elemento oposto.",
+   "nota": "Propriedade Terra. Conjuração variável de Fúria da Terra -1s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Terra +40%, com penalidades ao elemento oposto.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 40
   },
@@ -10085,7 +10085,7 @@
      }
     }
    },
-   "nota": "Propriedade Fogo. Conjuração variável de Meteor Storm -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Fogo +40%, com penalidades ao elemento oposto.",
+   "nota": "Propriedade Fogo. Conjuração variável de Chuva de Meteoros -3s. Conjunto com a arma, os sapatos e o orbe do mesmo elemento: dano mágico de Fogo +40%, com penalidades ao elemento oposto.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 40
   },
@@ -10166,7 +10166,7 @@
   "Maça Ancestral": {
    "atq": 300,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Vulcan Arm] +10%; refino +9: dano de [Vulcan Arm] e [Arm Cannon] +10%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano de [Metralhadora] +10%; refino +9: dano de [Metralhadora] e [Canhão de Braço] +10%; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -10205,7 +10205,7 @@
      "posConjPct": -10
     }
    },
-   "nota": "+7: dano físico corpo a corpo e mágico sagrado +1% por nível de Meditation; +9: Judex/Duple Light +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico corpo a corpo e mágico sagrado +1% por nível de Meditatio; +9: Judex/Luz Dupla +25%; +11: dano mágico contra todos os tamanhos +15% e sagrado +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Maça de Apoio Mecânico": {
@@ -10261,7 +10261,7 @@
      "danoMagicoPct": 5
     }
    },
-   "nota": "indestrutível; ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Gemini Lumen] +18%; refino +7: dano mágico de Sagrado +15%; +9: dano de [Gemini Lumen] +30%; +11: dano físico corpo a corpo +15% e dano físico e mágico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Petitio] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Petitio] adicional +10%",
+   "nota": "indestrutível; ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Trindade] +18%; refino +7: dano mágico de Sagrado +15%; +9: dano de [Trindade] +30%; +11: dano físico corpo a corpo +15% e dano físico e mágico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Petitio] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Petitio] adicional +10%",
    "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
    "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
@@ -10291,7 +10291,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Vulcan Arm] e [Knuckle Boost] +10%; refino +7: dano de [Vulcan Arm] e [Knuckle Boost] +15%; +9: dano de [Arm Cannon] +25%; +11: dano físico à distância +15% e dano de [Arm Cannon] +20% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano de [Metralhadora] e [Impulso de Punho] +10%; refino +7: dano de [Metralhadora] e [Impulso de Punho] +15%; +9: dano de [Canhão de Braço] +25%; +11: dano físico à distância +15% e dano de [Canhão de Braço] +20% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -10339,7 +10339,7 @@
    "porRefino": {
     "atqmPct": 1
    },
-   "nota": "A cada 2 refinos: HP máx. +1%, SP máx. +1% e dano de Expansão de Alma +5%. Recuperação de SP +20%. Recarga de Impacto de Crimson -1s e -0,1s adicional por refino.",
+   "nota": "A cada 2 refinos: HP máx. +1%, SP máx. +1% e dano de Expansão de Alma +5%. Recuperação de SP +20%. Recarga de Meteoro Escarlate -1s e -0,1s adicional por refino.",
    "fonte": "https://www.divine-pride.net/database/item/18978/1"
   },
   "Memorável Sentido de Caça": {
@@ -10746,7 +10746,7 @@
    "atq": 160,
    "atqm": 190,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano mágico de Neutro +4%; refino +9: dano de [Resonance] e [Crashing Noise] +10%; +11: conjuração fixa de [Reverberation] -0,5s; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano mágico de Neutro +4%; refino +9: dano de [Ressonância] e [Ruído Estridente] +10%; +11: conjuração fixa de [Reverberação] -0,5s; conjunto com Botas Ancestrais: ao atacar física ou magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -10769,7 +10769,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberation] e [Metallic Sound] +10%; +9: conjuração fixa de [Reverberation] -0,5s; +11: dano de [Reverberation] e [Metallic Sound] +15% adicional",
+   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberação] e [Som Metálico] +10%; +9: conjuração fixa de [Reverberação] -0,5s; +11: dano de [Reverberação] e [Som Metálico] +15% adicional",
    "porRefino": {
     "atqm": 15
    },
@@ -10792,7 +10792,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberation] e [Metallic Sound] +20%; +9: recarga de [Metallic Sound] -2s e conjuração fixa de [Reverberation] -0,5s; +11: dano de [Reverberation] e [Metallic Sound] +20% adicional e dano mágico contra oponentes de todas as propriedades +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano mágico de todas as propriedades +4%; refino +7: dano de [Reverberação] e [Som Metálico] +20%; +9: recarga de [Som Metálico] -2s e conjuração fixa de [Reverberação] -0,5s; +11: dano de [Reverberação] e [Som Metálico] +20% adicional e dano mágico contra oponentes de todas as propriedades +15%; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -10803,7 +10803,7 @@
    "attr": {
     "DES": 2
    },
-   "nota": "o dano físico vale à distância; chance de autocast Lex Aeterna nv. 1 e de pós-conjuração -100% por 5s",
+   "nota": "o dano físico vale à distância; chance de autoconjuração Lex Aeterna nv. 1 e de pós-conjuração -100% por 5s",
    "fonte": "https://www.divine-pride.net/database/item/19111/ (levantamento 28/12/2026)",
    "notaInterna": "CORREÇÃO DE SLOT: é TOPO (Upper), não meio — Divine Pride: Location Upper, servidores incluem LATAM (Laser_Of_Eagle). DES +2, dano a distância +10% (estruturado como danoFisicoPct; restrição 'a distância' nesta nota), chance de autocast Lex Aeterna nv.1 / proc de pós -100% por 5s (fontes divergem no proc). Sprite HEAD 200."
   },
@@ -11241,7 +11241,7 @@
    "defm": 5,
    "precisao": 10,
    "esquiva": 10,
-   "nota": "dano de Vanishing Point e de Storm Blast +10%; chance de conjurar Cura nível 10 e Storm Gust nível 10 ao atacar fisicamente (chance aumenta com o refino); conjunto com Broche do Herói: desativa esse autocast e dano de Vanishing Point e Storm Blast +5% por refino desta armadura",
+   "nota": "dano de Estocada Precisa e de Sopro do Dragão +10%; chance de conjurar Cura nível 10 e Nevasca nível 10 ao atacar fisicamente (chance aumenta com o refino); conjunto com Broche do Herói: desativa essa autoconjuração e dano de Estocada Precisa e Sopro do Dragão +5% por refino desta armadura",
    "fonte": "RateMyRagnarok (Hero Plate, item 15093), consultado em 30/12/2026"
   },
   "Planta de Fauna": {
@@ -11300,7 +11300,7 @@
    "atq": 150,
    "atqm": 150,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +9: dano mágico de todas as propriedades +10%; +11: ao atacar fisicamente, 7% de chance de conjurar [Psychic Wave] nv. 3; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +9: dano mágico de todas as propriedades +10%; +11: ao atacar fisicamente, 7% de chance de conjurar [Onda Psíquica] nv. 3; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -11328,7 +11328,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: ao atacar fisicamente, 10% de chance de conjurar [Meteor Storm] nv. 7; +9: dano mágico de todas as propriedades +15%; +11: ao atacar fisicamente, 7% de chance de conjurar [Psychic Wave] nv. 4",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: ao atacar fisicamente, 10% de chance de conjurar [Chuva de Meteoros] nv. 7; +9: dano mágico de todas as propriedades +15%; +11: ao atacar fisicamente, 7% de chance de conjurar [Onda Psíquica] nv. 4",
    "porRefino": {
     "atqm": 15
    },
@@ -11346,7 +11346,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: ao atacar fisicamente corpo a corpo, 10% de chance de conjurar [Meteor Storm] nv. 7; +9: dano mágico de todas as propriedades +15% e dano mágico contra oponentes de todas as propriedades +15%; +11: ao atacar fisicamente corpo a corpo, 7% de chance de conjurar [Psychic Wave] nv. 5; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: velocidade de ataque +2%; refino +7: ao atacar fisicamente corpo a corpo, 10% de chance de conjurar [Chuva de Meteoros] nv. 7; +9: dano mágico de todas as propriedades +15% e dano mágico contra oponentes de todas as propriedades +15%; +11: ao atacar fisicamente corpo a corpo, 7% de chance de conjurar [Onda Psíquica] nv. 5; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de todas as propriedades +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -11384,7 +11384,7 @@
      "danoFisicoPct": 15
     }
    },
-   "nota": "+7: SP máx. +2% por nível de Raging Quadruple Blow; +9: Sky Blow/Tiger Cannon +25%; +11: dano físico é corpo a corpo, recarga de Tiger Cannon -1s; +13: habilidades +15% adicional",
+   "nota": "+7: SP máx. +2% por nível de Combo Quádruplo; +9: Punho do Dragão/Punho do Tigre +25%; +11: dano físico é corpo a corpo, recarga de Punho do Tigre -1s; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Pêndulo Ancestral": {
@@ -11523,7 +11523,7 @@
    "porRefino": {
     "atq": 10
    },
-   "nota": "dano físico à distância +2% a cada 15 de FOR base; refino +7: Chuva de Fogo +20%; +9: Round Trip +15%; +11: dano contra Bruto/Demônio +30%; conjunto com Bota Ilusional: ATQ +10% (ambos +7: dano à distância +5%; soma de refinos 18: Chuva de Fogo +20% e recarga -2s; soma 22: chance de ATQ +50 e dano contra Bruto/Demônio +50%)",
+   "nota": "dano físico à distância +2% a cada 15 de FOR base; refino +7: Chuva de Fogo +20%; +9: Espiral Perfurante +15%; +11: dano contra Bruto/Demônio +30%; conjunto com Bota Ilusional: ATQ +10% (ambos +7: dano à distância +5%; soma de refinos 18: Chuva de Fogo +20% e recarga -2s; soma 22: chance de ATQ +50 e dano contra Bruto/Demônio +50%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Revólver Adulter Fides": {
@@ -11560,7 +11560,7 @@
      "posConjPct": -15
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Chain Action; +9: dano físico é a distância, Desperado/Fire Dance +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Ação em Cadeia; +9: dano físico é a distância, Desperado/Dança de Fogo +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Revólver Inicial": {
@@ -11606,7 +11606,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Fire Dance] +2%; refino +7: dano físico à distância +10%; +9: dano de [Fire Dance] +25% e, ao usar [Hit Barrel], ativa por 60s dano físico à distância +20%",
+   "nota": "a cada 3 refinos: dano de [Dança de Fogo] +2%; refino +7: dano físico à distância +10%; +9: dano de [Dança de Fogo] +25% e, ao usar [Furor], ativa por 60s dano físico à distância +20%",
    "porRefino": {
     "atq": 10
    },
@@ -11630,7 +11630,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Wild Fire] +25% e resistência contra todos os tamanhos +20%; +9: dano de [Wild Fire] +35% adicional; +11: dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Fogo Selvagem] +25% e resistência contra todos os tamanhos +20%; +9: dano de [Fogo Selvagem] +35% adicional; +11: dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -11671,7 +11671,7 @@
    "atq": 150,
    "atqm": 210,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: velocidade de ataque +3%; refino +9: ao atacar fisicamente à distância, 4% de chance de conjurar [Elder Spirits] nv. 10; +11: chance de conjurar [Elder Spirits] +8% adicional e, ao atacar fisicamente à distância, 4% de chance de conjurar [Spirit Impact] nv. 3; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s INT +20 e dano mágico de Fantasma +10%",
+   "nota": "a cada 3 refinos: velocidade de ataque +3%; refino +9: ao atacar fisicamente à distância, 4% de chance de conjurar [Espíritos Anciões] nv. 10; +11: chance de conjurar [Espíritos Anciões] +8% adicional e, ao atacar fisicamente à distância, 4% de chance de conjurar [Impacto Espiritual] nv. 3; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s INT +20 e dano mágico de Fantasma +10%",
    "porRefino": {
     "atqm": 10
    },
@@ -11705,7 +11705,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Napalm Vulcan] e [Soul Strike] +15%; refino +7: dano de [Soul Expansion] +20% e dano mágico de Fantasma +15%; +9: ao atacar fisicamente à distância, 15% de chance de conjurar [Soul Strike] nv. 10; +11: ao atacar fisicamente à distância, 7% de chance de conjurar [Napalm Vulcan] e [Soul Expansion] nv. 3",
+   "nota": "a cada 3 refinos: dano de [Vulcão Napalm] e [Ataque Espiritual] +15%; refino +7: dano de [Expansão de Alma] +20% e dano mágico de Fantasma +15%; +9: ao atacar fisicamente à distância, 15% de chance de conjurar [Ataque Espiritual] nv. 10; +11: ao atacar fisicamente à distância, 7% de chance de conjurar [Vulcão Napalm] e [Expansão de Alma] nv. 3",
    "porRefino": {
     "atqm": 15
    },
@@ -11722,7 +11722,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Napalm Vulcan] e [Soul Strike] +20%; refino +7: dano de [Soul Expansion] +40% e dano mágico de Fantasma +25%; +9: ao atacar fisicamente à distância, 15% de chance de conjurar [Soul Strike] nv. 10, [Napalm Vulcan] nv. 5 e [Soul Expansion] nv. 5; +11: dano mágico contra todos os tamanhos +15% e dano de [Soul Expansion] +30% adicional; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Fantasma +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Vulcão Napalm] e [Ataque Espiritual] +20%; refino +7: dano de [Expansão de Alma] +40% e dano mágico de Fantasma +25%; +9: ao atacar fisicamente à distância, 15% de chance de conjurar [Ataque Espiritual] nv. 10, [Vulcão Napalm] nv. 5 e [Expansão de Alma] nv. 5; +11: dano mágico contra todos os tamanhos +15% e dano de [Expansão de Alma] +30% adicional; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Fantasma +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atqm": 15
    },
@@ -11746,7 +11746,7 @@
      "danoMagicoPct": 15
     }
    },
-   "nota": "regeneração de SP +10%; chance de ATQM +10% e +70 por 10s; refino +9: dano mágico contra tamanhos médio/grande +15%; +11: chance de dano mágico contra todas as raças +15%; conjunto com Vembrassa Ilusional: ATQM +50 (ambos +7: precisão perfeita +10; soma de refinos 18/22: autocast de Nuvem Tóxica/Explosão Tóxica)",
+   "nota": "regeneração de SP +10%; chance de ATQM +10% e +70 por 10s; refino +9: dano mágico contra tamanhos médio/grande +15%; +11: chance de dano mágico contra todas as raças +15%; conjunto com Vembrassa Ilusional: ATQM +50 (ambos +7: precisão perfeita +10; soma de refinos 18/22: autoconjuração de Nuvem Tóxica/Explosão Tóxica)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Roupa de Baixo": {
@@ -11776,7 +11776,7 @@
   "Sabre Ancestral": {
    "atq": 180,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: custo de SP de [Proton Cannon] -10%; +11: dano de [Proton Cannon] +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +9: custo de SP de [Canhão de Prótons] -10%; +11: dano de [Canhão de Prótons] +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s DES +20 e dano físico à distância +10%",
    "porRefino": {
     "atq": 10
    },
@@ -11798,7 +11798,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Divine Pride (item 500013) e Varmunt DB, 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: custo de SP de [Cart Cannon] -10%; +9: dano de [Cart Cannon] +20%; +11: dano de [Acid Bomb] +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: custo de SP de [Canhão de Prótons] -10%; +9: dano de [Canhão de Prótons] +20%; +11: dano de [Bomba Ácida] +10%",
    "porRefino": {
     "atq": 15
    },
@@ -11823,7 +11823,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Cart Cannon] +10%; +9: dano de [Cart Cannon] +20% adicional e dano físico contra oponentes de todos os tamanhos +15%; +11: dano de [Acid Bomb] +25% e dano de [Cart Cannon] +10% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Canhão de Prótons] +10%; +9: dano de [Canhão de Prótons] +20% adicional e dano físico contra oponentes de todos os tamanhos +15%; +11: dano de [Bomba Ácida] +25% e dano de [Canhão de Prótons] +10% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -11865,7 +11865,7 @@
     "INT": 2,
     "VIT": 3
    },
-   "nota": "indestrutível; Lança do Destino (Earth Drive) +7% por refino",
+   "nota": "indestrutível; Lança do Destino (Lança do Destino) +7% por refino",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Sapato Corredor Ilusional": {
@@ -11949,7 +11949,7 @@
    "attr": {
     "AGI": 2
    },
-   "nota": "Custo de SP de Disparo Preciso (Aimed Bolt) -10.",
+   "nota": "Custo de SP de Disparo Preciso (Disparo Certeiro) -10.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 18
   },
@@ -12069,7 +12069,7 @@
   },
   "Selo de Ur": {
    "hpPct": 2,
-   "nota": "Custo de SP de Perfurar em Espiral (Spiral Pierce) e Lança das Cem Lâminas (Hundred Spears) -5.",
+   "nota": "Custo de SP de Perfurar em Espiral e Lança das Cem Lâminas -5.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 4
   },
@@ -12085,7 +12085,7 @@
   "Shuriken Huuma Ancestral": {
    "atq": 230,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Petal Whirl] +30%; +9: recarga de [Petal Whirl] -1s; +11: dano físico contra Morto-Vivo e Demônio +20% e contra propriedades Fogo e Sombrio +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e dano físico à distância +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Turbilhão de Pétalas] +30%; +9: recarga de [Turbilhão de Pétalas] -1s; +11: dano físico contra Morto-Vivo e Demônio +20% e contra propriedades Fogo e Sombrio +15%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e dano físico à distância +10%",
    "porRefino": {
     "atq": 10
    },
@@ -12107,7 +12107,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Divine Pride (item 650004, flag LATAM) e Varmunt DB, 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Swirling Petal] +30%; +9: recarga de [Swirling Petal] -1s; +11: dano físico contra propriedades Fogo, Sombrio e Sagrado +20% e contra Morto-Vivo, Demônio e Anjo +20%",
+   "nota": "a cada 3 refinos: dano físico à distância +2%; refino +7: dano de [Turbilhão de Pétalas] +30%; +9: recarga de [Turbilhão de Pétalas] -1s; +11: dano físico contra propriedades Fogo, Sombrio e Sagrado +20% e contra Morto-Vivo, Demônio e Anjo +20%",
    "porRefino": {
     "atq": 15
    },
@@ -12128,7 +12128,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Swirling Petal] +30%; +9: recarga de [Swirling Petal] -2s e dano de [Swirling Petal] +15% adicional; +11: dano físico contra Dragão, Morto-Vivo, Anjo e Demônio +25% e contra propriedades Fogo, Sombrio, Sagrado e Maldito +25%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: dano de [Turbilhão de Pétalas] +30%; +9: recarga de [Turbilhão de Pétalas] -2s e dano de [Turbilhão de Pétalas] +15% adicional; +11: dano físico contra Dragão, Morto-Vivo, Anjo e Demônio +25% e contra propriedades Fogo, Sombrio, Sagrado e Maldito +25%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -12265,7 +12265,7 @@
   "Soqueira Ancestral": {
    "atq": 185,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Tiger Claw] +4%; refino +9: dano de [Tiger Claw] +15%; +11: recarga de [Tiger Claw] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
+   "nota": "a cada 3 refinos: dano de [Garra de Tigre] +4%; refino +9: dano de [Garra de Tigre] +15%; +11: recarga de [Garra de Tigre] -1s; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s FOR +20 e ATQ da arma +15%",
    "porRefino": {
     "atq": 10
    },
@@ -12292,7 +12292,7 @@
      "posConjPct": -10
     }
    },
-   "nota": "+7: dano físico a distância +1% por nível de Summon Spirit Sphere; +9: Rampage Blast/Knuckle Arrow +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
+   "nota": "+7: dano físico a distância +1% por nível de Invocar Esferas Espirituais; +9: Tempestade Espiritual/Punho Foguete +25%; +11: dano físico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Soqueira de Combo": {
@@ -12326,7 +12326,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Tiger Cannon] +4%; refino +7: dano de [Tiger Cannon] +15% e de [Gate of Hell] +20%; +9: recarga de [Tiger Cannon] -1s; +11: dano de [Gate of Hell] +15% adicional",
+   "nota": "a cada 3 refinos: dano de [Punho do Tigre] +4%; refino +7: dano de [Punho do Tigre] +15% e de [Portões do Inferno] +20%; +9: recarga de [Punho do Tigre] -1s; +11: dano de [Portões do Inferno] +15% adicional",
    "porRefino": {
     "atq": 15
    },
@@ -12348,7 +12348,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Tiger Cannon] +4%; refino +7: dano de [Tiger Cannon] +25% e de [Gate of Hell] +30%; +9: recarga de [Tiger Cannon] -1s e dano físico à distância e corpo a corpo +10%; +11: dano de [Gate of Hell] +15% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
+   "nota": "a cada 3 refinos: dano de [Punho do Tigre] +4%; refino +7: dano de [Punho do Tigre] +25% e de [Portões do Inferno] +30%; +9: recarga de [Punho do Tigre] -1s e dano físico à distância e corpo a corpo +10%; +11: dano de [Portões do Inferno] +15% adicional; grau D: ATQ da arma +3%; grau C: P.ATQ +1 e dano físico à distância e corpo a corpo +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Bota Primordial-LT: P.ATQ +2 e dano físico +10%",
    "porRefino": {
     "atq": 15
    },
@@ -12405,7 +12405,7 @@
     "aspd": 1
    },
    "porRefinoCada": 2,
-   "nota": "Duple Light +3% por refino; conjunto com Cachecol Ilusional: velocidade de ataque +10% (ambos +7: Duple Light +25%; soma de refinos 18: CRIT +20; soma 22: dano crítico +20%)",
+   "nota": "Luz Dupla +3% por refino; conjunto com Cachecol Ilusional: velocidade de ataque +10% (ambos +7: Luz Dupla +25%; soma de refinos 18: CRIT +20; soma 22: dano crítico +20%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Tae Goo Lyeon Ilusional": {
@@ -12473,7 +12473,7 @@
    "atq": 165,
    "atqm": 160,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano físico e mágico de [Gemini Lumen] +25%; refino +11: dano físico e mágico de [Gemini Lumen] +30%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano físico e mágico de [Trindade] +25%; refino +11: dano físico e mágico de [Trindade] +30%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -12501,7 +12501,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Duple Light] e [Judex] +25%; refino +7: dano mágico de Sagrado +15%; +9: dano de [Duple Light] e [Judex] +30%; +11: ao atacar fisicamente, 4% de chance de conjurar [Judex] nv. 5 ou no maior nível aprendido",
+   "nota": "a cada 3 refinos: dano de [Luz Dupla] e [Judex] +25%; refino +7: dano mágico de Sagrado +15%; +9: dano de [Luz Dupla] e [Judex] +30%; +11: ao atacar fisicamente, 4% de chance de conjurar [Judex] nv. 5 ou no maior nível aprendido",
    "porRefino": {
     "atq": 10,
     "atqm": 10
@@ -12525,7 +12525,7 @@
      }
     }
    },
-   "nota": "a cada 3 refinos: dano de [Judex] e [Duple Light] +25%; refino +7: dano mágico de Neutro e Sagrado +15%; +9: dano de [Judex] e [Duple Light] +45%; +11: ao atacar fisicamente, 10% de chance de conjurar [Judex] nv. 5 ou no maior nível aprendido; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Sagrado +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "nota": "a cada 3 refinos: dano de [Judex] e [Luz Dupla] +25%; refino +7: dano mágico de Neutro e Sagrado +15%; +9: dano de [Judex] e [Luz Dupla] +45%; +11: ao atacar fisicamente, 10% de chance de conjurar [Judex] nv. 5 ou no maior nível aprendido; grau D: dano mágico +3%; grau C: S.ATQM +1 e dano mágico de Sagrado +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
    "porRefino": {
     "atq": 10,
     "atqm": 10
@@ -12723,7 +12723,7 @@
      "atqmPct": 10
     }
    },
-   "nota": "+7: conjuração variável -1% por nível de Increase SP Recovery; +9: Fire/Cold/Lightning Bolt +15%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
+   "nota": "+7: conjuração variável -1% por nível de Aumentar Recuperação de SP; +9: Lanças de Fogo/Lanças de Gelo/Relâmpago +15%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +25% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Varinha Invernal": {
@@ -12877,7 +12877,7 @@
     "FOR": 2,
     "INT": 2
    },
-   "nota": "Conjunto completo de Nab (com Anel de Nab): CRIT -20; Conjunto: chance de conjurar Destruidor de Almas (Soul Destroyer) nv. 1 (ou o nível aprendido) ao atacar fisicamente; com FOR base 120 ou mais, ATQ +30 e dano contra todos os tamanhos +10%.",
+   "nota": "Conjunto completo de Nab (com Anel de Nab): CRIT -20; Conjunto: chance de conjurar Destruidor de Almas nv. 1 (ou o nível aprendido) ao atacar fisicamente; com FOR base 120 ou mais, ATQ +30 e dano contra todos os tamanhos +10%.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 45,
    "notaInterna": "conjunto não estruturado: Anel de Nab fora da base selecionável"
@@ -12899,7 +12899,7 @@
      "critico": 15
     }
    },
-   "nota": "Chance de conjurar Impacto Meteoro (Meteor Assault) nv. 1 (ou o nível aprendido) ao atacar fisicamente. Conjunto: dano crítico +40%, dano de Impacto Cruzado (Cross Impact) +20% e custo de SP das habilidades +10%.",
+   "nota": "Chance de conjurar Impacto Meteoro nv. 1 (ou o nível aprendido) ao atacar fisicamente. Conjunto: dano crítico +40%, dano de Impacto Cruzado +20% e custo de SP das habilidades +10%.",
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 45
   },
@@ -12907,7 +12907,7 @@
    "atq": 130,
    "atqm": 170,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Genesis Ray] e [Gloria Domini] +5%; refino +11: dano mágico de Sagrado +15%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "nota": "a cada 3 refinos: dano de [Raio de Gênesis] e [Gloria Domini] +5%; refino +11: dano mágico de Sagrado +15%; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
    "porRefino": {
     "atqm": 10
    },
@@ -12935,7 +12935,7 @@
     ]
    },
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "a cada 3 refinos: dano de [Gloria Domini] e [Genesis Ray] +5%; refino +9: dano mágico de Sagrado +15%; +11: dano mágico contra todos os tamanhos +15% e dano de [Gloria Domini] e [Genesis Ray] +15%",
+   "nota": "a cada 3 refinos: dano de [Gloria Domini] e [Raio de Gênesis] +5%; refino +9: dano mágico de Sagrado +15%; +11: dano mágico contra todos os tamanhos +15% e dano de [Gloria Domini] e [Raio de Gênesis] +15%",
    "porRefino": {
     "atqm": 15
    },
@@ -12974,7 +12974,7 @@
      "danoMagicoPct": 15
     }
    },
-   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Music Lessons; +9: recarga de Metallic Sound -2s e Reverberation/Metallic Sound +25%; +11: conjuração fixa de Reverberation -0,5s; +13: habilidades +15% adicional",
+   "nota": "+7: dano mágico de todas as propriedades +2% por nível de Vocação Musical; +9: recarga de Som Metálico -2s e Reverberação/Som Metálico +25%; +11: conjuração fixa de Reverberação -0,5s; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Violino de Apoio Temporal": {
@@ -12990,7 +12990,7 @@
      "atq": 3
     }
    },
-   "nota": "+7: dano físico a distância +2% por nível de Music Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
+   "nota": "+7: dano físico a distância +2% por nível de Vocação Musical; +9: recarga de Temporal de Flechas -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Temporal de Flechas +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
   "Violino de Cinzas": {
@@ -13075,12 +13075,12 @@
   "Wakizashi Ancestral": {
    "atq": 150,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +10; a cada 5 refinos das duas armas ATQ da arma +2%; soma dos refinos +14: dano de [Cross Impact] +25%; +16: recarga de [Crusader Impact] -2s; +18: habilita [Dark Crush] no nível aprendido de [Rising Distortion] e [Crescent Distortion] no nível aprendido de [Dark Crush]; +20: dano de [Cross Impact] +25% adicional; conjunto com Botas Ancestrais: efeito FOR +20 e ATQ da arma +10%"
+   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +10; a cada 5 refinos das duas armas ATQ da arma +2%; soma dos refinos +14: dano de [Impacto Cruzado] +25%; +16: recarga de [Impacto do Cruzado] -2s; +18: habilita [Esmagamento Sombrio] no nível aprendido de [Distorção Ascendente] e [Distorção Crescente] no nível aprendido de [Esmagamento Sombrio]; +20: dano de [Impacto Cruzado] +25% adicional; conjunto com Botas Ancestrais: efeito FOR +20 e ATQ da arma +10%"
   },
   "Wakizashi Primordial": {
    "atq": 190,
    "fonte": "bROWiki Combinação; Varmunt DB (descrição por ID), 30/12/2026",
-   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +15; a cada 5 refinos das duas armas ATQ da arma +3%; soma dos refinos +14: dano de [Cross Impact] +30% e recarga de [Crusader Impact] -2s; +16: habilita [Dark Crush] no nível aprendido de [Rising Distortion] e [Crescent Distortion] no nível aprendido de [Dark Crush]; +18: dano físico contra oponentes de todas as propriedades +15%; +20: dano de [Cross Impact] +25% adicional; conjunto com Bota Primordial e Kodachi Ancestral: DES +10 e ATQ da arma +7%"
+   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +15; a cada 5 refinos das duas armas ATQ da arma +3%; soma dos refinos +14: dano de [Impacto Cruzado] +30% e recarga de [Impacto do Cruzado] -2s; +16: habilita [Esmagamento Sombrio] no nível aprendido de [Distorção Ascendente] e [Distorção Crescente] no nível aprendido de [Esmagamento Sombrio]; +18: dano físico contra oponentes de todas as propriedades +15%; +20: dano de [Impacto Cruzado] +25% adicional; conjunto com Bota Primordial e Kodachi Ancestral: DES +10 e ATQ da arma +7%"
   },
   "Wakizashi Primordial-LT": {
    "atq": 190,
@@ -13092,7 +13092,7 @@
      }
     }
    },
-   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +15; a cada 5 refinos das duas armas dano físico +4%; soma dos refinos +14: dano de [Cross Slash] +35% e recarga de [Cross Slash] -2s; +16: dano físico contra oponentes de todas as propriedades +15% e habilita [Shadow Trampling] no nível aprendido de [Distorted Crescent] e vice-versa; +18: dano de [Cross Slash] +25% adicional; +20: dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Kodachi Ancestral e Bota Primordial-LT: P.ATQ +2 e dano físico +10%"
+   "nota": "conjunto com Kodachi Ancestral: a cada 3 refinos das duas armas ATQ +15; a cada 5 refinos das duas armas dano físico +4%; soma dos refinos +14: dano de [Impacto Cruzado] +35% e recarga de [Impacto Cruzado] -2s; +16: dano físico contra oponentes de todas as propriedades +15% e habilita [Pisoteio das Sombras] no nível aprendido de [Crescente Distorcida] e vice-versa; +18: dano de [Impacto Cruzado] +25% adicional; +20: dano físico contra todos os tamanhos +15%; grau D: dano físico +3%; grau C: P.ATQ +1 e dano físico à distância +15%; grau B: POD +3 e P.ATQ +2; nível 210+: P.ATQ +1; conjunto com Kodachi Ancestral e Bota Primordial-LT: P.ATQ +2 e dano físico +10%"
   },
   "Walgwanggum Ilusional": {
    "atq": 150,
@@ -13121,7 +13121,7 @@
      "precisao": 10
     }
    },
-   "nota": "dano físico à distância +3% a cada 2 refinos (+5% no refino +9); +7: Clashing Spiral +20%; +11: dano contra tamanhos médio/grande +10%; conjunto com Cota Ilusional: ATQ +30 (ambos +7: dano à distância +5%; soma de refinos 18: Clashing Spiral +20%; soma 22: dano contra Água/Peixe +15%)",
+   "nota": "dano físico à distância +3% a cada 2 refinos (+5% no refino +9); +7: Perfurar em Espiral +20%; +11: dano contra tamanhos médio/grande +10%; conjunto com Cota Ilusional: ATQ +30 (ambos +7: dano à distância +5%; soma de refinos 18: Perfurar em Espiral +20%; soma 22: dano contra Água/Peixe +15%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Óculos": {
@@ -13131,7 +13131,7 @@
   },
   "Óculos de Segurança": {
    "posConjPct": -10,
-   "nota": "conjunto com arma das Minas de Einbech: ATQ +200, ATQM +200 e 2% de chance de autocast Kyrie Eleison nv. 10 por 10s ao causar dano físico/mágico",
+   "nota": "conjunto com arma das Minas de Einbech: ATQ +200, ATQM +200 e 2% de chance de autoconjuração Kyrie Eleison nv. 10 por 10s ao causar dano físico/mágico",
    "fonte": "https://www.divine-pride.net/database/item/410376/bRO (levantamento 28/12/2026)",
    "notaInterna": "Safety Glasses, meio, nv.100 (Divine Pride). Pós -10%. Conjunto c/ arma das Minas de Einbech: ATQ +200, ATQM +200 e 2% de autocast Kyrie Eleison nv.10 por 10s ao causar dano físico/mágico. Sprite HEAD 200."
   },
@@ -13217,7 +13217,7 @@
     "DES": 1,
     "SOR": 1
    },
-   "nota": "ao receber dano físico, chance de autocast Kyrie Eleison nv. 10 (maior com INT base 99 ou mais)",
+   "nota": "ao receber dano físico, chance de autoconjuração Kyrie Eleison nv. 10 (maior com INT base 99 ou mais)",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Anaconda": {
@@ -13316,7 +13316,7 @@
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Barão Coruja": {
-   "nota": "ao atacar fisicamente, chance de autocast Lex Aeterna nv. 1 no inimigo",
+   "nota": "ao atacar fisicamente, chance de autoconjuração Lex Aeterna nv. 1 no inimigo",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Carta Barão Corvo": {
@@ -13589,12 +13589,12 @@
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Duque Coruja": {
-   "nota": "ao atacar fisicamente, chance de autocast Impositio Manus nv. 3; com Carta Barão Coruja, chance de autocast Relâmpago nv. 5",
+   "nota": "ao atacar fisicamente, chance de autoconjuração Impositio Manus nv. 3; com Carta Barão Coruja, chance de autoconjuração Relâmpago nv. 5",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
   "Carta Eddga": {
    "hpPct": -25,
-   "nota": "efeito permanente de Vigor (Endure)",
+   "nota": "efeito permanente de Vigor",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Eggyra": {
@@ -13766,7 +13766,7 @@
   },
   "Carta General Tartaruga": {
    "danoFisicoPct": 20,
-   "nota": "chance de autocast Impacto de Tyr nv. 10 ao atacar",
+   "nota": "chance de autoconjuração Impacto de Tyr nv. 10 ao atacar",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Gerente": {
@@ -13855,7 +13855,7 @@
    "resistencia": {
     "neutro": 15
    },
-   "nota": "dano de Rajada de Flechas Sombrias (Napalm Beat) +5%",
+   "nota": "dano de Rajada de Flechas Sombrias +5%",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Hatii": {
@@ -14043,7 +14043,7 @@
    "fonte": "Divine Pride, 28/12/2026"
   },
   "Carta Marca-Tempo": {
-   "nota": "ao receber dano físico, 3% de chance de autocast Bloqueio nv. 3 (nv. 10 se aprendido)",
+   "nota": "ao receber dano físico, 3% de chance de autoconjuração Bloqueio nv. 3 (nv. 10 se aprendido)",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
   "Carta Marduk": {
@@ -14945,7 +14945,7 @@
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Calmaria": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "CRI +5": {
@@ -14957,7 +14957,7 @@
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Delírio": {
-   "nota": "chance de FOR +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de FOR +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "DES +1": {
@@ -14983,11 +14983,11 @@
    "notaInterna": "descrição: dano físico à distância +7% e conjunto com DES Ancestral +15% adicional. Só à distância, sem danoFisicoPct (convenção P-Artilheiro); tudo em nota. Nome PT do parceiro por correspondência Ancestral/Primordial."
   },
   "Desânimo": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Epifania": {
-   "nota": "chance de INT +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de INT +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Espírito do Lutador 1": {
@@ -15221,31 +15221,31 @@
    "notaInterna": "descrição: VIT +4, AGI -4, DEF +12, DEFM +8. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
   },
   "Euforia": {
-   "nota": "chance de SOR +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de SOR +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "F-Astúcia": {
-   "nota": "efeito temporário (proc): DES +50 e dano físico à distância +15%; não somado",
+   "nota": "efeito temporário (efeito temporário): DES +50 e dano físico à distância +15%; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "F-Eternidade": {
-   "nota": "efeito temporário (proc): VIT +50 e HP +800 a cada 0,4s; não somado",
+   "nota": "efeito temporário (efeito temporário): VIT +50 e HP +800 a cada 0,4s; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "F-Fortuna": {
-   "nota": "efeito temporário (proc): SOR +50 e dano mágico de todas as propriedades +15%; não somado",
+   "nota": "efeito temporário (efeito temporário): SOR +50 e dano mágico de todas as propriedades +15%; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "F-Lampejo": {
-   "nota": "efeito temporário (proc): AGI +50 e dano crítico +15%; não somado",
+   "nota": "efeito temporário (efeito temporário): AGI +50 e dano crítico +15%; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "F-Sortilégio": {
-   "nota": "efeito temporário (proc): INT +50 e dano mágico +25%; não somado",
+   "nota": "efeito temporário (efeito temporário): INT +50 e dano mágico +25%; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "F-Superpoder": {
-   "nota": "efeito temporário (proc): FOR +50 e dano físico corpo a corpo +10%; não somado",
+   "nota": "efeito temporário (efeito temporário): FOR +50 e dano físico corpo a corpo +10%; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "Fatal 1": {
@@ -15454,7 +15454,7 @@
    "nota": "dano das habilidades do módulo +15% (+3% no refino +9, +7% no +11)",
    "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 30/12/2026"
   },
-  "H-Neutral": {
+  "H-Neutro": {
    "nota": "dano das habilidades do módulo +15% (+3% no refino +9, +7% no +11)",
    "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 30/12/2026"
   },
@@ -15519,7 +15519,7 @@
    "fonte": "bROWiki (Equipamentos Automatron) e Divine Pride, consultados em 30/12/2026"
   },
   "Histeria": {
-   "nota": "chance de VIT +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de VIT +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "HP máx. +1%": {
@@ -15539,7 +15539,7 @@
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Instinto": {
-   "nota": "chance de DES +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de DES +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Insígnia da Afeição 1": {
@@ -15869,31 +15869,31 @@
    "fonte": "bROWiki (Glastheim) e tabela do Modo Desafio de Glastheim, consultadas em 30/12/2026"
   },
   "L-Astúcia": {
-   "nota": "efeito temporário (proc): DES +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): DES +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "L-Eternidade": {
-   "nota": "efeito temporário (proc): VIT +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): VIT +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "L-Fortuna": {
-   "nota": "efeito temporário (proc): SOR +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): SOR +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "L-Lampejo": {
-   "nota": "efeito temporário (proc): AGI +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): AGI +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "L-Sortilégio": {
-   "nota": "efeito temporário (proc): INT +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): INT +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "L-Superpoder": {
-   "nota": "efeito temporário (proc): FOR +50 por 10 segundos; não somado",
+   "nota": "efeito temporário (efeito temporário): FOR +50 por 10 segundos; não somado",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "Lucidez": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "M-ATQ": {
@@ -15976,7 +15976,7 @@
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
   "Melancolia": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Mestre Amorfo": {
@@ -16794,7 +16794,7 @@
    "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
   },
   "Síncope": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "T.CRÍT +1": {
@@ -16921,11 +16921,11 @@
    "notaInterna": "descrição: HP máx. +10%; conjunto com VIT Ancestral pós-conjuração -10% e HP máx. +10% adicional (conjunto em nota). Nome PT do parceiro por correspondência Ancestral/Primordial."
   },
   "Ânimo": {
-   "nota": "chance de AGI +200 por alguns segundos (proc, não permanente)",
+   "nota": "chance de AGI +200 por alguns segundos (efeito temporário, não permanente)",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
   "Êxtase": {
-   "nota": "efeito temporário (proc) de atributo, não somado",
+   "nota": "efeito temporário (efeito temporário) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   }
  }
