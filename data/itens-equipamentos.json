@@ -28,17 +28,17 @@
    "https://browiki.org/wiki/Booster (cachecóis/Máscara Dínamo de apoio, 28/12/2026)"
   ],
   "sprites": "Divine Pride (static.divine-pride.net/images/items/item/<id>.png), padrão público por ID do item; IDs coletados da bROWiki ({{Item List|id=...}}) e guias citados. Ragnarok Online © Gravity.",
-  "coleta": "23/12/2026; expansões LATAM, apoio do Booster e cachecóis/Dínamo/meio-baixo em 28/12/2026",
-  "cobertura": "959 equipamentos disponíveis no LATAM (critério do Brunno em 28/12/2026: só entra item com disponibilidade no LATAM confirmada no Divine Pride — servidor LATAM — e/ou bROWiki, nome em português). Conjuntos: Éden/Inicial, Grácil/Honra, Ilusión/Automatron, Lobo Cinzento, Invernal, Temporais/Diademas de classe, Excelion, Mora, Schmidt, Ecosfera, Thanatos, Ancestrais/Primordiais, Cinzas, OS/OSAD, Fides de classe 4, populares de builds atuais e equipamentos de apoio do evento Booster (Evento de Evolução). Não é a lista completa de todos os itens do jogo.",
+  "coleta": "23/12/2026; expansões LATAM, apoio do Booster e cachecóis/Dínamo/meio-baixo em 28/12/2026; limpeza de suspeitos LATAM em 30/12/2026",
+  "cobertura": "956 equipamentos disponíveis no LATAM (critério do Brunno em 28/12/2026: só entra item com disponibilidade no LATAM confirmada no Divine Pride — servidor LATAM — e/ou bROWiki, nome em português). Conjuntos: Éden/Inicial, Grácil/Honra, Ilusión/Automatron, Lobo Cinzento, Invernal, Temporais/Diademas de classe, Excelion, Mora, Schmidt, Ecosfera, Thanatos, Ancestrais/Primordiais, Cinzas, OS/OSAD, Fides de classe 4, populares de builds atuais e equipamentos de apoio do evento Booster (Evento de Evolução). Não é a lista completa de todos os itens do jogo.",
   "comoExpandir": "Adicione {\"nome\":\"Nome do item\",\"id\":12345,\"img\":\"https://static.divine-pride.net/images/items/item/12345.png\"} na lista do slot (arma também aceita \"tipo\" e \"maos\": 1 ou 2 — arma de duas mãos trava o slot Escudo). Sem ID confirmado, adicione só {\"nome\":\"...\"} — a busca funciona e a sprite vira placeholder.",
   "observacoes": [
-   "Sprites: 917/959 equipamentos com img (468 anteriores + novos confirmados em 28/12/2026 via Divine Pride/bROWiki, URLs testadas em lote com requisição real).",
    "Expansão 28/12/2026 focada só no LATAM: Ancestrais/Primordiais/Cinzas/OSAD/Iniciais/Ilusionais (armas), Mora/Schmidt/Ecosfera/Botas Ambivalentes, Diademas Temporais de classe, Brasões de Schmidt, Thanatos Profanos/Radiantes e escudos Ilusionais. Primordial-LT incluídas pela bROWiki (Reforma) e comércio no LATAM, sem flag LATAM no Divine Pride — bloco a rever se o critério apertar.",
    "Correção 28/12/2026: entrada 28612 era 'Apocalíptico Ilusional' (machado) mas é Apocalipse Ilusional (livro); o machado Apocalíptico Ilusional é 620010 e foi adicionado.",
    "Itens antigos sem ID/confirmação LATAM localizada foram mantidos e listados para revisão do Brunno (não removidos).",
    "Equipamentos de apoio do Booster (28/12/2026, pedido do Brunno): 57 itens novos — 37 armas de apoio por classe (a Clava de Apoio Químico já estava; total 38 armas, nível 100, 1x Ticket de Armas de Apoio), 10 peças (Apoio) Ilusión (nível 130, 1x Ticket de Ilusión) e 10 peças (Apoio) Automatron (nível 160, 1x Ticket de Automatron), obtidos no Comerciante do Centro de Apoio (prt_in 40 95). Sprites 58/58 testadas (inclui a Clava). Manoplas Sombrias de Apoio (equipamento sombrio/Especial) ficaram fora: a calculadora ainda não tem slots sombrios/Especial. Armas de apoio podem ser encantadas pela Lenore (slot 4: 180 Moedas de Apoio; slot 3: 80) e refinadas com Refinador de Apoio +13; Ilusión/Automatron de apoio refinam com cubos próprios e recebem os mesmos módulos das versões normais (ordem slot 4→3→2, sem reset).",
    "Cachecóis, Máscara Dínamo e apoio (28/12/2026, pedido do Brunno): Cachecol de Apoio A/B/C (420153-420155, baixo) e Máscara Dínamo A/B/C (410018-410020, meio) do Booster — caixas selecionáveis (101456/101457) são consumíveis, não equipáveis, fora dos slots. Cachecol Físico/Mágico de Schmidt (420748/420749, baixo; mágico corrigido de 'Schmid'/meio), Cachecol Camuflado (420110). ID/sprite completados nos itens de meio/baixo que faltavam; Olho da Cecil movido meio->topo. Sprites: 917/959. Variantes de cachecol/Dínamo/apoio têm ícone próprio por ID (cores diferentes; hashes distintos conferidos) — o visual/modelo no personagem é o mesmo dentro da família, por isso cada uma usa a img do seu ID.",
-   "Armas de uma/duas mãos (28/12/2026, decisão do Brunno: duas mãos trava o Escudo): campo \"maos\" em 470/472 armas, confirmado no Divine Pride/bROWiki — prefixo do ID codifica o subtipo (500/510/520/530/540/550/560/570/580/590 = 1 mão; 600/610/620/630/640/650/700/800/810/820/830/840 = 2 mãos), tipos sempre 2 (arco, katar, huuma, armas de fogo incl. pistola) e sempre 1 (adaga, livro, soqueira, instrumento, chicote, maça), exceções antigas conferidas item a item. Sem maos (incertos, não presumidos): Lâmina Azulada e Tufão (sem ID/fonte). Prováveis por inferência forte: Bastão Inicial (2), Cajado/Espada/Lança Inicial (1), Sabre Iluminado (1), Injetor Acoplável (1). Tipos corrigidos pelo subtipo real: Berdiche Invernal/Vil e Blasti-OS/OSAD = machado; Incendiária-OS/OSAD = soqueira; Eletricauda/Rutilus-OS/OSAD = cajado; Kuroiro-OS/OSAD = adaga."
+   "Armas de uma/duas mãos (28/12/2026, decisão do Brunno: duas mãos trava o Escudo): campo \"maos\" em 470/472 armas, confirmado no Divine Pride/bROWiki — prefixo do ID codifica o subtipo (500/510/520/530/540/550/560/570/580/590 = 1 mão; 600/610/620/630/640/650/700/800/810/820/830/840 = 2 mãos), tipos sempre 2 (arco, katar, huuma, armas de fogo incl. pistola) e sempre 1 (adaga, livro, soqueira, instrumento, chicote, maça), exceções antigas conferidas item a item. Sem maos (incertos, não presumidos): Lâmina Azulada e Tufão (sem ID/fonte). Prováveis por inferência forte: Bastão Inicial (2), Cajado/Espada/Lança Inicial (1), Sabre Iluminado (1), Injetor Acoplável (1). Tipos corrigidos pelo subtipo real: Berdiche Invernal/Vil e Blasti-OS/OSAD = machado; Incendiária-OS/OSAD = soqueira; Eletricauda/Rutilus-OS/OSAD = cajado; Kuroiro-OS/OSAD = adaga.",
+   "Limpeza 30/12/2026 (passo 1 do checklist de bônus): genéricos removidos (Diadema Temporal sem classe; Elmo da Fé e Elmo da Fé II sem variante — a família entra por variante de classe), Diadema do Grifo movido topo->meio, Símbolo da Magia renomeado para Chapéu Símbolo da Magia (19249), Bota de ArchAngeling renomeada para Botas do ArchAngeling (22101), Perna Excelion corrigida 22103->470373, Pena de Águia sem ID (420030 não confirmado). IDs confirmados no LATAM para 25 suspeitos; 6 com ID provável e itens inconclusivos marcados no campo interno confirmacaoLatam (não exibido). Sprites: 947/956."
   ]
  },
  "slots": {
@@ -79,10 +79,14 @@
     "img": "https://static.divine-pride.net/images/items/item/5145.png"
    },
    {
-    "nome": "Chapéu Chique com Pena"
+    "nome": "Chapéu Chique com Pena",
+    "id": 19296,
+    "img": "https://static.divine-pride.net/images/items/item/19296.png"
    },
    {
-    "nome": "Chapéu de Aventura"
+    "nome": "Chapéu de Aventura",
+    "id": 19119,
+    "img": "https://static.divine-pride.net/images/items/item/19119.png"
    },
    {
     "nome": "Chapéu de Jibóia",
@@ -110,10 +114,14 @@
     "img": "https://static.divine-pride.net/images/items/item/19296.png"
    },
    {
-    "nome": "Chapéu Símbolo da Vida"
+    "nome": "Chapéu Símbolo da Vida",
+    "id": 19308,
+    "img": "https://static.divine-pride.net/images/items/item/19308.png"
    },
    {
-    "nome": "Chapéu Símbolo do Poder"
+    "nome": "Chapéu Símbolo do Poder",
+    "id": 19300,
+    "img": "https://static.divine-pride.net/images/items/item/19300.png"
    },
    {
     "nome": "Chapéu Transformacento",
@@ -134,12 +142,6 @@
     "nome": "Coroa Oriental-OS",
     "id": 400054,
     "img": "https://static.divine-pride.net/images/items/item/400054.png"
-   },
-   {
-    "nome": "Diadema do Grifo"
-   },
-   {
-    "nome": "Diadema Temporal"
    },
    {
     "nome": "Diadema Temporal Aprendiz",
@@ -257,13 +259,10 @@
     "img": "https://static.divine-pride.net/images/items/item/401254.png"
    },
    {
-    "nome": "Elmo da Fé"
-   },
-   {
-    "nome": "Elmo da Fé II"
-   },
-   {
-    "nome": "Elmo da Fé Mecânica I"
+    "nome": "Elmo da Fé Mecânica I",
+    "id": 400230,
+    "img": "https://static.divine-pride.net/images/items/item/400230.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar"
    },
    {
     "nome": "Elmo Divino de Cinzas",
@@ -271,7 +270,9 @@
     "img": "https://static.divine-pride.net/images/items/item/401253.png"
    },
    {
-    "nome": "Elmo do Xogunato"
+    "nome": "Elmo do Xogunato",
+    "id": 19263,
+    "img": "https://static.divine-pride.net/images/items/item/19263.png"
    },
    {
     "nome": "Elmo Mágico de Cinzas",
@@ -289,13 +290,19 @@
     "img": "https://static.divine-pride.net/images/items/item/400116.png"
    },
    {
-    "nome": "Espólio de Flamel"
+    "nome": "Espólio de Flamel",
+    "id": 400099,
+    "img": "https://static.divine-pride.net/images/items/item/400099.png"
    },
    {
-    "nome": "Espólio de Howard"
+    "nome": "Espólio de Howard",
+    "id": 400098,
+    "img": "https://static.divine-pride.net/images/items/item/400098.png"
    },
    {
-    "nome": "Espólio de Margaretha"
+    "nome": "Espólio de Margaretha",
+    "id": 400118,
+    "img": "https://static.divine-pride.net/images/items/item/400118.png"
    },
    {
     "nome": "Espólio dos Artistas",
@@ -373,10 +380,15 @@
     "img": "https://static.divine-pride.net/images/items/item/19111.png"
    },
    {
-    "nome": "Orelhas Felinas"
+    "nome": "Orelhas Felinas",
+    "id": 5360,
+    "img": "https://static.divine-pride.net/images/items/item/5360.png"
    },
    {
-    "nome": "Símbolo da Magia"
+    "nome": "Chapéu Símbolo da Magia",
+    "alias": "símbolo da magia",
+    "id": 19249,
+    "img": "https://static.divine-pride.net/images/items/item/19249.png"
    },
    {
     "nome": "Tiara Carnavalesca",
@@ -496,10 +508,13 @@
    {
     "nome": "Orelhas de Kardui",
     "id": 5966,
-    "img": "https://static.divine-pride.net/images/items/item/5966.png"
+    "img": "https://static.divine-pride.net/images/items/item/5966.png",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
-    "nome": "Pedra Flutuante Mágica"
+    "nome": "Pedra Flutuante Mágica",
+    "id": 19393,
+    "img": "https://static.divine-pride.net/images/items/item/19393.png"
    },
    {
     "nome": "Pergaminho do Tengu",
@@ -520,6 +535,11 @@
     "nome": "Tapa-Olho Cósmico",
     "id": 19444,
     "img": "https://static.divine-pride.net/images/items/item/19444.png"
+   },
+   {
+    "nome": "Diadema do Grifo",
+    "id": 18823,
+    "img": "https://static.divine-pride.net/images/items/item/18823.png"
    }
   ],
   "baixo": [
@@ -594,7 +614,8 @@
     "img": "https://static.divine-pride.net/images/items/item/420820.png"
    },
    {
-    "nome": "Drainiliar de Combate"
+    "nome": "Drainiliar de Combate",
+    "confirmacaoLatam": "existência no LATAM confirmada; sem ID localizado"
    },
    {
     "nome": "Echarpe do Paraíso",
@@ -642,7 +663,8 @@
     "img": "https://static.divine-pride.net/images/items/item/420752.png"
    },
    {
-    "nome": "Nadadeiras Verdes"
+    "nome": "Nadadeiras Verdes",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Ombreiras da Glória",
@@ -651,8 +673,7 @@
    },
    {
     "nome": "Pena de Águia",
-    "id": 420030,
-    "img": "https://static.divine-pride.net/images/items/item/420030.png"
+    "confirmacaoLatam": "existência no LATAM confirmada; ID a confirmar"
    },
    {
     "nome": "Presas Vampíricas",
@@ -1081,10 +1102,14 @@
     "img": "https://static.divine-pride.net/images/items/item/15093.png"
    },
    {
-    "nome": "Roupa de Baixo"
+    "nome": "Roupa de Baixo",
+    "id": 2371,
+    "img": "https://static.divine-pride.net/images/items/item/2371.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar"
    },
    {
-    "nome": "Traje de Atirador de Elite"
+    "nome": "Traje de Atirador de Elite",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Traje do Lobo Cinzento",
@@ -1102,7 +1127,8 @@
     "img": "https://static.divine-pride.net/images/items/item/15030.png"
    },
    {
-    "nome": "Uniforme de Presidiário"
+    "nome": "Uniforme de Presidiário",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Veste do Lobo Cinzento",
@@ -3166,7 +3192,9 @@
    },
    {
     "nome": "Lâmina Azulada",
-    "tipo": "espada"
+    "tipo": "espada",
+    "id": 13495,
+    "img": "https://static.divine-pride.net/images/items/item/13495.png"
    },
    {
     "nome": "Lâmina Gêmea Azul",
@@ -3398,7 +3426,9 @@
    {
     "nome": "Livro Muscular",
     "tipo": "livro",
-    "maos": 1
+    "maos": 1,
+    "id": 540127,
+    "img": "https://static.divine-pride.net/images/items/item/540127.png"
    },
    {
     "nome": "Livro Sábio",
@@ -4269,7 +4299,10 @@
    },
    {
     "nome": "Tufão",
-    "tipo": "machado"
+    "tipo": "machado",
+    "id": 28101,
+    "img": "https://static.divine-pride.net/images/items/item/28101.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar"
    },
    {
     "nome": "Ultio-OS",
@@ -4493,7 +4526,11 @@
     "img": "https://static.divine-pride.net/images/items/item/2130.png"
    },
    {
-    "nome": "Escudo da Realeza"
+    "nome": "Escudo da Realeza",
+    "id": 28900,
+    "img": "https://static.divine-pride.net/images/items/item/28900.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar",
+    "alias": "égide da realeza"
    },
    {
     "nome": "Escudo da Valquíria",
@@ -4511,7 +4548,10 @@
     "img": "https://static.divine-pride.net/images/items/item/2187.png"
    },
    {
-    "nome": "Escudo Encouraçado"
+    "nome": "Escudo Encouraçado",
+    "id": 28953,
+    "img": "https://static.divine-pride.net/images/items/item/28953.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar"
    },
    {
     "nome": "Escudo Espelhado",
@@ -4605,7 +4645,8 @@
     "img": "https://static.divine-pride.net/images/items/item/2589.png"
    },
    {
-    "nome": "Asas de Rudo"
+    "nome": "Asas de Rudo",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Bata de Etran",
@@ -4660,10 +4701,12 @@
    {
     "nome": "Casaco de Wolfchev",
     "id": 481046,
-    "img": "https://static.divine-pride.net/images/items/item/481046.png"
+    "img": "https://static.divine-pride.net/images/items/item/481046.png",
+    "confirmacaoLatam": "existência provável no LATAM; a confirmar em fonte oficial"
    },
    {
-    "nome": "Espinho Violeta"
+    "nome": "Espinho Violeta",
+    "confirmacaoLatam": "existência no LATAM confirmada; sem ID localizado"
    },
    {
     "nome": "Grácil Capa Física",
@@ -4711,7 +4754,9 @@
     "img": "https://static.divine-pride.net/images/items/item/2524.png"
    },
    {
-    "nome": "Manto de Aventura"
+    "nome": "Manto de Aventura",
+    "id": 20801,
+    "img": "https://static.divine-pride.net/images/items/item/20801.png"
    },
    {
     "nome": "Manto de Runas",
@@ -4824,7 +4869,9 @@
     "img": "https://static.divine-pride.net/images/items/item/480014.png"
    },
    {
-    "nome": "Pedaço de Pele do Guardião"
+    "nome": "Pedaço de Pele do Guardião",
+    "id": 2554,
+    "img": "https://static.divine-pride.net/images/items/item/2554.png"
    },
    {
     "nome": "Pele da Rainha Verme",
@@ -4948,7 +4995,10 @@
     "img": "https://static.divine-pride.net/images/items/item/470223.png"
    },
    {
-    "nome": "Bota de ArchAngeling"
+    "nome": "Botas do ArchAngeling",
+    "alias": "bota de archangeling",
+    "id": 22101,
+    "img": "https://static.divine-pride.net/images/items/item/22101.png"
    },
    {
     "nome": "Bota Desconhecida AGI",
@@ -5041,10 +5091,16 @@
     "img": "https://static.divine-pride.net/images/items/item/22003.png"
    },
    {
-    "nome": "Botas Aladas"
+    "nome": "Botas Aladas",
+    "id": 22172,
+    "img": "https://static.divine-pride.net/images/items/item/22172.png",
+    "confirmacaoLatam": "versão sem slot confirmada no LATAM; versão [1] a confirmar"
    },
    {
-    "nome": "Botas Ancestrais"
+    "nome": "Botas Ancestrais",
+    "id": 22171,
+    "img": "https://static.divine-pride.net/images/items/item/22171.png",
+    "confirmacaoLatam": "existência no LATAM confirmada; ID provável, a confirmar"
    },
    {
     "nome": "Botas de Nab",
@@ -5143,8 +5199,8 @@
    },
    {
     "nome": "Perna Excelion",
-    "id": 22103,
-    "img": "https://static.divine-pride.net/images/items/item/22103.png"
+    "id": 470373,
+    "img": "https://static.divine-pride.net/images/items/item/470373.png"
    },
    {
     "nome": "Perna Ilusión A",
@@ -5172,7 +5228,9 @@
     "img": "https://static.divine-pride.net/images/items/item/2468.png"
    },
    {
-    "nome": "Sapatos Convergentes"
+    "nome": "Sapatos Convergentes",
+    "id": 22014,
+    "img": "https://static.divine-pride.net/images/items/item/22014.png"
    },
    {
     "nome": "Sapatos da Afeição",
@@ -5195,7 +5253,9 @@
     "img": "https://static.divine-pride.net/images/items/item/2440.png"
    },
    {
-    "nome": "Sapatos Divergentes"
+    "nome": "Sapatos Divergentes",
+    "id": 2423,
+    "img": "https://static.divine-pride.net/images/items/item/2423.png"
    },
    {
     "nome": "Sapatos do Açoite de Ouro",
@@ -5218,7 +5278,10 @@
     "img": "https://static.divine-pride.net/images/items/item/2470.png"
    },
    {
-    "nome": "Sapatos Inteligentes"
+    "nome": "Sapatos Inteligentes",
+    "id": 22195,
+    "img": "https://static.divine-pride.net/images/items/item/22195.png",
+    "confirmacaoLatam": "ID confirmado; nome em português a confirmar no cliente"
    },
    {
     "nome": "Sapatos Vermelhos",
@@ -5316,7 +5379,9 @@
     "img": "https://static.divine-pride.net/images/items/item/490420.png"
    },
    {
-    "nome": "Anel do Taekwon"
+    "nome": "Anel do Taekwon",
+    "id": 490469,
+    "img": "https://static.divine-pride.net/images/items/item/490469.png"
    },
    {
     "nome": "Anel dos Manuks",
@@ -5424,7 +5489,8 @@
     "img": "https://static.divine-pride.net/images/items/item/490110.png"
    },
    {
-    "nome": "Bola de Ferro Ensanguentada"
+    "nome": "Bola de Ferro Ensanguentada",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Bracelete de Morpheus",
@@ -5592,10 +5658,14 @@
     "img": "https://static.divine-pride.net/images/items/item/490063.png"
    },
    {
-    "nome": "Cordão do Executor"
+    "nome": "Cordão do Executor",
+    "id": 490164,
+    "img": "https://static.divine-pride.net/images/items/item/490164.png"
    },
    {
-    "nome": "Cristal da Luz Azul"
+    "nome": "Cristal da Luz Azul",
+    "id": 28433,
+    "img": "https://static.divine-pride.net/images/items/item/28433.png"
    },
    {
     "nome": "Grácil Anel Físico",
@@ -5693,7 +5763,8 @@
     "img": "https://static.divine-pride.net/images/items/item/32237.png"
    },
    {
-    "nome": "Pingente da Voragem"
+    "nome": "Pingente da Voragem",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Pingente de Morrigane",
@@ -5716,7 +5787,9 @@
     "img": "https://static.divine-pride.net/images/items/item/490070.png"
    },
    {
-    "nome": "Rabo de Gato Preto"
+    "nome": "Rabo de Gato Preto",
+    "id": 2855,
+    "img": "https://static.divine-pride.net/images/items/item/2855.png"
    },
    {
     "nome": "Selo da Catedral",
