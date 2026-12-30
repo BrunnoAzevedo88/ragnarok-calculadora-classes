@@ -541,3 +541,41 @@ Ordem aprovada pelo Brunno a partir do checklist de bônus
   / 367 nomes únicos.
 - Builds salvas intactas: mesma chave de `localStorage`; item removido
   da base continua exibindo pelo nome livre (soma 0, com aviso).
+
+## Bônus dos slots vazios, armas e restante (30/12/2026, passos 3, 4 e 5)
+
+Continuação da ordem aprovada, em cinco lotes conferidos item a item
+(patches de trabalho em `rascunhos/patch-passo*.json`, não publicados;
+só LATAM confirmado, nenhum número inventado, notas exibidas limpas):
+
+- **Passo 3 — slots vazios**: escudos (14 faltantes), topo/meio/baixo
+  (91) e acessório/armadura/capa/calçado (226) ganharam bônus
+  estruturado — Diademas Temporais, Elmos de Cinzas, Espólios, famílias
+  Profano/Radiante, Mora, Schmidt, Temporal, Varmundt, Grácil (trajes),
+  Botas Ambivalentes e clássicos. DEF/DEFM base só entraram com fonte
+  renewal confirmada.
+- **Passo 4 — armas por família**: Ancestrais/Primordiais/Primordial-LT
+  (96 de 102), Fides (74), Invernal/Vil (52), Éden (75), OS/OSAD (23),
+  Ilusionais Espinho/Dea (2), Cinzas (5 de 25) e Iniciais (2 de 15),
+  com ATQ/ATQM base, bônus por refino/marcos/nível e conjuntos com a
+  bota da família. O Divine Pride retornou 429 no lote Cinzas/Iniciais:
+  a fonte foi parada e o restante ficou listado sem entrada.
+- **Passo 5 — cartas e encantamentos**: 164 cartas e 213 encantamentos
+  preenchidos (resistências por raça/tamanho/propriedade, Pedras de
+  Encantamento/Feitiço/Crítico, Fatal, Super atributo, Insígnias, Joias
+  Temporais, H-Desejo como dano mágico +25% etc.).
+- **Cobertura final**: equipamentos **876 estruturados + 11 só nota /
+  956** (69 sem entrada); cartas **161 + 99 / 270** (10 sem entrada);
+  encantamentos **173 + 138 / 367 nomes** (56 sem entrada). Antes dos
+  passos 3–5: 245/95/96 estruturados.
+- **Sem confirmar (listado nos patches, sem entrada)**: armas Cinzas
+  (20), Iniciais (13), Bastarda/Cajado Ancestral-Primordial-LT (6) e
+  avulsas antigas (12) por limite de fonte; 14 peças de corpo/acessório
+  sem descrição confiável ou sem confirmação LATAM; Capuz de Esquilo,
+  Orelhas de Kardui, Drainiliar de Combate (valores) e Nadadeiras
+  Verdes; 11 cartas e 58 encantamentos (Essências de Morroc 17/18,
+  Runas Ilusionais, Ancestral/Primordial, Macabros etc.). Numa janela
+  sem 429, fechar Cinzas + Iniciais via Divine Pride item a item.
+- O tooltip passou a mostrar também a `nota` de bônus de conjunto
+  (`conjunto.bonus.nota`). Builds salvas intactas, mesma chave de
+  `localStorage`.
