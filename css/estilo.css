@@ -638,3 +638,117 @@ body.selecao-aberta{overflow:hidden}
    é clicável e abre a janela separada filtrada; sem lista suspensa. */
 .equip-editor .buscawrap input[readonly]{cursor:pointer}
 .equip-editor .buscawrap input[readonly]:hover{border-color:var(--azul2)}
+
+/* ===== Ajuste responsivo mobile (30/12/2026, print do Brunno no celular) =====
+   "O dimensionamento no celular tá fora de padrão": editor do slot com os
+   3 encantamentos espremidos (a grade de 3 colunas da camada "contidos"
+   sobrescrevia o empilhamento mobile), botões ✕/☰ sobrepostos vazando da
+   janela, chips truncando sem leitura e textos de ajuda/rodapé grandes.
+   Este bloco fica no fim para vencer as camadas anteriores só no celular;
+   o desktop não muda. Contenção estrutural: minmax(0,1fr), min-width:0 e
+   overflow-x:clip — nada vaza, sem rolagem horizontal. */
+.chip-curto{display:none}
+body{overflow-x:clip}
+img{max-width:100%}
+@media(max-width:700px){
+  .palco{max-width:100%;padding:6px 6px 16px}
+  .janela{max-width:100%}
+  .janela>.corpo{padding:9px;min-width:0}
+  .janela>.titulo{padding:7px 10px;font-size:.92rem}
+  /* Cabeçalho da classe */
+  .chargrid{grid-template-columns:68px minmax(0,1fr);gap:9px}
+  .char-info{min-width:0}
+  .char-sprite{min-height:86px;padding:4px}
+  .char-sprite .sprite-classe{height:78px}
+  h1{font-size:1rem;line-height:1.25}
+  .sub,.meta{font-size:.78rem;line-height:1.35}
+  .selgrid{grid-template-columns:minmax(0,1fr);gap:6px}
+  select,input[type=text],input[type=number]{min-height:44px;font-size:1rem;min-width:0}
+  .path{font-size:.74rem;gap:4px}
+  /* Menu de telas: 3 botões cabendo, toque confortável */
+  .menu-jogo{top:5px;gap:5px;padding:5px}
+  .menu-btn{min-width:0;min-height:46px;font-size:.88rem;gap:5px;padding:6px 2px;
+   white-space:nowrap;overflow:hidden}
+  .menu-ico{font-size:1.05rem}
+  /* Atributos/habilidades */
+  .row{gap:4px}
+  button.ctl{min-width:38px;height:40px;padding:0 3px;font-size:.9rem}
+  input[type=number]{width:52px;height:40px}
+  .max{min-width:44px}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:5px}
+  .etapatabs button{min-height:38px;padding:7px 9px;font-size:.85rem}
+  .skillcell{gap:6px;padding:6px 3px}
+  .sk-ico{width:28px;height:28px;flex-basis:28px}
+  .sk-ico img{width:28px;height:28px}
+  .actions button{min-height:44px}
+  /* Grade de equipamentos: linha mais alta, chips em até 2 linhas
+     legíveis — vazio vira rótulo curto (E2/E3/E4) e o preenchido ganha
+     o espaço para mostrar o nome. */
+  .equip-palco{grid-template-rows:repeat(5,78px)}
+  .equip-linha{height:78px;min-height:78px;max-height:78px;padding:6px;gap:6px}
+  .equip-linha .item-ico{width:28px;height:28px;flex-basis:28px}
+  .equip-linha .item-ico img{width:28px;height:28px}
+  .equip-nome{font-size:.8rem}
+  .equip-sub{font-size:.66rem}
+  .equip-chips{flex-wrap:wrap;gap:2px}
+  .equip-chip{flex:1 1 26%;font-size:.62rem;padding:2px 3px;min-height:17px}
+  .equip-chip.cheio{flex:2 1 40%}
+  .equip-chip.vazio{flex:0 1 auto}
+  .equip-chip.refino{flex:0 0 auto}
+  .chip-longo{display:none}
+  .chip-curto{display:inline}
+  .equip-centro .sprite-classe{height:112px}
+  /* Editor do slot: encantamentos um por linha, ✕ e ☰ lado a lado
+     dentro da janela (nada absoluto sobrepondo o campo). */
+  .equip-editor{padding:10px;margin-top:9px;max-width:100%}
+  .equip-fechar{width:40px;height:40px;flex:0 0 40px}
+  .equip-editor .buscawrap{width:100%;gap:5px;min-width:0}
+  .equip-editor .buscawrap input{flex:1 1 auto;min-width:0;height:44px;padding-right:10px}
+  .equip-editor .buscawrap .item-ico{width:32px;height:32px;flex-basis:32px}
+  .campo-lista{flex:0 0 44px;height:44px;min-height:44px}
+  .campo-limpar{position:static;transform:none;flex:0 0 40px;width:40px;height:44px;
+   border-radius:6px;font-size:.8rem}
+  .equip-editor .mini{grid-template-columns:84px minmax(0,1fr);gap:6px}
+  .equip-editor .mini>input{width:100%;min-width:0;height:44px}
+  .equip-editor .enc-grid{grid-template-columns:minmax(0,1fr);gap:6px}
+  .equip-editor .hint{font-size:.74rem;line-height:1.35}
+  .equip-rodape{gap:8px}
+  .equip-rodape .hint{flex:1 1 100%;min-width:0;order:3;font-size:.74rem;line-height:1.35}
+  .equip-limpar{flex:1;min-height:44px}
+  footer{font-size:.72rem;line-height:1.45;padding:8px 9px}
+  /* Modal de seleção em tela cheia útil, lista rolando dentro */
+  .selecao-overlay{padding:6px;align-items:stretch}
+  .selecao-janela{width:100%;max-height:calc(100dvh - 12px)}
+  .selecao-corpo{padding:9px;gap:7px;min-height:0}
+  .selecao-filtros{max-height:78px}
+  .filtro-chip{min-height:34px;padding:6px 10px}
+  .selecao-lista{min-height:0}
+  .sel-escolher{min-height:48px;font-size:.92rem}
+  .sel-info{flex-basis:44px;min-height:48px}
+  .selecao-btn{min-height:44px;flex:1 1 auto}
+  /* Tooltip cabendo na tela, ilustração menor */
+  .equip-tooltip{width:min(340px,calc(100vw - 16px));max-height:calc(100dvh - 16px);
+   padding:9px 10px;font-size:.8rem}
+  .tt-arte{flex:0 0 72px;width:72px;height:72px}
+  .tt-arte img{max-width:72px;max-height:72px}
+  .tt-titulo{font-size:.92rem}
+}
+@media(max-width:420px){
+  .palco{padding:5px 5px 14px}
+  .janela>.corpo{padding:8px}
+  .chargrid{grid-template-columns:60px minmax(0,1fr);gap:8px}
+  .char-sprite{min-height:78px;padding:3px}
+  .char-sprite .sprite-classe{height:70px}
+  h1{font-size:.95rem}
+  .menu-btn{font-size:.8rem;gap:4px;min-height:44px}
+  .menu-ico{font-size:1rem}
+  button.ctl{min-width:36px}
+  input[type=number]{width:48px}
+  .equip-palco{gap:5px}
+  .equip-linha{height:80px;min-height:80px;max-height:80px}
+  .equip-nome{font-size:.78rem}
+  .equip-centro{padding:8px 6px}
+  .equip-centro .sprite-classe{height:98px}
+  .equip-editor .mini{grid-template-columns:76px minmax(0,1fr)}
+  footer{font-size:.7rem}
+}
