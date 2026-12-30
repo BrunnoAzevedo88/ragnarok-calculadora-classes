@@ -612,3 +612,19 @@ fonte/bastidor). Patches de trabalho em
   Violet Halo, Traje de Atirador de Elite (ambiguidade 2381/2382),
   Perna Excelion parcial, Orelhas de Kardui com ID divergente.
   Builds salvas intactas, mesma chave de `localStorage`.
+
+## Tooltip em português (30/12/2026)
+
+A pedido do Brunno, varredura de inglês visível nos bônus/tooltips:
+231 notas exibidas traduzidas (nomes de habilidades em inglês viraram
+o nome pt-BR da base de skills — ex.: Fatal Menace → Ofensiva Fatal,
+Severe Rainstorm → Temporal de Flechas, Psychic Wave → Onda Psíquica;
+sem nome oficial conhecido, tradução descritiva), siglas P.Atk/S.Matk
+→ P.ATQ/S.ATQM, Res/MRes → TEN/TENM, C.RATE → T.CRÍT, autocast →
+autoconjuração, proc → efeito temporário, e duplicações entre
+parênteses removidas. Automódulo H-Neutral renomeado para H-Neutro
+(base + bônus), com migração/alias para builds salvas com o nome
+antigo. Números e estrutura intactos (conferido contra a versão
+anterior); campos internos (`fonte`/`notaInterna`) não foram
+mexidos. Restam só nomes próprios/oficiais em pt-BR (Picky, Napalm,
+Desperado, Adoramus, evento Booster, armas Calf).
