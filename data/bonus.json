@@ -9,7 +9,8 @@
    "Divine Pride + bROWiki Evento de Evolução — equipamentos de apoio do Booster, consultados em 28/12/2026 (4 armas e 5 peças Automatron de apoio ficaram só com nota por limite de requisições do Divine Pride)",
    "Divine Pride + bROWiki — cachecóis, Máscara Dínamo A/B/C e Cachecol de Apoio A/B/C do Booster e itens meio/baixo, 28/12/2026",
    "Divine Pride (servidor LATAM) e bROWiki — limpeza do tooltip, suspeitos LATAM, peças de apoio/escudos/família Ilusional, módulos/automódulos e cartas de topo/acessório, consultados em 30/12/2026 (Divine Pride retornou 429 no fim da coleta da família Ilusional: Espinho/Dea Ilusional ficaram para depois)",
-   "bROWiki, Divine Pride (parcimonioso; 429 no lote de armas Cinzas/Iniciais em 30/12/2026), RagnaPlace LATAM, MeuRag e tabelas de família — passos 3, 4 e 5 do checklist de bônus (escudos/topo/meio/baixo/acessório/armadura/capa/calçado, armas por família, cartas e encantamentos restantes), consultados em 30/12/2026; patches em rascunhos/patch-passo*.json (não publicados)"
+   "bROWiki, Divine Pride (parcimonioso; 429 no lote de armas Cinzas/Iniciais em 30/12/2026), RagnaPlace LATAM, MeuRag e tabelas de família — passos 3, 4 e 5 do checklist de bônus (escudos/topo/meio/baixo/acessório/armadura/capa/calçado, armas por família, cartas e encantamentos restantes), consultados em 30/12/2026; patches em rascunhos/patch-passo*.json (não publicados)",
+   "Descrições dos itens (ROLA Tools LATAM por ID, bROWiki, Divine Pride, RagnaPlace, MeuRag, guias e tabelas de encantamento) — fechamento dos itens sem bônus confirmado, 30/12/2026, por instrução do Brunno: usar a informação da descrição no momento até atualização do equipamento; origem marcada em notaInterna, nunca exibida no tooltip. Patches em rascunhos/patch-descricao-*.json (não publicados). 429 respeitado nas armas restantes."
   ],
   "convencoes": [
    "Percentuais são números (5 = +5%). conjVariavelPct e posConjPct NEGATIVOS = redução (ex.: -10 = conjuração 10% mais rápida). conjFixaSeg negativo = redução em segundos.",
@@ -25,29 +26,31 @@
   ],
   "cobertura": {
    "equipamentos": {
-    "comBonusEstruturado": 245,
-    "soNota": 101,
+    "comBonusEstruturado": 934,
+    "soNota": 12,
+    "semEntrada": 10,
     "totalBase": 956
    },
    "cartas": {
-    "comBonusEstruturado": 95,
-    "soNota": 117,
+    "comBonusEstruturado": 169,
+    "soNota": 101,
+    "semEntrada": 0,
     "totalBase": 270
    },
    "encantamentos": {
-    "comBonusEstruturado": 96,
-    "soNota": 140,
+    "comBonusEstruturado": 215,
+    "soNota": 148,
+    "semEntrada": 4,
     "totalBase": 367
    }
   },
   "limitacoes": [
-   "Cobertura parcial e honesta: conjuntos Ilusión/Automatron/Éden/Grácil/Lobo Cinzento/Invernal, Botas Temporais, módulos e automódulos estão completos ou quase; a maioria das 250 armas e dos trajes Grácil de classe ainda não tem bônus estruturado (só nota ou nada).",
    "Bônus aleatórios (moduladores de armas OS, bônus aleatórios de instância) não são estruturados: variam por item.",
    "Efeitos de proc (+200 de atributo, L-*/F-*), dano de habilidade específica (automódulos H-*, armas Fides), dano/resistência por raça/elemento/tamanho e cura ficam em 'nota', sem somar nos resultados.",
    "Conjuntos que dependem de soma de refinos (Grácil) ou de grau (grade) não são estruturados.",
-   "Alguns encantamentos clássicos sem valor confirmado nesta coleta ficaram fora (Pedra de Encantamento 2/3, Pedra de Crítico, Fatal 1-3, Super Força e similares, Joias/Insígnias Temporais, Essências de Morroc, Runas Ilusionais).",
    "Valores são das fontes acima em 28/12/2026; balanceamentos do LATAM podem divergir.",
-   "30/12/2026: Turbina/Soquete Automatron B normais e Turbina/Soquete Ilusión A/B (HP/SP%) não reconferidos por limite 429 do Divine Pride; Espinho/Dea Ilusional sem bônus pelo mesmo motivo; percentual do H-Desejo não confirmado."
+   "30/12/2026: Turbina/Soquete Automatron B normais e Turbina/Soquete Ilusión A/B (HP/SP%) não reconferidos por limite 429 do Divine Pride; Espinho/Dea Ilusional sem bônus pelo mesmo motivo; percentual do H-Desejo não confirmado.",
+   "30/12/2026 (fechamento por descrição): restam sem entrada 14 nomes sem descrição localizada/429 — armas Motosserra, Punho de Cinzas, Punho de Cinzas-AD, Sabre Iluminado, Shuriken Huuma Inicial, Soqueira Inicial, Tiro Rapina, Tufão; Drainiliar de Combate e Anel do Sentinela (sem valores); encantamentos Músculo 1/2 e Intelecto 1/2 (sem descrição de bônus)."
   ]
  },
  "equipamentos": {
@@ -601,6 +604,18 @@
    "nota": "+7: pós-conjuração -1% por nível de Back Stab e dano mágico neutro +1% por nível de Intimidate; +9: Fatal Menace +25%; +11: dano físico é corpo a corpo e dano físico/mágico contra todos os tamanhos +15%; +13: Fatal Menace +15% adicional e Psychic Wave +15%",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
+  "Adaga de Cinzas": {
+   "atq": 100,
+   "atqm": 130,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Adaga de Cinzas-AD": {
    "atq": 150,
    "atqm": 160,
@@ -620,6 +635,14 @@
    },
    "nota": "bônus adicionais por nível de base (60/75/90), incluindo dano de habilidade da classe",
    "fonte": "bROWiki Equipamentos do Éden (família LATAM); MuhRO Beginners Guide (IDs idênticos), 30/12/2026"
+  },
+  "Adaga Inicial": {
+   "atq": 120,
+   "atqm": 100,
+   "aspdPct": 10,
+   "nota": "refino +7: dano mágico de todas as propriedades +7%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): velocidade de ataque +1 e +5% adicional, ATQM +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Adaga Primordial": {
    "atq": 205,
@@ -1027,6 +1050,12 @@
    "nota": "indestrutível; FOR base 100+: ATQ +75; refino +9: dano físico corpo a corpo/à distância +15% e contra todos os tamanhos +20%; conjunto com Cota Ilusional: ATQ +50 e pós-conjuração -15% (ambos +7: velocidade de ataque +15%; soma de refinos 18: dano contra todas as raças +20%; soma 22: ATQ +15% e conjuração variável -10%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Arbaleste Inicial": {
+   "atq": 170,
+   "nota": "dano físico à distância +5%; refino +7: dano de [Tempestade de Flechas] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): dano físico +2%, dano físico à distância +5% adicional, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Arco Adulter Fides": {
    "atq": 230,
    "porRefino": {
@@ -1132,10 +1161,52 @@
    "nota": "com Flecha de Caça: dano físico à distância +50%; refino +9: dano crítico +15%; +11: dano físico contra Inseto/Bruto +30%; conjunto com Bota Ilusional: ATQ +10% (ambos +7: ASPD +2; soma de refinos 18: dano crítico +10%; soma 22: chance de Visão do Caçador)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Arco de Cinzas": {
+   "atq": 180,
+   "atqm": 110,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Arco de Cinzas-AD": {
+   "atq": 230,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "critico": 15,
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Tiro Preciso] +5%; refino +7: dano crítico +15% e dano de [Tiro Preciso] +10%; +11: dano físico à distância +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +3% e dano de [Tiro Crescente] +10%; grau C: P.ATQ +1 e pós-conjuração -5%; grau B: dano de [Tiro Crescente] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Arco Gigante": {
+   "atq": 195,
+   "precisao": -50,
+   "aspdPct": -15,
+   "nota": "dano físico à distância +40%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Arco Harmônico": {
    "atqPct": 3,
    "nota": "bônus adicionais por nível de base (60/75/90), incluindo dano de habilidade da classe",
    "fonte": "bROWiki Equipamentos do Éden (família LATAM); MuhRO Beginners Guide (IDs idênticos), 30/12/2026"
+  },
+  "Arco Inicial": {
+   "atq": 170,
+   "nota": "dano físico à distância +5%; refino +7: dano de [Temporal de Flechas] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): conjuração variável -10%, dano físico à distância +5% adicional, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Arco Invernal": {
    "atq": 240,
@@ -1480,6 +1551,17 @@
    },
    "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
   },
+  "Armadura Tatenashi": {
+   "def": 120,
+   "porRefino": {
+    "attr": {
+     "VIT": 1
+    }
+   },
+   "nota": "Impede de ser empurrado. VIT por refino até o +14. Conjunto com Carta Cornutus: VIT +15. Conjunto com Carta RSX-0806: VIT +5 por refino do +5 ao +14 e HP máx. +5%.",
+   "fonte": "RagnaPlace bRO item 15206",
+   "notaInterna": "Conjuntos com cartas em nota (não são peças da base)."
+  },
   "Armadura Temporal AGI": {
    "atq": 50,
    "def": 120,
@@ -1613,6 +1695,17 @@
    "nota": "a cada 20 de atributo base: FOR ATQ +1, INT ATQM +1, VIT resistência a Neutro +1%, AGI velocidade de ataque +1%, DES dano físico de longa distância +1%, SOR dano crítico +1%",
    "fonte": "guias de referência (Fallen Angel Wing, item 2589), consultados em 30/12/2026",
    "notaInterna": "DEF base não confirmada em fonte renewal/LATAM; omitida"
+  },
+  "Asas de Rudo": {
+   "def": 6,
+   "aspd": 1,
+   "porRefino": {
+    "danoMagicoPct": 3
+   },
+   "porRefinoCada": 2,
+   "nota": "Conjunto com Escudo Higiênico: resistência à propriedade Sagrado +3% por refino do Escudo.",
+   "fonte": "Atualização semanal bRO 17/10/2017 (descrição pt-BR)",
+   "notaInterna": "Escudo Higiênico fora da base."
   },
   "Asas de Sigrun": {
    "def": 2,
@@ -1762,6 +1855,83 @@
    "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
    "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
   },
+  "Bastarda Ancestral": {
+   "atq": 180,
+   "porRefino": {
+    "hpPct": 3,
+    "spPct": 3
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "a cada 3 refinos: dano de [Sopro do Dragão] e [Bafo do Dragão] +5%; refino +11: dano físico à distância +10%; conjunto com Botas Ancestrais: ao atacar fisicamente, 3% de chance de ativar por 7s VIT +20 e dano físico à distância +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Bastarda Primordial": {
+   "atq": 200,
+   "porRefino": {
+    "hpPct": 5,
+    "spPct": 5
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10,
+     "conjVariavelPct": -10
+    },
+    "11": {
+     "spPct": 5,
+     "posConjPct": -7
+    }
+   },
+   "conjunto": {
+    "nome": "Bastarda Primordial + Bota Primordial",
+    "pecas": [
+     "Bastarda Primordial",
+     "Bota Primordial"
+    ],
+    "bonus": {
+     "attr": {
+      "VIT": 10
+     }
+    }
+   },
+   "nota": "a cada 3 refinos: dano de [Sopro do Dragão] e [Bafo do Dragão] +5%; refino +9: dano físico à distância +10%; conjunto com Bota Primordial: dano físico à distância +5% adicional",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Bastarda Primordial-LT": {
+   "atq": 200,
+   "hpPct": 5,
+   "porRefino": {
+    "hpPct": 5,
+    "spPct": 5
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10,
+     "conjVariavelPct": -10
+    },
+    "11": {
+     "spPct": 5,
+     "posConjPct": -7
+    }
+   },
+   "nivelMinimo": {
+    "210": {
+     "hpPct": 5,
+     "spPct": 5
+    }
+   },
+   "nota": "a cada 3 refinos: dano de [Sopro do Dragão] e [Bafo do Dragão] +7%; refino +9: dano físico à distância +15% e resistência a todos os tamanhos +15%; grau D: HP e SP máx. +3%; grau C: P.ATQ +1, TEN e TENM +30 e dano físico à distância +15%; grau B: resistência a todas as propriedades +15%; conjunto com Bota Primordial-LT: HP máx. +10% adicional e SP máx. +5%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Bastarda Vivatus Fides": {
    "atq": 300,
    "porRefino": {
@@ -1867,6 +2037,14 @@
    "porRefinoCada": 2,
    "nota": "indestrutível; refino +7: dano mágico contra tamanhos pequeno/médio +15%; +9: resistência a tamanhos pequeno/médio +15%; +11: resistência a Água/Vento/Terra/Fogo +15%; conjunto Sobrevivente Ilusional: ATQM +50 (ambos +7: dano mágico de Água/Vento/Terra/Fogo +10%; soma de refinos 18: dano mágico contra essas propriedades +15%; soma 22: pós-conjuração -15%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
+  },
+  "Bastão Inicial": {
+   "atq": 70,
+   "atqm": 170,
+   "danoMagicoPct": 5,
+   "nota": "indestrutível; refino +7: dano de [Meteoro Escarlate] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): conjuração variável -15%, dano mágico de Fogo +5%, ATQM +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Bastão Primordial": {
    "atq": 90,
@@ -2106,6 +2284,23 @@
    "def": 7,
    "nota": "chance de recuperar HP/SP ao usar magia",
    "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
+  },
+  "Bola de Ferro Ensanguentada": {
+   "conjunto": [
+    {
+     "nome": "Bola de Ferro + Grilhões",
+     "pecas": [
+      "Bola de Ferro Ensanguentada",
+      "Grilhões"
+     ],
+     "bonus": {
+      "atq": 50
+     }
+    }
+   ],
+   "nota": "Com Grilhões: resistência a Zumbi Prisioneiro e Esqueleto Prisioneiro +20%.",
+   "fonte": "Divine Pride bRO changelog 17/04/2018 (descrição pt-BR, ID 2655)",
+   "notaInterna": "Sem bônus individual além do conjunto."
   },
   "Bota Ambivalente Abissal": {
    "def": 20,
@@ -2893,6 +3088,11 @@
    },
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Brasão de Prontera": {
+   "nota": "Habilita Para Prontera nv. 1 (recarga de 15 min).",
+   "fonte": "RagnaPlace LATAM pt item 28356; bROWiki",
+   "notaInterna": "Sem bônus fixo; encantamentos de atributo variáveis não estruturados."
+  },
   "Brasão de Schmidt AGI": {
    "aspdPct": 5,
    "def": 10,
@@ -3038,6 +3238,20 @@
    "def": 0,
    "nota": "Conjunto com o Manto Temporal INT e a Armadura Temporal INT: conjuração variável -10%. Soma dos refinos do conjunto 14 ou mais: ATQM +80. Soma 18 ou mais: dano mágico de todas as propriedades +10% e pós-conjuração -7%. Soma 22 ou mais: dano mágico contra oponentes de todos os tamanhos +10%.",
    "fonte": "https://www.divine-pride.net/database/item/420022/1"
+  },
+  "Byeollungum": {
+   "atq": 150,
+   "attr": {
+    "FOR": 2,
+    "AGI": 2,
+    "VIT": 2,
+    "INT": 2,
+    "DES": 2,
+    "SOR": 2
+   },
+   "nota": "resistência a monstros normais -10%; dano físico contra monstros Chefes +50%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Báculo Adulter Fides": {
    "atq": 200,
@@ -3213,6 +3427,14 @@
    "nota": "Habilita Poder de Odin nv. 1.",
    "fonte": "https://ragnaplace.com/pt/ro/latam/item/2156"
   },
+  "Bíblia Inicial": {
+   "atq": 100,
+   "atqm": 130,
+   "conjVariavelPct": -10,
+   "nota": "refino +7: dano de [Adoramus] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): conjuração variável -10% adicional, dano mágico de Sagrado +5%, ATQM +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Bíblia Vivatus Fides": {
    "atq": 210,
    "atqm": 210,
@@ -3299,6 +3521,22 @@
    "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau",
    "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
   },
+  "Cajado Ancestral": {
+   "atq": 40,
+   "atqm": 155,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "indestrutível; a cada 3 refinos: dano de [Castigo de Nerthus] +12%; refino +11: recarga de [Onda Psíquica] -1s; conjunto com Botas Ancestrais: ao atacar magicamente, 3% de chance de ativar por 7s INT +20 e dano mágico +15%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Cajado Arcanista": {
    "atqmPct": 5,
    "nota": "bônus adicionais por nível de base (105/110/115), incluindo dano de habilidade da classe; não refinável",
@@ -3361,6 +3599,98 @@
    },
    "nota": "Dracanologia no nível máximo: consumo de SP -15% e ATQM +5%, com -5%/+1% adicionais a cada 3 refinos",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
+  },
+  "Cajado Duplo de Cinzas": {
+   "atq": 120,
+   "atqm": 250,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "indestrutível; efetividade de cura +18%; ao atacar magicamente, 5% de chance de ativar por 60s recuperação de 300 HP e 50 SP a cada 2s; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Cajado Duplo de Cinzas-AD": {
+   "atq": 150,
+   "atqm": 300,
+   "porRefino": {
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "indestrutível; ao atacar magicamente, 5% de chance de ativar por 5s regeneração de 1.000 HP e 100 SP por segundo; a cada 3 refinos: dano de [Meteoro Escarlate] +10%; refino +7: dano mágico de Fogo e Terra +15%; +9: dano de [Abalo Sísmico] +40% e de [Meteoro Escarlate] +15%; +11: dano mágico contra todos os tamanhos +15% e resistência a todas as propriedades +15%; grau D: dano mágico +2% adicional e dano de [Vereda Floral Incandescente] e [Stratum Tremor] +10%; grau C: S.ATQM +1 e dano mágico +3% adicional; grau B: dano de [Vereda Floral Incandescente] e [Stratum Tremor] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Cajado Inicial": {
+   "atq": 70,
+   "atqm": 130,
+   "conjVariavelPct": -10,
+   "nota": "indestrutível; refino +7: dano de [Onda Psíquica] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): conjuração variável -10% adicional, dano mágico de Neutro +5%, ATQM +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Cajado Primordial": {
+   "atq": 40,
+   "atqm": 195,
+   "porRefino": {
+    "atqm": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -7
+    },
+    "11": {
+     "conjVariavelPct": -8
+    }
+   },
+   "conjunto": {
+    "nome": "Cajado Primordial + Bota Primordial",
+    "pecas": [
+     "Cajado Primordial",
+     "Bota Primordial"
+    ],
+    "bonus": {
+     "attr": {
+      "INT": 10
+     },
+     "danoMagicoPct": 7
+    }
+   },
+   "nota": "indestrutível; a cada 3 refinos: dano de [Castigo de Nerthus] +12%; refino +7: dano mágico de Neutro e Terra +15%; +9: dano de [Onda Psíquica] +25%; +11: recarga de [Onda Psíquica] -1s",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Cajado Primordial-LT": {
+   "atq": 40,
+   "atqm": 195,
+   "danoMagicoPct": 5,
+   "porRefino": {
+    "atqm": 15
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "conjVariavelPct": -15
+    }
+   },
+   "nivelMinimo": {
+    "210": {
+     "talentos": {
+      "FEI": 2
+     }
+    }
+   },
+   "nota": "indestrutível; a cada 3 refinos: dano de [Castigo de Nerthus] +12%; refino +7: dano mágico de Neutro, Terra e Veneno +15%; +9: dano de [Onda Psíquica] e [Implosão Tóxica] +35%; +11: recarga de [Onda Psíquica] -1s e dano de [Onda Psíquica] e [Implosão Tóxica] +15% adicional; grau D: dano mágico +3% adicional; grau C: S.ATQM +1 e dano mágico de Neutro, Terra e Veneno +15%; grau B: FEI +3 e S.ATQM +2; nível 210+: S.ATQM +1; conjunto com Bota Primordial-LT: S.ATQM +2 e dano mágico +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Cajado Vivatus Fides": {
    "atq": 160,
@@ -3506,6 +3836,28 @@
    },
    "fonte": "wiki MuhRO/ChronoRO (Paradise Equipment), consultadas em 28/12/2026"
   },
+  "Capuz de Esquilo": {
+   "def": 10,
+   "critico": 5,
+   "aspd": 1,
+   "refinoMinimo": {
+    "7": {
+     "critico": 10,
+     "aspd": 1
+    },
+    "9": {
+     "critico": 15,
+     "aspd": 1
+    },
+    "11": {
+     "critico": 20,
+     "aspd": 1
+    }
+   },
+   "nota": "CRIT é a distância. Dano crítico +10% (+2% no +7, +6% no +9, +12% no +11). Ignora DEF de todas as raças: 10% (+15% no +7, +20% no +9, +25% no +11). No +11: ao atacar fisicamente, 7% de chance de dano crítico +100% por 5s.",
+   "fonte": "Divine Pride bRO changelog 28/11/2017 (descrição pt-BR)",
+   "notaInterna": "Descrição bRO reproduzida; totais no +11 conferem com guia (CRIT dist. 50, dano crit. 30%, VdA +4, ignora DEF 70%)."
+  },
   "Capuz de Nab": {
    "porRefino": {
     "esquiva": 2,
@@ -3549,6 +3901,43 @@
    },
    "nota": "Refino +11 ou mais: dano mágico contra oponentes pequenos e médios +15%. Conjuntos: com Eletricauda-OS, recarga de Meteoro de Catnip -1s e dano de Meteoro de Catnip +4% a cada 2 refinos da arma; com Rutilus-OS, ATQM +30 e dano de Espa e Eswhoo +4% a cada 2 refinos da arma; com Ultio-OS, dano mágico de Sagrado +5% e conjuração variável -3% a cada 2 refinos da arma.",
    "fonte": "https://www.divine-pride.net/database/item/400044/1"
+  },
+  "Casaco de Wolfchev": {
+   "def": 50,
+   "defm": 10,
+   "attr": {
+    "FOR": 5,
+    "AGI": 5,
+    "VIT": 5,
+    "INT": 5,
+    "DES": 5,
+    "SOR": 5
+   },
+   "porRefino": {
+    "attr": {
+     "FOR": 1,
+     "AGI": 1,
+     "VIT": 1,
+     "INT": 1,
+     "DES": 1,
+     "SOR": 1
+    }
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "9": {
+     "posConjPct": -5,
+     "conjVariavelPct": -15
+    },
+    "11": {
+     "danoFisicoPct": 7,
+     "danoMagicoPct": 7,
+     "aspdPct": 15
+    }
+   },
+   "nota": "Habilita teleporte para Lighthalzen nv. 1. A cada 3 refinos: ATQ e ATQM +15. A cada 4 refinos: dano físico e mágico contra todas as propriedades +4%. Grau D+: todos os talentos +5. Grau C+: HP e SP máx. +10%. Grau B+: TENA e MTENA +50. Grau A+: dano físico e mágico contra todos os tamanhos +10%. Conjunto com Carta Mecânico Howard ou Carta Geneticista Flamel: resistência a Neutro +20% e bônus a cada 10 de atributo base (talento, dano/VdA/HP e resistência a Neutro conforme o atributo).",
+   "fonte": "Varmunt DB item 481046 (LATAM)",
+   "notaInterna": "Cadências 3/4 e graus/conjunto com carta em nota (schema tem uma cadência de porRefino)."
   },
   "Cauda de Gato Adulter Fides": {
    "atq": 320,
@@ -3624,6 +4013,14 @@
    },
    "nota": "recarga de Catnip Meteor -1,5s; +7: ATQM +2% por nível de Silvervine Stem Spear; +9: Silvervine Stem Spear/Catnip Meteor +25%; +11: dano mágico contra todos os tamanhos +15%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Cauda de Gato Inicial": {
+   "atq": 150,
+   "atqm": 130,
+   "conjVariavelPct": -10,
+   "nota": "indestrutível; refino +7: dano de [Meteoros de Nepeta] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): dano mágico +5%, conjuração variável -10% adicional, ATQM +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Cauda de Gato Invernal": {
    "atq": 400,
@@ -4016,6 +4413,15 @@
    "nota": "Nível base 210 ou mais: P.Atk e S.Matk +2. Por refino: dano mágico de todas as propriedades +1%. A cada 3 refinos: ATQM +2%. A cada 5 refinos: velocidade de ataque +1. Ao causar dano físico corpo a corpo, chance de se transformar em Smokie por 10 segundos; na forma: ATQM +100, precisão +50 e chance de conjurar magias automaticamente ao atacar.",
    "fonte": "https://www.divine-pride.net/database/item/400152/1"
   },
+  "Chave Maxi": {
+   "atq": 340,
+   "porRefino": {
+    "atq": 4
+   },
+   "nota": "indestrutível; resistência aos tamanhos Pequeno e Médio +10%; refino +9: recarga de [Fúria do Furacão] e [Erupção de Magma] -1s; +11: dano de [Fúria do Furacão] +15%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Chicote Adulter Fides": {
    "atq": 100,
    "atqm": 210,
@@ -4065,6 +4471,36 @@
    },
    "nota": "+7: dano físico a distância +2% por nível de Dance Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Chicote de Cinzas": {
+   "atq": 200,
+   "atqm": 130,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "dano físico à distância +20%; 5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Chicote de Cinzas-AD": {
+   "atq": 220,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -10
+    },
+    "9": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Temporal de Flechas] +10%; refino +7: dano de [Temporal de Flechas] +15%; +9: recarga de [Temporal de Flechas] -2s; +11: dano físico à distância +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Disparo Rítmico] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Disparo Rítmico] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Chicote Invernal": {
    "atq": 210,
@@ -4197,6 +4633,13 @@
    },
    "nota": "refino +7: dano físico à distância +2% por nível de Pesquisa de Poções; +9: Bomba Ácida/Canhão de Prótons +25%; +11: dano físico contra todos os tamanhos +20%; +13: Bomba Ácida/Canhão de Prótons +15% adicional",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
+  },
+  "Clava Inicial": {
+   "atq": 150,
+   "aspdPct": 10,
+   "nota": "indestrutível; refino +7: dano crítico +7%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): ATQ +40, velocidade de ataque +1, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Clava Invernal": {
    "atq": 400,
@@ -5832,6 +6275,13 @@
    "nota": "propriedade Fantasma; drena 1 SP no ataque normal; 8% de chance (+2% por refino) de drenar 30% do SP do inimigo (refino +12: dreno +20%); conjunto com Capa Antiga Ilusional: ATQM +100 (ambos +7: +50 adicional; soma de refinos 18: autocast de lanças; soma 22: chance de dano de Nevasca/Meteoro Escarlate/Chuva de Júpiter/Terremoto +30%)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Espada Inicial": {
+   "atq": 140,
+   "conjVariavelPct": -10,
+   "nota": "refino +7: dano de [Canhão de Prótons] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): velocidade de ataque +1, dano físico à distância +5%, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Espada Invernal": {
    "atq": 220,
    "atqm": 210,
@@ -5936,6 +6386,23 @@
    },
    "nota": "indestrutível; propriedade Sombra; por refino: ignora 3% da DEFM de monstros (exceto jogadores); refino +9: dano mágico contra monstros Sagrado/Anjo +20%; refino +11: dano mágico Veneno/Sombra/Maldito/Fantasma +15%; conjunto com Capuz de Morfeu Ilusional: ATQM +20 (ambos +7: dano mágico contra todas as propriedades +10%; soma de refinos 18: bônus adicional)",
    "fonte": "RateMyRagnarok item 550030; família Ilusional LATAM na base, 30/12/2026"
+  },
+  "Espinho Violeta": {
+   "atqm": 20,
+   "danoFisicoPct": 3,
+   "porRefino": {
+    "atqm": 20,
+    "danoFisicoPct": 3
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "11": {
+     "posConjPct": -4
+    }
+   },
+   "nota": "Indestrutível. Dano físico é a distância; dano crítico +3% (+3% a cada 3 refinos). Conjuntos: com Impulsionador Mágico, conjuração variável -30%; com Impulsionador Carmesim, dano físico a distância +14%; com Asas de Sigrun, dano crítico +14%; com Véu Sombrio, pós-conjuração -6%.",
+   "fonte": "Descrição Violet Halo (ID 20940) — Divine Pride/RagnaPlace",
+   "notaInterna": "Equivalência Espinho Violeta=Violet Halo inferida do combo com meios/acessório citado em guias LATAM (MeuRag); sem confirmação de nome LATAM. Peças dos conjuntos fora da base (exceto Asas de Sigrun, mas bônus é dano crítico, sem campo)."
   },
   "Espontão Invernal": {
    "atq": 220,
@@ -6485,6 +6952,18 @@
    "porRefinoCada": 3,
    "nota": "dano de habilidade da classe +10% (+20% no refino +7, +25% no +11); bônus adicionais nos refinos +9/+12 e por grau (C: habilidade +15%; B: ATQ/ATQM +7%; A: P.ATQ/S.ATQM e talento a cada 3 refinos; D ou refino +11: dano contra todas as propriedades +15%)",
    "fonte": "bROWiki Aldeia do Lobo Cinzento (família Fides LATAM); MuhRO Villa of Deception (IDs idênticos), 30/12/2026"
+  },
+  "Grande Espada de Cinzas": {
+   "atq": 280,
+   "atqm": 120,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Grande Espada de Cinzas-AD": {
    "atq": 240,
@@ -8054,6 +8533,15 @@
    "nota": "dano contra Humanoide +60%; esquiva perfeita +2 (+2 no refino +9)",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Injetor Acoplável": {
+   "atq": 210,
+   "porRefino": {
+    "danoFisicoPct": 1
+   },
+   "nota": "indestrutível; dano físico à distância +10%; refino +9: dano de [Canhão de Prótons] +25%; +11: dano físico à distância +15% adicional",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Jardinzinho": {
    "atq": 80,
    "critico": 15,
@@ -8197,6 +8685,43 @@
    },
    "nota": "refino +7: dano físico corpo a corpo +2% por nível de Perícia Avançada com Katar; +9: Impacto Cruzado/Lâminas de Loki +25%; +11: dano físico contra todos os tamanhos +15%; +13: Impacto Cruzado/Lâminas de Loki +15% adicional",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
+  },
+  "Katar de Cinzas": {
+   "atq": 220,
+   "atqm": 80,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "duplica a chance de causar ataque crítico; 5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Katar de Cinzas-AD": {
+   "atq": 250,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10
+    },
+    "9": {
+     "atqPct": 5
+    }
+   },
+   "nota": "ao atacar fisicamente, chance de recuperar 2.500 HP e 50 SP por segundo, 4 vezes; a cada 3 refinos: dano de [Retaliação] +7%; refino +7: dano de [Retaliação] +15% adicional; +9: dano de [Lâminas de Loki] +25%; +11: dano físico contra todos os tamanhos +15% e dano físico corpo a corpo +15%; grau D: ATQ +3% e dano de [Impacto Cratera] +10%; grau C: pós-conjuração -5% e P.ATQ +1; grau B: dano de [Impacto Cratera] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Katar Inicial": {
+   "atq": 170,
+   "aspdPct": 10,
+   "nota": "refino +7: dano crítico +7%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): dano físico +5%, velocidade de ataque +1, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Katar Invernal": {
    "atq": 240,
@@ -8374,6 +8899,36 @@
    "nota": "+7: atraso pós-ataque -1% por nível de Spear Quicken; +9: Vanishing Point/Cannon Spear +25%; +11: dano físico é a distância; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
+  "Lança de Cinzas": {
+   "atq": 150,
+   "atqm": 100,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Lança de Cinzas-AD": {
+   "atq": 190,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10
+    },
+    "9": {
+     "conjVariavelPct": -10
+    }
+   },
+   "nota": "ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Trindade] +10%; refino +7: dano de [Trindade] +15%; +9: dano de [Lança do Destino] +25%; +11: dano físico corpo a corpo +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Golpe do Destino] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Golpe do Destino] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Lança Espectral Ilusional": {
    "atq": 240,
    "nota": "dano físico contra Sombrio/Demônio/Morto-Vivo +20% e resistência a eles +10%, ambos +3% a cada 2 refinos; restaura 50 HP ao derrotar corpo a corpo (+1 SP a cada 2 refinos); 10% de chance de Confusão no usuário",
@@ -8383,6 +8938,13 @@
    "atqPct": 5,
    "nota": "bônus adicionais por nível de base (105/110/115), incluindo dano de habilidade da classe; não refinável",
    "fonte": "bROWiki Equipamentos do Éden (família LATAM); MuhRO Beginners Guide (IDs idênticos), 30/12/2026"
+  },
+  "Lança Inicial": {
+   "atq": 170,
+   "aspdPct": 10,
+   "nota": "refino +7: dano de [Lança do Destino] +15%; conjunto Inicial completo (Túnica, Capa, Bota, Anel e Quepe Iniciais): dano físico +5%, velocidade de ataque +1, ATQ +3 a cada 10 níveis de base até o 150",
+   "fonte": "bROWiki Equipamento Inicial; ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Lança Invernal": {
    "atq": 300,
@@ -8614,6 +9176,25 @@
    "nota": "bônus adicionais por nível de base (60/75/90), incluindo dano de habilidade da classe",
    "fonte": "bROWiki Equipamentos do Éden (família LATAM); MuhRO Beginners Guide (IDs idênticos), 30/12/2026"
   },
+  "Livro Muscular": {
+   "atq": 150,
+   "atqm": 100,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspd": 1
+    },
+    "11": {
+     "hpPct": -10
+    }
+   },
+   "nota": "indestrutível; a cada 3 refinos: dano de [Calor Lunar], [Calor Solar] e [Calor Estelar] +25%; refino +9: dano crítico +15%; +11: 100% de chance de converter 2% do dano físico causado em HP (não cumulativa com efeitos semelhantes)",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Livro Solar": {
    "atq": 180,
    "atqPct": 5,
@@ -8661,6 +9242,21 @@
     }
    ],
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
+  },
+  "Luva de Sorte": {
+   "hp": 100,
+   "sp": 20,
+   "porAtributoBase": {
+    "SOR": {
+     "cada": 10,
+     "bonus": {
+      "critico": 1
+     }
+    }
+   },
+   "nota": "SOR base 110 ou mais: dano crítico +1%.",
+   "fonte": "RagnaPlace LATAM pt item 2922",
+   "notaInterna": "Descrição completa LATAM."
   },
   "Luva Física do Éden": {
    "aspdPct": 10,
@@ -8775,6 +9371,28 @@
     }
    }
   },
+  "Lâmina Azulada": {
+   "atq": 180,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "nota": "a cada 3 refinos: dano físico à distância +4%; refino +7: custo de SP de [Canhão de Prótons] -10%; +9: dano de [Canhão de Prótons] +15%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Lâmina Gêmea Azul": {
+   "atq": 160,
+   "nota": "propriedade Água; habilita [Rajada Congelante] nv. 5; ao atacar fisicamente, 5% de chance de ativar [Brilho Azul] por 5s: ignora 100% da DEF de monstros normais",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Lâmina Gêmea Vermelha": {
+   "atq": 160,
+   "nota": "propriedade Fogo; habilita [Chuva de Meteoros] nv. 3; ao atacar fisicamente, 5% de chance de ativar [Brilho Vermelho] por 5s: ignora 100% da DEF de monstros normais",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Lâmina Primordial": {
    "atq": 205,
    "conjunto": {
@@ -8852,6 +9470,33 @@
    },
    "nota": "+7: dano físico corpo a corpo +1% por nível de Weaponry Research; +9: recarga de Axe Tornado -1s e Axe Tornado/Power Swing +25%; +11: dano físico contra todos os tamanhos +20%; +13: habilidades +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
+  },
+  "Machado de Cinzas": {
+   "atq": 300,
+   "atqm": 80,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "indestrutível; 5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Machado de Cinzas-AD": {
+   "atq": 320,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "indestrutível; ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Fúria do Furacão] +7%; refino +7: recarga de [Fúria do Furacão] -1s; +9: dano de [Fúria do Furacão] +15% e de [Arremesso de Machado] +45%; +11: dano físico corpo a corpo +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Machado Esmagador] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Machado Esmagador] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
   },
   "Machado Ferreiro": {
    "atqPct": 3,
@@ -8993,10 +9638,43 @@
    "nota": "a cada 3 refinos: dano físico contra todos os tamanhos +3%; a cada 5 refinos: dano físico corpo a corpo +5% e de longa distância +5%; refino +9 ou mais: acerto perfeito +10; conjuntos com Diadema do Tempo (Circlet of Time) de cada classe: efeitos por classe e soma de refinos 22+ (habilidades, recargas e conversões de dano)",
    "fonte": "RagnaPlace LATAM (White Knight's Physical Mantle, item 480812), consultado em 30/12/2026"
   },
+  "Manto Branco Mágico": {
+   "def": 45,
+   "defm": 10,
+   "porRefino": {
+    "danoMagicoPct": 3
+   },
+   "porRefinoCada": 3,
+   "refinoMinimo": {
+    "9": {
+     "atqm": 50,
+     "conjVariavelPct": -10
+    },
+    "11": {
+     "hpPct": 10,
+     "spPct": 10,
+     "posConjPct": -15
+    }
+   },
+   "nota": "Dano mágico por refino é contra todos os tamanhos; a cada 5 refinos, dano mágico de todas as propriedades +5% adicional. Conjuntos com Diadema do Tempo de cada classe (conjuração/recarga de habilidades específicas).",
+   "fonte": "RagnaPlace LATAM item 480813",
+   "notaInterna": "Bônus aleatórios não estruturados. Segunda cadência (5) e conjuntos em nota."
+  },
   "Manto das Valquírias": {
    "nota": "indestrutível; Mago/Arqueiro/Noviço: esquiva perfeita +5 e +2 por refino (até +10); Espadachim/Mercador/Gatuno: reflete 5% do dano corpo a corpo recebido e +2% por refino (até +10)",
    "fonte": "iRO Wiki (Equipment Sets), consultada em 30/12/2026",
    "notaInterna": "DEF base não confirmada em fonte renewal/LATAM; omitida"
+  },
+  "Manto de Aventura": {
+   "def": 13,
+   "defm": 5,
+   "esquiva": 20,
+   "resistencia": {
+    "Neutro": 15
+   },
+   "nota": "Esquiva Perfeita +5.",
+   "fonte": "RagnaPlace item 20801 (LATAM pt)",
+   "notaInterna": "Enhanced Time Keeper Manteau."
   },
   "Manto de Runas": {
    "def": 15,
@@ -9554,6 +10232,39 @@
    "nota": "refino +7: dano físico à distância +2% por nível de Licença de Robô; +9: Punho Foguete/Canhão +25%; +11: dano físico contra todos os tamanhos +20%; +13: Punho Foguete/Canhão +15% adicional",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Maça de Cinzas": {
+   "atq": 180,
+   "atqm": 120,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "indestrutível; 5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Maça de Cinzas-AD": {
+   "atq": 200,
+   "atqm": 190,
+   "porRefino": {
+    "atq": 10,
+    "atqm": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "aspdPct": 10
+    },
+    "9": {
+     "danoFisicoPct": 5,
+     "danoMagicoPct": 5
+    }
+   },
+   "nota": "indestrutível; ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Gemini Lumen] +18%; refino +7: dano mágico de Sagrado +15%; +9: dano de [Gemini Lumen] +30%; +11: dano físico corpo a corpo +15% e dano físico e mágico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Petitio] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Petitio] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Maça Inicial": {
    "atq": 170,
    "aspdPct": 10,
@@ -9941,6 +10652,18 @@
    },
    "fonte": "https://www.divine-pride.net/database/item/18603/1"
   },
+  "Nadadeiras Verdes": {
+   "def": 5,
+   "hp": 300,
+   "porNivel": {
+    "cada": 1,
+    "bonus": {
+     "hp": 1
+    }
+   },
+   "fonte": "bROWiki Síntese de Cristais",
+   "notaInterna": "HP da síntese das Barbatanas; DEF 5 de descrição reproduzida. Slot na fonte: meio (base: baixo)."
+  },
   "Nevasca Ilusional": {
    "atq": 250,
    "atqm": 50,
@@ -10137,6 +10860,31 @@
    "fonte": "https://wiki.shining-moon.com/index.php/Episode_Equipment",
    "def": 2
   },
+  "Orelhas de Kardui": {
+   "porAtributoBase": {
+    "DES": {
+     "cada": 10,
+     "bonus": {
+      "atqm": 2
+     }
+    }
+   },
+   "atributoBaseMinimo": {
+    "DES": {
+     "108": {
+      "atqm": 30,
+      "conjVariavelPct": -10
+     },
+     "120": {
+      "atqm": 80,
+      "conjVariavelPct": -5
+     }
+    }
+   },
+   "nota": "Conjunto com arma Cajado/Livro/Cajado de Duas Mãos com Carta Leão de Vinhas: a cada 2 refinos da arma até +14, dano mágico contra Personagens +2%. Conjunto com Fragmento de Yggdrasil existe (peça fora da base).",
+   "fonte": "Atualização semanal bRO 06/03/2018 (descrição pt-BR); bROWiki",
+   "notaInterna": "Fontes indicam ID 19252; base local registra 5966. Combo com Fragmento não estruturado (peça ausente)."
+  },
   "Orelhas Felinas": {
    "def": 4,
    "esquiva": 10,
@@ -10326,6 +11074,16 @@
    ],
    "fonte": "Divine Pride (página pública do item), consultado em 28/12/2026"
   },
+  "Perna Excelion": {
+   "precisao": 3,
+   "nivelMinimo": {
+    "130": {
+     "conjFixaSeg": -0.5
+    }
+   },
+   "fonte": "Resumo de guia/vídeo LATAM do conjunto Excelion",
+   "notaInterna": "Descrição completa não localizada; só Precisão +3 e conjuração fixa -0,5s no nv. 130+ foram encontrados. DEF/conjunto a confirmar."
+  },
   "Perna Ilusión A": {
    "sp": 200,
    "def": 20,
@@ -10403,6 +11161,21 @@
    "conjVariavelPct": -10,
    "nota": "conjunto com Luva do Espírito Maligno: ATQ e ATQM +50, velocidade de ataque +1; conjunto com Laço da Celine: conjuração fixa -0,3s e ATQM +10 por refino do laço (laço +7: dano mágico contra Humanoides e Demônios +10%; +9: dano mágico de Água, Terra, Fogo, Vento e Neutro +10%; +11: dano mágico contra chefes +20%)",
    "fonte": "RateMyRagnarok (Celine's Brooch, item 32237), consultado em 30/12/2026"
+  },
+  "Pingente da Voragem": {
+   "attr": {
+    "FOR": 1,
+    "AGI": 1,
+    "VIT": 1,
+    "INT": 1,
+    "DES": 1,
+    "SOR": 1
+   },
+   "atqPct": 6,
+   "atqmPct": 6,
+   "nota": "Ao receber ataque mágico, chance de conjurar automaticamente Redemoinho de Absorção nv. 1.",
+   "fonte": "Descrição Pendant of Maelstrom (ID 2992); bROWiki p/ ID/fusão",
+   "notaInterna": "Bônus aleatórios de combinador não estruturados."
   },
   "Pingente de Morrigane": {
    "attr": {
@@ -11764,6 +12537,14 @@
     }
    }
   },
+  "Traje de Atirador de Elite": {
+   "def": 35,
+   "defm": 2,
+   "hp": 150,
+   "nota": "Dano recebido de Humanoide -2% e de Jogador Humano -2%. Conjunto com Botas de Combate e Manto do Comandante: DES +3, HP máx. +12%, dano a distância recebido -10%, pós-conjuração -25%; dano recebido das demais raças +300%.",
+   "fonte": "Descrição Elite Archer Suit (ID 2381)",
+   "notaInterna": "Identificação por nome da classe (Atirador de Elite=Sniper); existe Elite Shooter Suit 2382 p/ Justiceiro com DEF 25 e mesmos bônus. Peças do conjunto fora da base."
+  },
   "Traje do Lobo Cinzento": {
    "atq": 130,
    "def": 160,
@@ -11875,6 +12656,28 @@
    },
    "nota": "indestrutível; refino +9: dano de Adoramus +30% e Judex +25%; refino +11: dano mágico Sagrado +15%",
    "fonte": "guia LATAM myROverse Armas -AD (família); WorldTreeRO OS weapons (base) / Divine Pride flag LATAM (OSAD), 30/12/2026"
+  },
+  "Uniforme de Presidiário": {
+   "def": 5,
+   "porRefino": {
+    "esquiva": 1,
+    "precisao": 1
+   },
+   "conjunto": [
+    {
+     "nome": "Uniforme + Grilhões",
+     "pecas": [
+      "Uniforme de Presidiário",
+      "Grilhões"
+     ],
+     "bonus": {
+      "atq": 5
+     }
+    }
+   ],
+   "nota": "Com Grilhões: ATQ +1 por refino dos Grilhões até +10 (além do conjunto). Com Algemas de Presidiário: ATQ +2 por refino do Uniforme até +10.",
+   "fonte": "Atualização semanal bRO 20/02/2018 (descrição pt-BR)",
+   "notaInterna": "ID provável 15040. Algemas fora da base."
   },
   "Vacina da Cura": {
    "def": 3,
@@ -12190,6 +12993,36 @@
    "nota": "+7: dano físico a distância +2% por nível de Music Lessons; +9: recarga de Severe Rainstorm -1s e dano +25%; +11: recarga -1s adicional e dano físico contra todos os tamanhos +15%; +13: Severe Rainstorm +15% adicional",
    "fonte": "Divine Pride (página pública do item, servidor LATAM) e bROWiki Evento de Evolução, consultados em 28/12/2026"
   },
+  "Violino de Cinzas": {
+   "atq": 200,
+   "atqm": 130,
+   "attr": {
+    "INT": 6,
+    "VIT": 6,
+    "SOR": -6
+   },
+   "nota": "dano físico à distância +20%; 5% de chance de converter 5% do dano físico causado em HP; 1% de chance de converter 5% do dano físico causado em SP; drena 100 HP a cada 10s e 1.000 HP ao desequipar",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
+  "Violino de Cinzas-AD": {
+   "atq": 220,
+   "porRefino": {
+    "atq": 10
+   },
+   "porRefinoCada": 2,
+   "refinoMinimo": {
+    "7": {
+     "conjVariavelPct": -10
+    },
+    "9": {
+     "posConjPct": -10
+    }
+   },
+   "nota": "ao atacar fisicamente, 5% de chance de ativar por 5s regeneração de 2.500 HP e 50 SP por segundo; a cada 3 refinos: dano de [Temporal de Flechas] +10%; refino +7: dano de [Temporal de Flechas] +15%; +9: recarga de [Temporal de Flechas] -2s; +11: dano físico à distância +15% e dano físico contra todos os tamanhos +15%; grau D: dano físico +2% e dano de [Disparo Rítmico] +10%; grau C: P.ATQ +1 e dano físico +3% adicional; grau B: dano de [Disparo Rítmico] adicional +10%",
+   "fonte": "ROLA Tools (descrição LATAM por ID), 30/12/2026",
+   "notaInterna": "bônus da descrição do item (30/12/2026)"
+  },
   "Violino Invernal": {
    "atq": 210,
    "atqm": 210,
@@ -12459,6 +13292,16 @@
    "nota": "regeneração de SP -100%; ataques ignoram a DEFM de monstros normais; drena 2.000 de SP ao desequipar o elmo",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Carta Assistente": {
+   "attr": {
+    "INT": 2
+   },
+   "hpPct": 10,
+   "spPct": 10,
+   "nota": "dano de Bola de Fogo +25%",
+   "fonte": "Divine Pride (descrição do item 300081, servidor LATAM listado), consultado em 30/12/2026",
+   "notaInterna": "origem: descrição do item 300081 no Divine Pride; nome na base é Carta Assistente"
+  },
   "Carta Atria": {
    "nota": "dano mágico de Neutro e Sombrio +20%",
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
@@ -12506,11 +13349,25 @@
    },
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
+  "Carta Bijou": {
+   "atqPct": 10,
+   "atqmPct": 10,
+   "nota": "imunidade a Congelamento; conjunto com Carta Amdarais Poderoso: dano recebido de propriedade Sombrio e Fantasma -100%",
+   "fonte": "Divine Pride (descrição do item 4636) e bROWiki (Lista de Cartas, imunidade a Congelamento), consultados em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride (imunidade a Congelamento, ATQ +10%, ATQM +10%); conjunto em nota (Carta Amdarais Poderoso não está na base). Descrições do conjunto divergem entre Fantasma/Maldito e há script antigo de imunidade a Incêndio; usado Sombrio/Fantasma da descrição do Divine Pride"
+  },
   "Carta Bispo Decadente": {
    "atqmPct": 10,
    "spPct": -50,
    "nota": "dano mágico contra Humanoide e Anjo +50%",
    "fonte": "Divine Pride, 28/12/2026"
+  },
+  "Carta Bongun Ressentido": {
+   "atq": 20,
+   "atqm": 20,
+   "nota": "conjunto com Carta Bongun: ao receber dano físico corpo a corpo, 2% de chance de receber +100% de dano de Munak por 5 segundos",
+   "fonte": "Divine Pride (descrição do item 27083, servidor LATAM listado) e guia MeuRag de Cientista (LATAM), consultados em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride; proc/conjunto em nota (Carta Bongun não está na base de cartas)"
   },
   "Carta Brasa": {
    "resistencia": {
@@ -12563,6 +13420,12 @@
    "nota": "imunidade a Congelamento",
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
   },
+  "Carta Celacanto Sombrio": {
+   "hpPct": 10,
+   "def": 100,
+   "fonte": "Divine Pride (descrição do item 4527, servidor LATAM listado), consultado em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride (HP máx. +10%, DEF +100)"
+  },
   "Carta Celacanto Violento": {
    "atqPct": 2,
    "porRefino": {
@@ -12603,6 +13466,12 @@
    },
    "esquiva": 2,
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
+  },
+  "Carta Cientista da Regenschrim": {
+   "atqmPct": 5,
+   "nota": "em cajado de duas mãos: dano mágico de todas as propriedades +10% e +2% adicionais a cada 3 refinos da arma; nível de base 200 ou mais: +3% adicionais a cada 3 refinos da arma",
+   "fonte": "Divine Pride (descrição do item 300265) e guia MeuRag de Magus (LATAM), consultados em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride; dano mágico por propriedade condicional ao cajado de duas mãos/refino em nota, sem estruturar como danoMagicoPct genérico. Algumas descrições condicionam o bônus de nível 200 a classes de Arcano/Magus; a descrição consultada não traz essa condição"
   },
   "Carta Cinzer": {
    "nota": "dano mágico de Neutro +35%; custo de SP das habilidades +10%",
@@ -12677,6 +13546,12 @@
   "Carta Disparador de Pedras": {
    "nota": "a cada 10 de SOR base: dano crítico +1%; com 120+ de SOR base: dano crítico +5% (extra)",
    "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
+  },
+  "Carta Doce Pesadelo": {
+   "atqm": 20,
+   "nota": "a conjuração não pode ser interrompida; conjunto com Familiar do Vampiro: ATQM +1% a cada 3 refinos da armadura",
+   "fonte": "Divine Pride (descrição do item 27101, servidor LATAM listado) e guia MeuRag de Cientista (LATAM), consultados em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride; conjunto em nota (peça do conjunto não está na base). A descrição consultada não traz aumento do tempo de conjuração; guias de outras versões citam conjuração +15%, não aplicado por não estar nessa descrição"
   },
   "Carta Dofle": {
    "nota": "encanta a armadura com a propriedade Água",
@@ -13109,6 +13984,11 @@
    "nota": "a cada refino da capa: dano mágico de propriedade Água +3%",
    "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
   },
+  "Carta Leão da Montanha": {
+   "atq": 25,
+   "fonte": "Divine Pride (descrição do item 4453), consultado em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride (ATQ +25); velocidade de ataque +3% vista em database privada não foi aplicada por não estar nessa descrição"
+  },
   "Carta Lichtern Anzus": {
    "atqm": 10,
    "nota": "dano mágico de Fantasma +5% (refino +9 ou mais: +5% adicional)",
@@ -13424,6 +14304,11 @@
    "nota": "a cada refino da capa: dano mágico de propriedade Neutro +3%",
    "fonte": "bROWiki (Lista de Cartas), consultada em 28/12/2026"
   },
+  "Carta Plaga Viciada": {
+   "nota": "em cajado de uma ou duas mãos: dano mágico de propriedade Neutro +10%; refino +10 ou mais: +10% adicionais; refino +14 ou mais: +10% adicionais",
+   "fonte": "Divine Pride (descrição do item 300114) e guia MeuRag de Magus (LATAM), consultados em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride; dano mágico de propriedade condicional ao tipo de cajado/refino em nota, sem estruturar como danoMagicoPct genérico"
+  },
   "Carta Poeira": {
    "esquiva": 5,
    "resistencia": {
@@ -13599,6 +14484,11 @@
    "hpPct": -1,
    "fonte": "Divine Pride (servidor LATAM) e bROWiki, consultados em 30/12/2026"
   },
+  "Carta Sedora": {
+   "nota": "dano crítico +15%",
+   "fonte": "Divine Pride (descrição do item 4521, servidor LATAM listado), consultado em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride; dano crítico sem campo estruturado no schema atual, fica em nota"
+  },
   "Carta Senhor dos Orcs": {
    "nota": "reflete 30% do dano físico corpo a corpo recebido",
    "fonte": "Divine Pride, 28/12/2026"
@@ -13630,6 +14520,24 @@
     }
    },
    "fonte": "bROWiki (Lista de Cartas) e tabelas clássicas de cartas, consultadas em 30/12/2026"
+  },
+  "Carta Solidificador Ominoso": {
+   "hpPct": 10,
+   "def": 50,
+   "porRefino": {
+    "hpPct": 1
+   },
+   "porRefinoCada": 3,
+   "nivelMinimo": {
+    "160": {
+     "def": 50,
+     "attr": {
+      "VIT": 3
+     }
+    }
+   },
+   "fonte": "Divine Pride (descrição do item 27114, servidor LATAM listado), consultado em 30/12/2026",
+   "notaInterna": "origem: descrição do item no Divine Pride (HP máx. +10%, DEF +50, HP máx. +1% a cada 3 refinos; nível 160+: DEF +50 e VIT +3)"
   },
   "Carta Sombra do Guardião": {
    "attr": {
@@ -13882,6 +14790,22 @@
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
+  "AGI Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: AGI Ancestral) e tabela Hero's Boots-LT/MuhRO (Nimbleness of Assassin, ID 310913), consultadas em 30/12/2026",
+   "nota": "baixa chance ao causar dano físico de ativar por 10 segundos: AGI +100 e ATQ +10%",
+   "notaInterna": "descrição: baixa chance ao causar dano físico de ativar por 10s AGI +100 e ATQ +10%. Proc temporário, sem bônus permanente estruturado."
+  },
+  "AGI Primordial": {
+   "aspd": 2,
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: AGI Primordial) e ROLA Tools LATAM item 310919 (AGI Primordial: ASPD +2; conjunto ATQ +15%, CRI +15), consultadas em 30/12/2026",
+   "nota": "conjunto com AGI Ancestral: ATQ +15% e CRIT +15",
+   "notaInterna": "descrição: ASPD +2; conjunto com AGI Ancestral ATQ +15% e CRIT +15 (conjunto em nota). Nome PT do parceiro por correspondência Ancestral/Primordial."
+  },
+  "Alcance Macabro 1": {
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Alcance Macabro 1) e tabela Mad Bunny/MuhRO (Ranged Lv.1, item 310867: dano físico à distância +1%), consultadas em 30/12/2026",
+   "nota": "dano físico à distância +1%",
+   "notaInterna": "descrição: dano físico à distância +1%. Só à distância, sem danoFisicoPct (convenção P-Artilheiro)."
+  },
   "Anti-Atraso 1": {
    "aspdPct": 4,
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
@@ -14048,6 +14972,16 @@
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
+  "DES Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: DES Ancestral) e tabela Hero's Boots-LT/MuhRO (Will of Sharpshooter, ID 310910), consultadas em 30/12/2026",
+   "nota": "baixa chance ao causar dano físico de ativar por 10 segundos: DES +100 e dano físico à distância +10%",
+   "notaInterna": "descrição: baixa chance ao causar dano físico de ativar por 10s DES +100 e dano físico à distância +10%. Proc temporário, sem bônus permanente estruturado."
+  },
+  "DES Primordial": {
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: DES Primordial/HeroInsignia_DEX) e descrição do item 310916 (Dexterity: dano físico à distância +7%; conjunto +15% adicional), consultadas em 30/12/2026",
+   "nota": "dano físico à distância +7%; conjunto com DES Ancestral: dano físico à distância +15% adicional",
+   "notaInterna": "descrição: dano físico à distância +7% e conjunto com DES Ancestral +15% adicional. Só à distância, sem danoFisicoPct (convenção P-Artilheiro); tudo em nota. Nome PT do parceiro por correspondência Ancestral/Primordial."
+  },
   "Desânimo": {
    "nota": "efeito temporário (proc) de atributo, não somado",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
@@ -14104,14 +15038,187 @@
    "esquiva": 6,
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
+  "Essência de Morroc AGI 1": {
+   "attr": {
+    "AGI": 1,
+    "VIT": -1
+   },
+   "esquiva": 2,
+   "nota": "com Anel do Capiroto: velocidade de ataque +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: AGI +1, VIT -1, Esquiva +2. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc AGI 2": {
+   "attr": {
+    "AGI": 2,
+    "VIT": -2
+   },
+   "esquiva": 4,
+   "nota": "com Anel do Capiroto: velocidade de ataque +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: AGI +2, VIT -2, Esquiva +4. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc AGI 3": {
+   "attr": {
+    "AGI": 4,
+    "VIT": -4
+   },
+   "esquiva": 8,
+   "nota": "com Anel do Capiroto: velocidade de ataque +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: AGI +4, VIT -4, Esquiva +8. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc DES 1": {
+   "attr": {
+    "DES": 1,
+    "SOR": -1
+   },
+   "precisao": 2,
+   "nota": "com Anel do Capiroto: conjuração variável -5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: DES +1, SOR -1, Precisão +2. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc DES 2": {
+   "attr": {
+    "DES": 2,
+    "SOR": -2
+   },
+   "precisao": 4,
+   "nota": "com Anel do Capiroto: conjuração variável -5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: DES +2, SOR -2, Precisão +4. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
   "Essência de Morroc DES 3": {
    "attr": {
     "DES": 4,
     "SOR": -4
    },
    "precisao": 8,
-   "nota": "com Anel do Deus Demônio: conjuração variável -5%",
+   "nota": "com Anel do Capiroto: conjuração variável -5%",
    "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
+  },
+  "Essência de Morroc FOR 1": {
+   "attr": {
+    "FOR": 1,
+    "INT": -1
+   },
+   "atq": 3,
+   "nota": "com Anel do Capiroto: ATQ da arma +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: FOR +1, INT -1, ATQ +3. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc FOR 2": {
+   "attr": {
+    "FOR": 2,
+    "INT": -2
+   },
+   "atq": 6,
+   "nota": "com Anel do Capiroto: ATQ da arma +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: FOR +2, INT -2, ATQ +6. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc FOR 3": {
+   "attr": {
+    "FOR": 4,
+    "INT": -4
+   },
+   "atq": 12,
+   "nota": "com Anel do Capiroto: ATQ da arma +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: FOR +4, INT -4, ATQ +12. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc INT 1": {
+   "attr": {
+    "INT": 1,
+    "FOR": -1
+   },
+   "atqm": 3,
+   "nota": "com Anel do Capiroto: dano mágico +5% adicional",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: INT +1, FOR -1, ATQM +3. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc INT 2": {
+   "attr": {
+    "INT": 2,
+    "FOR": -2
+   },
+   "atqm": 6,
+   "nota": "com Anel do Capiroto: dano mágico +5% adicional",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: INT +2, FOR -2, ATQM +6. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc INT 3": {
+   "attr": {
+    "INT": 4,
+    "FOR": -4
+   },
+   "atqm": 12,
+   "nota": "com Anel do Capiroto: dano mágico +5% adicional",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: INT +4, FOR -4, ATQM +12. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc SOR 1": {
+   "attr": {
+    "SOR": 1,
+    "DES": -1
+   },
+   "critico": 1,
+   "nota": "com Anel do Capiroto: dano crítico +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: SOR +1, DES -1, CRIT +1. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc SOR 2": {
+   "attr": {
+    "SOR": 2,
+    "DES": -2
+   },
+   "critico": 2,
+   "nota": "com Anel do Capiroto: dano crítico +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: SOR +2, DES -2, CRIT +2. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc SOR 3": {
+   "attr": {
+    "SOR": 4,
+    "DES": -4
+   },
+   "critico": 4,
+   "nota": "com Anel do Capiroto: dano crítico +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: SOR +4, DES -4, CRIT +4. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc VIT 1": {
+   "attr": {
+    "VIT": 1,
+    "AGI": -1
+   },
+   "def": 3,
+   "defm": 2,
+   "nota": "com Anel do Capiroto: HP máx. +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: VIT +1, AGI -1, DEF +3, DEFM +2. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc VIT 2": {
+   "attr": {
+    "VIT": 2,
+    "AGI": -2
+   },
+   "def": 6,
+   "defm": 4,
+   "nota": "com Anel do Capiroto: HP máx. +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: VIT +2, AGI -2, DEF +6, DEFM +4. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
+  },
+  "Essência de Morroc VIT 3": {
+   "attr": {
+    "VIT": 4,
+    "AGI": -4
+   },
+   "def": 12,
+   "defm": 8,
+   "nota": "com Anel do Capiroto: HP máx. +5%",
+   "fonte": "descrição bRO das Essências de Morroc (IDs 4908-4925, changelog Divine Pride) e tabela clássica Temple God/MuhRO (Essences of Evil); conjunto pela descrição bRO do Anel do Capiroto (28505), consultadas em 30/12/2026",
+   "notaInterna": "descrição: VIT +4, AGI -4, DEF +12, DEFM +8. Conjunto em nota (não estruturado). Nome do anel na descrição bRO é Anel do Capiroto; a entrada existente da DES 3 usa 'Anel do Deus Demônio'."
   },
   "Euforia": {
    "nota": "chance de SOR +200 por alguns segundos (proc, não permanente)",
@@ -14190,6 +15297,22 @@
     "FOR": 2
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "FOR Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: FOR Ancestral) e tabela Hero's Boots-LT/MuhRO (Valor of Fighter, ID 310908), consultadas em 30/12/2026",
+   "nota": "baixa chance ao causar dano físico de ativar por 10 segundos: FOR +100 e dano físico corpo a corpo +10%",
+   "notaInterna": "descrição: baixa chance ao causar dano físico de ativar por 10s FOR +100 e dano físico corpo a corpo +10%. Proc temporário, sem bônus permanente estruturado (convenção Delírio/Epifania)."
+  },
+  "FOR Primordial": {
+   "atqPct": 10,
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: FOR Primordial/HeroInsignia_STR) e Divine Pride item 310914 (Strength, LATAM: ATQ +10%, conjunto com Valor of Fighter dano físico corpo a corpo +15%), consultadas em 30/12/2026",
+   "nota": "conjunto com FOR Ancestral: dano físico corpo a corpo +15%",
+   "notaInterna": "descrição: ATQ +10%; conjunto com FOR Ancestral (Valor of Fighter) dano físico corpo a corpo +15% (só corpo a corpo, ficou em nota). Nome PT do parceiro por correspondência Ancestral/Primordial."
+  },
+  "Físico Macabro 1": {
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Físico Macabro 1) e tabela Mad Bunny/MuhRO (Physical Lv.1, item 310864: dano físico corpo a corpo +1%), consultadas em 30/12/2026",
+   "nota": "dano físico corpo a corpo +1%",
+   "notaInterna": "descrição: dano físico corpo a corpo +1%. Só corpo a corpo, sem danoFisicoPct (convenção Pedra da Mira Apurada/P-Bárbaro)."
   },
   "H-Almas": {
    "nota": "dano das habilidades do módulo +15% (+3% no refino +9, +7% no +11)",
@@ -14581,6 +15704,17 @@
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
+  "INT Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: INT Ancestral) e tabela Hero's Boots-LT/MuhRO (Knowledge of Wise Man, ID 310911), consultadas em 30/12/2026",
+   "nota": "baixa chance ao causar dano mágico de ativar por 10 segundos: INT +100 e dano mágico de todas as propriedades +10%",
+   "notaInterna": "descrição: baixa chance ao causar dano mágico de ativar por 10s INT +100 e dano mágico de todas as propriedades +10%. Proc temporário, sem bônus permanente estruturado."
+  },
+  "INT Primordial": {
+   "atqmPct": 10,
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: INT Primordial) e descrição do item 310917 (Intelligence: ATQM +10%; conjunto com Knowledge of Wise Man dano mágico +15%), consultadas em 30/12/2026",
+   "nota": "conjunto com INT Ancestral: dano mágico de todas as propriedades +15%",
+   "notaInterna": "descrição: ATQM +10%; conjunto com INT Ancestral dano mágico de todas as propriedades +15% (conjunto em nota). Nome PT do parceiro por correspondência Ancestral/Primordial."
+  },
   "Joia AGI 1": {
    "porRefino": {
     "aspdPct": 1,
@@ -14889,6 +16023,11 @@
    "nota": "dano contra raça específica",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
   },
+  "Mágico Macabro 1": {
+   "danoMagicoPct": 1,
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Mágico Macabro 1) e tabela Mad Bunny/MuhRO (Magical Lv.1, item 310870: dano mágico de todas as propriedades +1%), consultadas em 30/12/2026",
+   "notaInterna": "descrição: dano mágico de todas as propriedades +1%."
+  },
   "N-AGI": {
    "attr": {
     "AGI": 3
@@ -15050,12 +16189,25 @@
   },
   "Pedra da Conjuração 1": {
    "atqmPct": 1,
-   "conjVariavelPct": -1,
-   "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
+   "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026",
+   "nota": "conjuração fixa -1%",
+   "notaInterna": "corrigido em 30/12/2026 pela tabela de descrição: é conjuração fixa -1%, não variável"
   },
   "Pedra da Conjuração 2": {
    "atqmPct": 2,
-   "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
+   "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026",
+   "nota": "conjuração fixa -1%"
+  },
+  "Pedra da Conjuração 3": {
+   "atqmPct": 3,
+   "nota": "conjuração fixa -1%",
+   "fonte": "bROWiki Encantamentos de Malangdo (ID 4806 = ATQM +3%, ex-Pedra da Conjuração 3) e tabela clássica de encantamentos de Malangdo (Magic 3: ATQM +3%, conjuração fixa -1%), consultadas em 30/12/2026",
+   "notaInterna": "descrição/tabela: ATQM +3% e conjuração fixa -1% (sem campo % de conjuração fixa no schema, ficou em nota). Divergência a revisar: a entrada existente Pedra da Conjuração 1 traz conjVariavelPct -1 e a 2 não traz a redução."
+  },
+  "Pedra da Mente 1": {
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Pedra da Mente 1) e tabela Mad Bunny/MuhRO (item 310876: SP máx. +3%), consultadas em 30/12/2026",
+   "notaInterna": "descrição: SP máx. +3%.",
+   "spPct": 3
   },
   "Pedra da Mira Apurada 1": {
    "nota": "dano físico a distância +2%",
@@ -15080,6 +16232,11 @@
   "Pedra da Mira Apurada 6": {
    "nota": "dano físico a distância +12%",
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Pedra da Saúde 1": {
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Pedra da Saúde 1) e tabela Mad Bunny/MuhRO (item 310873: HP máx. +3%), consultadas em 30/12/2026",
+   "hpPct": 3,
+   "notaInterna": "descrição: HP máx. +3%."
   },
   "Pedra de Crítico 1": {
    "critico": 6,
@@ -15161,6 +16318,21 @@
    "conjVariavelPct": -10,
    "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
   },
+  "Pedra Defensora 1": {
+   "def": 100,
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Pedra Defensora 1), RagnaPlace LATAM item 310861 e tabela Mad Bunny/MuhRO (DEF +100), consultadas em 30/12/2026",
+   "notaInterna": "descrição: DEF +100."
+  },
+  "Pedra Global 1": {
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Pedra Global 1) e tabela Mad Bunny/MuhRO (After Cast Delay/Global Cooldown Lv.1, item 310851: pós-conjuração -1%), consultadas em 30/12/2026",
+   "notaInterna": "descrição: pós-conjuração (global cooldown) -1%.",
+   "posConjPct": -1
+  },
+  "Pedra Veloz 1": {
+   "aspdPct": 5,
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Pedra Veloz 1) e tabela Mad Bunny/MuhRO (Attack Speed Lv.1, item 310854: velocidade de ataque +5%), consultadas em 30/12/2026",
+   "notaInterna": "descrição: velocidade de ataque +5%."
+  },
   "Redução Humanoide 1": {
    "resistencia": {
     "raça Humanoide": 5
@@ -15172,6 +16344,192 @@
     "neutro": 5
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "Runa da Lábia 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "AGI": 5
+     }
+    },
+    "10": {
+     "nota": "esquiva perfeita +5"
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM), descrição bRO do item 4997 (RagnaPlace: refino +7 AGI +5; +10 esquiva perfeita +5) e tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais AGI +5; refino +10 ou mais esquiva perfeita +5. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Lábia 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "AGI": 6
+     }
+    },
+    "11": {
+     "nota": "esquiva perfeita +7",
+     "attr": {
+      "AGI": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Agility Lv2 (ID 4998) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais AGI +6; refino +11 ou mais esquiva perfeita +7 e AGI +1 adicional. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Magia 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "INT": 5
+     }
+    },
+    "10": {
+     "atqmPct": 5
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Intellect Lv1 (ID 29000) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais INT +5; refino +10 ou mais ATQM +5%. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Magia 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "INT": 6
+     }
+    },
+    "11": {
+     "atqmPct": 7,
+     "attr": {
+      "INT": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Intellect Lv2 (ID 29001) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais INT +6; refino +11 ou mais ATQM +7% e INT +1 adicional. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Saúde 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "VIT": 5
+     }
+    },
+    "10": {
+     "hpPct": 5
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Vitality Lv1 (ID 29009) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais VIT +5; refino +10 ou mais HP máx. +5%. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Saúde 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "VIT": 6
+     }
+    },
+    "11": {
+     "hpPct": 7,
+     "attr": {
+      "VIT": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Vitality Lv2 (ID 29010) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais VIT +6; refino +11 ou mais HP máx. +7% e VIT +1 adicional. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Visão 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "DES": 5
+     }
+    },
+    "10": {
+     "nota": "dano físico a distância +5%"
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Dexterity Lv1 (ID 29003) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais DES +5; refino +10 ou mais dano físico a distância +5%. Sem bônus abaixo do refino +7."
+  },
+  "Runa da Visão 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "DES": 6
+     }
+    },
+    "11": {
+     "nota": "dano físico a distância +7%",
+     "attr": {
+      "DES": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Dexterity Lv2 (ID 29004) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais DES +6; refino +11 ou mais dano físico a distância +7% e DES +1 adicional. Sem bônus abaixo do refino +7."
+  },
+  "Runa do Acaso 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "SOR": 5
+     }
+    },
+    "10": {
+     "nota": "dano crítico +5%"
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Luck Lv1 (ID 29006) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais SOR +5; refino +10 ou mais dano crítico +5%. Sem bônus abaixo do refino +7."
+  },
+  "Runa do Acaso 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "SOR": 6
+     }
+    },
+    "11": {
+     "nota": "dano crítico +7%",
+     "attr": {
+      "SOR": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Luck Lv2 (ID 29007) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais SOR +6; refino +11 ou mais dano crítico +7% e SOR +1 adicional. Sem bônus abaixo do refino +7."
+  },
+  "Runa do Poder 1": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "FOR": 5
+     }
+    },
+    "10": {
+     "nota": "dano físico contra todas as raças +5%"
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Strength Lv1 (ID 4994) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais FOR +5; refino +10 ou mais dano físico contra todas as raças +5%. Sem bônus abaixo do refino +7. Tabela resumida (TimeRO) resume o bônus alto como ATQ +5%/+7%; aplicada a descrição do item (dano físico contra todas as raças), em nota por ser bônus por raça."
+  },
+  "Runa do Poder 2": {
+   "refinoMinimo": {
+    "7": {
+     "attr": {
+      "FOR": 6
+     }
+    },
+    "11": {
+     "nota": "dano físico contra todas as raças +7%",
+     "attr": {
+      "FOR": 1
+     }
+    }
+   },
+   "fonte": "bROWiki Cavernas Ilusionais (runas 1-2 na lista LATAM) e descrição do item Rune of Strength Lv2 (ID 4995) na tabela Token of Honor/MuhRO, consultadas em 30/12/2026",
+   "notaInterna": "descrição: refino +7 ou mais FOR +6; refino +11 ou mais dano físico contra todas as raças +7% e FOR +1 adicional. Sem bônus abaixo do refino +7. Tabela resumida (TimeRO) resume o bônus alto como ATQ +5%/+7%; aplicada a descrição do item (dano físico contra todas as raças), em nota por ser bônus por raça."
   },
   "S-AA4": {
    "aspdPct": 10,
@@ -15328,6 +16686,16 @@
     "SOR": 6
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "SOR Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: SOR Ancestral) e tabela Hero's Boots-LT/MuhRO (Sharpness of Swordsman, ID 310909), consultadas em 30/12/2026",
+   "nota": "baixa chance ao causar dano físico de ativar por 10 segundos: SOR +100 e dano crítico +20%",
+   "notaInterna": "descrição: baixa chance ao causar dano físico de ativar por 10s SOR +100 e dano crítico +20%. Proc temporário, sem bônus permanente estruturado."
+  },
+  "SOR Primordial": {
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: SOR Primordial) e descrição do item 310915 (Luck: dano crítico +7%; conjunto com Sharpness of Swordsman dano crítico +30%), consultadas em 30/12/2026",
+   "nota": "dano crítico +7%; conjunto com SOR Ancestral: dano crítico +30%",
+   "notaInterna": "descrição: dano crítico +7%; conjunto com SOR Ancestral dano crítico +30%. Sem campo de dano crítico no schema, tudo em nota. Nome PT do parceiro por correspondência Ancestral/Primordial."
   },
   "Super Agilidade": {
    "attr": {
@@ -15503,6 +16871,18 @@
    "nota": "conversão de dano em HP (2%)",
    "fonte": "bROWiki (Equipamentos Ilusión/Automatron), consultada em 30/12/2026"
   },
+  "Variação Física 1": {
+   "atq": 3,
+   "conjVariavelPct": -5,
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Variação Física 1) e tabela Mad Bunny/MuhRO (Variable Casting (Physical) Lv.1, item 310857: conjuração variável -5%, ATQ +3), consultadas em 30/12/2026",
+   "notaInterna": "descrição: conjuração variável -5% e ATQ +3."
+  },
+  "Variação Mágica 1": {
+   "atqm": 3,
+   "conjVariavelPct": -5,
+   "fonte": "bROWiki Encantamento (Ziki, Coelho Macabro-LT: Variação Mágica 1) e tabela Mad Bunny/MuhRO (Variable Casting (Magical) Lv.1, item 310880: conjuração variável -5%, ATQM +3), consultadas em 30/12/2026",
+   "notaInterna": "descrição: conjuração variável -5% e ATQM +3."
+  },
   "Vel. Ataque 1": {
    "aspdPct": 4,
    "fonte": "bROWiki (Encantamento) e tabelas clássicas de encantamentos, consultadas em 30/12/2026"
@@ -15528,6 +16908,17 @@
     "VIT": 3
    },
    "fonte": "bROWiki (Encantamento) e tabelas de encantamentos, consultadas em 28/12/2026"
+  },
+  "VIT Ancestral": {
+   "fonte": "bROWiki Encantamento (Ziki, Bota Primordial-LT slot 2: VIT Ancestral) e tabela Hero's Boots-LT/MuhRO (Vigor of Warlord, ID 310912), consultadas em 30/12/2026",
+   "nota": "baixa chance ao receber dano físico ou mágico de ativar por 10 segundos: VIT +100 e SP máx. +10%",
+   "notaInterna": "descrição: baixa chance ao receber dano físico ou mágico de ativar por 10s VIT +100 e SP máx. +10%. Proc temporário, sem bônus permanente estruturado."
+  },
+  "VIT Primordial": {
+   "fonte": "bROWiki Encantamento (Ziki, Broche Primordial slot 2: VIT Primordial/HeroInsignia_VIT) e descrição do item 310918 (Vitality: HP máx. +10%; conjunto pós-conjuração -10% e HP máx. +10%), consultadas em 30/12/2026",
+   "hpPct": 10,
+   "nota": "conjunto com VIT Ancestral: pós-conjuração -10% e HP máx. +10% adicional",
+   "notaInterna": "descrição: HP máx. +10%; conjunto com VIT Ancestral pós-conjuração -10% e HP máx. +10% adicional (conjunto em nota). Nome PT do parceiro por correspondência Ancestral/Primordial."
   },
   "Ânimo": {
    "nota": "chance de AGI +200 por alguns segundos (proc, não permanente)",
