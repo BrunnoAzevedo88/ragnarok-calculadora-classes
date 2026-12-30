@@ -659,3 +659,15 @@ de Oficial-LT, Diadema Temporal Real); família Fides (74 armas) com
 marcos +7/+9/+11/+12 exatos da descrição em `refinoMinimo` (nota,
 sem somar percentual restrito como genérico). Teste Báculo Adulter
 Fides: ATQM 340 (refino 0) → 376 (+7) → 394 (+9/+11) → 412 (+12).
+
+## Equipamentos contidos e centralizados (30/12/2026)
+
+A pedido do Brunno (print do Guardião Imperial com AC-B44-OS [2]
+repetida no escudo): a tela de Equipamentos virou grade de 5
+fileiras de altura fixa e igual nas duas colunas (a arma de duas
+mãos repetida no escudo alinha com a linha da arma), chips de
+refino/carta/Encant. 2/3/4 em uma linha só — nome longo trunca com
+reticências e continua inteiro no title/tooltip — e sprite central
+contida na coluna do meio, sem sobrepor as linhas. Janela contida,
+sem rolagem horizontal, no desktop e no celular (≤420px: centro em
+cima, colunas lado a lado com a mesma altura de linha).
