@@ -27,6 +27,11 @@
 // mouse (ou tocar no ⓘ no celular) mostra tooltip flutuante com os
 // efeitos/atributos/bônus do item (data/bonus.json), sem janela extra.
 // O mesmo tooltip serve para carta e encantamento.
+// Correção 30/12/2026 (print do Brunno): no editor do slot, clicar no
+// campo Carta/Encant. 2/3/4 (e no nome) abre essa mesma janela separada,
+// já filtrada — a lista suspensa antiga era cortada pela janela, igual
+// acontecia com equipamentos. Cartas separadas por peça: cabeça
+// (topo/meio/baixo), armadura, arma, escudo, capa, calçado, acessório.
 import { clamp, esc, listaEncantamentos } from "./calculadora.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
@@ -398,15 +403,19 @@ export function htmlEquipamentos(db, meta, s) {
  </div></div>`;
 }
 
+// Campo do editor: clicar abre a janela de seleção separada (modal),
+// já filtrada pelo slot — sem lista suspensa cortada pela janela.
+// O campo é só exibição (readonly); buscar/digitar acontece dentro do
+// modal, inclusive o texto livre como reserva.
 function campoBusca(id, campo, valor, placeholder, itemSel) {
   const limpar = campo === "nome" ? "" :
     `<button type="button" class="campo-limpar" data-limpar="${campo}" title="Limpar ${esc(placeholder)}" aria-label="Limpar ${esc(placeholder)}">✕</button>`;
   return `<div class="buscawrap">${campo === "nome" ? imgItem(itemSel, "item-ico slot-ico") : ""}
-  <input type="text" autocomplete="off" placeholder="${placeholder}" value="${esc(valor || "")}"
-   data-equip="${id}" data-campo="${campo}" data-busca="${campo}" aria-label="${placeholder}">
+  <input type="text" readonly autocomplete="off" placeholder="${placeholder}" value="${esc(valor || "")}"
+   data-equip="${id}" data-campo="${campo}" data-abrir-selecao="${campo}"
+   title="Clique para escolher na janela de seleção" aria-label="${placeholder} — clique para escolher">
   <button type="button" class="campo-lista" data-abrir-selecao="${campo}"
-   title="Escolher na lista (com bônus no tooltip)" aria-label="Escolher ${esc(placeholder)} na lista">☰</button>${limpar}
-  <div class="sugestoes" hidden></div></div>`;
+   title="Escolher na lista (com bônus no tooltip)" aria-label="Escolher ${esc(placeholder)} na lista">☰</button>${limpar}</div>`;
 }
 
 export function ligarEquipamentos(raiz, s, salvar, db) {
@@ -612,7 +621,9 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     } else if (campo === "nome") {
       html += `<span class="filtro-chip ativo fixo" aria-current="true">Somente ${esc(rotulo)}</span>`;
     } else if (campo === "carta") {
-      html += `<span class="filtro-chip ativo fixo" aria-current="true">Somente cartas de ${esc(rotulo)}</span>`;
+      const peca = ["topo", "meio", "baixo"].includes(id) ? "cabeça"
+        : id.startsWith("acessorio") ? "acessório" : rotulo.toLowerCase();
+      html += `<span class="filtro-chip ativo fixo" aria-current="true">Somente cartas de ${esc(peca)}</span>`;
     } else {
       const grupos = [...new Set(fonteSelecao().map((i) => i.grupo).filter(Boolean))];
       html += chip("grupo", "", "Todos os grupos", !selecao.grupo);
@@ -785,69 +796,34 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
 
   // ===== Editor do slot (carta, Encant. 2/3/4, refino) =====
   const ligarCampos = () => {
-    const fecharTodas = (exceto) => editor.querySelectorAll(".sugestoes").forEach((d) => {
-      if (d !== exceto) d.hidden = true;
-    });
     editor.querySelectorAll("[data-limpar]").forEach((b) => {
-      b.onclick = () => {
+      b.onclick = (ev) => {
+        ev.stopPropagation();
         const campo = b.dataset.limpar;
-        const input = editor.querySelector(`[data-campo="${campo}"]`);
-        if (input) { input.value = ""; input.dispatchEvent(new Event("change")); input.focus(); }
+        const input = editor.querySelector(`input[data-campo="${campo}"]`);
+        if (input) gravarCampo(input.dataset.equip, campo, "", null);
+        if (input) input.value = "";
       };
     });
-    editor.querySelectorAll("[data-abrir-selecao]").forEach((b) => {
-      const campo = b.dataset.abrirSelecao;
-      const input = editor.querySelector(`[data-campo="${campo}"]`);
-      b.onclick = () => abrirSelecao(input ? input.dataset.equip : b.closest("[data-slot-row]")?.dataset.slotRow, campo);
+    // Clicar no campo (ou no ☰) abre o modal de seleção filtrado pelo
+    // slot/tipo — carta de armadura só lista cartas de armadura, etc.
+    // Enter/Espaço no campo focado também abre, para teclado.
+    editor.querySelectorAll("[data-abrir-selecao]").forEach((el) => {
+      const campo = el.dataset.abrirSelecao;
+      const abrir = () => {
+        const input = editor.querySelector(`input[data-campo="${campo}"]`);
+        if (input) abrirSelecao(input.dataset.equip, campo);
+      };
+      el.onclick = abrir;
+      if (el.tagName === "INPUT") {
+        el.onkeydown = (ev) => {
+          if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); abrir(); }
+        };
+      }
     });
-    editor.querySelectorAll("[data-equip]").forEach((i) => {
-      const id = i.dataset.equip, campo = i.dataset.campo;
-      const gravar = (valor, item) => gravarCampo(id, campo, valor, item);
-      i.onchange = () => gravar(i.value, null);
-      if (!i.dataset.busca || !db) return;
-      const caixa = i.parentNode.querySelector(".sugestoes");
-      const fonte = () => {
-        if (campo === "nome") return db.itensDoSlot(id);
-        if (campo === "carta") return db.cartasDoSlot(id);
-        const todos = db.encantamentosDoSlot(id);
-        // Sistema conhecido (Ilusión/Automatron/Temporal): os encantamentos
-        // do sistema vêm primeiro nas sugestões, sem bloquear os demais.
-        const sistema = sistemaEncantamento(s.equip[id] && s.equip[id].nome);
-        if (!sistema) return todos;
-        return todos.filter((x) => x.grupo === sistema.grupo)
-          .concat(todos.filter((x) => x.grupo !== sistema.grupo));
-      };
-      const mostrar = () => {
-        const resultados = filtrarItens(fonte(), i.value);
-        fecharTodas(caixa);
-        if (!resultados.length) {
-          caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente ou abrir a lista no ☰</div>`;
-        } else {
-          caixa.innerHTML = resultados.map((item, idx) =>
-            `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(nomeComSlots(item))}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}${item.maos ? " · " + rotuloMaos(item.maos) : ""}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
-          ).join("");
-          caixa.querySelectorAll(".sug").forEach((b) => {
-            const item = resultados[+b.dataset.idx];
-            ligarTooltip(b, id, campo, item);
-            // mousedown (antes do blur) para o clique não se perder
-            b.onmousedown = (ev) => {
-              ev.preventDefault();
-              esconderTooltip();
-              i.value = item.nome;
-              gravar(item.nome, item);
-              caixa.hidden = true;
-              if (campo === "nome") {
-                const ico = i.parentNode.querySelector(".slot-ico");
-                if (ico) ico.outerHTML = imgItem(item, "item-ico slot-ico");
-              }
-            };
-          });
-        }
-        caixa.hidden = false;
-      };
-      i.onfocus = mostrar;
-      i.oninput = () => { gravar(i.value, null); mostrar(); };
-      i.onblur = () => setTimeout(() => { caixa.hidden = true; esconderTooltip(); }, 120);
+    // Refino continua editável direto no editor.
+    editor.querySelectorAll('input[data-campo="refino"]').forEach((i) => {
+      i.onchange = () => gravarCampo(i.dataset.equip, "refino", i.value, null);
     });
   };
 
@@ -869,7 +845,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     <div class="hint bonus-editor-aviso"></div>
     <div class="hint">${sistema
       ? `Sistema ${esc(sistema.grupo)}: ${esc(sistema.rotulo.toLowerCase())}s entram nos slots Encant. 2, 3 e 4. `
-      : ""}Clique no ☰ para escolher na lista filtrada do slot, com os bônus no tooltip ao passar o mouse. Digitar parte do nome também funciona; se não estiver na base, pode escrever livremente. Carta é o slot 1; os bônus de carta e dos três encantamentos somam na tela de Atributos.</div>`;
+      : ""}Clique num campo para escolher na janela de seleção filtrada do slot (carta só da peça certa), com busca e bônus no tooltip ao passar o mouse; se não estiver na base, dá para usar texto livre lá dentro. Carta é o slot 1; os bônus de carta e dos três encantamentos somam na tela de Atributos.</div>`;
     atualizarAvisoBonus(id);
     editor.hidden = false;
     editor.querySelector(".equip-fechar").onclick = fecharEditor;

@@ -25,6 +25,12 @@ async function baixarJSON(caminho) {
 
 // Acessório 1 e 2 compartilham a mesma lista da base ("acessorio").
 const slotBase = (id) => (id === "acessorio1" || id === "acessorio2" ? "acessorio" : id);
+// Cartas são separadas pela peça onde encaixam: cabeça (topo/meio/baixo
+// usam a mesma lista "topo" da base), armadura, arma, escudo, capa,
+// calçado e acessório. Assim, carta de armadura nunca aparece no
+// acessório, e carta de cabeça aparece nos três slots de cabeça.
+const slotCartaBase = (id) =>
+  id === "meio" || id === "baixo" ? "topo" : slotBase(id);
 
 export async function carregarBaseDeDados() {
   const [classes, skills, equipamentos, itens, cartas, encantamentos, regras] = await Promise.all([
@@ -79,7 +85,7 @@ export async function carregarBaseDeDados() {
     // 30/12/2026; build salva antiga continua encontrando o bônus.
     bonusEncantamento: (nome) => bonus.encantamentos[nome === "H-Neutral" ? "H-Neutro" : nome],
     itensDoSlot: (id) => (itens.slots && itens.slots[slotBase(id)]) || [],
-    cartasDoSlot: (id) => (cartas.slots && cartas.slots[slotBase(id)]) || [],
+    cartasDoSlot: (id) => (cartas.slots && cartas.slots[slotCartaBase(id)]) || [],
     encantamentosDoSlot: (id) => {
       const base = slotBase(id);
       return encantos.filter((e) => !e.slots || !e.slots.length || e.slots.includes(base));
