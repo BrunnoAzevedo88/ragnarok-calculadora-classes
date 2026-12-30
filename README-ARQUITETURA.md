@@ -487,7 +487,7 @@ janela extra.
   conjuração variável/fixa/pós, dano físico/mágico %, resistências,
   bônus por refino (incl. "a cada N refinos"), marcos de refino, por
   nível, por atributo base, conjuntos e a `nota` de efeitos não
-  estruturados, com a fonte. Item sem bônus cadastrado mostra
+  estruturados. Item sem bônus cadastrado mostra
   "Bônus não cadastrado na base (soma 0)" — nenhum número inventado.
   O tooltip reposiciona para nunca sair da tela, não captura o mouse
   (não trava a rolagem da lista nem o clique de escolher) e some ao
@@ -500,3 +500,44 @@ janela extra.
 - Nada mudou no estado: mesma chave de `localStorage`, migração de
   builds antigas intacta, arma de duas mãos repetindo no escudo sem
   duplicar bônus, base só LATAM (959 itens).
+
+## Limpeza do tooltip e bônus do meta (30/12/2026, passos 1 e 2)
+
+Ordem aprovada pelo Brunno a partir do checklist de bônus
+(`rascunhos/checklist-bonus.json`, não publicado):
+
+- **Passo 1 — tooltip limpo**: a fonte saiu da exibição (588 entradas
+  mostravam); `fonte` e o novo `notaInterna` são campos internos de
+  proveniência/bastidor do `bonus.json` e nunca aparecem na interface.
+  Notas com texto de bastidor (221), repetindo efeito já estruturado
+  (45) e descrições coladas longas (33) foram reescritas: a `nota`
+  exibida é só efeito útil em pt-BR, sem repetir o estruturado.
+- **Passo 1 — suspeitos LATAM**: genéricos removidos (Diadema Temporal
+  sem classe; Elmo da Fé e Elmo da Fé II sem variante — a família
+  entra por variante de classe). 25 suspeitos ganharam ID/sprite
+  confirmados no LATAM (bROWiki/Divine Pride), 6 ficaram com ID
+  provável e os inconclusivos (Nadadeiras Verdes, Traje de Atirador
+  de Elite, Uniforme de Presidiário, Asas de Rudo, Bola de Ferro
+  Ensanguentada, Pingente da Voragem, Orelhas de Kardui, Carta Verit
+  Sombrio) foram mantidos marcados no campo interno
+  `confirmacaoLatam` — sem prova de ausência, nada sai da base.
+  Correções: Diadema do Grifo é **meio** (não topo); Símbolo da Magia
+  é **Chapéu Símbolo da Magia** (19249); Perna Excelion
+  22103 → **470373**; Pena de Águia ficou sem ID (420030 não
+  confirmado); Carta Alma Penada 4210 → 4190; Carta Arquimaga
+  Kathryne 4678 → 4365; Carta Ant Buyanne (4451) e Carta Cinzer
+  (300218) confirmados. Base: **956 equipamentos** (947 com sprite),
+  270 cartas (269 com sprite).
+- **Passo 2 — bônus do meta**: peças (Apoio) Automatron e 4 armas de
+  apoio que faltavam, escudos Ilusión/Automatron A/B, família
+  Ilusional das Cavernas (48 itens; Espinho/Dea ficaram de fora por
+  limite 429 do Divine Pride), cartas de topo e acessório (65
+  entradas novas) e notas de módulos/automódulos com valores (H-*:
+  dano das habilidades +15%, +3% no +9, +7% no +11). Correções:
+  Turbina Automatron A = ATQ%/HP% e Soquete Automatron A =
+  ATQM%/HP% (estavam trocados); P-Total é resistência a Normais,
+  Chefes, Tamanhos e Raças. Cobertura: equipamentos 245 estruturados
+  + 101 só nota / 956; cartas 95 + 117 / 270; encantamentos 96 + 140
+  / 367 nomes únicos.
+- Builds salvas intactas: mesma chave de `localStorage`; item removido
+  da base continua exibindo pelo nome livre (soma 0, com aviso).

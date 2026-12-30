@@ -21,7 +21,7 @@
   "cobertura": "270 cartas mais usadas/relevantes por slot (clássicas, atuais, MVP e seladas populares). Não é a lista completa de todas as cartas do jogo.",
   "comoExpandir": "Adicione {\"nome\":\"Carta X\"} na lista do slot onde a carta encaixa (topo, armadura, arma, escudo, capa, calcado, acessorio).",
   "observacoes": [
-   "Sprites: 267/270 cartas com id/img confirmados em 28/12/2026 via Divine Pride/bROWiki; 3 sem confirmação (Carta Ant Buyanne, Carta Verit Sombrio, Carta Cinzer) mantêm placeholder."
+   "Sprites: 269/270 cartas com id/img (30/12/2026: Ant Buyanne 4451 e Cinzer 300218 confirmados; Alma Penada corrigida 4210->4190 e Arquimaga Kathryne 4678->4365; Carta Verit Sombrio segue sem confirmação LATAM, marcada no campo interno confirmacaoLatam)."
   ]
  },
  "slots": {
@@ -38,8 +38,8 @@
    },
    {
     "nome": "Carta Arquimaga Kathryne",
-    "id": 4678,
-    "img": "https://static.divine-pride.net/images/items/item/4678.png"
+    "id": 4365,
+    "img": "https://static.divine-pride.net/images/items/item/4365.png"
    },
    {
     "nome": "Carta Bungisngis",
@@ -229,7 +229,9 @@
     "img": "https://static.divine-pride.net/images/items/item/4054.png"
    },
    {
-    "nome": "Carta Ant Buyanne"
+    "nome": "Carta Ant Buyanne",
+    "id": 4451,
+    "img": "https://static.divine-pride.net/images/items/item/4451.png"
    },
    {
     "nome": "Carta Arenoso",
@@ -1190,7 +1192,8 @@
     "img": "https://static.divine-pride.net/images/items/item/4658.png"
    },
    {
-    "nome": "Carta Verit Sombrio"
+    "nome": "Carta Verit Sombrio",
+    "confirmacaoLatam": "a confirmar no LATAM"
    },
    {
     "nome": "Carta Verme Ancião",
@@ -1206,8 +1209,8 @@
   "acessorio": [
    {
     "nome": "Carta Alma Penada",
-    "id": 4210,
-    "img": "https://static.divine-pride.net/images/items/item/4210.png"
+    "id": 4190,
+    "img": "https://static.divine-pride.net/images/items/item/4190.png"
    },
    {
     "nome": "Carta Atria",
@@ -1230,7 +1233,9 @@
     "img": "https://static.divine-pride.net/images/items/item/4145.png"
    },
    {
-    "nome": "Carta Cinzer"
+    "nome": "Carta Cinzer",
+    "id": 300218,
+    "img": "https://static.divine-pride.net/images/items/item/300218.png"
    },
    {
     "nome": "Carta Condor de Fogo",
