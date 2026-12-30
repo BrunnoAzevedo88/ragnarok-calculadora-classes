@@ -12,11 +12,11 @@
 body{
   margin:0; color:var(--tinta);
   font-family:Tahoma,Verdana,"Segoe UI",system-ui,sans-serif; font-size:15px;
-  /* Cenário que remete ao jogo: céu, colinas e chão de Prontera, só com gradientes */
+  /* Fundo azul e branco (pedido do Brunno em 30/12/2026), só com gradientes */
   background:
-    radial-gradient(ellipse 90% 42% at 50% -8%, rgba(255,255,255,.75), rgba(255,255,255,0) 60%),
-    repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 2px, rgba(0,0,0,.03) 2px 4px),
-    linear-gradient(180deg,#8fc3e8 0%,#bfe0f2 26%,#cfe8c9 46%,#8fbf6e 62%,#6da34f 78%,#557f3c 100%);
+    radial-gradient(ellipse 90% 42% at 50% -8%, rgba(255,255,255,.85), rgba(255,255,255,0) 60%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 2px, rgba(51,81,122,.04) 2px 4px),
+    linear-gradient(180deg,#6fa8dc 0%,#a9cdec 26%,#ffffff 46%,#dbeafe 62%,#7fb2e5 82%,#4a6d99 100%);
   background-attachment:fixed; min-height:100vh;
 }
 .palco{max-width:880px;margin:0 auto;padding:14px 12px 36px}
@@ -27,7 +27,7 @@ body{
     repeating-linear-gradient(0deg, rgba(143,125,82,.05) 0 2px, rgba(255,255,255,.25) 2px 4px),
     linear-gradient(180deg,var(--papel),var(--bege) 55%,var(--bege2));
   border:2px solid var(--linha2); border-radius:8px;
-  box-shadow:0 0 0 2px #fdfaf0 inset, 0 0 0 4px rgba(143,125,82,.35) inset, 0 6px 18px rgba(40,50,20,.35);
+  box-shadow:0 0 0 2px #fdfaf0 inset, 0 0 0 4px rgba(143,125,82,.35) inset, 0 6px 18px rgba(51,81,122,.35);
   margin-bottom:12px; overflow:hidden;
 }
 .janela>.titulo{
@@ -43,7 +43,7 @@ body{
 .card{background:transparent;border:none;padding:0;margin:0} /* compat: telas antigas */
 h1{font-size:1.15rem;margin:0 0 4px;color:var(--azul3)}
 .sub,.meta{color:var(--tinta2);font-size:.88rem;line-height:1.5}
-footer{color:#f3f7e8;font-size:.8rem;line-height:1.6;padding:4px 6px;text-shadow:1px 1px 2px rgba(0,0,0,.6)}
+footer{color:#fff;font-size:.8rem;line-height:1.6;padding:6px 10px;background:rgba(51,81,122,.78);border-radius:7px;text-shadow:1px 1px 2px rgba(0,0,0,.6)}
 
 /* ===== Cabeçalho do personagem ===== */
 .chargrid{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:start}
@@ -74,7 +74,7 @@ select:focus,input:focus{outline:2px solid var(--azul2);outline-offset:1px}
   display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px;
   background:linear-gradient(180deg,rgba(246,241,222,.96),rgba(227,213,174,.96));
   border:2px solid var(--linha2);border-radius:8px;padding:8px;
-  box-shadow:0 0 0 2px #fdfaf0 inset,0 5px 14px rgba(40,50,20,.35);
+  box-shadow:0 0 0 2px #fdfaf0 inset,0 5px 14px rgba(51,81,122,.35);
 }
 .menu-btn{
   min-height:56px;cursor:pointer;font-family:inherit;font-weight:700;font-size:1rem;color:var(--tinta);
@@ -505,7 +505,7 @@ input[type=number]{width:68px;height:42px}
    mouse (ou tocar no ⓘ no celular), sem abrir janela extra. */
 body.selecao-aberta{overflow:hidden}
 .selecao-overlay{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;
- padding:14px;background:rgba(28,36,18,.55)}
+ padding:14px;background:rgba(23,43,72,.55)}
 .selecao-overlay[hidden]{display:none}
 .selecao-janela{width:min(680px,100%);max-height:min(88dvh,900px);margin:0;
  display:flex;flex-direction:column}
