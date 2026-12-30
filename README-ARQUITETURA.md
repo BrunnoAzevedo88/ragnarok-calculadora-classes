@@ -709,3 +709,16 @@ nome), cabeçalho/menu/atributos/habilidades proporcionais, modal de
 seleção e tooltip cabendo na tela, sem rolagem horizontal
 (`minmax(0,1fr)`, `min-width:0`, `overflow-x:clip`). Textos de ajuda
 do editor/modal/rodapé encurtados.
+
+## Correção mobile: rodapé e sprite (30/12/2026)
+
+Print do Brunno no celular: "Exibir Equip." e "Limpar equipamentos"
+atravessados sobre Acessório 1/2 e a cabeça da sprite cortada.
+Causa: a camada mobile ≤700px fixava o palco em 5 fileiras de 78px
+e sobrescrevia o layout ≤420px (centro em cima, colunas embaixo) —
+as colunas vazavam por cima do rodapé e a caixa da sprite ficava
+baixa demais. Correção no fim do `css/estilo.css`: ≤420px o palco
+volta a fileiras automáticas (cresce com o conteúdo, página rola
+normal no celular), rodapé em fluxo normal abaixo das linhas e
+sprite central em tamanho padrão (120px, `object-fit:contain`,
+caixa sem corte). Desktop sem mudança.
