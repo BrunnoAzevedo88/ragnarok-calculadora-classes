@@ -75,7 +75,9 @@ export async function carregarBaseDeDados() {
     // Bônus cadastrado pelo nome exato (undefined = não cadastrado = soma 0).
     bonusEquipamento: (nome) => bonus.equipamentos[nome],
     bonusCarta: (nome) => bonus.cartas[nome],
-    bonusEncantamento: (nome) => bonus.encantamentos[nome],
+    // "H-Neutral" é o nome antigo (inglês) do H-Neutro, traduzido em
+    // 30/12/2026; build salva antiga continua encontrando o bônus.
+    bonusEncantamento: (nome) => bonus.encantamentos[nome === "H-Neutral" ? "H-Neutro" : nome],
     itensDoSlot: (id) => (itens.slots && itens.slots[slotBase(id)]) || [],
     cartasDoSlot: (id) => (cartas.slots && cartas.slots[slotBase(id)]) || [],
     encantamentosDoSlot: (id) => {

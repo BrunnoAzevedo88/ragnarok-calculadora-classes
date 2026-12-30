@@ -100,6 +100,11 @@ export function migrarEquip(equip) {
       e.encantamentos = listaEncantamentos(e);
       delete e.encantamento;
     }
+    // Nome traduzido em 30/12/2026: build salva com o nome antigo do
+    // automódulo continua valendo, exibindo o nome em português.
+    if (Array.isArray(e.encantamentos)) {
+      e.encantamentos = e.encantamentos.map((n) => (n === "H-Neutral" ? "H-Neutro" : n));
+    }
   });
   return equip;
 }
