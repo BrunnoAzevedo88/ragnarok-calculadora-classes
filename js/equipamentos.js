@@ -20,6 +20,13 @@
 // equipamento (sprite, nome e refino), fica não editável, limpa o escudo
 // equipado ao equipar e bônus nenhum conta em dobro. Dual wield
 // (Sicário/Renegada) fica para depois.
+// Seleção (30/12/2026, pedido do Brunno): clicar num slot abre uma janela
+// de seleção separada (modal estilo jogo, rolagem só dentro da lista —
+// nada cortado pela tela), já filtrada pelo slot (armadura só armadura,
+// acessório só acessório...; arma filtra uma/duas mãos e tipo). Passar o
+// mouse (ou tocar no ⓘ no celular) mostra tooltip flutuante com os
+// efeitos/atributos/bônus do item (data/bonus.json), sem janela extra.
+// O mesmo tooltip serve para carta e encantamento.
 import { clamp, esc, listaEncantamentos } from "./calculadora.js";
 import { htmlSpriteClasse } from "./sprites.js";
 
@@ -114,6 +121,134 @@ function rotuloMaos(maos) {
   return maos === 2 ? "duas mãos" : maos === 1 ? "uma mão" : "";
 }
 
+// ===== Tooltip de bônus (efeitos/atributos do item) =====
+// Traduz uma entrada de data/bonus.json para linhas legíveis em pt-BR.
+// Só mostra o que está cadastrado; nada é inventado.
+const ROTULOS_BONUS = {
+  atq: ["ATQ", ""], atqPct: ["ATQ", "%"], atqm: ["ATQM", ""], atqmPct: ["ATQM", "%"],
+  def: ["DEF", ""], defm: ["DEFM", ""], hp: ["HP", ""], hpPct: ["HP", "%"],
+  sp: ["SP", ""], spPct: ["SP", "%"], precisao: ["Precisão", ""],
+  esquiva: ["Esquiva", ""], critico: ["CRIT", ""], aspd: ["ASPD", ""],
+  aspdPct: ["Vel. de ataque", "%"], conjVariavelPct: ["Conjuração variável", "%"],
+  conjFixaSeg: ["Conjuração fixa", "s"], posConjPct: ["Pós-conjuração", "%"],
+  danoFisicoPct: ["Dano físico", "%"], danoMagicoPct: ["Dano mágico", "%"],
+};
+
+function fmtNum(v) {
+  return String(v).replace(".", ",");
+}
+function fmtSinal(v, sufixo = "") {
+  return `${v > 0 ? "+" : ""}${fmtNum(v)}${sufixo}`;
+}
+
+// Linhas de um parcial de bônus ({atq: 100, attr: {INT: 5}, ...}).
+function linhasParcial(parcial) {
+  if (!parcial) return [];
+  const linhas = [];
+  Object.entries(ROTULOS_BONUS).forEach(([chave, [rotulo, sufixo]]) => {
+    if (parcial[chave]) linhas.push(`${rotulo} ${fmtSinal(parcial[chave], sufixo)}`);
+  });
+  if (parcial.attr) {
+    Object.entries(parcial.attr).forEach(([k, v]) => { if (v) linhas.push(`${k} ${fmtSinal(v)}`); });
+  }
+  if (parcial.talentos) {
+    Object.entries(parcial.talentos).forEach(([k, v]) => { if (v) linhas.push(`${k} ${fmtSinal(v)}`); });
+  }
+  if (parcial.resistencia) {
+    Object.entries(parcial.resistencia).forEach(([prop, v]) => {
+      if (v) linhas.push(`Resistência a ${prop} ${fmtSinal(v, "%")}`);
+    });
+  }
+  return linhas;
+}
+
+const juntar = (linhas) => linhas.join(" · ");
+
+// Todas as linhas de efeito de uma entrada do bonus.json.
+export function linhasBonus(entrada) {
+  if (!entrada) return [];
+  const linhas = [...linhasParcial(entrada)];
+  if (entrada.porRefino) {
+    const cada = entrada.porRefinoCada || 1;
+    const base = juntar(linhasParcial(entrada.porRefino));
+    if (base) linhas.push(cada > 1
+      ? `Por refino: ${base} a cada ${cada} refinos`
+      : `Por refino: ${base} por refino`);
+  }
+  if (entrada.refinoMinimo) {
+    Object.entries(entrada.refinoMinimo)
+      .sort((a, b) => parseInt(a[0]) - parseInt(b[0]))
+      .forEach(([min, parcial]) => {
+        const base = juntar(linhasParcial(parcial));
+        if (base) linhas.push(`Refino +${String(min).replace("+", "")} ou mais: ${base}`);
+        if (parcial && parcial.nota) linhas.push(`Refino +${String(min).replace("+", "")} ou mais: ${parcial.nota}`);
+      });
+  }
+  if (entrada.porNivel) {
+    const p = entrada.porNivel;
+    const base = juntar(linhasParcial(p.bonus));
+    if (base) linhas.push(`A cada ${p.cada || 1} níveis${p.ate ? ` (até o nível ${p.ate})` : ""}: ${base}`);
+  }
+  if (entrada.nivelMinimo) {
+    Object.entries(entrada.nivelMinimo)
+      .sort((a, b) => +a[0] - +b[0])
+      .forEach(([min, parcial]) => {
+        const base = juntar(linhasParcial(parcial));
+        if (base) linhas.push(`Nível ${min}+: ${base}`);
+        if (parcial && parcial.nota) linhas.push(`Nível ${min}+: ${parcial.nota}`);
+      });
+  }
+  if (entrada.porAtributoBase) {
+    Object.entries(entrada.porAtributoBase).forEach(([attr, regra]) => {
+      const base = juntar(linhasParcial(regra.bonus));
+      if (base) linhas.push(`A cada ${regra.cada || 1} de ${attr} base: ${base}`);
+    });
+  }
+  if (entrada.atributoBaseMinimo) {
+    Object.entries(entrada.atributoBaseMinimo).forEach(([attr, marcos]) => {
+      Object.entries(marcos).sort((a, b) => +a[0] - +b[0]).forEach(([min, parcial]) => {
+        const base = juntar(linhasParcial(parcial));
+        if (base) linhas.push(`${attr} base ${min}+: ${base}`);
+        if (parcial && parcial.nota) linhas.push(`${attr} base ${min}+: ${parcial.nota}`);
+      });
+    });
+  }
+  if (entrada.conjunto) {
+    const lista = Array.isArray(entrada.conjunto) ? entrada.conjunto : [entrada.conjunto];
+    lista.forEach((c) => {
+      const base = juntar(linhasParcial(c.bonus));
+      const pecas = (c.pecas || []).join(" + ");
+      linhas.push(`Conjunto ${c.nome || pecas}${base ? `: ${base}` : ""}`);
+    });
+  }
+  if (entrada.nota) {
+    String(entrada.nota).split(";").map((t) => t.trim()).filter(Boolean)
+      .forEach((t) => linhas.push(`Efeito: ${t}`));
+  }
+  return linhas;
+}
+
+// HTML do tooltip flutuante de um item/carta/encantamento da base.
+// tipo: "equipamento" | "carta" | "encantamento"; subtitulo: slot/tipo/grupo.
+export function htmlTooltip(db, tipo, item, subtitulo) {
+  if (!item || !item.nome) return "";
+  const entrada = !db ? null
+    : tipo === "carta" ? db.bonusCarta(item.nome)
+    : tipo === "encantamento" ? db.bonusEncantamento(item.nome)
+    : db.bonusEquipamento(item.nome);
+  const linhas = linhasBonus(entrada);
+  const corpo = !entrada
+    ? `<div class="tt-sem">Bônus não cadastrado na base (soma 0).</div>`
+    : linhas.length
+      ? `<ul class="tt-linhas">${linhas.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>`
+      : `<div class="tt-sem">Sem bônus numérico estruturado na base.</div>`;
+  return `<div class="tt-topo">${imgItem(item, "item-ico tt-ico")}
+   <span class="tt-nomes"><span class="tt-nome">${esc(item.nome)}</span>
+   ${subtitulo ? `<span class="tt-sub">${esc(subtitulo)}</span>` : ""}</span></div>
+  ${corpo}
+  ${entrada && entrada.fonte ? `<div class="tt-fonte">${esc(entrada.fonte)}</div>` : ""}`;
+}
+
 // Nomes equipados neste slot sem bônus cadastrado em data/bonus.json.
 function semBonus(db, e) {
   if (!e || !db.BONUS) return [];
@@ -133,13 +268,13 @@ function chipsSlot(db, id, e) {
   const refino = e && e.refino !== "" && e.refino != null ? +e.refino : 0;
   const cartaItem = e && e.carta
     ? db.cartasDoSlot(id).find((c) => c.nome === e.carta) : null;
-  const chip = (rotulo, valor, item) => valor
-    ? `<span class="equip-chip cheio" title="${esc(rotulo)}: ${esc(valor)}">${item && item.img ? imgItem(item, "chip-ico") : ""}<span class="chip-txt">${esc(valor)}</span></span>`
+  const chip = (rotulo, valor, item, campo) => valor
+    ? `<span class="equip-chip cheio" data-tooltip-chip="${campo}" data-tooltip-nome="${esc(valor)}" title="${esc(rotulo)}: ${esc(valor)}">${item && item.img ? imgItem(item, "chip-ico") : ""}<span class="chip-txt">${esc(valor)}</span></span>`
     : `<span class="equip-chip vazio" title="${esc(rotulo)} — vazio">${esc(rotulo)}</span>`;
   const encs = listaEncantamentos(e);
   return `<span class="equip-chips"><span class="equip-chip refino" title="Refino">+${refino}</span>`
-    + chip("Carta", e && e.carta, cartaItem)
-    + encs.map((nome, i) => chip(`Encant. ${i + 2}`, nome)).join("")
+    + chip("Carta", e && e.carta, cartaItem, "carta")
+    + encs.map((nome, i) => chip(`Encant. ${i + 2}`, nome, null, `encantamento${i + 2}`)).join("")
     + `</span>`;
 }
 
@@ -164,7 +299,7 @@ function linhaSlot(db, id, ico, e, bloqueado = false, arma = null) {
   ${arma && arma.nome ? chipsSlot(db, "arma", arma) : ""}
   <span class="equip-sub">🔒 duas mãos · ocupa arma + escudo</span></span></button>`;
   }
-  return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}" aria-label="Editar ${rotulo}">
+  return `<button type="button" class="equip-linha${tem ? "" : " vazia"}" data-slot-row="${id}"${tem ? ` data-tooltip-slot="${id}"` : ""} aria-label="Escolher ${rotulo}">
   ${tem ? imgItem(item, "item-ico") : `<span class="item-ico ph slot-emoji">${ico}</span>`}
   <span class="equip-txt"><span class="equip-nome">${tem ? esc(refino + e.nome) : `${rotulo} — vazio`}</span>
   ${maos ? `<span class="equip-sub">${esc(maos)}</span>` : ""}
@@ -187,8 +322,23 @@ export function htmlEquipamentos(db, meta, s) {
   <div class="equip-col equip-dir">${coluna(POSICOES.direita)}</div>
  </div>
  <div class="equip-editor" hidden></div>
+ <div class="selecao-overlay" hidden>
+  <div class="janela selecao-janela" role="dialog" aria-modal="true" aria-label="Selecionar equipamento">
+   <div class="titulo"><span class="selecao-titulo">Selecionar</span>
+    <button type="button" class="equip-fechar selecao-fechar" aria-label="Fechar seleção">✕</button></div>
+   <div class="corpo selecao-corpo">
+    <input type="text" autocomplete="off" class="selecao-busca" placeholder="🔎 Buscar pelo nome…" aria-label="Buscar pelo nome">
+    <div class="selecao-filtros" role="group" aria-label="Filtros"></div>
+    <div class="selecao-contagem hint"></div>
+    <div class="selecao-lista" role="listbox" aria-label="Itens da base"></div>
+    <div class="selecao-rodape"></div>
+    <div class="hint">Passe o mouse (ou toque no ⓘ) para ver os efeitos e bônus de cada item. Clique no item para equipar.</div>
+   </div>
+  </div>
+ </div>
+ <div class="equip-tooltip" role="tooltip" hidden></div>
  <div class="equip-rodape"><span class="equip-exibir">☑ Exibir Equip.</span>
-  <span class="hint">Clique num slot para buscar na base (bROWiki/Divine Pride) ou escrever livremente.</span>
+  <span class="hint">Clique num slot para escolher na base (bROWiki/Divine Pride). Passe o mouse num equipamento para ver os bônus.</span>
   <button type="button" data-act="resetEquip" class="warn equip-limpar">Limpar equipamentos</button></div>
  </div></div>`;
 }
@@ -198,12 +348,16 @@ function campoBusca(id, campo, valor, placeholder, itemSel) {
     `<button type="button" class="campo-limpar" data-limpar="${campo}" title="Limpar ${esc(placeholder)}" aria-label="Limpar ${esc(placeholder)}">✕</button>`;
   return `<div class="buscawrap">${campo === "nome" ? imgItem(itemSel, "item-ico slot-ico") : ""}
   <input type="text" autocomplete="off" placeholder="${placeholder}" value="${esc(valor || "")}"
-   data-equip="${id}" data-campo="${campo}" data-busca="${campo}" aria-label="${placeholder}">${limpar}
+   data-equip="${id}" data-campo="${campo}" data-busca="${campo}" aria-label="${placeholder}">
+  <button type="button" class="campo-lista" data-abrir-selecao="${campo}"
+   title="Escolher na lista (com bônus no tooltip)" aria-label="Escolher ${esc(placeholder)} na lista">☰</button>${limpar}
   <div class="sugestoes" hidden></div></div>`;
 }
 
 export function ligarEquipamentos(raiz, s, salvar, db) {
   const editor = raiz.querySelector(".equip-editor");
+  const overlay = raiz.querySelector(".selecao-overlay");
+  const tooltip = raiz.querySelector(".equip-tooltip");
   if (!editor) return;
 
   const atualizarAvisoBonus = (id) => {
@@ -215,6 +369,68 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
       : "";
   };
 
+  // Grava um campo do slot (nome/carta/encantamento/refino), salva e
+  // atualiza a linha. Usado pelo editor e pela janela de seleção.
+  const gravarCampo = (id, campo, valor, item) => {
+    if (id === "escudo" && escudoBloqueado(db, s)) return;
+    s.equip[id] = s.equip[id] || {};
+    if (campo.startsWith("encantamento")) {
+      // Encant. 2/3/4: cada posição grava/limpa sozinha, sem apagar
+      // as outras; o campo antigo único some na migração.
+      const lista = listaEncantamentos(s.equip[id]);
+      lista[+campo.slice(-1) - 2] = valor;
+      s.equip[id].encantamentos = lista;
+      delete s.equip[id].encantamento;
+    } else {
+      s.equip[id][campo] = campo === "refino"
+        ? (valor === "" ? "" : clamp(valor, 0, 20))
+        : valor;
+    }
+    if (campo === "nome") {
+      const daBase = item || db.itensDoSlot(id).find((x) => x.nome === valor);
+      s.equip[id].img = daBase && daBase.img ? daBase.img : "";
+      // Arma de duas mãos ocupa arma + escudo: limpa o escudo equipado.
+      if (id === "arma" && daBase && daBase.maos === 2) s.equip.escudo = {};
+    }
+    salvar();
+    atualizarLinha(id);
+    if (id === "arma") atualizarLinha("escudo");
+    atualizarAvisoBonus(id);
+  };
+
+  const ligarLinha = (linha, id) => {
+    linha.onclick = () => abrirSelecao(id, "nome");
+    // Hover/foco no equipamento já equipado: tooltip com os bônus.
+    if (linha.dataset.tooltipSlot) {
+      const mostrar = (ev) => {
+        const e = s.equip[id] || {};
+        if (!e.nome) return;
+        const item = itemSelecionado(db, id, e) || { nome: e.nome, img: e.img };
+        mostrarTooltip("equipamento", item, subtituloItem(id, "nome", item), linha, ev);
+      };
+      linha.addEventListener("mouseenter", mostrar);
+      linha.addEventListener("mousemove", (ev) => posicionarTooltip(linha, ev));
+      linha.addEventListener("mouseleave", esconderTooltip);
+      linha.addEventListener("focus", mostrar);
+      linha.addEventListener("blur", esconderTooltip);
+    }
+    // Chips de carta/encantamentos já equipados: tooltip com o bônus
+    // da carta/encantamento (mesmo componente da seleção).
+    linha.querySelectorAll("[data-tooltip-chip]").forEach((chipEl) => {
+      const campo = chipEl.dataset.tooltipChip;
+      const nome = chipEl.dataset.tooltipNome;
+      const item = campo === "carta"
+        ? db.cartasDoSlot(id).find((c) => c.nome === nome) || { nome }
+        : db.encantamentosDoSlot(id).find((c) => c.nome === nome) || { nome };
+      chipEl.addEventListener("mouseenter", (ev) => {
+        ev.stopPropagation();
+        mostrarTooltip(tipoTooltip(campo), item, subtituloItem(id, campo, item), chipEl, ev);
+      });
+      chipEl.addEventListener("mousemove", (ev) => posicionarTooltip(chipEl, ev));
+      chipEl.addEventListener("mouseleave", esconderTooltip);
+    });
+  };
+
   const atualizarLinha = (id) => {
     const linha = raiz.querySelector(`[data-slot-row="${id}"]`);
     if (!linha) return;
@@ -222,10 +438,297 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     const tmp = document.createElement("div");
     tmp.innerHTML = linhaSlot(db, id, ico, s.equip[id] || {}, id === "escudo" && escudoBloqueado(db, s), s.equip.arma || {});
     const nova = tmp.firstElementChild;
-    nova.onclick = () => abrirEditor(id);
+    ligarLinha(nova, id);
     linha.replaceWith(nova);
   };
 
+  // ===== Tooltip flutuante de bônus =====
+  // Aparece ao lado do item (mouse) ou abaixo dele (toque no ⓘ/foco),
+  // sempre dentro da tela. pointer-events:none no CSS: nunca trava a
+  // rolagem da lista nem rouba o clique de escolher.
+  let tooltipFixado = false;
+  function subtituloItem(id, campo, item) {
+    const rotulo = ROTULOS[id] || id;
+    if (campo === "carta") return `Carta · ${rotulo}`;
+    if (campo && campo.startsWith("encantamento")) {
+      return `Encant. ${campo.slice(-1)}${item && item.grupo ? " · " + item.grupo : ""}`;
+    }
+    const partes = [rotulo];
+    if (item && item.tipo) partes.push(item.tipo);
+    if (item && item.maos) partes.push(rotuloMaos(item.maos));
+    return partes.join(" · ");
+  }
+  function posicionarTooltip(ancora, ev) {
+    if (!tooltip || tooltip.hidden || !ancora) return;
+    const margem = 10;
+    const largura = tooltip.offsetWidth || 300;
+    const altura = tooltip.offsetHeight || 160;
+    const telaW = window.innerWidth || 1024;
+    const telaH = window.innerHeight || 768;
+    const ret = ancora.getBoundingClientRect
+      ? ancora.getBoundingClientRect() : { left: 0, right: 0, top: 0, bottom: 0 };
+    let x, y;
+    if (ev && ev.clientX != null && ev.type && ev.type.startsWith("mouse")) {
+      // Ao lado do cursor; se não couber à direita, vai para a esquerda.
+      x = ev.clientX + 18;
+      if (x + largura > telaW - margem) x = ev.clientX - largura - 14;
+      y = ev.clientY + 14;
+    } else {
+      // Toque/foco: abaixo do item, alinhado à esquerda dele.
+      x = ret.left;
+      y = ret.bottom + 6;
+      if (y + altura > telaH - margem) y = ret.top - altura - 6;
+    }
+    x = Math.max(margem, Math.min(x, telaW - largura - margem));
+    y = Math.max(margem, Math.min(y, telaH - altura - margem));
+    tooltip.style.left = `${x}px`;
+    tooltip.style.top = `${y}px`;
+  }
+  function mostrarTooltip(tipo, item, subtitulo, ancora, ev, fixar = false) {
+    if (!tooltip || !item) return;
+    tooltip.innerHTML = htmlTooltip(db, tipo, item, subtitulo);
+    tooltip.hidden = false;
+    tooltipFixado = !!fixar;
+    posicionarTooltip(ancora, ev);
+  }
+  function esconderTooltip() {
+    if (!tooltip) return;
+    tooltip.hidden = true;
+    tooltipFixado = false;
+  }
+  const tipoTooltip = (campo) => campo === "carta" ? "carta"
+    : campo && campo.startsWith("encantamento") ? "encantamento" : "equipamento";
+  // Liga hover/foco de tooltip num elemento que representa um item.
+  const ligarTooltip = (el, id, campo, item) => {
+    const mostrar = (ev) => mostrarTooltip(tipoTooltip(campo), item, subtituloItem(id, campo, item), el, ev);
+    el.addEventListener("mouseenter", mostrar);
+    el.addEventListener("mousemove", (ev) => posicionarTooltip(el, ev));
+    el.addEventListener("mouseleave", () => { if (!tooltipFixado) esconderTooltip(); });
+    el.addEventListener("focus", mostrar);
+    el.addEventListener("blur", () => { if (!tooltipFixado) esconderTooltip(); });
+  };
+
+  // ===== Janela de seleção separada (modal estilo jogo) =====
+  // Filtro dentro da janela de cada slot: a lista já vem só com itens
+  // daquele slot; arma filtra uma/duas mãos e tipo; carta só do slot;
+  // encantamento filtra por grupo. Rolagem só dentro da lista.
+  let selecao = null; // {id, campo, maos, tipoArma, grupo}
+  const selBusca = overlay ? overlay.querySelector(".selecao-busca") : null;
+  const selFiltros = overlay ? overlay.querySelector(".selecao-filtros") : null;
+  const selLista = overlay ? overlay.querySelector(".selecao-lista") : null;
+  const selTitulo = overlay ? overlay.querySelector(".selecao-titulo") : null;
+  const selContagem = overlay ? overlay.querySelector(".selecao-contagem") : null;
+  const selRodape = overlay ? overlay.querySelector(".selecao-rodape") : null;
+
+  const fonteSelecao = () => {
+    const { id, campo } = selecao;
+    if (campo === "nome") return db.itensDoSlot(id);
+    if (campo === "carta") return db.cartasDoSlot(id);
+    return db.encantamentosDoSlot(id);
+  };
+  const valorAtual = () => {
+    const e = s.equip[selecao.id] || {};
+    if (selecao.campo === "nome") return e.nome || "";
+    if (selecao.campo === "carta") return e.carta || "";
+    return listaEncantamentos(e)[+selecao.campo.slice(-1) - 2] || "";
+  };
+  const tituloSelecao = () => {
+    const rotulo = ROTULOS[selecao.id] || selecao.id;
+    if (selecao.campo === "nome") return `Escolher ${rotulo}`;
+    if (selecao.campo === "carta") return `Escolher carta — ${rotulo}`;
+    const sistema = sistemaEncantamento(s.equip[selecao.id] && s.equip[selecao.id].nome);
+    return `Escolher ${sistema ? sistema.rotulo : "Encant."} ${selecao.campo.slice(-1)} — ${rotulo}`;
+  };
+
+  function renderFiltros() {
+    if (!selFiltros) return;
+    const { id, campo } = selecao;
+    const rotulo = ROTULOS[id] || id;
+    const chip = (grupo, valor, texto, ativo) =>
+      `<button type="button" class="filtro-chip${ativo ? " ativo" : ""}" data-filtro="${grupo}" data-valor="${esc(valor)}" aria-pressed="${ativo}">${esc(texto)}</button>`;
+    let html = "";
+    if (campo === "nome" && id === "arma") {
+      html += chip("maos", "todas", "Todas", selecao.maos === "todas");
+      html += chip("maos", "1", "Uma mão", selecao.maos === "1");
+      html += chip("maos", "2", "Duas mãos", selecao.maos === "2");
+      const tipos = [...new Set(db.itensDoSlot("arma").map((i) => i.tipo).filter(Boolean))].sort();
+      html += chip("tipoArma", "", "Todos os tipos", !selecao.tipoArma);
+      html += tipos.map((t) => chip("tipoArma", t, t, selecao.tipoArma === t)).join("");
+    } else if (campo === "nome") {
+      html += `<span class="filtro-chip ativo fixo" aria-current="true">Somente ${esc(rotulo)}</span>`;
+    } else if (campo === "carta") {
+      html += `<span class="filtro-chip ativo fixo" aria-current="true">Somente cartas de ${esc(rotulo)}</span>`;
+    } else {
+      const grupos = [...new Set(fonteSelecao().map((i) => i.grupo).filter(Boolean))];
+      html += chip("grupo", "", "Todos os grupos", !selecao.grupo);
+      html += grupos.map((g) => chip("grupo", g, g, selecao.grupo === g)).join("");
+    }
+    selFiltros.innerHTML = html;
+    selFiltros.querySelectorAll("[data-filtro]").forEach((b) => {
+      b.onclick = () => {
+        selecao[b.dataset.filtro] = b.dataset.valor;
+        renderFiltros();
+        renderLista();
+      };
+    });
+  }
+
+  function itensFiltrados() {
+    let lista = fonteSelecao();
+    if (selecao.campo === "nome" && selecao.id === "arma") {
+      if (selecao.maos === "1" || selecao.maos === "2") {
+        lista = lista.filter((i) => i.maos === +selecao.maos);
+      }
+      if (selecao.tipoArma) lista = lista.filter((i) => i.tipo === selecao.tipoArma);
+    }
+    if (selecao.campo.startsWith("encantamento") && selecao.grupo) {
+      lista = lista.filter((i) => i.grupo === selecao.grupo);
+    }
+    return filtrarItens(lista, selBusca ? selBusca.value : "", lista.length || 1);
+  }
+
+  function renderLista() {
+    if (!selLista) return;
+    esconderTooltip();
+    const resultados = itensFiltrados();
+    const atual = valorAtual();
+    if (selContagem) {
+      selContagem.textContent = `${resultados.length} ${resultados.length === 1 ? "item" : "itens"} na base`
+        + (atual ? ` · atual: ${atual}` : "");
+    }
+    if (!resultados.length) {
+      selLista.innerHTML = `<div class="sug-vazia">Nada na base com esse filtro/busca — ajuste o filtro ou use o texto livre abaixo.</div>`;
+    } else {
+      selLista.innerHTML = resultados.map((item, idx) => {
+        const sub = [item.tipo, item.maos ? rotuloMaos(item.maos) : "", item.grupo]
+          .filter(Boolean).join(" · ");
+        const ehAtual = item.nome === atual;
+        return `<div class="sel-item${ehAtual ? " atual" : ""}" data-idx="${idx}">
+         <button type="button" class="sel-escolher" role="option" aria-selected="${ehAtual}">
+          ${imgItem(item, "item-ico")}
+          <span class="sel-txt"><span class="sug-nome">${esc(item.nome)}</span>
+          ${sub ? `<span class="sug-tipo">${esc(sub)}</span>` : ""}</span>
+          ${ehAtual ? `<span class="sel-atual">equipado</span>` : ""}
+         </button>
+         <button type="button" class="sel-info" aria-label="Ver bônus de ${esc(item.nome)}" title="Ver bônus">ⓘ</button>
+        </div>`;
+      }).join("");
+      selLista.querySelectorAll(".sel-item").forEach((linha) => {
+        const item = resultados[+linha.dataset.idx];
+        const escolher = linha.querySelector(".sel-escolher");
+        const info = linha.querySelector(".sel-info");
+        ligarTooltip(escolher, selecao.id, selecao.campo, item);
+        escolher.onclick = () => escolherItem(item);
+        // Celular: tocar no ⓘ mostra/esconde o tooltip sem equipar.
+        info.onclick = (ev) => {
+          ev.stopPropagation();
+          if (!tooltip.hidden && tooltipFixado
+              && tooltip.querySelector(".tt-nome")
+              && tooltip.querySelector(".tt-nome").textContent === item.nome) {
+            esconderTooltip();
+          } else {
+            mostrarTooltip(tipoTooltip(selecao.campo), item,
+              subtituloItem(selecao.id, selecao.campo, item), linha, null, true);
+          }
+        };
+      });
+    }
+    renderRodape(resultados);
+  }
+
+  function renderRodape(resultados) {
+    if (!selRodape) return;
+    const { id, campo } = selecao;
+    const termo = selBusca ? selBusca.value.trim() : "";
+    const exato = (resultados || []).some((i) => i.nome === termo);
+    const botoes = [];
+    if (campo === "nome") {
+      botoes.push(`<button type="button" class="selecao-btn" data-rodape="editar">✏️ Carta, encantamentos e refino</button>`);
+      if ((s.equip[id] || {}).nome) {
+        botoes.push(`<button type="button" class="selecao-btn warn" data-rodape="remover">Remover equipamento</button>`);
+      }
+    } else if (valorAtual()) {
+      botoes.push(`<button type="button" class="selecao-btn warn" data-rodape="limpar">Limpar este campo</button>`);
+    }
+    if (termo && !exato) {
+      botoes.push(`<button type="button" class="selecao-btn" data-rodape="livre">Usar “${esc(termo)}” (texto livre)</button>`);
+    }
+    selRodape.innerHTML = botoes.join("");
+    selRodape.querySelectorAll("[data-rodape]").forEach((b) => {
+      b.onclick = () => {
+        const acao = b.dataset.rodape;
+        if (acao === "editar") { fecharSelecao(); abrirEditor(id); }
+        else if (acao === "remover") {
+          s.equip[id] = {};
+          salvar(); atualizarLinha(id);
+          if (id === "arma") atualizarLinha("escudo");
+          fecharSelecao();
+        } else if (acao === "limpar") {
+          gravarCampo(id, campo, "", null);
+          fecharSelecao(); abrirEditor(id);
+        } else if (acao === "livre") {
+          escolherItem({ nome: termo });
+        }
+      };
+    });
+  }
+
+  function escolherItem(item) {
+    const { id, campo } = selecao;
+    gravarCampo(id, campo, item.nome, item);
+    fecharSelecao();
+    // Escolheu: volta ao editor do slot (carta, Encant. 2/3/4, refino).
+    abrirEditor(id);
+  }
+
+  function abrirSelecao(id, campo) {
+    if (id === "escudo" && escudoBloqueado(db, s)) return;
+    if (!overlay) { abrirEditor(id); return; }
+    const sistema = campo.startsWith("encantamento")
+      ? sistemaEncantamento(s.equip[id] && s.equip[id].nome) : null;
+    selecao = {
+      id, campo, maos: "todas", tipoArma: "",
+      grupo: sistema ? sistema.grupo : "",
+    };
+    if (selTitulo) selTitulo.textContent = tituloSelecao();
+    if (selBusca) selBusca.value = "";
+    overlay.hidden = false;
+    document.body.classList.add("selecao-aberta");
+    renderFiltros();
+    renderLista();
+    if (selLista) selLista.scrollTop = 0;
+    // Desktop: já digita a busca. Celular: não abre o teclado de cara.
+    if (selBusca && window.matchMedia && window.matchMedia("(pointer:fine)").matches) {
+      selBusca.focus();
+    }
+  }
+
+  function fecharSelecao() {
+    esconderTooltip();
+    if (overlay) overlay.hidden = true;
+    document.body.classList.remove("selecao-aberta");
+    selecao = null;
+  }
+
+  if (overlay) {
+    overlay.querySelector(".selecao-fechar").onclick = fecharSelecao;
+    overlay.addEventListener("mousedown", (ev) => {
+      if (ev.target === overlay) fecharSelecao();
+    });
+    overlay.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape") {
+        if (!tooltip.hidden) esconderTooltip();
+        else fecharSelecao();
+      }
+    });
+    if (selBusca) selBusca.addEventListener("input", renderLista);
+    // Rolar a lista esconde o tooltip (ele não trava a rolagem).
+    if (selLista) selLista.addEventListener("scroll", () => {
+      if (!tooltipFixado) esconderTooltip();
+    }, { passive: true });
+  }
+
+  // ===== Editor do slot (carta, Encant. 2/3/4, refino) =====
   const ligarCampos = () => {
     const fecharTodas = (exceto) => editor.querySelectorAll(".sugestoes").forEach((d) => {
       if (d !== exceto) d.hidden = true;
@@ -237,34 +740,14 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         if (input) { input.value = ""; input.dispatchEvent(new Event("change")); input.focus(); }
       };
     });
+    editor.querySelectorAll("[data-abrir-selecao]").forEach((b) => {
+      const campo = b.dataset.abrirSelecao;
+      const input = editor.querySelector(`[data-campo="${campo}"]`);
+      b.onclick = () => abrirSelecao(input ? input.dataset.equip : b.closest("[data-slot-row]")?.dataset.slotRow, campo);
+    });
     editor.querySelectorAll("[data-equip]").forEach((i) => {
       const id = i.dataset.equip, campo = i.dataset.campo;
-      const gravar = (valor, item) => {
-        if (id === "escudo" && escudoBloqueado(db, s)) return;
-        s.equip[id] = s.equip[id] || {};
-        if (campo.startsWith("encantamento")) {
-          // Encant. 2/3/4: cada posição grava/limpa sozinha, sem apagar
-          // as outras; o campo antigo único some na migração.
-          const lista = listaEncantamentos(s.equip[id]);
-          lista[+campo.slice(-1) - 2] = valor;
-          s.equip[id].encantamentos = lista;
-          delete s.equip[id].encantamento;
-        } else {
-          s.equip[id][campo] = campo === "refino"
-            ? (valor === "" ? "" : clamp(valor, 0, 20))
-            : valor;
-        }
-        if (campo === "nome") {
-          const daBase = item || db.itensDoSlot(id).find((x) => x.nome === valor);
-          s.equip[id].img = daBase && daBase.img ? daBase.img : "";
-          // Arma de duas mãos ocupa arma + escudo: limpa o escudo equipado.
-          if (id === "arma" && daBase && daBase.maos === 2) s.equip.escudo = {};
-        }
-        salvar();
-        atualizarLinha(id);
-        if (id === "arma") atualizarLinha("escudo");
-        atualizarAvisoBonus(id);
-      };
+      const gravar = (valor, item) => gravarCampo(id, campo, valor, item);
       i.onchange = () => gravar(i.value, null);
       if (!i.dataset.busca || !db) return;
       const caixa = i.parentNode.querySelector(".sugestoes");
@@ -283,16 +766,18 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
         const resultados = filtrarItens(fonte(), i.value);
         fecharTodas(caixa);
         if (!resultados.length) {
-          caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente</div>`;
+          caixa.innerHTML = `<div class="sug-vazia">Nada na base — pode escrever livremente ou abrir a lista no ☰</div>`;
         } else {
           caixa.innerHTML = resultados.map((item, idx) =>
             `<button type="button" class="sug" data-idx="${idx}">${campo === "nome" || campo === "carta" ? imgItem(item, "item-ico") : ""}<span class="sug-nome">${esc(item.nome)}</span>${item.tipo ? `<span class="sug-tipo">${esc(item.tipo)}${item.maos ? " · " + rotuloMaos(item.maos) : ""}</span>` : ""}${item.grupo ? `<span class="sug-tipo">${esc(item.grupo)}</span>` : ""}</button>`
           ).join("");
           caixa.querySelectorAll(".sug").forEach((b) => {
+            const item = resultados[+b.dataset.idx];
+            ligarTooltip(b, id, campo, item);
             // mousedown (antes do blur) para o clique não se perder
             b.onmousedown = (ev) => {
               ev.preventDefault();
-              const item = resultados[+b.dataset.idx];
+              esconderTooltip();
               i.value = item.nome;
               gravar(item.nome, item);
               caixa.hidden = true;
@@ -307,7 +792,7 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
       };
       i.onfocus = mostrar;
       i.oninput = () => { gravar(i.value, null); mostrar(); };
-      i.onblur = () => setTimeout(() => { caixa.hidden = true; }, 120);
+      i.onblur = () => setTimeout(() => { caixa.hidden = true; esconderTooltip(); }, 120);
     });
   };
 
@@ -329,23 +814,20 @@ export function ligarEquipamentos(raiz, s, salvar, db) {
     <div class="hint bonus-editor-aviso"></div>
     <div class="hint">${sistema
       ? `Sistema ${esc(sistema.grupo)}: ${esc(sistema.rotulo.toLowerCase())}s entram nos slots Encant. 2, 3 e 4. `
-      : ""}Digite parte do nome e clique para selecionar da base. Se não estiver na base, pode escrever livremente. Carta é o slot 1; os bônus de carta e dos três encantamentos somam na tela de Atributos.</div>`;
+      : ""}Clique no ☰ para escolher na lista filtrada do slot, com os bônus no tooltip ao passar o mouse. Digitar parte do nome também funciona; se não estiver na base, pode escrever livremente. Carta é o slot 1; os bônus de carta e dos três encantamentos somam na tela de Atributos.</div>`;
     atualizarAvisoBonus(id);
     editor.hidden = false;
     editor.querySelector(".equip-fechar").onclick = fecharEditor;
     ligarCampos();
-    const primeiro = editor.querySelector("[data-campo='nome']");
-    if (primeiro) primeiro.focus();
     editor.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
   function fecharEditor() {
+    esconderTooltip();
     editor.hidden = true;
     editor.innerHTML = "";
     raiz.querySelectorAll("[data-slot-row]").forEach((l) => l.classList.remove("editando"));
   }
 
-  raiz.querySelectorAll("[data-slot-row]").forEach((l) => {
-    l.onclick = () => abrirEditor(l.dataset.slotRow);
-  });
+  raiz.querySelectorAll("[data-slot-row]").forEach((l) => ligarLinha(l, l.dataset.slotRow));
 }
