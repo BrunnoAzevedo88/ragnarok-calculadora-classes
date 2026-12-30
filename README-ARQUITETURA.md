@@ -456,3 +456,47 @@ na imagem, **refino, carta e os slots de encantamento**.
   só entram equipamentos já registrados na base LATAM atual.
 - **Cálculo**: `somarBonus` soma carta + **os três encantamentos** de cada
   slot (cada um uma vez, com o refino do slot), junto de item e conjuntos.
+
+## Seleção de equipamentos com tooltip de bônus (30/12/2026)
+
+Pedido do Brunno (viu em vídeo e quer igual): a lista antiga de escolha
+era cortada pelo limite da tela de equipamentos no fim da rolagem, e ele
+quer ver os efeitos/atributos/bônus de cada item ao escolher, sem abrir
+janela extra.
+
+- **Janela de seleção separada**: clicar num slot abre um modal estilo
+  janela do jogo por cima da tela de Equipamentos, com altura confortável
+  e **rolagem só dentro da lista** (nada cortado). Busca no topo; fechar
+  (✕, clique fora ou Esc) volta; escolher o item fecha a seleção e abre
+  o editor daquele slot (carta, Encant. 2/3/4, refino). Texto livre
+  continua valendo como reserva ("Usar … (texto livre)").
+- **Filtro dentro da janela de cada slot**: a lista já vem só com itens
+  daquele slot (armadura só armadura, acessório só acessório, topo/meio/
+  baixo/capa/calçado/escudo idem). No slot **Arma**, botões filtram
+  **Todas / Uma mão / Duas mãos** (campo `maos` da base: 271 de uma mão,
+  199 de duas mãos) e também por **tipo de arma** (espada, cajado,
+  arco...). Carta só lista cartas do slot; encantamento filtra por
+  grupo, já abrindo no grupo do sistema do item quando conhecido
+  (Ilusión/Automatron/Temporal), sem bloquear os demais. O botão ☰ nos
+  campos do editor abre a mesma janela para carta/encantamento.
+- **Tooltip flutuante de bônus**: passar o mouse sobre um item da seleção
+  — equipamento, **carta ou encantamento/módulo** — mostra janelinha ao
+  lado do cursor com sprite, nome, slot/tipo/mãos (ou grupo) e os
+  efeitos de `data/bonus.json` em texto legível: atributos/talentos,
+  ATQ/ATQM fixo e %, DEF/DEFM, HP/SP, precisão/esquiva/CRIT/ASPD,
+  conjuração variável/fixa/pós, dano físico/mágico %, resistências,
+  bônus por refino (incl. "a cada N refinos"), marcos de refino, por
+  nível, por atributo base, conjuntos e a `nota` de efeitos não
+  estruturados, com a fonte. Item sem bônus cadastrado mostra
+  "Bônus não cadastrado na base (soma 0)" — nenhum número inventado.
+  O tooltip reposiciona para nunca sair da tela, não captura o mouse
+  (não trava a rolagem da lista nem o clique de escolher) e some ao
+  rolar a lista. No **celular**, tocar no **ⓘ** de cada item mostra/
+  esconde o mesmo tooltip sem equipar; tocar no item equipa.
+- O tooltip também aparece no **equipamento já equipado** (hover/foco na
+  linha do slot), nos **chips de carta/encantamentos** já equipados e
+  nas sugestões de busca do editor — sempre o mesmo componente
+  (`htmlTooltip`/`linhasBonus` em `js/equipamentos.js`).
+- Nada mudou no estado: mesma chave de `localStorage`, migração de
+  builds antigas intacta, arma de duas mãos repetindo no escudo sem
+  duplicar bônus, base só LATAM (959 itens).
