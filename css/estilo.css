@@ -752,3 +752,24 @@ img{max-width:100%}
   .equip-editor .mini{grid-template-columns:76px minmax(0,1fr)}
   footer{font-size:.7rem}
 }
+
+/* ===== Correção mobile: rodapé e sprite (30/12/2026, print do Brunno) =====
+   "Os botão ficou atravessado no outro e a cabeça do personagem foi
+   cortada": a camada mobile ≤700px fixava o palco em 5 fileiras de
+   78px e sobrescrevia o layout ≤420px (centro em cima + colunas
+   embaixo), então as colunas vazavam por cima do rodapé e a caixa
+   da sprite ficava baixa demais. No celular pode rolar a página —
+   o palco cresce com o conteúdo e o rodapé fica abaixo, em fluxo
+   normal. Desktop intacto (sem scrolling máximo, como está). */
+@media(max-width:700px){
+  .equip-rodape{position:static;clear:both;margin-top:10px}
+}
+@media(max-width:420px){
+  .equip-palco{grid-template-rows:auto auto;height:auto}
+  .equip-col{height:auto}
+  .equip-centro{overflow:visible;min-height:0;padding:10px 6px 8px;
+   display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .equip-centro .sprite-classe{height:120px;width:auto;max-width:100%;
+   max-height:120px;object-fit:contain}
+  .equip-rodape{position:static;clear:both;margin-top:10px}
+}
