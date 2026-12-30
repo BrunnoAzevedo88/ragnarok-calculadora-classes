@@ -675,3 +675,22 @@ cima, colunas lado a lado com a mesma altura de linha).
 ## Fundo azul e branco (30/12/2026)
 
 A pedido do Brunno, o fundo da página saiu do azul/verde (céu e colinas) para azul e branco: gradiente de azul no topo, faixa branca no meio e azul mais fechado embaixo, mantendo as janelas bege estilo jogo. O rodapé ganhou fundo azul translúcido para o texto branco continuar legível sobre qualquer trecho do gradiente.
+
+## Carta e encantamento na janela separada (30/12/2026)
+
+Print do Brunno: ao selecionar carta no editor do slot, a lista
+suspensa era cortada pela janela, igual acontecia antes com
+equipamentos. Agora clicar no campo Carta (e Encant. 2/3/4, e no
+nome) abre a mesma janela de seleção separada dos equipamentos —
+busca dentro dela, rolagem interna sem corte, tooltip Divine Pride
+no hover/ⓘ, texto livre como reserva no rodapé. O campo do editor
+virou só exibição clicável (readonly); a lista suspensa antiga foi
+removida. Refino continua editável direto, e o ✕ limpa sem abrir.
+
+Cartas separadas por peça, conferidas na auditoria da base (270):
+cabeça 37 (lista única usada em topo/meio/baixo — antes meio/baixo
+não listavam carta nenhuma), armadura 32, arma 60, escudo 39,
+capa 38, calçado 28, acessório 36 (Acessório 1 e 2 compartilham).
+Selecionar carta da armadura mostra só cartas de armadura;
+acessório, só de acessório — e assim em cada slot. Nenhuma carta
+foi encontrada em slot errado na auditoria.
