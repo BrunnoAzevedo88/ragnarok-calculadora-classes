@@ -22,1174 +22,3006 @@
   "comoExpandir": "Adicione {\"nome\":\"Carta X\"} na lista do slot onde a carta encaixa (topo, armadura, arma, escudo, capa, calcado, acessorio).",
   "observacoes": [
    "Sprites: 269/270 cartas com id/img (30/12/2026: Ant Buyanne 4451 e Cinzer 300218 confirmados; Alma Penada corrigida 4210->4190 e Arquimaga Kathryne 4678->4365; Carta Verit Sombrio segue sem confirmação LATAM, marcada no campo interno confirmacaoLatam)."
-  ]
+  ],
+  "tooltipDivinePride": "30/12/2026: descricao/efeitos/slots/ilustracao/tipoDetalhado/atqBase/atqmBase/defBase/defmBase/notaItem/peso/nivelArma/nivelEquip/nivelNecessario/classes coletados por ID da descrição do cliente LATAM (ROLA Tools, mesma descrição do balão do Divine Pride do print do Brunno); slots = quantidade de cartas [0]/[1]/[2]/[3] do título do database. Campo ausente = sem confirmação na fonte."
  },
  "slots": {
   "topo": [
    {
     "nome": "Carta Abelha-Rainha",
     "id": 4132,
-    "img": "https://static.divine-pride.net/images/items/item/4132.png"
+    "img": "https://static.divine-pride.net/images/items/item/4132.png",
+    "descricao": "Anula o consumo de gema das habilidades.",
+    "efeitos": [
+     "Custo de SP das habilidades +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Abelha-Rainha Selada",
     "id": 4484,
-    "img": "https://static.divine-pride.net/images/items/item/4484.png"
+    "img": "https://static.divine-pride.net/images/items/item/4484.png",
+    "efeitos": [
+     "Anula o consumo de gema das habilidades.",
+     "---",
+     "Custo de SP das habilidades +50%.",
+     "@Refino +15 ou mais:",
+     "Custo de SP das habilidades -15% adicional.",
+     "( Total: Custo de SP +35%. )"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Arquimaga Kathryne",
     "id": 4365,
-    "img": "https://static.divine-pride.net/images/items/item/4365.png"
+    "img": "https://static.divine-pride.net/images/items/item/4365.png",
+    "efeitos": [
+     "Ignora 100% da DEFM de monstros normais e personagens.",
+     "---",
+     "Conjuração variável +100%.",
+     "Regeneração natural de SP -100%.",
+     "---",
+     "@Ao desequipar:",
+     "Drena 2.000 de SP."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bungisngis",
     "id": 4582,
-    "img": "https://static.divine-pride.net/images/items/item/4582.png"
+    "img": "https://static.divine-pride.net/images/items/item/4582.png",
+    "efeitos": [
+     "@A cada 2 refinos:",
+     "HP máx. +1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Celacanto Violento",
     "id": 4529,
-    "img": "https://static.divine-pride.net/images/items/item/4529.png"
+    "img": "https://static.divine-pride.net/images/items/item/4529.png",
+    "efeitos": [
+     "Dano físico contra monstros Normais e Chefes + 2%.",
+     "---",
+     "@A cada 2 refinos:",
+     "SP máx. -1%.",
+     "Dano físico contra monstros Normais e Chefes + 1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cendrawasih",
     "id": 4517,
-    "img": "https://static.divine-pride.net/images/items/item/4517.png"
+    "img": "https://static.divine-pride.net/images/items/item/4517.png",
+    "efeitos": [
+     "INT +2.",
+     "---",
+     "@Magos e evoluções:",
+     "A cada 3 refinos: INT +1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Deviruchi",
     "id": 4122,
-    "img": "https://static.divine-pride.net/images/items/item/4122.png"
+    "img": "https://static.divine-pride.net/images/items/item/4122.png",
+    "efeitos": [
+     "FOR +1.",
+     "Tolerância a Cegueira +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Faraó",
     "id": 4148,
-    "img": "https://static.divine-pride.net/images/items/item/4148.png"
+    "img": "https://static.divine-pride.net/images/items/item/4148.png",
+    "efeitos": [
+     "Custo de SP das habilidades -30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fenrir",
     "id": 4556,
-    "img": "https://static.divine-pride.net/images/items/item/4556.png"
+    "img": "https://static.divine-pride.net/images/items/item/4556.png",
+    "efeitos": [
+     "ATQM +50.",
+     "Conjuração fixa -70%",
+     "@A cada refino:",
+     "ATQM +5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fenris",
     "id": 4557,
-    "img": "https://static.divine-pride.net/images/items/item/4557.png"
+    "img": "https://static.divine-pride.net/images/items/item/4557.png",
+    "efeitos": [
+     "ATQM +25."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Gerente",
     "id": 4229,
-    "img": "https://static.divine-pride.net/images/items/item/4229.png"
+    "img": "https://static.divine-pride.net/images/items/item/4229.png",
+    "efeitos": [
+     "INT +1.",
+     "Conjuração variável -5%.",
+     "---",
+     "Conjunto",
+     "[Carta Alarme]",
+     "[Carta Relógio]",
+     "[Carta Punk]",
+     "DEF e DEFM +3."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Giearth",
     "id": 4087,
-    "img": "https://static.divine-pride.net/images/items/item/4087.png"
+    "img": "https://static.divine-pride.net/images/items/item/4087.png",
+    "efeitos": [
+     "Tolerância a Caos +100%.",
+     "Resistência a propriedade Terra +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ilusão das Trevas",
     "id": 4169,
-    "img": "https://static.divine-pride.net/images/items/item/4169.png"
+    "img": "https://static.divine-pride.net/images/items/item/4169.png",
+    "efeitos": [
+     "HP e SP máx. -10%.",
+     "Conjuração variável -10%.",
+     "---",
+     "Conjunto",
+     "[Carta Senhor das Trevas]",
+     "HP e SP máx. +20%.",
+     "Conjuração variável -10% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Isilla",
     "id": 4412,
-    "img": "https://static.divine-pride.net/images/items/item/4412.png"
+    "img": "https://static.divine-pride.net/images/items/item/4412.png",
+    "efeitos": [
+     "INT +2.",
+     "---",
+     "@Ao realizar ataques mágicos:",
+     "5% de chance de ativar um [efeito] por 5 segundos.",
+     "---",
+     "@Efeito:",
+     "Esquiva +30.",
+     "Conjuração variável -50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Kathryne Keyron",
     "id": 4366,
-    "img": "https://static.divine-pride.net/images/items/item/4366.png"
+    "img": "https://static.divine-pride.net/images/items/item/4366.png",
+    "efeitos": [
+     "@A cada refino:",
+     "Conjuração variável -1%.",
+     "---",
+     "@Refino +9 ou mais:",
+     "Dano mágico +2%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Kiel-D-01",
     "id": 4403,
-    "img": "https://static.divine-pride.net/images/items/item/4403.png"
+    "img": "https://static.divine-pride.net/images/items/item/4403.png",
+    "efeitos": [
+     "Pós-conjuração -30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Kiel-D-01 Selada",
     "id": 4480,
-    "img": "https://static.divine-pride.net/images/items/item/4480.png"
+    "img": "https://static.divine-pride.net/images/items/item/4480.png",
+    "efeitos": [
+     "Pós-conjuração -15%.",
+     "@Refino +15 ou mais:",
+     "Pós-conjuração -5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Lichtern Anzus",
     "id": 4598,
-    "img": "https://static.divine-pride.net/images/items/item/4598.png"
+    "img": "https://static.divine-pride.net/images/items/item/4598.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Fantasma +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Fantasma +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Lichtern Inguz",
     "id": 4600,
-    "img": "https://static.divine-pride.net/images/items/item/4600.png"
+    "img": "https://static.divine-pride.net/images/items/item/4600.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Terra +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Terra +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Lichtern Kenaz",
     "id": 4599,
-    "img": "https://static.divine-pride.net/images/items/item/4599.png"
+    "img": "https://static.divine-pride.net/images/items/item/4599.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Fogo +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Fogo +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Lichtern Laguz",
     "id": 4597,
-    "img": "https://static.divine-pride.net/images/items/item/4597.png"
+    "img": "https://static.divine-pride.net/images/items/item/4597.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Água +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Água +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Marduk",
     "id": 4112,
-    "img": "https://static.divine-pride.net/images/items/item/4112.png"
+    "img": "https://static.divine-pride.net/images/items/item/4112.png",
+    "efeitos": [
+     "Tolerância a Silêncio +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Maya Púrpura",
     "id": 4198,
-    "img": "https://static.divine-pride.net/images/items/item/4198.png"
+    "img": "https://static.divine-pride.net/images/items/item/4198.png",
+    "efeitos": [
+     "Mantém [Clarividência] ativo."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ninfa Perversa",
     "id": 4258,
-    "img": "https://static.divine-pride.net/images/items/item/4258.png"
+    "img": "https://static.divine-pride.net/images/items/item/4258.png",
+    "efeitos": [
+     "INT +1. SP máx. +50."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Fillia",
     "id": 300256,
-    "img": "https://static.divine-pride.net/images/items/item/300256.png"
+    "img": "https://static.divine-pride.net/images/items/item/300256.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico de propriedade Fogo +7%.",
+     "Custo de SP das habilidades +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Fulgor",
     "id": 300259,
-    "img": "https://static.divine-pride.net/images/items/item/300259.png"
+    "img": "https://static.divine-pride.net/images/items/item/300259.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico de propriedade Terra +7%.",
+     "Custo de SP das habilidades +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Lava",
     "id": 300258,
-    "img": "https://static.divine-pride.net/images/items/item/300258.png"
+    "img": "https://static.divine-pride.net/images/items/item/300258.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico de propriedade Sombrio +7%.",
+     "Custo de SP das habilidades +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Litus",
     "id": 300255,
-    "img": "https://static.divine-pride.net/images/items/item/300255.png"
+    "img": "https://static.divine-pride.net/images/items/item/300255.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico de propriedade Vento +7%.",
+     "Custo de SP das habilidades +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Vanilaqus",
     "id": 300257,
-    "img": "https://static.divine-pride.net/images/items/item/300257.png"
+    "img": "https://static.divine-pride.net/images/items/item/300257.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico de propriedade Água +7%.",
+     "Custo de SP das habilidades +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Salgueiro Ancião",
     "id": 4052,
-    "img": "https://static.divine-pride.net/images/items/item/4052.png"
+    "img": "https://static.divine-pride.net/images/items/item/4052.png",
+    "efeitos": [
+     "INT +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sanare Mutante",
     "id": 27309,
-    "img": "https://static.divine-pride.net/images/items/item/27309.png"
+    "img": "https://static.divine-pride.net/images/items/item/27309.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Sagrado +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Sagrado +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Serpente Suprema",
     "id": 4330,
-    "img": "https://static.divine-pride.net/images/items/item/4330.png"
+    "img": "https://static.divine-pride.net/images/items/item/4330.png",
+    "efeitos": [
+     "INT +3.",
+     "Tolerância a [Cegueira] e [Maldição] +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tikbalang",
     "id": 4586,
-    "img": "https://static.divine-pride.net/images/items/item/4586.png"
+    "img": "https://static.divine-pride.net/images/items/item/4586.png",
+    "efeitos": [
+     "ATQM +10.",
+     "Dano mágico de propriedade Vento +5%.",
+     "@Refino +9 ou mais:",
+     "Dano mágico de propriedade Vento +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Ungoliant",
     "id": 4336,
-    "img": "https://static.divine-pride.net/images/items/item/4336.png"
+    "img": "https://static.divine-pride.net/images/items/item/4336.png",
+    "efeitos": [
+     "Tolerância a Sangramento +100%.",
+     "Regeneração natural de HP +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vanberk",
     "id": 4411,
-    "img": "https://static.divine-pride.net/images/items/item/4411.png"
+    "img": "https://static.divine-pride.net/images/items/item/4411.png",
+    "efeitos": [
+     "FOR +2.",
+     "---",
+     "@Ao realizar ataques físicos:",
+     "0,5% de chance de ativar um [efeito] por 5 segundos.",
+     "---",
+     "@Efeito:",
+     "CRÍT +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vesper",
     "id": 4374,
-    "img": "https://static.divine-pride.net/images/items/item/4374.png"
+    "img": "https://static.divine-pride.net/images/items/item/4374.png",
+    "efeitos": [
+     "DES +2.",
+     "Ignora 30% da DEFM de monstros chefes."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vesper Selada",
     "id": 4503,
-    "img": "https://static.divine-pride.net/images/items/item/4503.png"
+    "img": "https://static.divine-pride.net/images/items/item/4503.png",
+    "efeitos": [
+     "DES +2.",
+     "---",
+     "Ignora 15% da DEFM de monstros Chefes.",
+     "@Refino +15 ou mais:",
+     "Ignora +10% adicional da DEFM de monstros Chefes."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ],
   "armadura": [
    {
     "nome": "Carta Agav",
     "id": 4409,
-    "img": "https://static.divine-pride.net/images/items/item/4409.png"
+    "img": "https://static.divine-pride.net/images/items/item/4409.png",
+    "efeitos": [
+     "DEF -10.",
+     "Dano mágico +5%.",
+     "---",
+     "@Magos e evoluções:",
+     "SP +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Amdarais",
     "id": 4601,
-    "img": "https://static.divine-pride.net/images/items/item/4601.png"
+    "img": "https://static.divine-pride.net/images/items/item/4601.png",
+    "efeitos": [
+     "Dano mágico +15%.",
+     "Dano físico contra monstros Normais e Chefes +15%.",
+     "---",
+     "@A cada 4 segundos:",
+     "Drena 666 de HP e 66 de SP do usuário.",
+     "---",
+     "@Ao desequipar:",
+     "Drena 6.666 de HP e 666 de SP do usuário."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Angeling",
     "id": 4054,
-    "img": "https://static.divine-pride.net/images/items/item/4054.png"
+    "img": "https://static.divine-pride.net/images/items/item/4054.png",
+    "efeitos": [
+     "Abençoa a vestimenta com a Propriedade Sagrado."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ant Buyanne",
     "id": 4451,
-    "img": "https://static.divine-pride.net/images/items/item/4451.png"
+    "img": "https://static.divine-pride.net/images/items/item/4451.png",
+    "efeitos": [
+     "ATQM +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Arenoso",
     "id": 4101,
-    "img": "https://static.divine-pride.net/images/items/item/4101.png"
+    "img": "https://static.divine-pride.net/images/items/item/4101.png",
+    "efeitos": [
+     "DEF +1.",
+     "Encanta a vestimenta com a propriedade Terra."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Argiope",
     "id": 4114,
-    "img": "https://static.divine-pride.net/images/items/item/4114.png"
+    "img": "https://static.divine-pride.net/images/items/item/4114.png",
+    "efeitos": [
+     "DEF +1.",
+     "Encanta a vestimenta com a propriedade Veneno."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bathory",
     "id": 4119,
-    "img": "https://static.divine-pride.net/images/items/item/4119.png"
+    "img": "https://static.divine-pride.net/images/items/item/4119.png",
+    "efeitos": [
+     "Encanta a vestimenta com a propriedade Sombrio."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bongun Ressentido",
     "id": 27083,
-    "img": "https://static.divine-pride.net/images/items/item/27083.png"
+    "img": "https://static.divine-pride.net/images/items/item/27083.png",
+    "efeitos": [
+     "ATQ e ATQM +20.",
+     "---",
+     "Conjunto",
+     "[Carta Bongun]",
+     "@Ao receber danos físicos:",
+     "2% de chance de se transformar em Bongun por 5 segundos.",
+     "---",
+     "@Durante a transformação:",
+     "Resistência ao monstro Munak -100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavalo-Marinho",
     "id": 4105,
-    "img": "https://static.divine-pride.net/images/items/item/4105.png"
+    "img": "https://static.divine-pride.net/images/items/item/4105.png",
+    "efeitos": [
+     "Tolerância a Congelamento +100%.",
+     "Resistência a propriedade Água +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Celacanto Sombrio",
     "id": 4527,
-    "img": "https://static.divine-pride.net/images/items/item/4527.png"
+    "img": "https://static.divine-pride.net/images/items/item/4527.png",
+    "efeitos": [
+     "HP máx. +10%. DEF +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Detardeurus",
     "id": 4386,
-    "img": "https://static.divine-pride.net/images/items/item/4386.png"
+    "img": "https://static.divine-pride.net/images/items/item/4386.png",
+    "efeitos": [
+     "DEFM -20.",
+     "Tolerância a Congelamento +100%.",
+     "---",
+     "@Ao receber danos mágicos:",
+     "7% de chance de autoconjurar [Proteger Terreno] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Doce Pesadelo",
     "id": 27101,
-    "img": "https://static.divine-pride.net/images/items/item/27101.png"
+    "img": "https://static.divine-pride.net/images/items/item/27101.png",
+    "efeitos": [
+     "ATQM +20.",
+     "A conjuração não pode ser interrompida.",
+     "---",
+     "Conjunto",
+     "[Gaiola Vampírica]",
+     "@A cada 3 refinos da armadura:",
+     "Dano mágico +1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Dofle",
     "id": 4523,
-    "img": "https://static.divine-pride.net/images/items/item/4523.png"
+    "img": "https://static.divine-pride.net/images/items/item/4523.png",
+    "descricao": "Encanta a vestimenta com a propriedade Água.",
+    "efeitos": [
+     "Resistência a raça Peixe +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Dokebi",
     "id": 4098,
-    "img": "https://static.divine-pride.net/images/items/item/4098.png"
+    "img": "https://static.divine-pride.net/images/items/item/4098.png",
+    "efeitos": [
+     "DEF +1.",
+     "Encanta a vestimenta com a propriedade Vento."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Druida Maligno",
     "id": 4141,
-    "img": "https://static.divine-pride.net/images/items/item/4141.png"
+    "img": "https://static.divine-pride.net/images/items/item/4141.png",
+    "efeitos": [
+     "INT +1. DEF +1.",
+     "Encanta a vestimenta com a propriedade Maldito."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ghostring",
     "id": 4047,
-    "img": "https://static.divine-pride.net/images/items/item/4047.png"
+    "img": "https://static.divine-pride.net/images/items/item/4047.png",
+    "descricao": "Encanta a vestimenta com a propriedade Fantasma.",
+    "efeitos": [
+     "Regeneração natural de HP -25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Hatii",
     "id": 4324,
-    "img": "https://static.divine-pride.net/images/items/item/4324.png"
+    "img": "https://static.divine-pride.net/images/items/item/4324.png",
+    "efeitos": [
+     "@Ao receber danos físicos:",
+     "50% de chance de infligir [Congelamento] no oponente."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mamute Rochoso",
     "id": 4462,
-    "img": "https://static.divine-pride.net/images/items/item/4462.png"
+    "img": "https://static.divine-pride.net/images/items/item/4462.png",
+    "efeitos": [
+     "DEF +5.",
+     "---",
+     "@Refino +12 ou mais:",
+     "HP máx. +10%.",
+     "DEF +20 adicional.",
+     "@Refino +14 ou mais:",
+     "HP máx. +3% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Marc",
     "id": 4105,
-    "img": "https://static.divine-pride.net/images/items/item/4105.png"
+    "img": "https://static.divine-pride.net/images/items/item/4105.png",
+    "efeitos": [
+     "Tolerância a Congelamento +100%.",
+     "Resistência a propriedade Água +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Orc Herói",
     "id": 4143,
-    "img": "https://static.divine-pride.net/images/items/item/4143.png"
+    "img": "https://static.divine-pride.net/images/items/item/4143.png",
+    "efeitos": [
+     "VIT +3.",
+     "Tolerância a [Atordoamento] +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pasana",
     "id": 4099,
-    "img": "https://static.divine-pride.net/images/items/item/4099.png"
+    "img": "https://static.divine-pride.net/images/items/item/4099.png",
+    "efeitos": [
+     "DEF +1.",
+     "Encanta a vestimenta com a propriedade Fogo."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta PecoPeco",
     "id": 4031,
-    "img": "https://static.divine-pride.net/images/items/item/4031.png"
+    "img": "https://static.divine-pride.net/images/items/item/4031.png",
+    "efeitos": [
+     "HP máx. +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Peixe-Espada",
     "id": 4089,
-    "img": "https://static.divine-pride.net/images/items/item/4089.png"
+    "img": "https://static.divine-pride.net/images/items/item/4089.png",
+    "efeitos": [
+     "DEF +1.",
+     "Encanta a vestimenta com a propriedade Água."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Polvo Gigante",
     "id": 4534,
-    "img": "https://static.divine-pride.net/images/items/item/4534.png"
+    "img": "https://static.divine-pride.net/images/items/item/4534.png",
+    "descricao": "HP máx. + 12%. Habilita [Esfera D'água] nv. 5.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Porcelio",
     "id": 4337,
-    "img": "https://static.divine-pride.net/images/items/item/4337.png"
+    "img": "https://static.divine-pride.net/images/items/item/4337.png",
+    "efeitos": [
+     "ATQ +25. DEF -5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pupa",
     "id": 4003,
-    "img": "https://static.divine-pride.net/images/items/item/4003.png"
+    "img": "https://static.divine-pride.net/images/items/item/4003.png",
+    "efeitos": [
+     "HP máx. +700"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta RSX-0806",
     "id": 4342,
-    "img": "https://static.divine-pride.net/images/items/item/4342.png"
+    "img": "https://static.divine-pride.net/images/items/item/4342.png",
+    "efeitos": [
+     "VIT +3.",
+     "Torna a armadura indestrutível em batalha.",
+     "Impede o usuário de ser empurrado."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Senhor dos Orcs",
     "id": 4135,
-    "img": "https://static.divine-pride.net/images/items/item/4135.png"
+    "img": "https://static.divine-pride.net/images/items/item/4135.png",
+    "efeitos": [
+     "Reflete 30% do dano físico corpo a corpo recebido."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Solidificador Ominoso",
     "id": 27114,
-    "img": "https://static.divine-pride.net/images/items/item/27114.png"
+    "img": "https://static.divine-pride.net/images/items/item/27114.png",
+    "efeitos": [
+     "DEF +50.",
+     "HP máx. +10%.",
+     "---",
+     "@A cada 3 refinos:",
+     "HP máx. +1%.",
+     "---",
+     "@Nv. base 160 ou mais:",
+     "VIT +3.",
+     "DEF +50 adicional.",
+     "---",
+     "Conjunto",
+     "[Carta Batedor Ominoso]",
+     "@A cada 3 refinos da armadura:",
+     "HP máx. +1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sombra do Guardião",
     "id": 4456,
-    "img": "https://static.divine-pride.net/images/items/item/4456.png"
+    "img": "https://static.divine-pride.net/images/items/item/4456.png",
+    "efeitos": [
+     "INT +5.",
+     "---",
+     "@Arquimagos e evoluções:",
+     "Conjuração fixa -50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tao Gunka",
     "id": 4302,
-    "img": "https://static.divine-pride.net/images/items/item/4302.png"
+    "img": "https://static.divine-pride.net/images/items/item/4302.png",
+    "efeitos": [
+     "HP máx. +100%",
+     "DEF e DEFM -50."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tao Gunka Selada",
     "id": 4493,
-    "img": "https://static.divine-pride.net/images/items/item/4493.png"
+    "img": "https://static.divine-pride.net/images/items/item/4493.png",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp"
    }
   ],
   "arma": [
    {
     "nome": "Carta Agressor",
     "id": 4246,
-    "img": "https://static.divine-pride.net/images/items/item/4246.png"
+    "img": "https://static.divine-pride.net/images/items/item/4246.png",
+    "efeitos": [
+     "Dano crítico +10%.",
+     "CRÍT +7 em oponentes das raças Humano e Humanoide.",
+     "---",
+     "Conjunto",
+     "[Carta Soldado]",
+     "[Carta Batedor]",
+     "[Carta Aquecedor]",
+     "[Carta Congelador]",
+     "FOR +10.",
+     "HP máx. +20%.",
+     "Regeneração natural de HP +50%.",
+     "@Ao realizar ataques físicos:",
+     "0,3% de chance de autoconjurar [Manejo Perfeito] nv. 1.",
+     "@Ao derrotar monstros:",
+     "5% de chance de derrubar Poção Vermelha.",
+     "@Espadachins e evoluções:",
+     "Recuperação de HP de Poção Vermelha, Amarela e Branca +50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Anaconda",
     "id": 4062,
-    "img": "https://static.divine-pride.net/images/items/item/4062.png"
+    "img": "https://static.divine-pride.net/images/items/item/4062.png",
+    "efeitos": [
+     "Dano físico contra oponentes de propriedade Veneno +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Andre",
     "id": 4043,
-    "img": "https://static.divine-pride.net/images/items/item/4043.png"
+    "img": "https://static.divine-pride.net/images/items/item/4043.png",
+    "efeitos": [
+     "ATQ +20"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Apocalipse Infernal",
     "id": 4477,
-    "img": "https://static.divine-pride.net/images/items/item/4477.png"
+    "img": "https://static.divine-pride.net/images/items/item/4477.png",
+    "efeitos": [
+     "Dano mágico contra a raça Demônio +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Aranha Pom",
     "id": 4514,
-    "img": "https://static.divine-pride.net/images/items/item/4514.png"
+    "img": "https://static.divine-pride.net/images/items/item/4514.png",
+    "efeitos": [
+     "Dano físico contra a raça Morto-Vivo +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Aunoe",
     "id": 4464,
-    "img": "https://static.divine-pride.net/images/items/item/4464.png"
+    "img": "https://static.divine-pride.net/images/items/item/4464.png",
+    "efeitos": [
+     "Dano crítico +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bafomé",
     "id": 4147,
-    "img": "https://static.divine-pride.net/images/items/item/4147.png"
+    "img": "https://static.divine-pride.net/images/items/item/4147.png",
+    "efeitos": [
+     "Precisão -10.",
+     "Mantém [Espalhar Dano] ativo."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Butoijo",
     "id": 4519,
-    "img": "https://static.divine-pride.net/images/items/item/4519.png"
+    "img": "https://static.divine-pride.net/images/items/item/4519.png",
+    "efeitos": [
+     "Dano físico contra a raça Anjo +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Caramelo",
     "id": 4063,
-    "img": "https://static.divine-pride.net/images/items/item/4063.png"
+    "img": "https://static.divine-pride.net/images/items/item/4063.png",
+    "efeitos": [
+     "Dano físico contra a raça Inseto +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavaleiro Branco",
     "id": 4608,
-    "img": "https://static.divine-pride.net/images/items/item/4608.png"
+    "img": "https://static.divine-pride.net/images/items/item/4608.png",
+    "efeitos": [
+     "ATQ +15.",
+     "Dano físico contra oponentes de tamanho Médio e Grande +20%.",
+     "---",
+     "Conjunto",
+     "[Carta Cavaleira Khalitzburg]",
+     "Dano físico contra oponentes de tamanho Médio e Grande +15% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavaleiro Branco Mutante",
     "id": 27384,
-    "img": "https://static.divine-pride.net/images/items/item/27384.png"
+    "img": "https://static.divine-pride.net/images/items/item/27384.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico contra oponentes de tamanho Médio e Grande +20%.",
+     "---",
+     "Conjunto",
+     "Carta Khalitzburg Mutante",
+     "Dano mágico contra oponentes de tamanho Médio e Grande +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavaleiro do Abismo",
     "id": 4140,
-    "img": "https://static.divine-pride.net/images/items/item/4140.png"
+    "img": "https://static.divine-pride.net/images/items/item/4140.png",
+    "efeitos": [
+     "Dano físico contra monstros Chefes +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavaleiro Mutante",
     "id": 27384,
-    "img": "https://static.divine-pride.net/images/items/item/27384.png"
+    "img": "https://static.divine-pride.net/images/items/item/27384.png",
+    "efeitos": [
+     "ATQM +15.",
+     "Dano mágico contra oponentes de tamanho Médio e Grande +20%.",
+     "---",
+     "Conjunto",
+     "Carta Khalitzburg Mutante",
+     "Dano mágico contra oponentes de tamanho Médio e Grande +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cientista da Regenschrim",
     "id": 300265,
-    "img": "https://static.divine-pride.net/images/items/item/300265.png"
+    "img": "https://static.divine-pride.net/images/items/item/300265.png",
+    "efeitos": [
+     "Dano mágico +5%.",
+     "---",
+     "@Armas do tipo Cajado de Duas Mãos:",
+     "Dano mágico de todas as propriedades +10%.",
+     "@A cada 3 refinos:",
+     "Dano mágico de todas as propriedades +2%.",
+     "@Nível base 200 ou mais:",
+     "A cada 3 refinos:",
+     "Dano mágico de todas as propriedades +3% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cobalto",
     "id": 4475,
-    "img": "https://static.divine-pride.net/images/items/item/4475.png"
+    "img": "https://static.divine-pride.net/images/items/item/4475.png",
+    "efeitos": [
+     "Dano mágico contra a raça Amorfo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Doppelganger",
     "id": 4142,
-    "img": "https://static.divine-pride.net/images/items/item/4142.png"
+    "img": "https://static.divine-pride.net/images/items/item/4142.png",
+    "efeitos": [
+     "Velocidade de ataque +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Drainliar",
     "id": 4069,
-    "img": "https://static.divine-pride.net/images/items/item/4069.png"
+    "img": "https://static.divine-pride.net/images/items/item/4069.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Água +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Drake",
     "id": 4137,
-    "img": "https://static.divine-pride.net/images/items/item/4137.png"
+    "img": "https://static.divine-pride.net/images/items/item/4137.png",
+    "descricao": "Anula a penalidade de tamanho das armas.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Drácula",
     "id": 4134,
-    "img": "https://static.divine-pride.net/images/items/item/4134.png"
+    "img": "https://static.divine-pride.net/images/items/item/4134.png",
+    "descricao": "10% de chance de converter 5% do dano físico causado em SP.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Escorpião",
     "id": 4068,
-    "img": "https://static.divine-pride.net/images/items/item/4068.png"
+    "img": "https://static.divine-pride.net/images/items/item/4068.png",
+    "efeitos": [
+     "Dano físico contra a raça Planta +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Esqueleto Arqueiro",
     "id": 4094,
-    "img": "https://static.divine-pride.net/images/items/item/4094.png"
+    "img": "https://static.divine-pride.net/images/items/item/4094.png",
+    "efeitos": [
+     "Dano físico à distância +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Esqueleto Operário",
     "id": 4092,
-    "img": "https://static.divine-pride.net/images/items/item/4092.png"
+    "img": "https://static.divine-pride.net/images/items/item/4092.png",
+    "efeitos": [
+     "ATQ +5.",
+     "Dano físico contra oponentes de tamanho médio +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Flora",
     "id": 4080,
-    "img": "https://static.divine-pride.net/images/items/item/4080.png"
+    "img": "https://static.divine-pride.net/images/items/item/4080.png",
+    "efeitos": [
+     "Dano físico contra a raça Peixe +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fragmento de Alma",
     "id": 27289,
-    "img": "https://static.divine-pride.net/images/items/item/27289.png"
+    "img": "https://static.divine-pride.net/images/items/item/27289.png",
+    "efeitos": [
+     "ATQM +5.",
+     "Dano mágico contra o tamanho Médio +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta General Tartaruga",
     "id": 4305,
-    "img": "https://static.divine-pride.net/images/items/item/4305.png"
+    "img": "https://static.divine-pride.net/images/items/item/4305.png",
+    "efeitos": [
+     "Dano físico contra monstros Normais e Chefes + 20%.",
+     "---",
+     "@Ao realizar ataques físicos:",
+     "3% de chance de autoconjurar [Impacto Explosivo] nv.10."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ghostring Caótico",
     "id": 27339,
-    "img": "https://static.divine-pride.net/images/items/item/27339.png"
+    "img": "https://static.divine-pride.net/images/items/item/27339.png",
+    "efeitos": [
+     "ATQ +20.",
+     "Dano físico contra os tamanhos Pequeno e Grande +25%.",
+     "---",
+     "Conjunto",
+     "[Carta Ghostring]",
+     "Dano físico +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Goblin",
     "id": 4060,
-    "img": "https://static.divine-pride.net/images/items/item/4060.png"
+    "img": "https://static.divine-pride.net/images/items/item/4060.png",
+    "efeitos": [
+     "Dano físico contra as raças Bruto e Doram +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Golem de Bradium",
     "id": 4472,
-    "img": "https://static.divine-pride.net/images/items/item/4472.png"
+    "img": "https://static.divine-pride.net/images/items/item/4472.png",
+    "efeitos": [
+     "Dano mágico contra as raças Bruto e Doram +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Hidra",
     "id": 4035,
-    "img": "https://static.divine-pride.net/images/items/item/4035.png"
+    "img": "https://static.divine-pride.net/images/items/item/4035.png",
+    "efeitos": [
+     "Dano físico contra as raças Humano e Humanoide +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Kaho",
     "id": 4065,
-    "img": "https://static.divine-pride.net/images/items/item/4065.png"
+    "img": "https://static.divine-pride.net/images/items/item/4065.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Terra +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Larva de Centopeia",
     "id": 4452,
-    "img": "https://static.divine-pride.net/images/items/item/4452.png"
+    "img": "https://static.divine-pride.net/images/items/item/4452.png",
+    "efeitos": [
+     "INT +1. ATQM +3."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Leão da Montanha",
     "id": 4453,
-    "img": "https://static.divine-pride.net/images/items/item/4453.png"
+    "img": "https://static.divine-pride.net/images/items/item/4453.png",
+    "efeitos": [
+     "ATQ +25."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Lobo do Deserto",
     "id": 4082,
-    "img": "https://static.divine-pride.net/images/items/item/4082.png"
+    "img": "https://static.divine-pride.net/images/items/item/4082.png",
+    "efeitos": [
+     "ATQ +5.",
+     "Dano físico contra oponentes de tamanho pequeno +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mandrágora",
     "id": 4030,
-    "img": "https://static.divine-pride.net/images/items/item/4030.png"
+    "img": "https://static.divine-pride.net/images/items/item/4030.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Vento +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mao Guai",
     "id": 4202,
-    "img": "https://static.divine-pride.net/images/items/item/4202.png"
+    "img": "https://static.divine-pride.net/images/items/item/4202.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Fantasma +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Marca-Tempo",
     "id": 4299,
-    "img": "https://static.divine-pride.net/images/items/item/4299.png"
+    "img": "https://static.divine-pride.net/images/items/item/4299.png",
+    "efeitos": [
+     "@Ao receber danos físicos corpo a corpo:",
+     "3% de chance de autoconjurar [Bloqueio] nv.3.",
+     "---",
+     "Ao aprender [Bloqueio] nv.10:",
+     "Autoconjura [Bloqueio] nv.10."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Minorous",
     "id": 4126,
-    "img": "https://static.divine-pride.net/images/items/item/4126.png"
+    "img": "https://static.divine-pride.net/images/items/item/4126.png",
+    "efeitos": [
+     "ATQ +5.",
+     "Dano físico contra oponentes de tamanho Grande +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mosca Caçadora",
     "id": 4115,
-    "img": "https://static.divine-pride.net/images/items/item/4115.png"
+    "img": "https://static.divine-pride.net/images/items/item/4115.png",
+    "efeitos": [
+     "3% de chance de converter 15% do dano físico causado em HP."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mímico do Pesadelo",
     "id": 4654,
-    "img": "https://static.divine-pride.net/images/items/item/4654.png"
+    "img": "https://static.divine-pride.net/images/items/item/4654.png",
+    "efeitos": [
+     "Dano mágico contra as raças Bruto e Morto-Vivo +5%.",
+     "Conjunto",
+     "[Carta Arclouse do Pesadelo]",
+     "Ignora 50% da DEFM das raças Bruto e Morto-Vivo."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Naga",
     "id": 4469,
-    "img": "https://static.divine-pride.net/images/items/item/4469.png"
+    "img": "https://static.divine-pride.net/images/items/item/4469.png",
+    "efeitos": [
+     "Dano mágico contra a raça Peixe +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Necromante",
     "id": 4440,
-    "img": "https://static.divine-pride.net/images/items/item/4440.png"
+    "img": "https://static.divine-pride.net/images/items/item/4440.png",
+    "efeitos": [
+     "@Em Cajados de uma ou duas mãos:",
+     "INT +1.",
+     "Ignora 2% da DEFM de monstros normais, chefes e personagens."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Nepenthes",
     "id": 4470,
-    "img": "https://static.divine-pride.net/images/items/item/4470.png"
+    "img": "https://static.divine-pride.net/images/items/item/4470.png",
+    "efeitos": [
+     "Dano mágico contra a raça Planta +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Nihil",
     "id": 27196,
-    "img": "https://static.divine-pride.net/images/items/item/27196.png"
+    "img": "https://static.divine-pride.net/images/items/item/27196.png",
+    "efeitos": [
+     "Dano mágico contra oponentes de tamanho Pequeno +15%.",
+     "---",
+     "Conjunto",
+     "[Carta Spica Nerius]",
+     "Dano mágico contra as raças Bruto e Doram +5%.",
+     "Dano mágico contra oponentes de tamanho Pequeno +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Orc Esqueleto",
     "id": 4085,
-    "img": "https://static.divine-pride.net/images/items/item/4085.png"
+    "img": "https://static.divine-pride.net/images/items/item/4085.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Sagrado +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ovo de Draco",
     "id": 4471,
-    "img": "https://static.divine-pride.net/images/items/item/4471.png"
+    "img": "https://static.divine-pride.net/images/items/item/4471.png",
+    "efeitos": [
+     "Dano mágico contra a raça Dragão +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ovo de Pecopeco",
     "id": 4007,
-    "img": "https://static.divine-pride.net/images/items/item/4007.png"
+    "img": "https://static.divine-pride.net/images/items/item/4007.png",
+    "efeitos": [
+     "Dano físico contra a raça Amorfo +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Papel",
     "id": 4172,
-    "img": "https://static.divine-pride.net/images/items/item/4172.png"
+    "img": "https://static.divine-pride.net/images/items/item/4172.png",
+    "efeitos": [
+     "Dano crítico +20%.",
+     "---",
+     "@A cada ataque físico:",
+     "Drena 1 de SP do usuário.",
+     "---",
+     "Conjunto",
+     "[Carta Shinobi]",
+     "[Carta Andarilho]",
+     "[Carta Zhu Po Long]",
+     "[Carta Rosa Selvagem]",
+     "AGI +5. FOR +5.",
+     "Velocidade de ataque +5%.",
+     "Aumenta a velocidade de movimento.",
+     "Desativa a autoconjuração de [Rapto].",
+     "Regenera 1 de SP do usuário a cada ataque físico.",
+     "@Gatunos e evoluções:",
+     "Anula o consumo de Gema ao usar habilidades."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pesar de Thanatos",
     "id": 4398,
-    "img": "https://static.divine-pride.net/images/items/item/4398.png"
+    "img": "https://static.divine-pride.net/images/items/item/4398.png",
+    "efeitos": [
+     "Dano mágico contra a raça Anjo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Petite",
     "id": 4118,
-    "img": "https://static.divine-pride.net/images/items/item/4118.png"
+    "img": "https://static.divine-pride.net/images/items/item/4118.png",
+    "efeitos": [
+     "Dano físico contra a raça Dragão +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pinguicula",
     "id": 4476,
-    "img": "https://static.divine-pride.net/images/items/item/4476.png"
+    "img": "https://static.divine-pride.net/images/items/item/4476.png",
+    "efeitos": [
+     "Dano mágico contra a raça Inseto +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Plaga Viciada",
     "id": 300114,
-    "img": "https://static.divine-pride.net/images/items/item/300114.png"
+    "img": "https://static.divine-pride.net/images/items/item/300114.png",
+    "efeitos": [
+     "@Bônus para armas do tipo Cajado ou Cajado de Duas Mãos:",
+     "Dano mágico de propriedade Neutro +10%.",
+     "@Refino +10 ou mais:",
+     "Dano mágico de propriedade Neutro +10% adicional.",
+     "@Refino +14 ou mais:",
+     "Dano mágico de propriedade Neutro +10% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Poring Noel",
     "id": 4005,
-    "img": "https://static.divine-pride.net/images/items/item/4005.png"
+    "img": "https://static.divine-pride.net/images/items/item/4005.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Sombrio +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Samurai Encarnado",
     "id": 4263,
-    "img": "https://static.divine-pride.net/images/items/item/4263.png"
+    "img": "https://static.divine-pride.net/images/items/item/4263.png",
+    "efeitos": [
+     "Ignora 100% da DEF dos personagens e monstros normais.",
+     "---",
+     "Regeneração natural de HP -100%.",
+     "Drena 666 de HP do usuário a cada 10 segundos.",
+     "Drena 999 de HP ao desequipar."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sedora",
     "id": 4521,
-    "img": "https://static.divine-pride.net/images/items/item/4521.png"
+    "img": "https://static.divine-pride.net/images/items/item/4521.png",
+    "efeitos": [
+     "Dano crítico +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Strouf",
     "id": 4111,
-    "img": "https://static.divine-pride.net/images/items/item/4111.png"
+    "img": "https://static.divine-pride.net/images/items/item/4111.png",
+    "efeitos": [
+     "Dano físico contra a raça Demônio +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ursinhos Coloridos",
     "id": 27286,
-    "img": "https://static.divine-pride.net/images/items/item/27286.png"
+    "img": "https://static.divine-pride.net/images/items/item/27286.png",
+    "efeitos": [
+     "ATQM +5.",
+     "Dano mágico contra o tamanho Grande +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vadon",
     "id": 4049,
-    "img": "https://static.divine-pride.net/images/items/item/4049.png"
+    "img": "https://static.divine-pride.net/images/items/item/4049.png",
+    "efeitos": [
+     "Dano físico contra a propriedade Fogo +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Zakudam",
     "id": 4474,
-    "img": "https://static.divine-pride.net/images/items/item/4474.png"
+    "img": "https://static.divine-pride.net/images/items/item/4474.png",
+    "efeitos": [
+     "Dano mágico contra as raças Humano e Humanoide +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Zipper",
     "id": 4281,
-    "img": "https://static.divine-pride.net/images/items/item/4281.png"
+    "img": "https://static.divine-pride.net/images/items/item/4281.png",
+    "efeitos": [
+     "ATQ +30.",
+     "Drena 1 de SP por ataque.",
+     "---",
+     "@Mercadores e evoluções:",
+     "Torna a arma indestrutível em batalha."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Árvore Anciã",
     "id": 4473,
-    "img": "https://static.divine-pride.net/images/items/item/4473.png"
+    "img": "https://static.divine-pride.net/images/items/item/4473.png",
+    "efeitos": [
+     "Dano mágico contra a raça Morto-Vivo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ],
   "escudo": [
    {
     "nome": "Carta Alice",
     "id": 4253,
-    "img": "https://static.divine-pride.net/images/items/item/4253.png"
+    "img": "https://static.divine-pride.net/images/items/item/4253.png",
+    "efeitos": [
+     "Resistência a monstros chefes +40%.",
+     "Resistência a monstros normais -40%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Anubis",
     "id": 4138,
-    "img": "https://static.divine-pride.net/images/items/item/4138.png"
+    "img": "https://static.divine-pride.net/images/items/item/4138.png",
+    "efeitos": [
+     "Resistência a raça Anjo +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Basilisco Guarda",
     "id": 4660,
-    "img": "https://static.divine-pride.net/images/items/item/4660.png"
+    "img": "https://static.divine-pride.net/images/items/item/4660.png",
+    "efeitos": [
+     "Resistência a oponentes de tamanho Pequeno e Médio +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Besouro-Ladrão Dourado",
     "id": 4128,
-    "img": "https://static.divine-pride.net/images/items/item/4128.png"
+    "img": "https://static.divine-pride.net/images/items/item/4128.png",
+    "efeitos": [
+     "Mantém [Imunidade Mágica] ativo.",
+     "---",
+     "Custo de SP das habilidades +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bijou",
     "id": 4636,
-    "img": "https://static.divine-pride.net/images/items/item/4636.png"
+    "img": "https://static.divine-pride.net/images/items/item/4636.png",
+    "efeitos": [
+     "Dano mágico +10%.",
+     "Dano físico contra monstros Normais e Chefes +10%.",
+     "Tolerância a Congelamento +100%.",
+     "---",
+     "Conjunto",
+     "[Carta Amdarais Imortal]",
+     "Resistência as propriedades Sombrio e Maldito +100%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Brasa",
     "id": 27353,
-    "img": "https://static.divine-pride.net/images/items/item/27353.png"
+    "img": "https://static.divine-pride.net/images/items/item/27353.png",
+    "efeitos": [
+     "Resistência a raça Demônio +15%.",
+     "Resistência a oponentes de propriedade Neutro +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cavaleira Khalitzburg",
     "id": 4609,
-    "img": "https://static.divine-pride.net/images/items/item/4609.png"
+    "img": "https://static.divine-pride.net/images/items/item/4609.png",
+    "efeitos": [
+     "DEF +20.",
+     "Resistência a oponentes de tamanho Médio e Grande +25%.",
+     "---",
+     "Conjunto",
+     "[Carta Cavaleiro Branco]",
+     "Resistência a oponentes de tamanho Médio e Grande +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Centopeia",
     "id": 4447,
-    "img": "https://static.divine-pride.net/images/items/item/4447.png"
+    "img": "https://static.divine-pride.net/images/items/item/4447.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Veneno +20%.",
+     "Dano físico contra oponentes de propriedade Veneno +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cornus",
     "id": 4448,
-    "img": "https://static.divine-pride.net/images/items/item/4448.png"
+    "img": "https://static.divine-pride.net/images/items/item/4448.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Sagrado +20%.",
+     "Dano físico contra oponentes de propriedade Sagrado +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Crânio Flamejante",
     "id": 4439,
-    "img": "https://static.divine-pride.net/images/items/item/4439.png"
+    "img": "https://static.divine-pride.net/images/items/item/4439.png",
+    "efeitos": [
+     "Tolerância a Petrificação, Atordoamento, Maldição e Cegueira +30%.",
+     "---",
+     "@Ao sofrer danos físicos:",
+     "5% de chance de infligir Petrificação, Atordoamento, Maldição ou Cegueira no oponente."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Draco",
     "id": 4444,
-    "img": "https://static.divine-pride.net/images/items/item/4444.png"
+    "img": "https://static.divine-pride.net/images/items/item/4444.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Terra +20%.",
+     "Dano físico contra oponentes de propriedade Terra +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Elemental da Água",
     "id": 4443,
-    "img": "https://static.divine-pride.net/images/items/item/4443.png"
+    "img": "https://static.divine-pride.net/images/items/item/4443.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Água +20%.",
+     "Dano físico contra oponentes de propriedade Água +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Executor",
     "id": 4250,
-    "img": "https://static.divine-pride.net/images/items/item/4250.png"
+    "img": "https://static.divine-pride.net/images/items/item/4250.png",
+    "efeitos": [
+     "DEF +1.",
+     "Resistência a oponentes de tamanho Grande +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Explosão",
     "id": 27349,
-    "img": "https://static.divine-pride.net/images/items/item/27349.png"
+    "img": "https://static.divine-pride.net/images/items/item/27349.png",
+    "efeitos": [
+     "Resistência a raça Dragão +15%.",
+     "Resistência a oponentes de propriedade Fogo +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Golem de Fogo",
     "id": 27029,
-    "img": "https://static.divine-pride.net/images/items/item/27029.png"
+    "img": "https://static.divine-pride.net/images/items/item/27029.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Fogo +20%.",
+     "Dano físico contra oponentes de propriedade Fogo +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Guerreiro Orc",
     "id": 4066,
-    "img": "https://static.divine-pride.net/images/items/item/4066.png"
+    "img": "https://static.divine-pride.net/images/items/item/4066.png",
+    "efeitos": [
+     "Resistência às raças Bruto e Doram +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Hodremlin",
     "id": 4413,
-    "img": "https://static.divine-pride.net/images/items/item/4413.png"
+    "img": "https://static.divine-pride.net/images/items/item/4413.png",
+    "efeitos": [
+     "Resistência a oponentes de todos os Tamanhos +15%.",
+     "---",
+     "@Ao receber danos físicos ou mágicos:",
+     "0,3% de chance de ativar um [efeito] por 10 segundos.",
+     "---",
+     "@Efeito:",
+     "Esquiva perfeita +30."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Khalitzburg",
     "id": 4136,
-    "img": "https://static.divine-pride.net/images/items/item/4136.png"
+    "img": "https://static.divine-pride.net/images/items/item/4136.png",
+    "efeitos": [
+     "Resistência a raça Demônio +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Khalitzburg Mutante",
     "id": 27385,
-    "img": "https://static.divine-pride.net/images/items/item/27385.png"
+    "img": "https://static.divine-pride.net/images/items/item/27385.png",
+    "efeitos": [
+     "DEFM +10.",
+     "Resistência a oponentes de tamanho Médio e Grande +25%.",
+     "---",
+     "Conjunto",
+     "[Carta Cavaleiro Mutante]",
+     "Resistência a oponentes de tamanho Médio e Grande +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Marse Abismal",
     "id": 300143,
-    "img": "https://static.divine-pride.net/images/items/item/300143.png"
+    "img": "https://static.divine-pride.net/images/items/item/300143.png",
+    "efeitos": [
+     "Resistência a raça Inseto +15%.",
+     "Resistência a oponentes de propriedade Terra +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Maya",
     "id": 4146,
-    "img": "https://static.divine-pride.net/images/items/item/4146.png"
+    "img": "https://static.divine-pride.net/images/items/item/4146.png",
+    "descricao": "50% de chance de refletir magias de alvo único recebidas.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Maya Selada",
     "id": 27212,
-    "img": "https://static.divine-pride.net/images/items/item/27212.png"
+    "img": "https://static.divine-pride.net/images/items/item/27212.png",
+    "efeitos": [
+     "15% de chance de refletir magias de alvo único recebidas.",
+     "@Refino +15 ou mais:",
+     "Chance de reflexão +15% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Medusa",
     "id": 4124,
-    "img": "https://static.divine-pride.net/images/items/item/4124.png"
+    "img": "https://static.divine-pride.net/images/items/item/4124.png",
+    "efeitos": [
+     "Tolerância a Petrificação +100%.",
+     "Resistência a raça Demônio +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mosca Caótica",
     "id": 27337,
-    "img": "https://static.divine-pride.net/images/items/item/27337.png"
+    "img": "https://static.divine-pride.net/images/items/item/27337.png",
+    "efeitos": [
+     "Resistência à raça Inseto +15%.",
+     "Resistência a oponentes de propriedade Vento +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mysteltainn",
     "id": 4207,
-    "img": "https://static.divine-pride.net/images/items/item/4207.png"
+    "img": "https://static.divine-pride.net/images/items/item/4207.png",
+    "efeitos": [
+     "DEF +1.",
+     "Resistência a oponentes de tamanho Pequeno +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ovo de Andre",
     "id": 4013,
-    "img": "https://static.divine-pride.net/images/items/item/4013.png"
+    "img": "https://static.divine-pride.net/images/items/item/4013.png",
+    "efeitos": [
+     "HP máx. +5%"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Penomena",
     "id": 4314,
-    "img": "https://static.divine-pride.net/images/items/item/4314.png"
+    "img": "https://static.divine-pride.net/images/items/item/4314.png",
+    "efeitos": [
+     "Resistência a raça Amorfo +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Petite Voador",
     "id": 4120,
-    "img": "https://static.divine-pride.net/images/items/item/4120.png"
+    "img": "https://static.divine-pride.net/images/items/item/4120.png",
+    "efeitos": [
+     "Resistência a raça Dragão +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Poporing Caótico",
     "id": 27341,
-    "img": "https://static.divine-pride.net/images/items/item/27341.png"
+    "img": "https://static.divine-pride.net/images/items/item/27341.png",
+    "efeitos": [
+     "Resistência a raça Peixe +15%.",
+     "Resistência a oponentes de propriedade Água +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pé-Grande",
     "id": 4074,
-    "img": "https://static.divine-pride.net/images/items/item/4074.png"
+    "img": "https://static.divine-pride.net/images/items/item/4074.png",
+    "efeitos": [
+     "Resistência a raça Inseto +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Rafflesia Anoldi",
     "id": 4515,
-    "img": "https://static.divine-pride.net/images/items/item/4515.png"
+    "img": "https://static.divine-pride.net/images/items/item/4515.png",
+    "efeitos": [
+     "Resistência a raça Planta +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Rafllesia",
     "id": 4083,
-    "img": "https://static.divine-pride.net/images/items/item/4083.png"
+    "img": "https://static.divine-pride.net/images/items/item/4083.png",
+    "efeitos": [
+     "Resistência a raça Peixe +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sapo de Thara",
     "id": 4058,
-    "img": "https://static.divine-pride.net/images/items/item/4058.png"
+    "img": "https://static.divine-pride.net/images/items/item/4058.png",
+    "efeitos": [
+     "Resistência as raças Humano e Humanoide +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sombra Obscura",
     "id": 4449,
-    "img": "https://static.divine-pride.net/images/items/item/4449.png"
+    "img": "https://static.divine-pride.net/images/items/item/4449.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Sombrio +20%.",
+     "Dano físico contra oponentes de propriedade Sombrio +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sorrateiro Caótico",
     "id": 27336,
-    "img": "https://static.divine-pride.net/images/items/item/27336.png"
+    "img": "https://static.divine-pride.net/images/items/item/27336.png",
+    "efeitos": [
+     "Resistência as raças Bruto e Doram +15%.",
+     "Resistência a oponentes de propriedade Veneno +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tatacho",
     "id": 4442,
-    "img": "https://static.divine-pride.net/images/items/item/4442.png"
+    "img": "https://static.divine-pride.net/images/items/item/4442.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Neutro +20%.",
+     "Dano físico contra oponentes de propriedade Neutro +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tirfing",
     "id": 4254,
-    "img": "https://static.divine-pride.net/images/items/item/4254.png"
+    "img": "https://static.divine-pride.net/images/items/item/4254.png",
+    "efeitos": [
+     "DEF +1.",
+     "Resistência a oponentes de tamanho Médio +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ursinho",
     "id": 4340,
-    "img": "https://static.divine-pride.net/images/items/item/4340.png"
+    "img": "https://static.divine-pride.net/images/items/item/4340.png",
+    "efeitos": [
+     "Resistência a raça Morto-Vivo +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vespa Vagalume",
     "id": 4445,
-    "img": "https://static.divine-pride.net/images/items/item/4445.png"
+    "img": "https://static.divine-pride.net/images/items/item/4445.png",
+    "efeitos": [
+     "Resistência a oponentes de propriedade Vento +20%.",
+     "Dano físico contra oponentes de propriedade Vento +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ],
   "capa": [
    {
     "nome": "Carta Algoz Eremes",
     "id": 4674,
-    "img": "https://static.divine-pride.net/images/items/item/4674.png"
+    "img": "https://static.divine-pride.net/images/items/item/4674.png",
+    "efeitos": [
+     "@Sicários e evoluções:",
+     "Esquiva perfeita +10.",
+     "Dano físico contra todas as raças +15%.",
+     "---",
+     "@Refino +10 ou mais:",
+     "Todos os atributos +10.",
+     "---",
+     "@Nv. base 175 ou mais:",
+     "Todos os atributos +10 adicional.",
+     "---",
+     "Conjunto",
+     "[Carta Alma de Eremes]",
+     "@Ao realizar ataques físicos:",
+     "3% de chance de se transformar em Eremes Guile por 6 segundos.",
+     "---",
+     "@Durante a transformação:",
+     "ATQ +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Aliot",
     "id": 4402,
-    "img": "https://static.divine-pride.net/images/items/item/4402.png"
+    "img": "https://static.divine-pride.net/images/items/item/4402.png",
+    "descricao": "Espadachins, Mercadores, Gatunos e evoluções:",
+    "efeitos": [
+     "FOR +2. HP máx. +5%.",
+     "---",
+     "Magos, Noviços, Arqueiros e evoluções:",
+     "INT +2. SP máx. +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ancião Ancestral",
     "id": 4629,
-    "img": "https://static.divine-pride.net/images/items/item/4629.png"
+    "img": "https://static.divine-pride.net/images/items/item/4629.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "@A cada refino:",
+     "Dano mágico de propriedade Terra +3%.",
+     "Conjunto",
+     "[Carta Diretor]",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Antigo Livro Danificado",
     "id": 4596,
-    "img": "https://static.divine-pride.net/images/items/item/4596.png"
+    "img": "https://static.divine-pride.net/images/items/item/4596.png",
+    "efeitos": [
+     "@A cada 10 de INT base:",
+     "ATQM +5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Arqueiro Wootan",
     "id": 27296,
-    "img": "https://static.divine-pride.net/images/items/item/27296.png"
+    "img": "https://static.divine-pride.net/images/items/item/27296.png",
+    "efeitos": [
+     "@A cada 10 de DES base:",
+     "Velocidade de ataque +1%.",
+     "Em armas do tipo Arco, dano físico à distância +1%.",
+     "---",
+     "@DES base 120 ou mais:",
+     "ATQ +40."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cenere",
     "id": 4595,
-    "img": "https://static.divine-pride.net/images/items/item/4595.png"
+    "img": "https://static.divine-pride.net/images/items/item/4595.png",
+    "efeitos": [
+     "@A cada 10 de AGI base:",
+     "Velocidade de ataque +2%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Deviling",
     "id": 4174,
-    "img": "https://static.divine-pride.net/images/items/item/4174.png"
+    "img": "https://static.divine-pride.net/images/items/item/4174.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +50%.",
+     "Resistência as propriedades Fogo, Água, Terra, Vento, Maldito, Fantasma, Sombrio, Sagrado e Veneno -50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Disparador de Pedras",
     "id": 27295,
-    "img": "https://static.divine-pride.net/images/items/item/27295.png"
+    "img": "https://static.divine-pride.net/images/items/item/27295.png",
+    "efeitos": [
+     "@A cada 10 de SOR base:",
+     "Dano crítico +1%.",
+     "Velocidade de ataque +1%.",
+     "---",
+     "@SOR base 120 ou mais:",
+     "Dano crítico +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fen Absimal",
     "id": 300149,
-    "img": "https://static.divine-pride.net/images/items/item/300149.png"
+    "img": "https://static.divine-pride.net/images/items/item/300149.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "@A cada refino:",
+     "Dano mágico de propriedade Vento +3%.",
+     "---",
+     "Conjunto",
+     "[Carta Obeaune Abismal]",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Filhote de Orc",
     "id": 4375,
-    "img": "https://static.divine-pride.net/images/items/item/4375.png"
+    "img": "https://static.divine-pride.net/images/items/item/4375.png",
+    "efeitos": [
+     "Esquiva +10.",
+     "Resistência a propriedade Neutro +10%.",
+     "@Refino +9 ou mais:",
+     "Esquiva +5 adicional.",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Gabiru",
     "id": 27176,
-    "img": "https://static.divine-pride.net/images/items/item/27176.png"
+    "img": "https://static.divine-pride.net/images/items/item/27176.png",
+    "efeitos": [
+     "@A cada 10 de FOR base:",
+     "ATQ +3.",
+     "Velocidade de ataque +1%.",
+     "@FOR base 120 ou mais:",
+     "ATQ +40."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Galactor",
     "id": 4152,
-    "img": "https://static.divine-pride.net/images/items/item/4152.png"
+    "img": "https://static.divine-pride.net/images/items/item/4152.png",
+    "efeitos": [
+     "Regeneração de HP de Suco de Maçã, Banana e Cenoura +50%.",
+     "---",
+     "@Ao derrotar monstros da raça Inseto:",
+     "3% de chance de derrubar Suco de Maçã, Banana ou Cenoura."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Golem Ancestral",
     "id": 27292,
-    "img": "https://static.divine-pride.net/images/items/item/27292.png"
+    "img": "https://static.divine-pride.net/images/items/item/27292.png",
+    "efeitos": [
+     "@A cada 10 de VIT base:",
+     "HP máx. +150.",
+     "Velocidade de ataque +1%.",
+     "---",
+     "@VIT base 120 ou mais:",
+     "Pós-conjuração -3%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Harpia",
     "id": 4325,
-    "img": "https://static.divine-pride.net/images/items/item/4325.png"
+    "img": "https://static.divine-pride.net/images/items/item/4325.png",
+    "efeitos": [
+     "Dano de [Ataque Espiritual] +5%.",
+     "Resistência a propriedade Neutro +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Hode",
     "id": 4081,
-    "img": "https://static.divine-pride.net/images/items/item/4081.png"
+    "img": "https://static.divine-pride.net/images/items/item/4081.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência à propriedade Terra +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Jakk",
     "id": 4109,
-    "img": "https://static.divine-pride.net/images/items/item/4109.png"
+    "img": "https://static.divine-pride.net/images/items/item/4109.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Fogo +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Jejeling",
     "id": 4589,
-    "img": "https://static.divine-pride.net/images/items/item/4589.png"
+    "img": "https://static.divine-pride.net/images/items/item/4589.png",
+    "efeitos": [
+     "@A cada 10 de VIT base:",
+     "HP máx. +200."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Larva de Verme",
     "id": 27167,
-    "img": "https://static.divine-pride.net/images/items/item/27167.png"
+    "img": "https://static.divine-pride.net/images/items/item/27167.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "---",
+     "@A cada refino:",
+     "Dano mágico de propriedade Água +3%.",
+     "---",
+     "Conjunto",
+     "[Carta Ovo de Verme com Rosto]",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Marionete",
     "id": 4113,
-    "img": "https://static.divine-pride.net/images/items/item/4113.png"
+    "img": "https://static.divine-pride.net/images/items/item/4113.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Fantasma +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Marte",
     "id": 4095,
-    "img": "https://static.divine-pride.net/images/items/item/4095.png"
+    "img": "https://static.divine-pride.net/images/items/item/4095.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Água +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Menblatt",
     "id": 4593,
-    "img": "https://static.divine-pride.net/images/items/item/4593.png"
+    "img": "https://static.divine-pride.net/images/items/item/4593.png",
+    "efeitos": [
+     "@A cada 10 de DES base:",
+     "Dano físico à distância +1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Múmia Anciã do Pesadelo",
     "id": 4657,
-    "img": "https://static.divine-pride.net/images/items/item/4657.png"
+    "img": "https://static.divine-pride.net/images/items/item/4657.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "@A cada refino:",
+     "Dano mágico de propriedade Fogo +3%.",
+     "Conjunto",
+     "[Carta Múmia do Pesadelo]",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Nuvem Tóxica",
     "id": 4334,
-    "img": "https://static.divine-pride.net/images/items/item/4334.png"
+    "img": "https://static.divine-pride.net/images/items/item/4334.png",
+    "efeitos": [
+     "Resistência a danos físicos a distância +10%.",
+     "Resistência a dano de propriedade Neutro +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Névoa",
     "id": 4108,
-    "img": "https://static.divine-pride.net/images/items/item/4108.png"
+    "img": "https://static.divine-pride.net/images/items/item/4108.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Veneno +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Obsidiana Sinistra",
     "id": 27290,
-    "img": "https://static.divine-pride.net/images/items/item/27290.png"
+    "img": "https://static.divine-pride.net/images/items/item/27290.png",
+    "efeitos": [
+     "@A cada 10 de AGI base:",
+     "Esquiva +3.",
+     "Velocidade de ataque +1%.",
+     "---",
+     "@AGI base 120 ou mais:",
+     "Velocidade de ataque +1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Orc Zumbi",
     "id": 4071,
-    "img": "https://static.divine-pride.net/images/items/item/4071.png"
+    "img": "https://static.divine-pride.net/images/items/item/4071.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Maldito +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Petal",
     "id": 4594,
-    "img": "https://static.divine-pride.net/images/items/item/4594.png"
+    "img": "https://static.divine-pride.net/images/items/item/4594.png",
+    "efeitos": [
+     "@A cada 10 de SOR base:",
+     "Dano crítico +2%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pitaya Amarela",
     "id": 300122,
-    "img": "https://static.divine-pride.net/images/items/item/300122.png"
+    "img": "https://static.divine-pride.net/images/items/item/300122.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "@A cada refino:",
+     "Dano mágico de propriedade Sagrado +3%.",
+     "---",
+     "Conjunto",
+     "Carta Marc Escaldado",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Pitaya Roxa",
     "id": 300123,
-    "img": "https://static.divine-pride.net/images/items/item/300123.png"
+    "img": "https://static.divine-pride.net/images/items/item/300123.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +15%.",
+     "@A cada refino:",
+     "Dano mágico de propriedade Neutro +3%.",
+     "---",
+     "Conjunto",
+     "Carta Marc Escaldado",
+     "Resistência a propriedade Neutro +5% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Poeira",
     "id": 4056,
-    "img": "https://static.divine-pride.net/images/items/item/4056.png"
+    "img": "https://static.divine-pride.net/images/items/item/4056.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Vento +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Galensis",
     "id": 300261,
-    "img": "https://static.divine-pride.net/images/items/item/300261.png"
+    "img": "https://static.divine-pride.net/images/items/item/300261.png",
+    "efeitos": [
+     "@A cada 10 de SOR base:",
+     "CRÍT +2.",
+     "---",
+     "@SOR base 125 ou mais:",
+     "Dano crítico +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Quimera Napeo",
     "id": 300260,
-    "img": "https://static.divine-pride.net/images/items/item/300260.png"
+    "img": "https://static.divine-pride.net/images/items/item/300260.png",
+    "efeitos": [
+     "@A cada 10 de INT base:",
+     "ATQM +5.",
+     "---",
+     "@INT base 125 ou mais:",
+     "ATQM +60."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Raflésia Superior",
     "id": 300084,
-    "img": "https://static.divine-pride.net/images/items/item/300084.png"
+    "img": "https://static.divine-pride.net/images/items/item/300084.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência à propriedade Sagrado 30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Raydric",
     "id": 4133,
-    "img": "https://static.divine-pride.net/images/items/item/4133.png"
+    "img": "https://static.divine-pride.net/images/items/item/4133.png",
+    "efeitos": [
+     "Resistência a propriedade Neutro +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sussurro",
     "id": 4102,
-    "img": "https://static.divine-pride.net/images/items/item/4102.png"
+    "img": "https://static.divine-pride.net/images/items/item/4102.png",
+    "efeitos": [
+     "Esquiva +20.",
+     "Resistência a propriedade Fantasma -50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tapuru",
     "id": 27177,
-    "img": "https://static.divine-pride.net/images/items/item/27177.png"
+    "img": "https://static.divine-pride.net/images/items/item/27177.png",
+    "efeitos": [
+     "@A cada 10 de INT base:",
+     "ATQM +3.",
+     "Velocidade de ataque +1%.",
+     "@INT base 120 ou mais:",
+     "ATQM +40."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Wakwak",
     "id": 4588,
-    "img": "https://static.divine-pride.net/images/items/item/4588.png"
+    "img": "https://static.divine-pride.net/images/items/item/4588.png",
+    "efeitos": [
+     "@A cada 10 de FOR base:",
+     "ATQ +5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ísis",
     "id": 4116,
-    "img": "https://static.divine-pride.net/images/items/item/4116.png"
+    "img": "https://static.divine-pride.net/images/items/item/4116.png",
+    "efeitos": [
+     "Esquiva +5.",
+     "Resistência a propriedade Sombrio +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ],
   "calcado": [
    {
     "nome": "Carta Acidus Dourado",
     "id": 4378,
-    "img": "https://static.divine-pride.net/images/items/item/4378.png"
+    "img": "https://static.divine-pride.net/images/items/item/4378.png",
+    "efeitos": [
+     "HP e SP máx. +8%.",
+     "Regeneração natural de HP e SP +5%.",
+     "---",
+     "@Refino +5 ou mais:",
+     "HP e SP máx -4%.",
+     "Regeneração natural de HP e SP -5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Am Mut",
     "id": 4245,
-    "img": "https://static.divine-pride.net/images/items/item/4245.png"
+    "img": "https://static.divine-pride.net/images/items/item/4245.png",
+    "efeitos": [
+     "Resistência as raças Humano e Humanoide -20%.",
+     "EXP adquirida por oponentes da raça Humanoide +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Amon Ra",
     "id": 4236,
-    "img": "https://static.divine-pride.net/images/items/item/4236.png"
+    "img": "https://static.divine-pride.net/images/items/item/4236.png",
+    "efeitos": [
+     "Todos os atributos +1.",
+     "---",
+     "@Ao receber danos físicos corpo a corpo:",
+     "3% de chance de autoconjurar [Kyrie Eleison] nv.10.",
+     "@INT base 99 ou mais:",
+     "Chance de autoconjuração +7% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Assistente",
     "id": 300081,
-    "img": "https://static.divine-pride.net/images/items/item/300081.png"
+    "img": "https://static.divine-pride.net/images/items/item/300081.png",
+    "efeitos": [
+     "INT +2.",
+     "HP e SP máx. +10%.",
+     "Dano de [Bolas de Fogo] +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Besouro-Ladrão Macho",
     "id": 4050,
-    "img": "https://static.divine-pride.net/images/items/item/4050.png"
+    "img": "https://static.divine-pride.net/images/items/item/4050.png",
+    "efeitos": [
+     "AGI +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Bispo Decadente",
     "id": 4441,
-    "img": "https://static.divine-pride.net/images/items/item/4441.png"
+    "img": "https://static.divine-pride.net/images/items/item/4441.png",
+    "efeitos": [
+     "Dano mágico +10%.",
+     "SP máx. -50%.",
+     "Dano mágico contra as raças Humano, Humanoide e Anjo +50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Chonchon",
     "id": 4009,
-    "img": "https://static.divine-pride.net/images/items/item/4009.png"
+    "img": "https://static.divine-pride.net/images/items/item/4009.png",
+    "efeitos": [
+     "AGI +1, Esquiva +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cookie Natalino",
     "id": 4235,
-    "img": "https://static.divine-pride.net/images/items/item/4235.png"
+    "img": "https://static.divine-pride.net/images/items/item/4235.png",
+    "efeitos": [
+     "Resistência a monstros da raça Anjo -20%.",
+     "EXP adquirida por monstros da raça Anjo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Diabinho",
     "id": 4204,
-    "img": "https://static.divine-pride.net/images/items/item/4204.png"
+    "img": "https://static.divine-pride.net/images/items/item/4204.png",
+    "efeitos": [
+     "Resistência as raças Bruto e Doram -20%.",
+     "EXP adquirida por monstros da raça Bruto +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Eddga",
     "id": 4123,
-    "img": "https://static.divine-pride.net/images/items/item/4123.png"
+    "img": "https://static.divine-pride.net/images/items/item/4123.png",
+    "efeitos": [
+     "Mantém [Vigor] ativo.",
+     "HP máx. -25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Eggyra",
     "id": 4070,
-    "img": "https://static.divine-pride.net/images/items/item/4070.png"
+    "img": "https://static.divine-pride.net/images/items/item/4070.png",
+    "efeitos": [
+     "Regeneração natural de SP +15%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Esqueleto General",
     "id": 4221,
-    "img": "https://static.divine-pride.net/images/items/item/4221.png"
+    "img": "https://static.divine-pride.net/images/items/item/4221.png",
+    "efeitos": [
+     "Resistência a monstros da raça Inseto -20%.",
+     "EXP adquirida por monstros da raça Inseto +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Estrondo",
     "id": 4267,
-    "img": "https://static.divine-pride.net/images/items/item/4267.png"
+    "img": "https://static.divine-pride.net/images/items/item/4267.png",
+    "efeitos": [
+     "Resistência a monstros da raça Dragão -20%.",
+     "EXP adquirida por monstros da raça Dragão +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Ferus Verde",
     "id": 4381,
-    "img": "https://static.divine-pride.net/images/items/item/4381.png"
+    "img": "https://static.divine-pride.net/images/items/item/4381.png",
+    "efeitos": [
+     "VIT +1.",
+     "HP máx. +10%.",
+     "---",
+     "Conjunto",
+     "[Carta Anolian]",
+     "[Carta Crocodilo]",
+     "[Carta Lavadeira]",
+     "[Carta Soldadinho de Chumbo]",
+     "DES +5.",
+     "Dano de [Vulcão de Flechas] +5%.",
+     "Dano de [Estilingue] e [Flecha Melódica] +10%.",
+     "Bardos, Odaliscas e evoluções:",
+     "Ao receber danos físicos, 5% de chance de autoconjurar [Destino nas Cartas] nv. 2."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Flor do Luar",
     "id": 4131,
-    "img": "https://static.divine-pride.net/images/items/item/4131.png"
+    "img": "https://static.divine-pride.net/images/items/item/4131.png",
+    "descricao": "Aumenta a velocidade de movimento.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Freeoni",
     "id": 4121,
-    "img": "https://static.divine-pride.net/images/items/item/4121.png"
+    "img": "https://static.divine-pride.net/images/items/item/4121.png",
+    "efeitos": [
+     "Precisão +100."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Gajomart",
     "id": 4151,
-    "img": "https://static.divine-pride.net/images/items/item/4151.png"
+    "img": "https://static.divine-pride.net/images/items/item/4151.png",
+    "efeitos": [
+     "Resistência a monstros da raça Planta -20%.",
+     "EXP adquirida por monstros da raça Planta +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Gullinbursti",
     "id": 4164,
-    "img": "https://static.divine-pride.net/images/items/item/4164.png"
+    "img": "https://static.divine-pride.net/images/items/item/4164.png",
+    "efeitos": [
+     "Resistência a monstros da raça Peixe -20%.",
+     "EXP adquirida por monstros da raça Peixe +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Lady Tanee",
     "id": 4376,
-    "img": "https://static.divine-pride.net/images/items/item/4376.png"
+    "img": "https://static.divine-pride.net/images/items/item/4376.png",
+    "efeitos": [
+     "SP máx. +50%.",
+     "HP máx. -40%.",
+     "Recuperação de HP da [Banana] +100%.",
+     "---",
+     "@Ao derrotar monstros:",
+     "Chance de derrubar [Banana]."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Matyr",
     "id": 4097,
-    "img": "https://static.divine-pride.net/images/items/item/4097.png"
+    "img": "https://static.divine-pride.net/images/items/item/4097.png",
+    "efeitos": [
+     "AGI +1.",
+     "HP máx. +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mão de Ferro",
     "id": 4239,
-    "img": "https://static.divine-pride.net/images/items/item/4239.png"
+    "img": "https://static.divine-pride.net/images/items/item/4239.png",
+    "efeitos": [
+     "Resistência a monstros da raça Amorfo -20%.",
+     "EXP adquirida por monstros da raça Amorfo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sohee",
     "id": 4100,
-    "img": "https://static.divine-pride.net/images/items/item/4100.png"
+    "img": "https://static.divine-pride.net/images/items/item/4100.png",
+    "efeitos": [
+     "SP máx. +15%.",
+     "Regeneração natural de SP +3%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Soldado Atirador",
     "id": 4367,
-    "img": "https://static.divine-pride.net/images/items/item/4367.png"
+    "img": "https://static.divine-pride.net/images/items/item/4367.png",
+    "efeitos": [
+     "Regeneração natural de HP -100%.",
+     "5% de chance de converter 20% do dano físico causado em HP."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Verit",
     "id": 4107,
-    "img": "https://static.divine-pride.net/images/items/item/4107.png"
+    "img": "https://static.divine-pride.net/images/items/item/4107.png",
+    "efeitos": [
+     "HP e SP máx. +8%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Verit do Pesadelo",
     "id": 4658,
-    "img": "https://static.divine-pride.net/images/items/item/4658.png"
+    "img": "https://static.divine-pride.net/images/items/item/4658.png",
+    "efeitos": [
+     "Dano mágico +5%.",
+     "@Refino +7 ou mais:",
+     "Dano mágico +3% adicional.",
+     "@Refino +9 ou mais:",
+     "Dano mágico +2% adicional."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Verit Sombrio",
@@ -1198,194 +3030,459 @@
    {
     "nome": "Carta Verme Ancião",
     "id": 4249,
-    "img": "https://static.divine-pride.net/images/items/item/4249.png"
+    "img": "https://static.divine-pride.net/images/items/item/4249.png",
+    "efeitos": [
+     "Resistência a monstros da raça Demônio -20%.",
+     "EXP adquirida por monstros da raça Demônio +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Zumbi Prisioneiro",
     "id": 4275,
-    "img": "https://static.divine-pride.net/images/items/item/4275.png"
+    "img": "https://static.divine-pride.net/images/items/item/4275.png",
+    "efeitos": [
+     "Resistência a monstros da raça Morto-Vivo -20%.",
+     "EXP adquirida por monstros da raça Morto-Vivo +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ],
   "acessorio": [
    {
     "nome": "Carta Alma Penada",
     "id": 4190,
-    "img": "https://static.divine-pride.net/images/items/item/4190.png"
+    "img": "https://static.divine-pride.net/images/items/item/4190.png",
+    "efeitos": [
+     "@Ao derrotar monstros da raça Morto-Vivo:",
+     "1% de chance de derrubar Caixa Risonha."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Atria",
     "id": 27262,
-    "img": "https://static.divine-pride.net/images/items/item/27262.png"
+    "img": "https://static.divine-pride.net/images/items/item/27262.png",
+    "efeitos": [
+     "Dano mágico de propriedade Neutro e Sombrio +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Barão Coruja",
     "id": 4238,
-    "img": "https://static.divine-pride.net/images/items/item/4238.png"
+    "img": "https://static.divine-pride.net/images/items/item/4238.png",
+    "efeitos": [
+     "@Ao realizar ataques físicos:",
+     "3% de chance de autoconjurar [Lex Aeterna] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Barão Corvo",
     "id": 300267,
-    "img": "https://static.divine-pride.net/images/items/item/300267.png"
+    "img": "https://static.divine-pride.net/images/items/item/300267.png",
+    "efeitos": [
+     "Velocidade de ataque +5%.",
+     "---",
+     "@Nv. base 200 ou mais:",
+     "Dano mágico de propriedade Fogo e Vento +15%.",
+     "---",
+     "Conjunto",
+     "Carta Duque Corvo",
+     "@Sábios e evoluções:",
+     "Dano de [Lanças de Fogo] e [Relâmpago] +30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Belzebu",
     "id": 4145,
-    "img": "https://static.divine-pride.net/images/items/item/4145.png"
+    "img": "https://static.divine-pride.net/images/items/item/4145.png",
+    "efeitos": [
+     "Conjuração variável -30%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cinzer",
     "id": 300218,
-    "img": "https://static.divine-pride.net/images/items/item/300218.png"
+    "img": "https://static.divine-pride.net/images/items/item/300218.png",
+    "efeitos": [
+     "Dano mágico de propriedade Neutro +35%.",
+     "Custo de SP das habilidades +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Condor de Fogo",
     "id": 27026,
-    "img": "https://static.divine-pride.net/images/items/item/27026.png"
+    "img": "https://static.divine-pride.net/images/items/item/27026.png",
+    "descricao": "Em [Bolas de Fogo]:",
+    "efeitos": [
+     "Dano +100%.",
+     "Conjuração variável -50%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Cookie",
     "id": 4293,
-    "img": "https://static.divine-pride.net/images/items/item/4293.png"
+    "img": "https://static.divine-pride.net/images/items/item/4293.png",
+    "efeitos": [
+     "SOR +2.",
+     "Dano de [Luz Divina] +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Coringa",
     "id": 4139,
-    "img": "https://static.divine-pride.net/images/items/item/4139.png"
+    "img": "https://static.divine-pride.net/images/items/item/4139.png",
+    "efeitos": [
+     "Habilita [Furto] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Creamy",
     "id": 4040,
-    "img": "https://static.divine-pride.net/images/items/item/4040.png"
+    "img": "https://static.divine-pride.net/images/items/item/4040.png",
+    "efeitos": [
+     "Habilita [Teleporte] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Duque Coruja",
     "id": 4237,
-    "img": "https://static.divine-pride.net/images/items/item/4237.png"
+    "img": "https://static.divine-pride.net/images/items/item/4237.png",
+    "efeitos": [
+     "@Ao realizar ataques físicos:",
+     "0,3% de chance de autoconjurar [Impositio Manus] nv.3 em si.",
+     "---",
+     "Conjunto",
+     "[Carta Barão Coruja]",
+     "@Ao realizar ataques físicos:",
+     "2% de chance de autoconjurar [Relâmpago] nv.5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Elvira",
     "id": 4577,
-    "img": "https://static.divine-pride.net/images/items/item/4577.png"
+    "img": "https://static.divine-pride.net/images/items/item/4577.png",
+    "efeitos": [
+     "Dano mágico de propriedade Vento e Fantasma +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta"
    },
    {
     "nome": "Carta Esporo",
     "id": 4022,
-    "img": "https://static.divine-pride.net/images/items/item/4022.png"
+    "img": "https://static.divine-pride.net/images/items/item/4022.png",
+    "efeitos": [
+     "VIT +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Esporo Venenoso",
     "id": 4048,
-    "img": "https://static.divine-pride.net/images/items/item/4048.png"
+    "img": "https://static.divine-pride.net/images/items/item/4048.png",
+    "efeitos": [
+     "Habilita [Envenenar] nv.3."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fen",
     "id": 4077,
-    "img": "https://static.divine-pride.net/images/items/item/4077.png"
+    "img": "https://static.divine-pride.net/images/items/item/4077.png",
+    "efeitos": [
+     "A conjuração não pode ser interrompida.",
+     "Conjuração variável +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Fumacento",
     "id": 4044,
-    "img": "https://static.divine-pride.net/images/items/item/4044.png"
+    "img": "https://static.divine-pride.net/images/items/item/4044.png",
+    "efeitos": [
+     "Habilita [Esconderijo] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Grimório Errante",
     "id": 300105,
-    "img": "https://static.divine-pride.net/images/items/item/300105.png"
+    "img": "https://static.divine-pride.net/images/items/item/300105.png",
+    "efeitos": [
+     "INT +3.",
+     "HP e SP máx. +5%.",
+     "Dano de [Meteoro Escarlate] e [Cometa] +10%.",
+     "---",
+     "Conjunto",
+     "Carta Pitaya Vermelha",
+     "Carta Assistente",
+     "Dano de [Meteoro Escarlate] e [Cometa] +20% adicional.",
+     "@A cada 2 refinos do calçado:",
+     "Dano de [Meteoro Escarlate] +5%.",
+     "@A cada 2 refinos da arma:",
+     "Dano de [Cometa] +5%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Gárgula",
     "id": 4149,
-    "img": "https://static.divine-pride.net/images/items/item/4149.png"
+    "img": "https://static.divine-pride.net/images/items/item/4149.png",
+    "efeitos": [
+     "@Ao derrotar monstros da raça Inseto:",
+     "1% de chance de derrubar Caixa do Trovão."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Horong",
     "id": 4103,
-    "img": "https://static.divine-pride.net/images/items/item/4103.png"
+    "img": "https://static.divine-pride.net/images/items/item/4103.png",
+    "efeitos": [
+     "Habilita [Chama Reveladora] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Imp",
     "id": 4433,
-    "img": "https://static.divine-pride.net/images/items/item/4433.png"
+    "img": "https://static.divine-pride.net/images/items/item/4433.png",
+    "efeitos": [
+     "Dano de [Lanças de Fogo] +25%.",
+     "Conjuração variável de [Lanças de Fogo] -25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Kukre",
     "id": 4027,
-    "img": "https://static.divine-pride.net/images/items/item/4027.png"
+    "img": "https://static.divine-pride.net/images/items/item/4027.png",
+    "efeitos": [
+     "AGI +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mavka",
     "id": 27161,
-    "img": "https://static.divine-pride.net/images/items/item/27161.png"
+    "img": "https://static.divine-pride.net/images/items/item/27161.png",
+    "efeitos": [
+     "Dano mágico de propriedade Fogo e Terra +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Muka",
     "id": 4036,
-    "img": "https://static.divine-pride.net/images/items/item/4036.png"
+    "img": "https://static.divine-pride.net/images/items/item/4036.png",
+    "efeitos": [
+     "Regeneração natural de HP +10%"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Mula-Sem-Cabeça",
     "id": 27125,
-    "img": "https://static.divine-pride.net/images/items/item/27125.png"
+    "img": "https://static.divine-pride.net/images/items/item/27125.png",
+    "efeitos": [
+     "Dano mágico de propriedade Água e Sagrado +20%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Osíris",
     "id": 4144,
-    "img": "https://static.divine-pride.net/images/items/item/4144.png"
+    "img": "https://static.divine-pride.net/images/items/item/4144.png",
+    "descricao": "Ao ressuscitar, revive com HP e SP completamente recuperados.",
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Poporing",
     "id": 4033,
-    "img": "https://static.divine-pride.net/images/items/item/4033.png"
+    "img": "https://static.divine-pride.net/images/items/item/4033.png",
+    "efeitos": [
+     "Habilita [Desintoxicar] nv.1."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Rabo de Verme",
     "id": 4034,
-    "img": "https://static.divine-pride.net/images/items/item/4034.png"
+    "img": "https://static.divine-pride.net/images/items/item/4034.png",
+    "efeitos": [
+     "DES +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sapo Cinzento",
     "id": 300211,
-    "img": "https://static.divine-pride.net/images/items/item/300211.png"
+    "img": "https://static.divine-pride.net/images/items/item/300211.png",
+    "efeitos": [
+     "Dano mágico de propriedade Terra +35%.",
+     "Custo de SP das habilidades +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Sapo de Lava",
     "id": 300216,
-    "img": "https://static.divine-pride.net/images/items/item/300216.png"
+    "img": "https://static.divine-pride.net/images/items/item/300216.png",
+    "efeitos": [
+     "Dano mágico de propriedade Fogo +35%.",
+     "Custo de SP das habilidades +10%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Scaraba",
     "id": 4505,
-    "img": "https://static.divine-pride.net/images/items/item/4505.png"
+    "img": "https://static.divine-pride.net/images/items/item/4505.png",
+    "efeitos": [
+     "ATQM +20. SP máx. -1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Scaraba Dourado",
     "id": 4508,
-    "img": "https://static.divine-pride.net/images/items/item/4508.png"
+    "img": "https://static.divine-pride.net/images/items/item/4508.png",
+    "efeitos": [
+     "ATQ +20. HP máx. -1%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Siroma",
     "id": 4416,
-    "img": "https://static.divine-pride.net/images/items/item/4416.png"
+    "img": "https://static.divine-pride.net/images/items/item/4416.png",
+    "efeitos": [
+     "Dano de [Lanças de Gelo] +25%.",
+     "Conjuração variável de [Lanças de Gelo] -25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Tarou",
     "id": 4028,
-    "img": "https://static.divine-pride.net/images/items/item/4028.png"
+    "img": "https://static.divine-pride.net/images/items/item/4028.png",
+    "efeitos": [
+     "FOR +2"
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Vitata",
     "id": 4053,
-    "img": "https://static.divine-pride.net/images/items/item/4053.png"
+    "img": "https://static.divine-pride.net/images/items/item/4053.png",
+    "efeitos": [
+     "Habilita [Curar] nv.1.",
+     "Custo de SP das habilidades +25%."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Yoyo",
     "id": 4051,
-    "img": "https://static.divine-pride.net/images/items/item/4051.png"
+    "img": "https://static.divine-pride.net/images/items/item/4051.png",
+    "efeitos": [
+     "AGI +1.",
+     "Esquiva Perfeita +5."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    },
    {
     "nome": "Carta Zerom",
     "id": 4064,
-    "img": "https://static.divine-pride.net/images/items/item/4064.png"
+    "img": "https://static.divine-pride.net/images/items/item/4064.png",
+    "efeitos": [
+     "DES +3."
+    ],
+    "ilustracao": "https://rolatools.com/assets/images/a3/a37682f6813ada050622568d78956a51de026ccef41cdfd43f8342875e36d1b9.webp",
+    "tipoDetalhado": "Carta",
+    "peso": 1
    }
   ]
  }
