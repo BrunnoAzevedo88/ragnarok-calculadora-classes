@@ -579,3 +579,36 @@ só LATAM confirmado, nenhum número inventado, notas exibidas limpas):
 - O tooltip passou a mostrar também a `nota` de bônus de conjunto
   (`conjunto.bonus.nota`). Builds salvas intactas, mesma chave de
   `localStorage`.
+
+## Fechamento por descrição (30/12/2026)
+
+Por instrução do Brunno ("usa a informação que está lá no momento; se
+ele tem a descrição e o bônus, pode aplicar"), os itens que restavam
+sem bônus confirmado ganharam entrada a partir da **descrição do
+item** (ROLA Tools LATAM por ID, bROWiki, Divine Pride, RagnaPlace,
+MeuRag, guias e tabelas), com a origem marcada em `notaInterna`
+(campo interno, nunca exibido — tooltip continua limpo, sem
+fonte/bastidor). Patches de trabalho em
+`rascunhos/patch-descricao-*.json` (não publicados).
+
+- Entraram **121 entradas**: 59 equipamentos (43 armas — Cinzas,
+  Cinzas-AD, Iniciais, Bastarda/Cajado Ancestral/Primordial/LT e
+  avulsas — e 16 peças de corpo/cabeça/acessório), 10 cartas e 52
+  encantamentos (Essências de Morroc, Runas Ilusionais, Pedra da
+  Conjuração 3, Ancestral/Primordial e Macabros).
+- Correções achadas no caminho: Pedra da Conjuração 1/2 é conjuração
+  **fixa** -1% (não variável); nome do anel do conjunto das
+  Essências padronizado para Anel do Capiroto.
+- **Cobertura**: equipamentos **934 estruturados + 12 só nota / 956**
+  (10 sem entrada); cartas **169 + 101 / 270** (0 sem entrada);
+  encantamentos **215 + 148 / 367 nomes** (4 sem entrada).
+- **Restou sem descrição localizada (14)**: armas Motosserra, Punho
+  de Cinzas, Punho de Cinzas-AD, Sabre Iluminado, Shuriken Huuma
+  Inicial, Soqueira Inicial, Tiro Rapina e Tufão (429 na leitura por
+  ID — fechar numa janela espaçada); Drainiliar de Combate e Anel do
+  Sentinela (sem valores nas fontes); Músculo 1/2 e Intelecto 1/2
+  (só nome/chance nas tabelas, sem descrição de bônus).
+- Ressalvas registradas em `notaInterna`: Espinho Violeta como
+  Violet Halo, Traje de Atirador de Elite (ambiguidade 2381/2382),
+  Perna Excelion parcial, Orelhas de Kardui com ID divergente.
+  Builds salvas intactas, mesma chave de `localStorage`.
