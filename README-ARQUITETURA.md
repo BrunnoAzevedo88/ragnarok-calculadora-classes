@@ -628,3 +628,34 @@ antigo. Números e estrutura intactos (conferido contra a versão
 anterior); campos internos (`fonte`/`notaInterna`) não foram
 mexidos. Restam só nomes próprios/oficiais em pt-BR (Picky, Napalm,
 Desperado, Adoramus, evento Booster, armas Calf).
+
+## Tooltip igual ao balão do Divine Pride (30/12/2026)
+
+A pedido do Brunno (print do Báculo Adulter Fides [2]), o tooltip
+flutuante foi reformulado no padrão do balão do Divine Pride: fundo
+branco, título com os slots de carta no nome (`[0]`/`[1]`/`[2]`/`[3]`,
+quantidade real conferida item a item — campo `slots` na base; o nome
+interno não muda, então build salva continua casando), ilustração
+grande à esquerda e descrição à direita, separadoras tracejadas,
+efeitos em azul linha a linha na ordem da descrição do cliente
+(campo `efeitos`; `@` = título de marco, ex. `@Refino +7 ou mais:`)
+e bloco final com Tipo, ATQ/ATQM ou DEF/DEFM, Nota, Peso, Nível da
+arma/equipamento, Nível necessário e Classes. Carta segue o mesmo
+padrão; encantamento usa as linhas do bônus em azul. Campo sem
+confirmação não aparece — nada inventado.
+
+Dados coletados por ID da descrição do cliente LATAM (ROLA Tools,
+1.213 itens, mesma descrição do balão): equipamentos 956 com
+slots 923, descrição/tipo/peso 915, efeitos 850, ilustração 943,
+nível necessário 905, classes 904, ATQ/ATQM/nível da arma 471
+(armas), DEF 443; cartas 270 com efeitos 262 e ilustração 269.
+Restam 33 equipamentos sem slots confirmados (26 sem descrição
+LATAM na fonte + 7 sem ID) — exibidos sem colchete até confirmar.
+
+Bônus conferidos contra a descrição: `porRefino` adicionado onde
+faltava (família Fides de uma mão/livro, Ancestrais/Primordiais,
+Cinzas-AD, Gelerdria) e corrigido onde estava pela metade (Chapéu
+de Oficial-LT, Diadema Temporal Real); família Fides (74 armas) com
+marcos +7/+9/+11/+12 exatos da descrição em `refinoMinimo` (nota,
+sem somar percentual restrito como genérico). Teste Báculo Adulter
+Fides: ATQM 340 (refino 0) → 376 (+7) → 394 (+9/+11) → 412 (+12).
