@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "descricao": "Base de cartas selecionáveis por slot onde encaixam (busca com autocomplete na janela de equipamentos). Campo \"img\" é o sprite da carta (padrão Divine Pride por ID).",
+  "descricao": "Base de cartas selecionáveis por peça onde encaixam (cabeça, armadura, arma, escudo, capa, calçado, acessório), escolhidas na janela de seleção filtrada do slot. Campo \"img\" é o sprite da carta (padrão Divine Pride por ID).",
   "fontes": [
    "https://browiki.org/index.php?title=Cartas&oldid=45480",
    "https://browiki.org/wiki/Carta",
@@ -23,7 +23,8 @@
   "observacoes": [
    "Sprites: 269/270 cartas com id/img (30/12/2026: Ant Buyanne 4451 e Cinzer 300218 confirmados; Alma Penada corrigida 4210->4190 e Arquimaga Kathryne 4678->4365; Carta Verit Sombrio segue sem confirmação LATAM, marcada no campo interno confirmacaoLatam)."
   ],
-  "tooltipDivinePride": "30/12/2026: descricao/efeitos/slots/ilustracao/tipoDetalhado/atqBase/atqmBase/defBase/defmBase/notaItem/peso/nivelArma/nivelEquip/nivelNecessario/classes coletados por ID da descrição do cliente LATAM (ROLA Tools, mesma descrição do balão do Divine Pride do print do Brunno); slots = quantidade de cartas [0]/[1]/[2]/[3] do título do database. Campo ausente = sem confirmação na fonte."
+  "tooltipDivinePride": "30/12/2026: descricao/efeitos/slots/ilustracao/tipoDetalhado/atqBase/atqmBase/defBase/defmBase/notaItem/peso/nivelArma/nivelEquip/nivelNecessario/classes coletados por ID da descrição do cliente LATAM (ROLA Tools, mesma descrição do balão do Divine Pride do print do Brunno); slots = quantidade de cartas [0]/[1]/[2]/[3] do título do database. Campo ausente = sem confirmação na fonte.",
+  "selecaoPorPeca": "30/12/2026: seleção de carta abre janela separada filtrada pela peça (cabeça topo/meio/baixo=37, armadura=32, arma=60, escudo=39, capa=38, calçado=28, acessório=36; total 270). Auditoria por slot contra descrições/fontes da base: nenhuma carta em slot errado encontrada; cabeça é lista única ('topo') usada nos slots topo/meio/baixo em js/dados.js."
  },
  "slots": {
   "topo": [
