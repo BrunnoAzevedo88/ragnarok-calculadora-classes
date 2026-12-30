@@ -569,8 +569,6 @@ body.selecao-aberta{overflow:hidden}
 .tt-linhas{margin:0;padding-left:17px}
 .tt-linhas li{margin:2px 0}
 .tt-sem{color:#9a7b2d;font-style:italic}
-.tt-fonte{margin-top:7px;padding-top:6px;border-top:1px dotted var(--linha);
- font-size:.68rem;color:var(--tinta2)}
 @media(max-width:700px){
   .selecao-overlay{padding:7px;align-items:stretch}
   .selecao-janela{max-height:calc(100dvh - 14px)}
